@@ -54,6 +54,7 @@ python -m panel.census           # DANE census 2018 (IPM, NBI, dwellings, stratu
 python -m panel.door             # Saber Pro, higher-education enrolment, Generacion E, ICETEX
 python -m panel.access           # health sites (REPS)
 python -m panel.schools          # MEN: each establishment, its yearly facts and what it declared in 2016
+python -m panel.fiscalia         # Fiscalia SPOA: criminal proceedings by municipality, year and crime, 2004 onwards
 python -m panel.schools --areas  # Saber 11 files read again: area and site of each exam taker's school
 python -m panel.student_context  # what each municipality's exam takers report, 2010-2022
 python -m panel.load_db          # everything into MariaDB/MySQL (DB_HOST, DB_USER, DB_PASS), with rates and indices

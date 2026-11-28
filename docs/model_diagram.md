@@ -5,7 +5,7 @@ keys, and every foreign key as a relation. Tables of another area appear where t
 
 ## RelationsAndConclusions
 
-21 tables.
+25 tables.
 
 ```mermaid
 erDiagram
@@ -15,6 +15,17 @@ erDiagram
     constantterritorymembers {
         int territory_id PK, FK
         int municipality_id PK, FK
+    }
+    crimes {
+        int id PK
+        int chapter_id FK
+    }
+    criminalproceedings {
+        int municipality_id PK, FK
+        smallint year PK
+        int crime_id PK, FK
+        enum area PK
+        enum grade PK
     }
     dataqualityflags {
         int id PK
@@ -48,6 +59,13 @@ erDiagram
     municipallineage {
         int daughter_id PK, FK
         int mother_id PK, FK
+    }
+    penalcodechapters {
+        int id PK
+        int title_id FK
+    }
+    penalcodetitles {
+        int id PK
     }
     periodrates {
         int municipality_id PK, FK
@@ -105,6 +123,9 @@ erDiagram
     }
     constantterritories ||--o{ constantterritorymembers : territory_id
     municipalities ||--o{ constantterritorymembers : municipality_id
+    penalcodechapters ||--o{ crimes : chapter_id
+    municipalities ||--o{ criminalproceedings : municipality_id
+    crimes ||--o{ criminalproceedings : crime_id
     municipalities ||--o{ dataqualityflags : municipality_id
     sources ||--o{ dataqualityflags : source
     municipalities ||--o{ finalviolenceindex : municipality_id
@@ -117,6 +138,7 @@ erDiagram
     departments ||--o{ municipalities : department_id
     municipalities ||--o{ municipallineage : daughter_id
     municipalities ||--o{ municipallineage : mother_id
+    penalcodetitles ||--o{ penalcodechapters : title_id
     municipalities ||--o{ periodrates : municipality_id
     measures ||--o{ periodrates : measure
     periods ||--o{ periodrates : period_kind
