@@ -33,7 +33,7 @@ TABLES = {
         "PenalCodeTitles": "Penal Code titles as the Fiscalia writes them (crimes against life, against the public administration, ...).",
         "PenalCodeChapters": "Penal Code chapters under their title.",
         "Crimes": "Each crime under its Fiscalia code, with the article that defines it (aggravations share the article).",
-        "CriminalProceedings": "Fiscalia SPOA proceedings by municipality and year of the facts, crime and urban or rural place, 2004-2026; comparable from 2010 (the accusatory system reached every district by 2008). Reported crimes, attempts included: not convictions.",
+        "CriminalProceedings": "Fiscalia SPOA proceedings by municipality and year of the facts, crime, urban or rural place and grade (consummated, aggravated, attempted), 2004-2026; comparable from 2010 (the accusatory system reached every district by 2008). Reported crimes, not convictions; one death can open more than one proceeding.",
         "SmoothedValues": "Empirical Bayes value of each rate, mean and share that rests on a base, pulled toward the department; written by `panel.quality`.",
         "DataQualityFlags": "What the validation of each source found, per municipality, column and period: error, missing, inconsistent, break, small base or extreme. Detail in docs/data_quality.md.",
     },

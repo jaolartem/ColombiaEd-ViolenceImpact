@@ -1259,8 +1259,9 @@ CREATE TABLE `RelationsAndConclusions`.`CriminalProceedings` ( -- Fiscalia SPOA,
     `year`            SMALLINT NOT NULL,
     `crime_id`        INT      NOT NULL,
     `area`            ENUM('urban', 'rural', 'unknown') NOT NULL,
+    `grade`           ENUM('none', 'aggravated', 'attempt', 'attempt_aggravated', 'unknown') NOT NULL,  -- attempt = tentativa
     `processes`       INT      NOT NULL,
-    PRIMARY KEY (`municipality_id`, `year`, `crime_id`, `area`),
+    PRIMARY KEY (`municipality_id`, `year`, `crime_id`, `area`, `grade`),
     KEY (`crime_id`, `year`),
     FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`),
     FOREIGN KEY (`crime_id`)        REFERENCES `RelationsAndConclusions`.`Crimes` (`id`)

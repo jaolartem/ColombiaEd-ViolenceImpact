@@ -5,8 +5,8 @@ Criminal proceedings of the Fiscalia General de la Nacion, by municipality, year
 
 Source: Fiscalia, "Procesos Fiscalia - V3" (datos.gov.co dbdv-iihs), one row per criminal proceeding
 (noticia criminal) of the SPOA system, anonymised. Counted here by the municipality and year of the
-facts, the crime (its code in the Penal Code: law 599 of 2000 and later) and whether the facts happened
-in an urban or rural place. A proceeding is a reported crime, not a proven one: the series says what
+facts, the crime (its code in the Penal Code: law 599 of 2000 and later), whether the facts happened
+in an urban or rural place, and the grade the Fiscalia records: consummated, aggravated, attempted or both. A proceeding is a reported crime, not a proven one: the series says what
 reached the Fiscalia, which depends on reporting as much as on the facts.
 
 One measure covers violence (homicide, threats, forced displacement, recruitment of minors, sexual
@@ -27,6 +27,11 @@ Validation before loading (DataQualityFlags, source 'fiscalia'):
 - the total of a municipality jumps more than threefold, or falls below a third, from one year to the
   next from 2011 on (with at least 100 proceedings on one side): break, annotated.
 
+Reading homicide: attempts are 19% of homicide proceedings (2010-2025). Consummated homicide
+proceedings 2015-2024 are 259,096 against 125,186 deaths in Medicina Legal: one death can open more than
+one proceeding (a proceeding split by ruptura, or connected ones), so the count is of proceedings, not of
+victims, and its level is read against Medicina Legal and the Police, its movement on its own.
+
 Loads RelationsAndConclusions.PenalCodeTitles, PenalCodeChapters, Crimes and CriminalProceedings.
 """
 import re
@@ -40,6 +45,7 @@ from panel.socrata import app_token, query
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "cache" / "fiscalia"
+GRADES = {"Ninguno": "none", "Agravado": "aggravated", "Tentativa": "attempt", "Tentativa/Agravado": "attempt_aggravated"}
 DATASET = "dbdv-iihs"
 AREAS = {"URBANA": "urban", "URBANO": "urban", "RURAL": "rural"}
 
@@ -50,11 +56,20 @@ def download():
     years = query(DATASET, "a_o_hecho, count(*) as n", group="a_o_hecho", token=token)
     frames = []
     for y in sorted(years["a_o_hecho"].dropna()):
-        path = CACHE / f"proceedings_{re.sub(r'[^0-9A-Za-z]', '_', y)}.csv"
+        path = CACHE / f"proceedings_grade_{re.sub(r'[^0-9A-Za-z]', '_', y)}.csv"
         if not path.exists():
-            df = query(DATASET, "cod_dane_hecho, deli_id, dir_hecho_rural_urbana, count(*) as n",
-                       where=f"a_o_hecho = '{y}'", group="cod_dane_hecho, deli_id, dir_hecho_rural_urbana",
-                       token=token, retries=4)
+            select = "cod_dane_hecho, deli_id, dir_hecho_rural_urbana, grado_delito, count(*) as n"
+            group = "cod_dane_hecho, deli_id, dir_hecho_rural_urbana, grado_delito"
+            try:
+                df = query(DATASET, select, where=f"a_o_hecho = '{y}'", group=group, token=token, retries=2)
+            except Exception:                     # a year too heavy for one request is asked month by month
+                parts = [query(DATASET, select, where=f"a_o_hecho = '{y}' AND mes_hecho = '{m}'", group=group,
+                               token=token, retries=4)
+                         for m in query(DATASET, "mes_hecho, count(*) as n", where=f"a_o_hecho = '{y}'",
+                                        group="mes_hecho", token=token)["mes_hecho"]]
+                df = pd.concat(parts, ignore_index=True)
+                df["n"] = pd.to_numeric(df["n"])
+                df = df.groupby([c.strip() for c in group.split(",")], as_index=False, dropna=False)["n"].sum()
             df.to_csv(path, index=False)
         df = pd.read_csv(path, dtype=str)
         print(f"  {y}: {pd.to_numeric(df['n']).sum():>10,.0f} proceedings, {len(df):>8,} groups", flush=True)
@@ -108,7 +123,8 @@ def main():
     p["year"] = p["year_n"].astype(int)
     p["crime_id"] = p["crime_id"].astype(int)
     p["area"] = p["dir_hecho_rural_urbana"].str.strip().str.upper().map(AREAS).fillna("unknown")
-    p = p.groupby(["municipality_id", "year", "crime_id", "area"], as_index=False)["n"].sum().rename(columns={"n": "processes"})
+    p["grade"] = p["grado_delito"].str.strip().map(GRADES).fillna("unknown")
+    p = p.groupby(["municipality_id", "year", "crime_id", "area", "grade"], as_index=False)["n"].sum().rename(columns={"n": "processes"})
 
     tot = p.groupby(["municipality_id", "year"], as_index=False)["processes"].sum().sort_values(["municipality_id", "year"])
     prev = tot.groupby("municipality_id")["processes"].shift()
@@ -134,7 +150,7 @@ def main():
     load(cur, "RelationsAndConclusions.PenalCodeTitles", titles, ["id", "name"])
     load(cur, "RelationsAndConclusions.PenalCodeChapters", chapters, ["id", "title_id", "name"])
     load(cur, "RelationsAndConclusions.Crimes", crimes, ["id", "name", "article", "chapter_id"])
-    load(cur, "RelationsAndConclusions.CriminalProceedings", p, ["municipality_id", "year", "crime_id", "area", "processes"])
+    load(cur, "RelationsAndConclusions.CriminalProceedings", p, ["municipality_id", "year", "crime_id", "area", "grade", "processes"])
     cur.execute("SET FOREIGN_KEY_CHECKS = 1")
     db.commit()
     db.close()

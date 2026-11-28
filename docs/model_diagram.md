@@ -25,6 +25,7 @@ erDiagram
         smallint year PK
         int crime_id PK, FK
         enum area PK
+        enum grade PK
     }
     dataqualityflags {
         int id PK
