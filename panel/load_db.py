@@ -36,7 +36,7 @@ TMP = ROOT / "cache" / "load"
 INDICATOR_IDS = {"homicide": 1, "suicide": 2, "violence_children": 3, "domestic_violence": 4,
                  "partner_violence": 5, "sexual_violence": 6, "sociopolitical_homicide": 7}
 SOURCE_IDS = {"medicina_legal": 1, "police": 2, "cnmh": 3, "indepaz": 4, "dane": 5, "icfes": 6, "men": 7,
-              "minsalud": 8, "icetex": 9}
+              "minsalud": 8, "icetex": 9, "dnp": 10, "cuipo": 11, "fiscalia": 12}
 INDEPAZ_DATASET = "indepaz-masacres"
 DEPRIVATIONS = {   # census.py column (Spanish, normalised) -> model column
     "deprivation_analfabetismo": "dep_illiteracy",
@@ -203,7 +203,8 @@ def main():
              ("men", "nudc-7mev", "MEN enrolment and dropout by municipality", 0),
              ("men", "cfw5-qzt5", "MEN directory of schools", 0), ("men", "5wck-szir", "MEN higher-education enrolment", 0),
              ("men", "6sqn-9wh9", "MEN Generacion E beneficiaries", 0), ("minsalud", "c36g-9fc2", "REPS health providers and sites", 0),
-             ("icetex", "f673-3gn8", "ICETEX new beneficiaries", 0), ("icetex", "nvcf-b8a3", "ICETEX renewals", 0)]
+             ("icetex", "f673-3gn8", "ICETEX new beneficiaries", 0), ("icetex", "nvcf-b8a3", "ICETEX renewals", 0),
+             ("fiscalia", "dbdv-iihs", "Fiscalia SPOA criminal proceedings (V3)", 0)]
     datasets = pd.DataFrame(rows, columns=["source", "dataset", "description", "preliminary"]).drop_duplicates("dataset")
     datasets["id"] = range(1, len(datasets) + 1)
     datasets["source_id"] = datasets["source"].map(SOURCE_IDS)
