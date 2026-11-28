@@ -36,7 +36,7 @@ TMP = ROOT / "cache" / "load"
 INDICATOR_IDS = {"homicide": 1, "suicide": 2, "violence_children": 3, "domestic_violence": 4,
                  "partner_violence": 5, "sexual_violence": 6, "sociopolitical_homicide": 7}
 SOURCE_IDS = {"medicina_legal": 1, "police": 2, "cnmh": 3, "indepaz": 4, "dane": 5, "icfes": 6, "men": 7,
-              "minsalud": 8, "icetex": 9, "dnp": 10, "cuipo": 11, "fiscalia": 12}
+              "minsalud": 8, "icetex": 9, "dnp": 10, "cuipo": 11, "fiscalia": 12, "minagricultura": 13, "simci": 14}
 INDEPAZ_DATASET = "indepaz-masacres"
 DEPRIVATIONS = {   # census.py column (Spanish, normalised) -> model column
     "deprivation_analfabetismo": "dep_illiteracy",

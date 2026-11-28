@@ -84,6 +84,9 @@ TABLES = {
         "MunicipalStudentContext": "What a municipality's exam takers report, 2010-2022 (ICFES API): internet, computer, car, washing machine, stratum 1-2, mother's education.",
     },
     "Territorial_Context": {
+        "Crops": "Crops of the Evaluaciones Agropecuarias Municipales, named without accents; the two series (2007-2018, 2019-2025) are joined by name: 146 crops are in both, oil palm and sugar cane among them.",
+        "CropAreas": "Area planted and harvested (ha) and production (t) per municipality, year, semester (A, B; Y for crops reported by year) and crop, 2007-2025 (EVA, MinAgricultura and UPRA).",
+        "CocaCultivation": "Coca hectares detected by satellite on 31 December, per municipality, 2001-2024 (SIMCI, UNODC and MinJusticia).",
         "TerriDataIndicators": "DNP TerriData's indicators: code, dimension (demography, education, health, housing, public finance, municipal and fiscal performance, economy, environment, poverty, labour, justice, peace and victims, ...), name and unit.",
         "TerriDataSources": "The entities TerriData takes each value from.",
         "MunicipalIndicators": "Every TerriData value per municipality, indicator, year and month, numeric or text (rurality category, development environment, DNP typology, Law 617 category, PDET).",

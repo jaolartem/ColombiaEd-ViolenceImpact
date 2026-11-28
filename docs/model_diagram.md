@@ -504,10 +504,23 @@ erDiagram
 
 ## Territorial_Context
 
-13 tables.
+16 tables.
 
 ```mermaid
 erDiagram
+    cocacultivation {
+        int municipality_id PK, FK
+        smallint year PK
+    }
+    cropareas {
+        int municipality_id PK, FK
+        smallint year PK
+        enum semester PK
+        int crop_id PK, FK
+    }
+    crops {
+        int id PK
+    }
     cuipoaccounts {
         varchar code PK
     }
@@ -568,6 +581,11 @@ erDiagram
         smallint id PK
         smallint dimension_id FK
     }
+    municipalities {
+    }
+    municipalities ||--o{ cocacultivation : municipality_id
+    municipalities ||--o{ cropareas : municipality_id
+    crops ||--o{ cropareas : crop_id
     cuiposectors ||--o{ cuipoproducts : sector_code
     departments {
     }
@@ -575,8 +593,6 @@ erDiagram
     terridataindicators ||--o{ departmentalindicators : indicator_code
     terridatacategories ||--o{ departmentalindicators : category_id
     terridatasources ||--o{ departmentalindicators : source_id
-    municipalities {
-    }
     municipalities ||--o{ municipalincome : municipality_id
     cuipoaccounts ||--o{ municipalincome : account
     cuipofundingsources ||--o{ municipalincome : funding_source

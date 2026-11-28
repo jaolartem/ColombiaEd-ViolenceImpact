@@ -430,7 +430,7 @@ def main():
 
 
 KINDS = ("error", "missing", "inconsistent", "break", "small_base", "extreme")
-ORDER = ["DANE", "DNP", "CUIPO", "ICFES", "MEN", "POLICE", "FISCALIA", "CNMH", "INDEPAZ", "MEDICINA_LEGAL"]
+ORDER = ["DANE", "DNP", "CUIPO", "ICFES", "MEN", "POLICE", "FISCALIA", "MINAGRICULTURA", "SIMCI", "CNMH", "INDEPAZ", "MEDICINA_LEGAL"]
 
 
 def report(cur):
@@ -460,7 +460,7 @@ def report(cur):
         s = f[f["source"].str.upper() == source]          # loaders write the code in either case
         if not len(s):
             continue
-        lines += [f"## {source.replace('_', ' ').title() if source not in ('DANE', 'DNP', 'CUIPO', 'ICFES', 'MEN', 'CNMH', 'INDEPAZ', 'FISCALIA') else source}", "",
+        lines += [f"## {source.replace('_', ' ').title() if source not in ('DANE', 'DNP', 'CUIPO', 'ICFES', 'MEN', 'CNMH', 'INDEPAZ', 'FISCALIA', 'SIMCI') else source}", "",
                   "| Table | Column | " + " | ".join(KINDS) + " |", "|---|---|" + "---:|" * len(KINDS)]
         counts = s.pivot_table(index=["source_table", "column_name"], columns="kind", values="period", aggfunc="count", fill_value=0)
         for (t, c), r in counts.iterrows():
