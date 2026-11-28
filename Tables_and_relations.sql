@@ -1232,6 +1232,37 @@ CREATE TABLE `Education_Outcomes`.`SaberProPeriods` (
     `year` SMALLINT NOT NULL
 );
 
+-- What each municipality grows: every EVA crop, and coca (python -m panel.crops)
+CREATE TABLE `Territorial_Context`.`Crops` (                 -- crops of the agricultural survey (EVA)
+    `id`         INT          NOT NULL PRIMARY KEY,
+    `name`       VARCHAR(120) NOT NULL UNIQUE,                -- without accents, in capitals: PALMA DE ACEITE
+    `crop_group` VARCHAR(120) NULL,
+    `cycle`      VARCHAR(20)  NULL                            -- PERMANENTE, TRANSITORIO, ANUAL
+);
+
+CREATE TABLE `Territorial_Context`.`CropAreas` (             -- EVA, per municipality, period and crop
+    `municipality_id` INT      NOT NULL,
+    `year`            SMALLINT NOT NULL,
+    `semester`        ENUM('A', 'B', 'Y') NOT NULL,           -- Y: crops reported for the whole year
+    `crop_id`         INT      NOT NULL,
+    `series`          ENUM('eva_2007_2018', 'eva_2019_2025') NOT NULL,
+    `planted`         DOUBLE   NULL,                          -- hectares
+    `harvested`       DOUBLE   NULL,                          -- hectares
+    `production`      DOUBLE   NULL,                          -- tonnes
+    PRIMARY KEY (`municipality_id`, `year`, `semester`, `crop_id`),
+    KEY (`crop_id`, `year`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`),
+    FOREIGN KEY (`crop_id`)         REFERENCES `Territorial_Context`.`Crops` (`id`)
+);
+
+CREATE TABLE `Territorial_Context`.`CocaCultivation` (       -- SIMCI, hectares on 31 December
+    `municipality_id` INT      NOT NULL,
+    `year`            SMALLINT NOT NULL,
+    `hectares`        DOUBLE   NOT NULL,
+    PRIMARY KEY (`municipality_id`, `year`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
 -- Criminal proceedings of the Fiscalia: violence and corruption under one measure (python -m panel.fiscalia)
 CREATE TABLE `RelationsAndConclusions`.`PenalCodeTitles` (     -- Penal Code titles as the Fiscalia writes them
     `id`   INT          NOT NULL PRIMARY KEY,
@@ -1405,7 +1436,9 @@ INSERT INTO `RelationsAndConclusions`.`Sources` VALUES
     (9, 'icetex', 'Instituto Colombiano de Credito Educativo y Estudios Tecnicos en el Exterior', 'administrative', 'https://www.datos.gov.co', 'Student credits'),
     (10, 'dnp', 'Departamento Nacional de Planeacion', 'administrative', 'https://terridata.dnp.gov.co', 'TerriData: territorial statistics per municipality and department'),
     (11, 'cuipo', 'Contraloria General de la Republica and Contaduria General de la Nacion', 'administrative', 'https://www.datos.gov.co', 'CUIPO: budget execution of territorial entities'),
-    (12, 'fiscalia', 'Fiscalia General de la Nacion', 'official_record', 'https://www.datos.gov.co', 'SPOA: criminal proceedings (noticias criminales), anonymised');
+    (12, 'fiscalia', 'Fiscalia General de la Nacion', 'official_record', 'https://www.datos.gov.co', 'SPOA: criminal proceedings (noticias criminales), anonymised'),
+    (13, 'minagricultura', 'Ministerio de Agricultura y Desarrollo Rural / UPRA', 'administrative', 'https://www.datos.gov.co', 'Evaluaciones Agropecuarias Municipales (EVA)'),
+    (14, 'simci', 'SIMCI (UNODC) and Ministerio de Justicia y del Derecho', 'official_record', 'https://www.datos.gov.co', 'Coca cultivation detected by satellite');
 
 INSERT INTO `RelationsAndConclusions`.`ViolenceIndicators` VALUES
     (1,  'homicide',                'physical', 'Homicides'),
