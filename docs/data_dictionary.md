@@ -14,15 +14,19 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 | `PopulationBySexAge` | 2,263,002 | The same by sex and age: 5-year bands, single ages 15-19 (the Saber 11 cohort), 80+. |
 | `Governments` | 6 | Presidential terms, 7 August to 7 August: Uribe I and II, Santos I and II, Duque, Petro. |
 | `Government_Phases` | 7 | Terms, with Santos II split at the final peace agreement (24 Nov 2016). |
-| `Sources` | 11 | Institutions the data comes from, with their kind: official record, memory observatory, press-based, census, administrative. |
-| `SourceDatasets` | 41 | Each dataset, file or page read, with its coverage. |
+| `Sources` | 12 | Institutions the data comes from, with their kind: official record, memory observatory, press-based, census, administrative. |
+| `SourceDatasets` | 42 | Each dataset, file or page read, with its coverage. |
 | `ViolenceIndicators` | 7 | Catalogue of count indicators and the Galtung dimension they belong to (the legend, not a cause). |
 | `ViolenceCases` | 75,725 | Medicina Legal: homicide, suicide, intra-family violence (children; other relatives and older adults), partner and sexual violence, per municipality, year and victim's sex. Definitive 2015-2024, preliminary January 2025 to July 2026. |
 | `PoliceDailyCases` | 1,095,782 | Police (MinDefensa): homicide, intra-family violence, sexual offences per municipality and day, January 2003 to the last update. |
 | `PeriodRates` | 382,768 | Cases per 100,000 person-years by government and by phase, per municipality and measure, over the exact days each source covers. |
 | `FinalViolenceIndex` | 12,350 | Geometric mean of the four dimension indices, 2015-2025. |
+| `PenalCodeTitles` | 23 | Penal Code titles as the Fiscalia writes them (crimes against life, against the public administration, ...). |
+| `PenalCodeChapters` | 110 | Penal Code chapters under their title. |
+| `Crimes` | 1,243 | Each crime under its Fiscalia code, with the article that defines it (aggravations share the article). |
+| `CriminalProceedings` | 1,766,255 | Fiscalia SPOA proceedings by municipality and year of the facts, crime and urban or rural place, 2004-2026; comparable from 2010 (the accusatory system reached every district by 2008). Reported crimes, attempts included: not convictions. |
 | `SmoothedValues` | 642,826 | Empirical Bayes value of each rate, mean and share that rests on a base, pulled toward the department; written by `panel.quality`. |
-| `DataQualityFlags` | 110,814 | What the validation of each source found, per municipality, column and period: error, missing, inconsistent, break, small base or extreme. Detail in docs/data_quality.md. |
+| `DataQualityFlags` | 110,842 | What the validation of each source found, per municipality, column and period: error, missing, inconsistent, break, small base or extreme. Detail in docs/data_quality.md. |
 
 ## Physical_violence
 
@@ -126,8 +130,8 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
-| `Decisions` | 37 | The decision log: what was decided, when, by whom (researcher, assistant, both) and why (research/decisions.csv). |
-| `DecisionObjects` | 73 | Connection: decision and the tables, modules or documents it governs. |
+| `Decisions` | 40 | The decision log: what was decided, when, by whom (researcher, assistant, both) and why (research/decisions.csv). |
+| `DecisionObjects` | 82 | Connection: decision and the tables, modules or documents it governs. |
 | `TypologyRuns` | 0 | Each grouping of municipalities: method, base year. |
 | `TypologyMemberships` | 0 | Connection: municipality and its group in a run. |
 | `CaseSelections` | 0 | Connection: group and a municipality chosen as a case, with its role (typical, deviant, twin). |
@@ -177,6 +181,7 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 | minsalud | c36g-9fc2 | REPS health providers and sites |  |  | 0 |
 | icetex | f673-3gn8 | ICETEX new beneficiaries |  |  | 0 |
 | icetex | nvcf-b8a3 | ICETEX renewals |  |  | 0 |
+| fiscalia | dbdv-iihs | Fiscalia SPOA criminal proceedings (V3) |  |  | 0 |
 
 ## Coverage by year
 

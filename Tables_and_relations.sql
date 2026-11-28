@@ -1232,6 +1232,40 @@ CREATE TABLE `Education_Outcomes`.`SaberProPeriods` (
     `year` SMALLINT NOT NULL
 );
 
+-- Criminal proceedings of the Fiscalia: violence and corruption under one measure (python -m panel.fiscalia)
+CREATE TABLE `RelationsAndConclusions`.`PenalCodeTitles` (     -- Penal Code titles as the Fiscalia writes them
+    `id`   INT          NOT NULL PRIMARY KEY,
+    `name` VARCHAR(255) NOT NULL UNIQUE                         -- Delitos Contra La Administracion Publica, ...
+);
+
+CREATE TABLE `RelationsAndConclusions`.`PenalCodeChapters` (
+    `id`       INT          NOT NULL PRIMARY KEY,
+    `title_id` INT          NOT NULL,
+    `name`     VARCHAR(255) NOT NULL,
+    UNIQUE (`title_id`, `name`),
+    FOREIGN KEY (`title_id`) REFERENCES `RelationsAndConclusions`.`PenalCodeTitles` (`id`)
+);
+
+CREATE TABLE `RelationsAndConclusions`.`Crimes` (              -- one crime under its Fiscalia code (deli_id)
+    `id`         INT          NOT NULL PRIMARY KEY,
+    `name`       VARCHAR(255) NOT NULL,                         -- Peculado Por Apropiacion Art. 397 C.P.
+    `article`    SMALLINT     NULL,                             -- the article that defines it (397); aggravations share it
+    `chapter_id` INT          NOT NULL,
+    FOREIGN KEY (`chapter_id`) REFERENCES `RelationsAndConclusions`.`PenalCodeChapters` (`id`)
+);
+
+CREATE TABLE `RelationsAndConclusions`.`CriminalProceedings` ( -- Fiscalia SPOA, by place and year of the facts
+    `municipality_id` INT      NOT NULL,
+    `year`            SMALLINT NOT NULL,
+    `crime_id`        INT      NOT NULL,
+    `area`            ENUM('urban', 'rural', 'unknown') NOT NULL,
+    `processes`       INT      NOT NULL,
+    PRIMARY KEY (`municipality_id`, `year`, `crime_id`, `area`),
+    KEY (`crime_id`, `year`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`),
+    FOREIGN KEY (`crime_id`)        REFERENCES `RelationsAndConclusions`.`Crimes` (`id`)
+);
+
 -- Schools: what each establishment is each year, and what it declared (python -m panel.schools)
 
 CREATE TABLE `Education_Outcomes`.`SchoolCalendars` (       -- MEN calendar codes
@@ -1369,7 +1403,8 @@ INSERT INTO `RelationsAndConclusions`.`Sources` VALUES
     (8, 'minsalud', 'Ministerio de Salud y Proteccion Social', 'administrative', 'https://www.datos.gov.co', 'REPS health providers'),
     (9, 'icetex', 'Instituto Colombiano de Credito Educativo y Estudios Tecnicos en el Exterior', 'administrative', 'https://www.datos.gov.co', 'Student credits'),
     (10, 'dnp', 'Departamento Nacional de Planeacion', 'administrative', 'https://terridata.dnp.gov.co', 'TerriData: territorial statistics per municipality and department'),
-    (11, 'cuipo', 'Contraloria General de la Republica and Contaduria General de la Nacion', 'administrative', 'https://www.datos.gov.co', 'CUIPO: budget execution of territorial entities');
+    (11, 'cuipo', 'Contraloria General de la Republica and Contaduria General de la Nacion', 'administrative', 'https://www.datos.gov.co', 'CUIPO: budget execution of territorial entities'),
+    (12, 'fiscalia', 'Fiscalia General de la Nacion', 'official_record', 'https://www.datos.gov.co', 'SPOA: criminal proceedings (noticias criminales), anonymised');
 
 INSERT INTO `RelationsAndConclusions`.`ViolenceIndicators` VALUES
     (1,  'homicide',                'physical', 'Homicides'),

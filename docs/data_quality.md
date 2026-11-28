@@ -6328,6 +6328,16 @@ are at the top of `panel/quality.py`. Nothing in the source tables is changed.
 
 - break (81 municipalities): Zipaquirá (Cundinamarca) [2], Medellín (Antioquia) [1], Riohacha (La Guajira) [1], San José de Cúcuta (Norte De Santander) [1], La Unión (Nariño) [1], Acacías (Meta) [1], Villavicencio (Meta) [1], Guamal (Magdalena) [1], Fundación (Magdalena) [1], Ciénaga (Magdalena) [1], Quibdó (Chocó) [1], Funza (Cundinamarca) [1] and 69 more.
 
+## FISCALIA
+
+| Table | Column | error | missing | inconsistent | break | small_base | extreme |
+|---|---|---:|---:|---:|---:|---:|---:|
+| CriminalProceedings | processes | 0 | 0 | 0 | 28 | 0 | 0 |
+
+**CriminalProceedings.processes**
+
+- break (20 municipalities): San Jacinto del Cauca (Bolívar) [3], Argelia (Antioquia) [2], San José del Palmar (Chocó) [2], Briceño (Antioquia) [2], Guachené (Cauca) [2], El Retorno (Guaviare) [2], Montecristo (Bolívar) [2], Neira (Caldas) [1], Viterbo (Caldas) [1], Clemencia (Bolívar) [1], Manatí (Atlántico) [1], Tuchín (Córdoba) [1] and 8 more.
+
 ## CNMH
 
 | Table | Column | error | missing | inconsistent | break | small_base | extreme |
