@@ -24,7 +24,7 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 | `PenalCodeTitles` | 23 | Penal Code titles as the Fiscalia writes them (crimes against life, against the public administration, ...). |
 | `PenalCodeChapters` | 110 | Penal Code chapters under their title. |
 | `Crimes` | 1,243 | Each crime under its Fiscalia code, with the article that defines it (aggravations share the article). |
-| `CriminalProceedings` | 1,766,255 | Fiscalia SPOA proceedings by municipality and year of the facts, crime and urban or rural place, 2004-2026; comparable from 2010 (the accusatory system reached every district by 2008). Reported crimes, attempts included: not convictions. |
+| `CriminalProceedings` | 2,054,474 | Fiscalia SPOA proceedings by municipality and year of the facts, crime, urban or rural place and grade (consummated, aggravated, attempted), 2004-2026; comparable from 2010 (the accusatory system reached every district by 2008). Reported crimes, not convictions; one death can open more than one proceeding. |
 | `SmoothedValues` | 642,826 | Empirical Bayes value of each rate, mean and share that rests on a base, pulled toward the department; written by `panel.quality`. |
 | `DataQualityFlags` | 110,842 | What the validation of each source found, per municipality, column and period: error, missing, inconsistent, break, small base or extreme. Detail in docs/data_quality.md. |
 
