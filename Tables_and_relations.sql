@@ -1458,7 +1458,8 @@ INSERT INTO `State_Action`.`Coders` VALUES (1, 'Researcher', 'human'), (2, 'Clau
 
 INSERT INTO `Research_Design`.`DecisionTopics` VALUES
     (1, 'objective', 'Objective and questions'), (2, 'frame', 'Theoretical frame'), (3, 'data', 'Data sources'),
-    (4, 'cleaning', 'Cleaning and validation'), (5, 'model', 'Data model'), (6, 'method', 'Method of analysis'), (7, 'design', 'Research design');
+    (4, 'cleaning', 'Cleaning and validation'), (5, 'model', 'Data model'), (6, 'method', 'Method of analysis'), (7, 'design', 'Research design'),
+    (8, 'privacy', 'Privacy and who is named');
 
 INSERT INTO `Research_Design`.`CaseRoles` VALUES
     (1, 'typical', 'Typical case: the medoid of its group'), (2, 'deviant', 'Deviant case: like its group, different outcome'),
