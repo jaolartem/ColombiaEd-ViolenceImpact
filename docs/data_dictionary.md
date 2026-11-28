@@ -14,7 +14,7 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 | `PopulationBySexAge` | 2,263,002 | The same by sex and age: 5-year bands, single ages 15-19 (the Saber 11 cohort), 80+. |
 | `Governments` | 6 | Presidential terms, 7 August to 7 August: Uribe I and II, Santos I and II, Duque, Petro. |
 | `Government_Phases` | 7 | Terms, with Santos II split at the final peace agreement (24 Nov 2016). |
-| `Sources` | 12 | Institutions the data comes from, with their kind: official record, memory observatory, press-based, census, administrative. |
+| `Sources` | 14 | Institutions the data comes from, with their kind: official record, memory observatory, press-based, census, administrative. |
 | `SourceDatasets` | 42 | Each dataset, file or page read, with its coverage. |
 | `ViolenceIndicators` | 7 | Catalogue of count indicators and the Galtung dimension they belong to (the legend, not a cause). |
 | `ViolenceCases` | 75,725 | Medicina Legal: homicide, suicide, intra-family violence (children; other relatives and older adults), partner and sexual violence, per municipality, year and victim's sex. Definitive 2015-2024, preliminary January 2025 to July 2026. |
@@ -26,7 +26,7 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 | `Crimes` | 1,243 | Each crime under its Fiscalia code, with the article that defines it (aggravations share the article). |
 | `CriminalProceedings` | 2,054,474 | Fiscalia SPOA proceedings by municipality and year of the facts, crime, urban or rural place and grade (consummated, aggravated, attempted), 2004-2026; comparable from 2010 (the accusatory system reached every district by 2008). Reported crimes, not convictions; one death can open more than one proceeding. |
 | `SmoothedValues` | 642,826 | Empirical Bayes value of each rate, mean and share that rests on a base, pulled toward the department; written by `panel.quality`. |
-| `DataQualityFlags` | 110,842 | What the validation of each source found, per municipality, column and period: error, missing, inconsistent, break, small base or extreme. Detail in docs/data_quality.md. |
+| `DataQualityFlags` | 124,103 | What the validation of each source found, per municipality, column and period: error, missing, inconsistent, break, small base or extreme. Detail in docs/data_quality.md. |
 
 ## Physical_violence
 
@@ -96,6 +96,9 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
+| `Crops` | 318 | Crops of the Evaluaciones Agropecuarias Municipales, named without accents; the two series (2007-2018, 2019-2025) are joined by name: 146 crops are in both, oil palm and sugar cane among them. |
+| `CropAreas` | 372,787 | Area planted and harvested (ha) and production (t) per municipality, year, semester (A, B; Y for crops reported by year) and crop, 2007-2025 (EVA, MinAgricultura and UPRA). |
+| `CocaCultivation` | 4,572 | Coca hectares detected by satellite on 31 December, per municipality, 2001-2024 (SIMCI, UNODC and MinJusticia). |
 | `TerriDataIndicators` | 1,739 | DNP TerriData's indicators: code, dimension (demography, education, health, housing, public finance, municipal and fiscal performance, economy, environment, poverty, labour, justice, peace and victims, ...), name and unit. |
 | `TerriDataSources` | 143 | The entities TerriData takes each value from. |
 | `MunicipalIndicators` | 12,488,869 | Every TerriData value per municipality, indicator, year and month, numeric or text (rurality category, development environment, DNP typology, Law 617 category, PDET). |
@@ -130,8 +133,8 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
-| `Decisions` | 40 | The decision log: what was decided, when, by whom (researcher, assistant, both) and why (research/decisions.csv). |
-| `DecisionObjects` | 82 | Connection: decision and the tables, modules or documents it governs. |
+| `Decisions` | 42 | The decision log: what was decided, when, by whom (researcher, assistant, both) and why (research/decisions.csv). |
+| `DecisionObjects` | 86 | Connection: decision and the tables, modules or documents it governs. |
 | `TypologyRuns` | 0 | Each grouping of municipalities: method, base year. |
 | `TypologyMemberships` | 0 | Connection: municipality and its group in a run. |
 | `CaseSelections` | 0 | Connection: group and a municipality chosen as a case, with its role (typical, deviant, twin). |
