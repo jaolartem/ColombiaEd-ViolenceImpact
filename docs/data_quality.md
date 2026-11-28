@@ -6338,6 +6338,21 @@ are at the top of `panel/quality.py`. Nothing in the source tables is changed.
 
 - break (20 municipalities): San Jacinto del Cauca (Bolívar) [3], Argelia (Antioquia) [2], San José del Palmar (Chocó) [2], Briceño (Antioquia) [2], Guachené (Cauca) [2], El Retorno (Guaviare) [2], Montecristo (Bolívar) [2], Neira (Caldas) [1], Viterbo (Caldas) [1], Clemencia (Bolívar) [1], Manatí (Atlántico) [1], Tuchín (Córdoba) [1] and 8 more.
 
+## Minagricultura
+
+| Table | Column | error | missing | inconsistent | break | small_base | extreme |
+|---|---|---:|---:|---:|---:|---:|---:|
+| CropAreas | harvested | 0 | 0 | 13,237 | 0 | 0 | 0 |
+| CropAreas | planted | 0 | 0 | 0 | 24 | 0 | 0 |
+
+**CropAreas.harvested**
+
+- inconsistent (1067 municipalities): Palmito (Sucre) [59], San Jacinto (Bolívar) [57], Ocaña (Norte De Santander) [56], Guaitarilla (Nariño) [52], Ciénaga de Oro (Córdoba) [49], Los Palmitos (Sucre) [49], San Luis de Sincé (Sucre) [47], Canalete (Córdoba) [46], Morroa (Sucre) [42], San Onofre (Sucre) [42], Lorica (Córdoba) [40], Repelón (Atlántico) [39] and 1055 more.
+
+**CropAreas.planted**
+
+- break (19 municipalities): San Marcos (Sucre) [2], El Paso (Cesar) [2], Pelaya (Cesar) [2], San Diego (Cesar) [2], San Martín (Meta) [2], Repelón (Atlántico) [1], Mapiripán (Meta) [1], Puerto Parra (Santander) [1], San José de Cúcuta (Norte De Santander) [1], Vistahermosa (Meta) [1], Puerto Rico (Meta) [1], Sabanas de San Ángel (Magdalena) [1] and 7 more.
+
 ## CNMH
 
 | Table | Column | error | missing | inconsistent | break | small_base | extreme |
