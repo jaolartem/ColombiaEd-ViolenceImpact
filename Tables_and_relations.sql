@@ -477,6 +477,10 @@ CREATE TABLE `Education_Outcomes`.`Students` (           -- one exam taker in on
     `school_id`       BIGINT      NULL,
     `area`            VARCHAR(40) NULL,                  -- of the site where the exam taker studied
     `site_code`       BIGINT      NULL,                  -- DANE code of that site (2010 on); sites are not entities
+    `taker_type`      VARCHAR(40) NULL,                  -- ESTU_ESTUDIANTE: a school's student or not (2009 on)
+    `residence_municipality_id` INT NULL,                -- where the taker lives (2005 on)
+    `inse`            FLOAT       NULL,                  -- ICFES socio-economic index (2014-2 on)
+    `school_nse`      VARCHAR(10) NULL,                  -- socio-economic level of the school (2014-2 on)
     `municipality_id` INT         NULL,                  -- where the school is
     `sex_id`          CHAR(1)     NOT NULL,
     `birth_year`      SMALLINT    NULL,
@@ -1232,6 +1236,446 @@ CREATE TABLE `Education_Outcomes`.`SaberProPeriods` (
     `year` SMALLINT NOT NULL
 );
 
+-- The rest of collection: population by area, Police, sanctions, landmines, restitution, mining, oil, companies
+CREATE TABLE `RelationsAndConclusions`.`PopulationByArea` (    -- DANE, the urban and rural denominators
+    `municipality_id` INT      NOT NULL,
+    `year`            SMALLINT NOT NULL,
+    `area`            ENUM('urban', 'rural') NOT NULL,           -- cabecera / centros poblados y rural disperso
+    `population`      INT      NOT NULL,
+    PRIMARY KEY (`municipality_id`, `year`, `area`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+CREATE TABLE `RelationsAndConclusions`.`PoliceCrimes` (`id` INT NOT NULL PRIMARY KEY, `code` VARCHAR(40) NOT NULL UNIQUE);
+CREATE TABLE `RelationsAndConclusions`.`Weapons` (`id` INT NOT NULL PRIMARY KEY, `name` VARCHAR(80) NOT NULL UNIQUE);
+CREATE TABLE `RelationsAndConclusions`.`PoliceRecords` (       -- SIEDCO: theft, extortion, kidnapping, threats, mines
+    `municipality_id` INT  NOT NULL,
+    `day`             DATE NOT NULL,
+    `crime_id`        INT  NOT NULL,
+    `weapon_id`       INT  NOT NULL,
+    `cases`           INT  NOT NULL,
+    PRIMARY KEY (`municipality_id`, `day`, `crime_id`, `weapon_id`),
+    KEY (`crime_id`, `day`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`),
+    FOREIGN KEY (`crime_id`)        REFERENCES `RelationsAndConclusions`.`PoliceCrimes` (`id`),
+    FOREIGN KEY (`weapon_id`)       REFERENCES `RelationsAndConclusions`.`Weapons` (`id`)
+);
+
+CREATE TABLE `State_Action`.`SanctionTypes` (`id` INT NOT NULL PRIMARY KEY, `name` VARCHAR(200) NOT NULL UNIQUE);
+CREATE TABLE `State_Action`.`Sanctions` (                       -- Procuraduria SIRI, sanctions in force
+    `id`                     INT          NOT NULL PRIMARY KEY,
+    `siri_number`            VARCHAR(40)  NULL,
+    `regime`                 VARCHAR(40)  NULL,                   -- DISCIPLINARIO, PROFESIONES LIBERALES
+    `role`                   VARCHAR(60)  NULL,                   -- servant, public force, contractor
+    `position`               VARCHAR(200) NULL,
+    `entity`                 VARCHAR(255) NULL,
+    `entity_municipality_id` INT          NULL,
+    `facts_municipality_id`  INT          NULL,
+    `sanction_type_id`       INT          NOT NULL,
+    `duration_days`          INT          NULL,
+    `effective`              DATE         NULL,
+    `authority`              VARCHAR(255) NULL,
+    `ruling`                 VARCHAR(120) NULL,
+    `case_number`            VARCHAR(80)  NULL,
+    `person_name`            VARCHAR(255) NULL,                   -- only in a public role (decision 42)
+    `person_document`        VARCHAR(30)  NULL,
+    KEY (`facts_municipality_id`, `effective`),
+    KEY (`person_document`),
+    FOREIGN KEY (`sanction_type_id`)       REFERENCES `State_Action`.`SanctionTypes` (`id`),
+    FOREIGN KEY (`facts_municipality_id`)  REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`),
+    FOREIGN KEY (`entity_municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+CREATE TABLE `Physical_violence`.`LandmineEvents` (             -- Descontamina, 1990 onwards
+    `id`              INT         NOT NULL PRIMARY KEY,
+    `municipality_id` INT         NOT NULL,
+    `year`            SMALLINT    NOT NULL,
+    `month`           TINYINT     NULL,
+    `event_type`      VARCHAR(80) NULL,
+    `event_class`     VARCHAR(20) NULL,                           -- Accidente, Incidente
+    `place_type`      VARCHAR(60) NULL,
+    `area`            VARCHAR(20) NULL,
+    KEY (`municipality_id`, `year`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+CREATE TABLE `Physical_violence`.`LandmineVictims` (            -- Descontamina; no victim is named
+    `id`              INT          NOT NULL PRIMARY KEY,
+    `municipality_id` INT          NOT NULL,
+    `year`            SMALLINT     NOT NULL,
+    `month`           TINYINT      NULL,
+    `event_type`      VARCHAR(80)  NULL,
+    `condition`       VARCHAR(40)  NULL,                          -- civilian, public force
+    `outcome`         VARCHAR(20)  NULL,                          -- dead, injured
+    `sex`             VARCHAR(20)  NULL,
+    `age_range`       VARCHAR(40)  NULL,
+    `ethnic_group`    VARCHAR(60)  NULL,
+    `area`            VARCHAR(20)  NULL,
+    `activity`        VARCHAR(120) NULL,
+    KEY (`municipality_id`, `year`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`RestitutionClaims` (       -- URT, stock at the cut-off
+    `municipality_id` INT NOT NULL PRIMARY KEY,
+    `requests`        INT NULL,
+    `plots`           INT NULL,
+    `people`          INT NULL,
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+CREATE TABLE `Territorial_Context`.`MiningRoyalties` (         -- ANM, per project and quarter
+    `id`              INT          NOT NULL PRIMARY KEY,
+    `municipality_id` INT          NOT NULL,
+    `year`            SMALLINT     NOT NULL,
+    `quarter`         TINYINT      NULL,
+    `resource`        VARCHAR(80)  NULL,
+    `mineral_group`   VARCHAR(80)  NULL,
+    `project`         VARCHAR(255) NULL,
+    `payment`         VARCHAR(60)  NULL,                          -- REGALIAS, compensaciones
+    `unit`            VARCHAR(40)  NULL,
+    `volume`          DOUBLE       NULL,
+    `royalties`       DOUBLE       NULL,                          -- pesos
+    KEY (`municipality_id`, `year`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`MiningTitleHolders` (      -- ANM RUCOM, partial: titles with an authorised operator
+    `id`              INT          NOT NULL PRIMARY KEY,
+    `title_code`      VARCHAR(40)  NOT NULL,
+    `holder`          VARCHAR(255) NULL,                          -- named: decision 42
+    `mineral`         VARCHAR(255) NULL,
+    `plant`           VARCHAR(120) NULL,
+    `municipality_id` INT          NOT NULL,
+    KEY (`title_code`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`MiningTitleAnnotations` (  -- ANM, acts inscribed in the National Mining Registry
+    `id`           INT          NOT NULL PRIMARY KEY,
+    `title_code`   VARCHAR(40)  NOT NULL,
+    `legal_status` VARCHAR(40)  NULL,
+    `modality`     VARCHAR(80)  NULL,
+    `annotation`   VARCHAR(120) NULL,
+    `annotated`    DATE         NULL,
+    `executed`     DATE         NULL,
+    KEY (`title_code`)
+);
+CREATE TABLE `Territorial_Context`.`HydrocarbonProduction` (   -- ANH, monthly
+    `municipality_id` INT          NOT NULL,
+    `year`            SMALLINT     NOT NULL,
+    `month`           TINYINT      NOT NULL,
+    `product`         ENUM('crude', 'gas') NOT NULL,              -- barrels / thousand cubic feet
+    `operator`        VARCHAR(160) NOT NULL,
+    `contract`        VARCHAR(120) NOT NULL,
+    `contract_type`   VARCHAR(120) NULL,
+    `field`           VARCHAR(120) NOT NULL,
+    `volume`          DOUBLE       NOT NULL,
+    PRIMARY KEY (`municipality_id`, `year`, `month`, `product`, `operator`, `contract`, `field`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`HydrocarbonContracts` (    -- ANH
+    `contract`    VARCHAR(120) NOT NULL PRIMARY KEY,
+    `kind`        VARCHAR(20)  NULL,
+    `signed`      DATE         NULL,
+    `status`      VARCHAR(60)  NULL,
+    `stage`       VARCHAR(60)  NULL,
+    `surface`     VARCHAR(40)  NULL,
+    `basin`       VARCHAR(120) NULL,
+    `contractors` VARCHAR(500) NULL,                              -- as the ANH writes them, with shares
+    `operator`    VARCHAR(160) NULL
+);
+CREATE TABLE `Territorial_Context`.`AlluvialGold` (            -- MinEnergia / UNODC EVOA, hectares
+    `municipality_id` INT      NOT NULL,
+    `year`            SMALLINT NOT NULL,
+    `with_permits`    DOUBLE   NULL,
+    `in_transition`   DOUBLE   NULL,
+    `illicit`         DOUBLE   NULL,
+    `total`           DOUBLE   NULL,
+    PRIMARY KEY (`municipality_id`, `year`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+CREATE TABLE `Territorial_Context`.`Companies` (               -- Confecamaras RUES, one registration per row
+    `id`                            INT          NOT NULL PRIMARY KEY,
+    `chamber_code`                  VARCHAR(10)  NULL,
+    `chamber`                       VARCHAR(120) NULL,
+    `registration`                  VARCHAR(30)  NULL,
+    `nit`                           VARCHAR(12)  NULL,            -- without check digit
+    `name`                          VARCHAR(255) NULL,
+    `legal_form`                    VARCHAR(120) NULL,
+    `ciiu`                          VARCHAR(10)  NULL,
+    `ciiu_secondary`                VARCHAR(10)  NULL,
+    `registered`                    DATE         NULL,
+    `renewed`                       DATE         NULL,
+    `cancelled`                     DATE         NULL,
+    `last_year_renewed`             SMALLINT     NULL,
+    `status`                        VARCHAR(80)  NULL,
+    `legal_representative`          VARCHAR(255) NULL,
+    `legal_representative_document` VARCHAR(30)  NULL,
+    KEY (`nit`),
+    KEY (`legal_representative_document`)
+);
+CREATE TABLE `Territorial_Context`.`CompanyFinancials` (       -- Supersociedades, the 10,000 largest
+    `nit`         VARCHAR(12)  NOT NULL,
+    `year`        SMALLINT     NOT NULL,
+    `name`        VARCHAR(255) NULL,
+    `supervisor`  VARCHAR(80)  NULL,
+    `department`  VARCHAR(80)  NULL,
+    `city`        VARCHAR(80)  NULL,
+    `ciiu`        VARCHAR(10)  NULL,
+    `macrosector` VARCHAR(80)  NULL,
+    `revenue`     DOUBLE       NULL,
+    `profit`      DOUBLE       NULL,
+    `assets`      DOUBLE       NULL,
+    `liabilities` DOUBLE       NULL,
+    `equity`      DOUBLE       NULL,
+    PRIMARY KEY (`nit`, `year`)
+);
+
+-- Municipal boundaries (python -m panel.geography)
+CREATE TABLE `RelationsAndConclusions`.`MunicipalAreas` (      -- IGAC limits: area of each municipality
+    `municipality_id` INT    NOT NULL PRIMARY KEY,
+    `area_ha`         DOUBLE NOT NULL,                            -- computed from the polygon (MAGNA-SIRGAS)
+    `area_ha_igac`    DOUBLE NULL,                                -- as IGAC records it
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+CREATE TABLE `RelationsAndConclusions`.`MunicipalNeighbours` ( -- pairs sharing a border (both directions)
+    `municipality_id` INT NOT NULL,
+    `neighbour_id`    INT NOT NULL,
+    PRIMARY KEY (`municipality_id`, `neighbour_id`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`),
+    FOREIGN KEY (`neighbour_id`)    REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+-- Grade 11 and adult cycle 26 (python -m panel.graduates)
+CREATE TABLE `Education_Outcomes`.`UpperSecondaryEnrolment` ( -- MEN: grade 11 and adult cycle 26
+    `municipality_id` INT      NOT NULL,
+    `year`            SMALLINT NOT NULL,
+    `grade`           ENUM('11', '26') NOT NULL,                  -- 26: last cycle of adult education
+    `sector`          ENUM('official', 'private') NOT NULL,
+    `enrolled`        INT      NULL,
+    `approved`        INT      NULL,
+    PRIMARY KEY (`municipality_id`, `year`, `grade`, `sector`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+-- Analysis layer: peer groups, series, sub-indices (python -m panel.analysis.series)
+CREATE TABLE `RelationsAndConclusions`.`PeerGroups` (          -- decision 47: law 617 category x population band
+    `municipality_id` INT         NOT NULL,
+    `year`            SMALLINT    NOT NULL,
+    `category`        VARCHAR(10) NOT NULL,                       -- Especial, 1-6
+    `band`            VARCHAR(10) NOT NULL,                       -- <10k ... >500k
+    `peer_group`      VARCHAR(40) NOT NULL,                       -- small cells joined to a neighbouring band
+    `population`      INT         NOT NULL,
+    PRIMARY KEY (`municipality_id`, `year`),
+    KEY (`year`, `peer_group`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+CREATE TABLE `RelationsAndConclusions`.`SeriesMeasures` (      -- what each series measures
+    `code`      VARCHAR(40)  NOT NULL PRIMARY KEY,
+    `theme`     ENUM('violence', 'crime', 'state', 'production', 'education') NOT NULL,
+    `label`     VARCHAR(200) NOT NULL,
+    `kind`      ENUM('rate', 'per_capita', 'per_area', 'share', 'index', 'score') NOT NULL,
+    `direction` TINYINT      NOT NULL,                            -- +1 higher is worse, -1 higher is better, 0 neither
+    `has_area`  TINYINT(1)   NOT NULL                             -- urban and rural parts available
+);
+
+CREATE TABLE `RelationsAndConclusions`.`MunicipalSeries` (     -- one measure, municipality, year and area
+    `municipality_id` INT         NOT NULL,
+    `year`            SMALLINT    NOT NULL,
+    `area`            ENUM('total', 'urban', 'rural') NOT NULL,
+    `measure`         VARCHAR(40) NOT NULL,
+    `value`           DOUBLE      NULL,                           -- count, pesos, hectares or the index itself
+    `rate`            DOUBLE      NULL,                           -- per 100,000, per inhabitant, per 1,000 ha or share
+    `smoothed`        DOUBLE      NULL,                           -- empirical Bayes for rates on small populations
+    `z`               DOUBLE      NULL,                           -- within year, area and peer group, signed by direction
+    `change`          DOUBLE      NULL,                           -- annual rate of change (difference for shares and indices)
+    PRIMARY KEY (`municipality_id`, `year`, `area`, `measure`),
+    KEY (`measure`, `year`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`),
+    FOREIGN KEY (`measure`)         REFERENCES `RelationsAndConclusions`.`SeriesMeasures` (`code`)
+);
+
+CREATE TABLE `RelationsAndConclusions`.`SubIndices` (          -- mean signed z of a theme's measures
+    `municipality_id` INT      NOT NULL,
+    `year`            SMALLINT NOT NULL,
+    `area`            ENUM('total', 'urban', 'rural') NOT NULL,
+    `theme`           ENUM('violence', 'crime', 'state', 'production', 'education') NOT NULL,
+    `value`           DOUBLE   NOT NULL,
+    `measures`        TINYINT  NOT NULL,                          -- how many measures it rests on
+    PRIMARY KEY (`municipality_id`, `year`, `area`, `theme`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+-- Further analyses (python -m panel.analysis.further)
+CREATE TABLE `RelationsAndConclusions`.`SaberSelection` (      -- who sits Saber, per municipality and period
+    `municipality_id`        INT    NOT NULL,
+    `period`                 INT    NOT NULL,
+    `takers`                 INT    NOT NULL,                     -- school takers of the period
+    `outside_share`          DOUBLE NULL,                         -- takers not sitting as a school's student
+    `per_population_16_17`   DOUBLE NULL,                         -- the year's school takers per person of one age, 16-17
+    `per_grade11`            DOUBLE NULL,                         -- the year's school takers per grade-11 pupil
+    `mean`                   DOUBLE NULL,                         -- global score, z within the period
+    `p10`                    DOUBLE NULL,
+    `p50`                    DOUBLE NULL,
+    `p90`                    DOUBLE NULL,
+    `mean_if_missing_at_p10` DOUBLE NULL,                         -- bound: the missing part of the cohort at p10
+    PRIMARY KEY (`municipality_id`, `period`)
+);
+CREATE TABLE `RelationsAndConclusions`.`SchoolScores` (
+    `school_id` BIGINT NOT NULL,
+    `period`    INT    NOT NULL,
+    `takers`    INT    NOT NULL,
+    `mean`      DOUBLE NULL,                                      -- none below 10 takers
+    PRIMARY KEY (`school_id`, `period`)
+);
+CREATE TABLE `RelationsAndConclusions`.`CohortExposure` (      -- violence lived from age 6 to 16, by residence
+    `municipality_id` INT         NOT NULL,
+    `birth_year`      SMALLINT    NOT NULL,
+    `measure`         VARCHAR(40) NOT NULL,
+    `exposure_rate`   DOUBLE      NULL,
+    `exposure_z`      DOUBLE      NULL,
+    `years_covered`   TINYINT     NOT NULL,
+    `takers`          INT         NOT NULL,
+    `mean_z`          DOUBLE      NULL,                           -- the cohort's Saber global z
+    PRIMARY KEY (`municipality_id`, `birth_year`, `measure`)
+);
+CREATE TABLE `RelationsAndConclusions`.`EventTwins` (
+    `event`           VARCHAR(40) NOT NULL,
+    `municipality_id` INT         NOT NULL,
+    `event_year`      SMALLINT    NOT NULL,
+    `twin_id`         INT         NOT NULL,
+    `distance`        DOUBLE      NULL,
+    PRIMARY KEY (`event`, `municipality_id`, `event_year`, `twin_id`)
+);
+CREATE TABLE `RelationsAndConclusions`.`EventStudy` (          -- treated minus twins, relative to the year before
+    `event`    VARCHAR(40) NOT NULL,
+    `outcome`  VARCHAR(40) NOT NULL,
+    `rel_year` TINYINT     NOT NULL,
+    `mean`     DOUBLE      NULL,
+    `se`       DOUBLE      NULL,
+    `n`        INT         NOT NULL,
+    PRIMARY KEY (`event`, `outcome`, `rel_year`)
+);
+CREATE TABLE `RelationsAndConclusions`.`SpatialAutocorrelation` (
+    `theme`          VARCHAR(20) NOT NULL,
+    `year`           SMALLINT    NOT NULL,
+    `moran_i`        DOUBLE      NULL,
+    `p_value`        DOUBLE      NULL,
+    `municipalities` INT         NOT NULL,
+    PRIMARY KEY (`theme`, `year`)
+);
+CREATE TABLE `RelationsAndConclusions`.`LocalClusters` (
+    `municipality_id` INT         NOT NULL,
+    `year`            SMALLINT    NOT NULL,
+    `theme`           VARCHAR(20) NOT NULL,
+    `cluster`         ENUM('high-high', 'low-low', 'high-low', 'low-high', 'not significant') NOT NULL,
+    PRIMARY KEY (`municipality_id`, `year`, `theme`)
+);
+CREATE TABLE `RelationsAndConclusions`.`ContractorReach` (     -- school-service contractors (named: decision 42)
+    `doc`            VARCHAR(30)  NOT NULL,
+    `service`        VARCHAR(30)  NOT NULL,
+    `name`           VARCHAR(255) NULL,
+    `municipalities` INT          NOT NULL,
+    `contracts`      INT          NOT NULL,
+    `value`          DOUBLE       NULL,
+    `first_year`     SMALLINT     NULL,
+    `last_year`      SMALLINT     NULL,
+    PRIMARY KEY (`doc`, `service`)
+);
+CREATE TABLE `RelationsAndConclusions`.`ContractConcentration` (
+    `municipality_id` INT         NOT NULL,
+    `year`            SMALLINT    NOT NULL,
+    `service`         VARCHAR(30) NOT NULL,
+    `contractors`     INT         NOT NULL,
+    `hhi`             DOUBLE      NULL,
+    `top_share`       DOUBLE      NULL,
+    PRIMARY KEY (`municipality_id`, `year`, `service`)
+);
+CREATE TABLE `RelationsAndConclusions`.`ContractorLinks` (
+    `doc`    VARCHAR(30)  NOT NULL,
+    `link`   VARCHAR(40)  NOT NULL,                               -- sanctioned, registered_company, legal_representative_of
+    `detail` VARCHAR(255) NULL,
+    KEY (`doc`)
+);
+CREATE TABLE `RelationsAndConclusions`.`SeriesBreaks` (
+    `measure`     VARCHAR(40) NOT NULL,
+    `area`        VARCHAR(10) NOT NULL,
+    `break_year`  SMALLINT    NOT NULL,
+    `mean_before` DOUBLE      NULL,
+    `mean_after`  DOUBLE      NULL,
+    `government`  VARCHAR(20) NULL,
+    PRIMARY KEY (`measure`, `area`, `break_year`)
+);
+CREATE TABLE `RelationsAndConclusions`.`SaberGaps` (
+    `period`      INT         NOT NULL,
+    `dimension`   VARCHAR(20) NOT NULL,                           -- area, sector, peer_group
+    `group_value` VARCHAR(60) NOT NULL,
+    `mean_z`      DOUBLE      NULL,
+    `n`           INT         NOT NULL,
+    PRIMARY KEY (`period`, `dimension`, `group_value`)
+);
+CREATE TABLE `RelationsAndConclusions`.`VarianceShares` (
+    `period`                 INT         NOT NULL,
+    `model`                  VARCHAR(20) NOT NULL,                -- raw, after_household
+    `between_municipalities` DOUBLE      NULL,
+    `between_schools`        DOUBLE      NULL,
+    `within_schools`         DOUBLE      NULL,
+    `students`               INT         NOT NULL,
+    PRIMARY KEY (`period`, `model`)
+);
+
+-- Public contracting, first round (python -m panel.secop)
+CREATE TABLE `Territorial_Context`.`ContractModalities` (    -- the modality as SECOP writes it, and its kind
+    `id`      INT          NOT NULL PRIMARY KEY,
+    `literal` VARCHAR(160) NOT NULL UNIQUE,
+    `kind`    ENUM('direct_award', 'special_regime', 'minimum_amount', 'abbreviated_selection', 'public_tender',
+                   'merit_contest', 'other') NOT NULL
+);
+
+CREATE TABLE `Territorial_Context`.`ContractingEntities` (   -- public entities that contract, by NIT
+    `nit`             VARCHAR(30)  NOT NULL PRIMARY KEY,
+    `name`            VARCHAR(255) NULL,
+    `level`           VARCHAR(40)  NULL,                      -- TERRITORIAL, NACIONAL
+    `municipality_id` INT          NULL,                      -- where it sits; none for national entities
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+CREATE TABLE `Territorial_Context`.`ContractingSummary` (    -- SECOP Integrado, contracts by entity and year
+    `entity_nit`    VARCHAR(30)  NOT NULL,
+    `year`          SMALLINT     NOT NULL,                    -- of signing
+    `system`        ENUM('SECOPI', 'SECOPII') NOT NULL,
+    `modality_id`   INT          NOT NULL,
+    `contract_type` VARCHAR(80)  NOT NULL,
+    `contracts`     INT          NOT NULL,
+    `value`         DOUBLE       NULL,                        -- pesos
+    PRIMARY KEY (`entity_nit`, `year`, `system`, `modality_id`, `contract_type`),
+    KEY (`year`),
+    FOREIGN KEY (`entity_nit`)  REFERENCES `Territorial_Context`.`ContractingEntities` (`nit`),
+    FOREIGN KEY (`modality_id`) REFERENCES `Territorial_Context`.`ContractModalities` (`id`)
+);
+
+CREATE TABLE `Territorial_Context`.`SchoolServiceContracts` ( -- each contract for a service that reaches schools
+    `id`                       INT           NOT NULL PRIMARY KEY,
+    `entity_nit`               VARCHAR(30)   NOT NULL,
+    `system`                   ENUM('SECOPI', 'SECOPII') NOT NULL,
+    `contract_number`          VARCHAR(120)  NULL,
+    `process_number`           VARCHAR(120)  NULL,
+    `modality_id`              INT           NOT NULL,
+    `signed`                   DATE          NULL,
+    `value`                    DOUBLE        NULL,
+    `service`                  ENUM('school_feeding', 'school_transport', 'school_buildings', 'other_education') NOT NULL,
+    `contractor_document_type` VARCHAR(60)   NULL,
+    `contractor_document`      VARCHAR(30)   NULL,            -- NIT or cedula, as SECOP publishes it (decision 42)
+    `contractor_name`          VARCHAR(255)  NULL,
+    `object`                   VARCHAR(1000) NULL,
+    `url`                      VARCHAR(500)  NULL,
+    KEY (`entity_nit`, `signed`),
+    KEY (`contractor_document`),
+    KEY (`service`),
+    FOREIGN KEY (`entity_nit`)  REFERENCES `Territorial_Context`.`ContractingEntities` (`nit`),
+    FOREIGN KEY (`modality_id`) REFERENCES `Territorial_Context`.`ContractModalities` (`id`)
+);
+
 -- What each municipality grows: every EVA crop, and coca (python -m panel.crops)
 CREATE TABLE `Territorial_Context`.`Crops` (                 -- crops of the agricultural survey (EVA)
     `id`         INT          NOT NULL PRIMARY KEY,
@@ -1393,6 +1837,16 @@ FROM `Education_Outcomes`.`SchoolYears` y
 JOIN `Education_Outcomes`.`Schools` s ON s.`id` = y.`school_id`
 GROUP BY s.`municipality_id`, y.`year`, y.`sector`;
 
+CREATE VIEW `RelationsAndConclusions`.`TheftByMunicipality` AS  -- decision 45: never added up
+SELECT p.`municipality_id`, p.`year`,
+       SUM(CASE WHEN c.`article` = 239 THEN p.`processes` ELSE 0 END) AS `simple_theft`,      -- under-reported
+       SUM(CASE WHEN c.`article` = 240 THEN p.`processes` ELSE 0 END) AS `qualified_theft`,   -- article 240
+       SUM(CASE WHEN c.`article` = 240 AND p.`area` = 'urban' THEN p.`processes` ELSE 0 END) AS `qualified_theft_urban`
+FROM `RelationsAndConclusions`.`CriminalProceedings` p
+JOIN `RelationsAndConclusions`.`Crimes` c ON c.`id` = p.`crime_id`
+WHERE c.`article` IN (239, 240) AND p.`grade` IN ('none', 'aggravated', 'unknown')
+GROUP BY p.`municipality_id`, p.`year`;
+
 CREATE VIEW `Student_Context`.`StudentsVersusCensus` AS    -- exam takers 2019 against the census 2018
 SELECT c.`municipality_id`, sc.`exam_period_id`, sc.`students`,
        sc.`share_internet`    AS `students_internet`,    c.`share_internet`    AS `census_internet`,
@@ -1438,7 +1892,16 @@ INSERT INTO `RelationsAndConclusions`.`Sources` VALUES
     (11, 'cuipo', 'Contraloria General de la Republica and Contaduria General de la Nacion', 'administrative', 'https://www.datos.gov.co', 'CUIPO: budget execution of territorial entities'),
     (12, 'fiscalia', 'Fiscalia General de la Nacion', 'official_record', 'https://www.datos.gov.co', 'SPOA: criminal proceedings (noticias criminales), anonymised'),
     (13, 'minagricultura', 'Ministerio de Agricultura y Desarrollo Rural / UPRA', 'administrative', 'https://www.datos.gov.co', 'Evaluaciones Agropecuarias Municipales (EVA)'),
-    (14, 'simci', 'SIMCI (UNODC) and Ministerio de Justicia y del Derecho', 'official_record', 'https://www.datos.gov.co', 'Coca cultivation detected by satellite');
+    (14, 'simci', 'SIMCI (UNODC) and Ministerio de Justicia y del Derecho', 'official_record', 'https://www.datos.gov.co', 'Coca cultivation detected by satellite'),
+    (15, 'secop', 'Agencia Nacional de Contratacion Publica - Colombia Compra Eficiente', 'administrative', 'https://www.datos.gov.co', 'SECOP I and II: public contracts'),
+    (16, 'descontamina', 'Descontamina Colombia - Presidencia de la Republica', 'official_record', 'https://www.datos.gov.co', 'Landmine events and victims'),
+    (17, 'urt', 'Unidad de Restitucion de Tierras', 'administrative', 'https://www.datos.gov.co', 'Land restitution requests'),
+    (18, 'procuraduria', 'Procuraduria General de la Nacion', 'official_record', 'https://www.datos.gov.co', 'SIRI: disciplinary sanctions in force'),
+    (19, 'anm', 'Agencia Nacional de Mineria', 'administrative', 'https://www.datos.gov.co', 'Royalties, RUCOM and the National Mining Registry'),
+    (20, 'anh', 'Agencia Nacional de Hidrocarburos', 'administrative', 'https://www.datos.gov.co', 'Oil and gas production and contracts'),
+    (21, 'minenergia', 'Ministerio de Minas y Energia', 'administrative', 'https://www.datos.gov.co', 'Alluvial gold exploitation (EVOA)'),
+    (22, 'confecamaras', 'Confederacion Colombiana de Camaras de Comercio', 'administrative', 'https://www.datos.gov.co', 'RUES commercial register'),
+    (23, 'supersociedades', 'Superintendencia de Sociedades', 'administrative', 'https://www.datos.gov.co', 'The 10,000 largest companies');
 
 INSERT INTO `RelationsAndConclusions`.`ViolenceIndicators` VALUES
     (1,  'homicide',                'physical', 'Homicides'),

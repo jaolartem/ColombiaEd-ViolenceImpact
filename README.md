@@ -56,6 +56,19 @@ python -m panel.access           # health sites (REPS)
 python -m panel.schools          # MEN: each establishment, its yearly facts and what it declared in 2016
 python -m panel.fiscalia         # Fiscalia SPOA: criminal proceedings by municipality, year and crime, 2004 onwards
 python -m panel.crops            # what each municipality grows (EVA 2007-2025) and its coca (SIMCI 2001-2024)
+python -m panel.secop            # SECOP: contracting by entity and year, and every school-service contract
+python -m panel.population       # DANE population by area (urban, rural), 1995-2042
+python -m panel.police_more      # Police: theft (with weapon), extortion, kidnapping, threats, illegal mines
+python -m panel.sanctions        # Procuraduria SIRI: disciplinary sanctions in force
+python -m panel.conflict_more    # Descontamina landmine events and victims; URT restitution requests
+python -m panel.extractives      # ANM royalties, RUCOM and registry; ANH oil and gas; alluvial gold
+python -m panel.companies        # Confecamaras register and Supersociedades' largest firms (--contractors)
+python -m panel.geography        # IGAC municipal limits: areas and neighbours
+python -m panel.graduates        # MEN grade 11 and adult cycle 26 enrolment and approval
+python -m panel.takers           # Saber 11 files read again: taker type, residence, socio-economic index
+python -m panel.analysis.series  # peer groups, municipal series, z and sub-indices (decision 47)
+python -m panel.analysis.further # selection, cohorts, twins, spatial, networks, breaks, gaps, variance
+python -m panel.analysis.report  # notebooks/first_look.ipynb and docs/reports/first_look.html
 python -m panel.schools --areas  # Saber 11 files read again: area and site of each exam taker's school
 python -m panel.student_context  # what each municipality's exam takers report, 2010-2022
 python -m panel.load_db          # everything into MariaDB/MySQL (DB_HOST, DB_USER, DB_PASS), with rates and indices
