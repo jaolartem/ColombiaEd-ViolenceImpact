@@ -11,6 +11,9 @@ Each step writes its own table and can be run alone; with no argument all run, i
               percentiles 10/50/90 of the global score (z within the period), the mean, and the mean if the
               missing part of the cohort sat at the observed 10th percentile (a bound under selection).
               Schools with fewer than 10 takers in a period have no score of their own (SchoolScores).
+- small       SchoolScores.smoothed, SmallSchools (decision 49): every school's score pulled toward schools of its
+              sector, area and peer group in proportion to how few takers it has; schools below 10 takers classified
+              as official rural, official urban, adult or weekend programmes, or other private.
 - cohorts     CohortExposure: for each birth year and municipality of residence, the mean rate and z of
               homicide (Police) and armed-conflict victims (CNMH) over the years the cohort was 6 to 16, the
               years covered, and the cohort's Saber outcome (takers, mean z).
@@ -49,7 +52,11 @@ MIN_TAKERS = 10
 
 def frame(cur, sql):
     cur.execute(sql)
-    return pd.DataFrame(cur.fetchall(), columns=[d[0] for d in cur.description])
+    df = pd.DataFrame(cur.fetchall(), columns=[d[0] for d in cur.description])
+    for c in df.columns:                              # SUM and AVG come back as Decimal
+        if df[c].dtype == object and df[c].map(lambda v: type(v).__name__ == "Decimal").any():
+            df[c] = pd.to_numeric(df[c], errors="coerce").astype(float)
+    return df
 
 
 def replace(cur, table, df, cols):
@@ -128,7 +135,6 @@ def cohorts(cur, s):
 
 
 def events(cur):
-    from sklearn.neighbors import NearestNeighbors
     ser = frame(cur, "SELECT municipality_id, year, measure, rate FROM RelationsAndConclusions.MunicipalSeries WHERE area = 'total'")
     sub = frame(cur, "SELECT municipality_id, year, theme, value FROM RelationsAndConclusions.SubIndices WHERE area = 'total'")
     peer = frame(cur, "SELECT municipality_id, year, peer_group, population FROM RelationsAndConclusions.PeerGroups")
@@ -176,10 +182,10 @@ def events(cur):
             if len(pool) < 3 or not cols:
                 continue
             mu, sd = pool[cols].mean(), pool[cols].std().replace(0, 1)
-            nn = NearestNeighbors(n_neighbors=3).fit(((pool[cols] - mu) / sd).values)
-            dist, idx = nn.kneighbors(((me[cols] - mu) / sd).values)
-            tw = pool.iloc[idx[0]]["municipality_id"].tolist()
-            twins += [(kind, m, y, t, float(dd)) for t, dd in zip(tw, dist[0])]
+            dist = np.sqrt((((pool[cols] - mu) / sd - ((me[cols] - mu) / sd).values) ** 2).sum(axis=1)).values
+            idx = np.argsort(dist)[:3]
+            tw = pool.iloc[idx]["municipality_id"].tolist()
+            twins += [(kind, m, y, t, float(dist[i])) for t, i in zip(tw, idx)]
             for out in outcomes.columns:
                 for rel in range(-5, 6):
                     yy = y + rel
@@ -278,7 +284,10 @@ def breaks(cur):
         bk = rpt.Dynp(model="l2", min_size=3).fit(y.reshape(-1, 1))
         best, best_cost = [], None
         for n in range(0, min(4, len(y) // 3)):
-            pts = bk.predict(n_bkps=n) if n else [len(y)]
+            try:
+                pts = bk.predict(n_bkps=n) if n else [len(y)]
+            except rpt.exceptions.BadSegmentationParameters:
+                break
             cost = bk.cost.sum_of_costs(pts) + 2 * sigma ** 2 * np.log(len(y)) * (n + 1)
             if best_cost is None or cost < best_cost:
                 best, best_cost = pts[:-1], cost
@@ -338,14 +347,49 @@ def variance(cur, s):
     print(f"  variance: {len(out):,} period-models")
 
 
+def small(cur, s):
+    """Schools below MIN_TAKERS (decision 49): an empirical Bayes score for every school, pulled toward schools of
+    its sector, area and peer group; and the small ones classified, as a population of their own."""
+    from panel.quality import eb_means
+    sec = frame(cur, "SELECT id school_id, sector FROM Education_Outcomes.Schools")
+    peer = frame(cur, "SELECT municipality_id, year, peer_group FROM RelationsAndConclusions.PeerGroups")
+    attrs = frame(cur, """SELECT a.school_id, GROUP_CONCAT(DISTINCT v.value SEPARATOR '|') vals FROM Education_Outcomes.SchoolAttributes a
+                          JOIN Education_Outcomes.SchoolAttributeValues v ON v.id = a.value_id
+                          WHERE v.kind_code IN ('shift', 'educational_model') GROUP BY 1""")
+    d = s.dropna(subset=["z", "school_id"])
+    d = d[d["in_school"]]
+    area = d.dropna(subset=["area"]).groupby("school_id")["area"].agg(lambda x: x.value_counts().index[0])
+    within = d.groupby(["school_id", "period"])["z"].var(ddof=1).mean()
+    sc = d.groupby(["school_id", "period"]).agg(students=("z", "size"), mean=("z", "mean"),
+                                               municipality_id=("municipality_id", "first")).reset_index()
+    sc["year"] = sc["period"] // 10
+    sc = sc.merge(sec, on="school_id", how="left").merge(peer, on=["municipality_id", "year"], how="left")
+    sc["area"] = sc["school_id"].map(area).fillna("UNKNOWN")
+    sc["peer"] = sc["sector"].fillna("UNKNOWN") + " | " + sc["area"] + " | " + sc["peer_group"].fillna("none")
+    sm, rel, ref = eb_means(sc, "mean", ["period"], within)
+    sc["smoothed"], sc["reliability"] = sm, rel
+    small = sc[sc["students"] < MIN_TAKERS].merge(attrs, on="school_id", how="left")
+    v = small["vals"].fillna("").str.upper()
+    adult = v.str.contains("FIN DE SEMANA|NOCTURNA|ADULTOS|EXTRAEDAD|CICLO", regex=True)
+    off = small["sector"].eq("OFICIAL")
+    small["kind"] = np.select([adult, off & small["area"].str.startswith("RUR"), off], ["adult_or_weekend", "official_rural", "official_urban"],
+                              default="private_other")
+    replace(cur, "SchoolScores", sc.rename(columns={"students": "takers"}).assign(mean=lambda x: x["mean"].where(x["takers"] >= MIN_TAKERS)),
+            ["school_id", "period", "takers", "mean", "smoothed", "reliability"])
+    replace(cur, "SmallSchools", small.rename(columns={"students": "takers"}),
+            ["school_id", "period", "municipality_id", "takers", "kind", "sector", "area", "mean"])
+    print(f"  small: {len(small):,} small school-periods by kind {small['kind'].value_counts().to_dict()}; "
+          f"mean reliability of small schools {small['reliability'].mean():.2f}")
+
+
 def main():
-    steps = sys.argv[1:] or ["selection", "cohorts", "events", "spatial", "networks", "breaks", "gaps", "variance"]
+    steps = sys.argv[1:] or ["selection", "small", "cohorts", "events", "spatial", "networks", "breaks", "gaps", "variance"]
     db = connect()
     cur = db.cursor()
-    s = students(cur) if set(steps) & {"selection", "cohorts", "gaps", "variance"} else None
+    s = students(cur) if set(steps) & {"selection", "small", "cohorts", "gaps", "variance"} else None
     for step in steps:
         fn = globals()[step]
-        fn(cur, s) if step in ("selection", "cohorts", "gaps", "variance") else fn(cur)
+        fn(cur, s) if step in ("selection", "small", "cohorts", "gaps", "variance") else fn(cur)
         db.commit()
     db.close()
 

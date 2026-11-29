@@ -6220,6 +6220,7 @@ are at the top of `panel/quality.py`. Nothing in the source tables is changed.
 | SchoolYears | codigo_dane | 300 | 0 | 16,157 | 0 | 0 | 0 |
 | SchoolYears | enrolment | 0 | 0 | 0 | 626 | 0 | 0 |
 | SchoolYears | municipality_id | 0 | 0 | 9,753 | 0 | 0 | 0 |
+| UpperSecondaryEnrolment | year | 3,398 | 0 | 0 | 0 | 0 | 0 |
 
 **EducationAuthority.entity_id**
 
@@ -6272,6 +6273,10 @@ are at the top of `panel/quality.py`. Nothing in the source tables is changed.
 **SchoolYears.municipality_id**
 
 - inconsistent (214 municipalities): Bogotá, D.C. (Bogotá, D.C.) [2804], Cumaribo (Vichada) [271], Florencia (Caquetá) [240], Zona Bananera (Magdalena) [146], Puerto Guzmán (Putumayo) [143], Puerto Rico (Caquetá) [132], Tuchín (Córdoba) [132], San Vicente del Caguán (Caquetá) [114], Solano (Caquetá) [110], San Bernardo (Nariño) [102], Pueblo Bello (Cesar) [99], Chachagüí (Nariño) [97] and 202 more.
+
+**UpperSecondaryEnrolment.year**
+
+- error (1122 municipalities): La Guadalupe (ANM) (Guainía) [6], Cacahual (ANM) (Guainía) [6], Puerto Alegría (ANM) (Amazonas) [6], La Victoria (ANM) (Amazonas) [6], Papunahua (ANM) (Vaupés) [6], Taraira (Vaupés) [5], Puerto Arica (ANM) (Amazonas) [5], La Victoria (Boyacá) [5], Santiago (Norte De Santander) [4], Miriti - Paraná (ANM) (Amazonas) [4], California (Santander) [4], Santa Rosa (Cauca) [4] and 1110 more.
 
 ## Police
 

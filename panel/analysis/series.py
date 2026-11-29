@@ -128,7 +128,11 @@ MEASURES = [
 
 def frame(cur, sql):
     cur.execute(sql)
-    return pd.DataFrame(cur.fetchall(), columns=[d[0] for d in cur.description])
+    df = pd.DataFrame(cur.fetchall(), columns=[d[0] for d in cur.description])
+    for c in df.columns:                              # SUM and AVG come back as Decimal
+        if df[c].dtype == object and df[c].map(lambda v: type(v).__name__ == "Decimal").any():
+            df[c] = pd.to_numeric(df[c], errors="coerce").astype(float)
+    return df
 
 
 def peer_groups(cur):

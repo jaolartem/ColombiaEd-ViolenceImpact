@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colombia Municipal Atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research atlas shown to colleagues and funders
+   IDEA a survey map sheet: the country drawn municipality by municipality, legend panel in the margin
+   PICTURE the map of 1,122 municipalities shaded by homicide rate, violence hot spots ringed
+   COLOUR land #fbfbf2, sea #bfe3ee, contour brown #a8551b, ink #13242e, route magenta #d6127e
+   TYPE Overpass 800 display + Overpass text
+   LAYOUT laptop: map full width with the legend panel at left; phone: title, map, figures */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--sea:light-dark(#bfe3ee,#123445);--ink:light-dark(#13242e,#e8efe9);--soft:light-dark(#5b6b72,#9fb2b8);--brown:light-dark(#a8551b,#e08a4c);--mag:light-dark(#d6127e,#ff5fb0);--rule:light-dark(#d9dccf,#24404c);--panel:light-dark(#ffffff,#10252f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(32px,4.4vw,52px)}h2{font-size:clamp(24px,3vw,34px)}h3{font-size:18px;line-height:1.25}
+p{margin:0 0 1em;max-width:68ch}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.first{background:var(--sea);display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:start}
+.legend{background:var(--panel);padding:24px;border:1px solid var(--rule)}
+.lead{font-size:17px;color:var(--ink)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin:18px 0}
+.figs b{display:block;font-size:clamp(22px,2.6vw,30px);font-weight:800;white-space:nowrap}
+.figs span{font-size:13px;color:var(--soft)}
+.key{display:flex;flex-wrap:wrap;gap:10px 16px;font-size:13px;color:var(--soft);margin-top:8px}
+.key i{display:inline-block;width:22px;height:10px;vertical-align:middle;margin-right:6px}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.map{min-height:min(78vh,760px)}
+svg text{font:13px Overpass,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.evgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}.evgrid .fig{min-height:240px}.evgrid h3{margin:0 0 4px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,48px)}
+.card{border-top:2px solid var(--ink);padding-top:14px}
+.note{font-size:13px;color:var(--soft)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600}td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.steps div{border-left:3px solid var(--brown);padding-left:12px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) auto;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.bar{height:14px;background:var(--brown)}.bar.m{background:var(--mag)}
+ul.caught{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:16px}
+ul.caught li{background:var(--panel);border:1px solid var(--rule);padding:14px}
+footer{border-top:1px solid var(--rule)}
+@media(max-width:900px){.first{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid2,.evgrid{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.map{min-height:420px}table{font-size:13px}th,td{padding:6px 4px}}
+@media(prefers-reduced-motion:no-preference){.map path{transition:opacity .2s}}
+</style>
+</head>
+<body>
+<section class="band first">
+  <div class="legend">
+    <h1>Every municipality of Colombia, measured the same way</h1>
+    <p class="lead">Violence, crime, the State, extraction and schools, 2000 to 2025, in one validated model. Each figure is a rate for the people who live there, and is compared only with municipalities like it.</p>
+    <div class="figs" id="figs"></div>
+    <div class="key"><span><i style="background:linear-gradient(90deg,#f2e6d4,#a8551b,#4a1d05)"></i>Homicides per 100,000, <span id="mapyear"></span></span><span><i style="border:2px solid var(--mag)"></i>Violence hot spot (LISA, <span id="clyear"></span>)</span></div>
+  </div>
+  <div class="fig map" id="map" aria-label="Map of Colombian municipalities shaded by homicide rate"></div>
+</section>
+
+<section class="band"><div class="wrap">
+  <h2>What was assembled</h2>
+  <p>Public records from <b id="nsrc"></b> institutions, loaded municipality by municipality into one relational model and checked against their own totals before anything is read.</p>
+  <div class="scroll"><table id="sources"><thead><tr><th>Source</th><th>Institution</th><th class="n">Datasets</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap">
+  <h2>How everything is measured</h2>
+  <div class="steps">
+    <div><h3>Rates, never counts</h3><p>Events per 100,000 people of the same area, urban or rural; money per inhabitant; land as a share.</p></div>
+    <div><h3>Like with like</h3><p>Peer groups by fiscal category and population; small populations smoothed with empirical Bayes.</p></div>
+    <div><h3>Position and trend</h3><p>Each measure as a z-score within its year and group, so different exams compare, and its annual change.</p></div>
+    <div><h3>Who is counted</h3><p>Before any score: who sat the exam, who was left out, and how far that could move the mean.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap grid2">
+  <div class="card"><h2 id="t-hom">Homicide by government</h2><div class="fig" id="hom"></div><p class="note">Police records, national rate per 100,000. Shading marks each presidency.</p></div>
+  <div class="card"><h2 id="t-palm">Oil palm keeps spreading</h2><div class="fig" id="palm"></div><p class="note">Planted hectares (Ministry of Agriculture and UPRA) and the number of municipalities that grow it.</p></div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap grid2">
+  <div class="card"><h2 id="t-gap">The rural gap in Saber 11</h2><div class="fig" id="gap"></div><p class="note">Mean global score of each group, in standard deviations from the national mean of its exam period (calendar A, 2005 to 2022). Later years are requested from ICFES.</p></div>
+  <div class="card"><h2 id="t-var">Where the differences lie</h2><div id="var"></div><p class="note">Share of the variance of scores between municipalities, between schools of a municipality and within schools, latest period, before and after household context.</p></div>
+</div></section>
+
+<section class="band"><div class="wrap grid2">
+  <div class="card"><h2 id="t-feed">School feeding is mostly awarded directly</h2><div id="feed"></div><p class="note">Value of school-feeding contracts in SECOP by how they were awarded, 2004 to 2026.</p></div>
+  <div class="card"><h2>Contractors that work in many towns</h2><div id="reach"></div><p class="note">School-feeding contractors by the number of municipalities they served, and the value they received. Cross-checked against sanctions and the company register.</p></div>
+</div></section>
+
+<section class="band" style="background:var(--sea)"><div class="wrap grid2">
+  <div><h2 id="t-small">Who are the schools with very few test takers?</h2><p>One school in ten sends fewer than ten students to the exam in a period. They are not imputed or given an average: their students count in their municipality, each school gets a score pulled toward similar schools in proportion to how little data it has, and the small schools are studied as a population of their own.</p></div>
+  <div id="small"></div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap">
+  <h2 id="t-ev">Before and after, against twin municipalities</h2>
+  <p>When something arrives (a massacre after five quiet years, a coca surge, the first mining royalties, oil palm), the municipality is compared with its three nearest twins in the same peer group. The line is the treated minus the twins, relative to the year before, with a 95% interval. Exploratory: these are associations to be read against the cases.</p>
+  <div class="evgrid" id="ev"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>What the checks caught</h2>
+  <p>Every source is validated on entry and every finding is written down (<b id="nflags"></b> so far). A few that would have changed the results:</p>
+  <ul class="caught" id="caught"></ul>
+</div></section>
+
+<section class="band" style="background:var(--sea)"><div class="wrap grid2">
+  <div><h2>Every decision on record</h2><p><b id="ndec"></b> research decisions are stored in the model with their reason and who took them, for the article on how this work was done with AI.</p><div id="dec"></div></div>
+  <div><h2>Still coming</h2><p>Saber 11 for 2023 to 2025, all mining titles with their holders, and mobile-phone theft by municipality have been requested from ICFES, the National Mining Agency and the Communications Regulation Commission under Colombia's access-to-information law. A second round will read every public contract of the case municipalities.</p></div>
+</div></section>
+
+<footer class="band"><div class="wrap note">Research by Jaime Andrés Olarte Martínez, MA in Latin American Political Studies, Universidad Nacional de Colombia. Built with AI assistance (Claude). Public data only; no person is named on this page.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const fmt=n=>n>=1e12?(n/1e12).toFixed(1)+' tn':n>=1e9?(n/1e9).toFixed(1)+' bn':n>=1e6?(n/1e6).toFixed(1)+' m':n>=1e4?Math.round(n/1e3)+'k':Math.round(n).toLocaleString('en');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const watch=(el,fn)=>{const r=new ResizeObserver(fn);r.observe(el);};
+function line(el,series,opts){watch(el,()=>{const W=el.clientWidth,H=el.clientHeight,m={l:44,r:opts.rlabel?70:16,t:22,b:28};
+  const xs=series.flatMap(s=>s.pts.map(p=>p[0])),ys=series.flatMap(s=>s.pts.map(p=>p[1]));
+  const x0=Math.min(...xs),x1=Math.max(...xs),y0=opts.y0??Math.min(0,...ys),y1=opts.ymax??Math.max(...ys)*1.08;
+  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(v-y0)/(y1-y0)*(H-m.t-m.b);
+  let g='';(opts.bands||[]).forEach((b,i)=>{const a=Math.max(b.a,x0),c=Math.min(b.b,x1);if(c>a)g+=`<rect x="${X(a)}" y="${m.t}" width="${X(c)-X(a)}" height="${H-m.t-m.b}" fill="var(--ink)" opacity="${i%2?.05:.02}"/>${W>520?`<text x="${(X(a)+X(c))/2}" y="${m.t-6}" text-anchor="middle" style="font-size:12px">${esc(b.label)}</text>`:''}`;});
+  const ticks=5;for(let i=0;i<=ticks;i++){const v=y0+(y1-y0)*i/ticks;g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${opts.yfmt?opts.yfmt(v):fmt(v)}</text>`;}
+  const step=x1-x0<=12?(W<520?5:1):(W<520?10:5);for(let v=Math.ceil(x0/step)*step;v<=x1;v+=step)g+=`<text x="${X(v)}" y="${H-8}" text-anchor="middle">${v}</text>`;
+  series.forEach(s=>{const d=s.pts.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join('');
+    if(s.band)g+=`<path d="${s.band.map((p,i)=>(i?'L':'M')+X(p[0])+','+Y(p[1])).join('')}${s.band2.slice().reverse().map(p=>'L'+X(p[0])+','+Y(p[1])).join('')}Z" fill="${s.color}" opacity=".15"/>`;
+    if(s.area)g+=`<path d="${d}L${X(s.pts.at(-1)[0])},${Y(y0)}L${X(s.pts[0][0])},${Y(y0)}Z" fill="${s.color}" opacity=".18"/>`;
+    g+=`<path d="${d}" fill="none" stroke="${s.color}" stroke-width="${s.w||2.5}"/>`;const L=s.pts.at(-1);
+    if(opts.rlabel)g+=`<text x="${X(L[0])+6}" y="${Y(L[1])+4}" style="fill:${s.color}">${esc(s.name)}</text>`;});
+  (opts.marks||[]).forEach(k=>g+=`<circle cx="${X(k[0])}" cy="${Y(k[1])}" r="4" fill="${opts.markColor}"/><text x="${X(k[0])}" y="${Y(k[1])-10}" text-anchor="middle">${esc(k[2])}</text>`);
+  if(opts.zero)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--ink)"/>`;
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${g}</svg>`;});}
+function rows(el,items){el.innerHTML=items.map(r=>`<div class="row"><span>${esc(r.label)}</span><div class="bar ${r.m?'m':''}" style="width:${Math.max(1,r.share*100).toFixed(1)}%"></div><b>${esc(r.text)}</b></div>`).join('');}
+
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('map.json').then(r=>r.json())]).then(([d,mp])=>{
+  $('figs').innerHTML=[[d.municipalities,'municipalities'],[d.sources,'public sources'],[d.rows,'rows loaded'],[d.students,'Saber 11 test takers'],[d.proceedings,'criminal proceedings'],[d.contracts,'school-service contracts']]
+    .map(([v,l])=>`<div><b>${fmt(v)}</b><span>${l}</span></div>`).join('');
+  $('nsrc').textContent=d.sources;$('nflags').textContent=d.flags.toLocaleString('en');$('ndec').textContent=d.decisions;
+  $('mapyear').textContent=d.map_year;$('clyear').textContent=d.cluster_year;
+  // map
+  const mapEl=$('map');const vals=Object.values(d.map_homicide).sort((a,b)=>a-b);const q=p=>vals[Math.floor(p*(vals.length-1))];
+  const stops=[q(.2),q(.4),q(.6),q(.8),q(.95)];const pal=['#f2e6d4','#e3c39c','#c98a55','#a8551b','#6e2f0b','#4a1d05'];
+  const col=v=>v==null?'#e9e9e2':pal[stops.filter(s=>v>s).length];
+  watch(mapEl,()=>{const W=mapEl.clientWidth,H=mapEl.clientHeight,k=Math.min(W/mp.w,H/mp.h),ox=(W-mp.w*k)/2,oy=(H-mp.h*k)/2;
+    mapEl.innerHTML=`<svg viewBox="0 0 ${W} ${H}"><g transform="translate(${ox},${oy}) scale(${k})">${mp.paths.map(p=>`<path d="${p.d}" fill="${col(d.map_homicide[p.id])}" stroke="var(--bg)" stroke-width="${0.6/k}"/>`).join('')}${mp.paths.filter(p=>d.clusters[p.id]==='high-high').map(p=>`<path d="${p.d}" fill="none" stroke="var(--mag)" stroke-width="${2/k}"/>`).join('')}</g></svg>`;});
+  // sources
+  $('sources').tBodies[0].innerHTML=d.source_list.map(s=>`<tr><td>${esc(s.code)}</td><td>${esc(s.institution)}</td><td class="n">${s.datasets||'-'}</td></tr>`).join('');
+  // homicide
+  const bands=d.governments.map(g=>({a:g.a,b:g.b,label:g.code.replace('_',' ').replace(/\b\w/g,c=>c.toUpperCase())}));
+  const hom=(d.national.homicide_police||[]).filter(p=>p.year>=2003).map(p=>[p.year,p.rate]);
+  if(hom.length){const a=hom[0],z=hom.at(-1);$('t-hom').textContent=`Homicide fell from ${a[1].toFixed(0)} to ${z[1].toFixed(0)} per 100,000 (${a[0]}-${z[0]})`;
+    line($('hom'),[{pts:hom,color:css('--brown'),name:'homicide'}],{bands,y0:0,marks:[[a[0],a[1],a[1].toFixed(0)],[z[0],z[1],z[1].toFixed(0)]],markColor:css('--brown')});}
+  // palm
+  const palm=d.palm.map(p=>[p.year,p.ha]);if(palm.length){const a=d.palm[0],z=d.palm.at(-1);
+    $('t-palm').textContent=`Oil palm grew from ${fmt(a.ha)} to ${fmt(z.ha)} hectares, in ${z.municipalities} municipalities`;
+    line($('palm'),[{pts:palm,color:css('--brown'),area:true,name:'palm'}],{y0:0,yfmt:v=>fmt(v)+' ha',marks:[[a.year,a.ha,a.municipalities+' towns'],[z.year,z.ha,z.municipalities+' towns']],markColor:css('--mag')});}
+  // gaps
+  const g=d.gaps.filter(r=>r.n>20000&&[2,4].includes(r.period%10));const ser=(dim,v,name,color)=>({name,color,pts:g.filter(r=>r.dimension===dim&&String(r.group_value).toUpperCase().startsWith(v)).sort((a,b)=>a.period-b.period).map(r=>[r.period/10,r.mean_z])});
+  const gs=[ser('area','URB','urban',css('--brown')),ser('area','RUR','rural',css('--mag')),ser('sector','OFICIAL','official','#2c7fb8'),ser('sector','NO','private',css('--ink'))].filter(s=>s.pts.length);
+  if(gs.length){const u=gs[0].pts.at(-1),r=gs[1]?.pts.at(-1);if(u&&r)$('t-gap').textContent=`Rural students score ${(u[1]-r[1]).toFixed(2)} SD below urban ones`;
+    line($('gap'),gs,{rlabel:true,zero:true,y0:Math.min(...gs.flatMap(s=>s.pts.map(p=>p[1])))*1.1,yfmt:v=>v.toFixed(1)});}
+  // variance
+  const lastP=Math.max(...d.variance.map(v=>v.period));const vs=d.variance.filter(v=>v.period===lastP).sort((a,b)=>a.model==='raw'?-1:1);
+  $('var').innerHTML=vs.map(v=>`<h3 style="margin-top:12px">${v.model==='raw'?'Scores as they are':'After household context'}</h3>`+
+    [['between municipalities',v.between_municipalities,1],['between schools',v.between_schools,0],['within schools',v.within_schools,0]].map(([l,s,m])=>`<div class="row"><span>${l}</span><div class="bar ${m?'m':''}" style="width:${(s*100).toFixed(1)}%"></div><b>${(s*100).toFixed(0)}%</b></div>`).join('')).join('');
+  const raw=vs.find(v=>v.model==='raw');if(raw)$('t-var').textContent=`${(raw.between_municipalities*100).toFixed(0)}% of score differences lie between municipalities`;
+  // feeding
+  const fm=d.feeding_modalities.filter(r=>r.value>0);const tot=fm.reduce((s,r)=>s+r.value,0);const names={direct_award:'direct award',public_tender:'public tender',special_regime:'special regime',abbreviated_selection:'abbreviated selection',minimum_amount:'minimum amount',merit_contest:'merit contest',other:'other'};
+  fm.sort((a,b)=>b.value-a.value);rows($('feed'),fm.map(r=>({label:names[r.kind]||r.kind,share:r.value/fm[0].value,text:(r.value/tot*100).toFixed(0)+'%',m:r.kind==='direct_award'})));
+  const da=fm.find(r=>r.kind==='direct_award');if(da)$('t-feed').textContent=`${(da.value/tot*100).toFixed(0)}% of school-feeding money was awarded directly`;
+  const order=['1','2-4','5-9','10 or more'];const rr=d.feeding_reach.sort((a,b)=>order.indexOf(a.bucket)-order.indexOf(b.bucket));const mx=Math.max(...rr.map(r=>r.value));
+  rows($('reach'),rr.map(r=>({label:`${r.bucket} municipalit${r.bucket==='1'?'y':'ies'}`,share:r.value/mx,text:`${r.contractors.toLocaleString('en')} contractors, ${fmt(r.value)} COP`,m:r.bucket==='10 or more'})));
+  // events
+  const evEl=$('ev');const ev=d.events.filter(r=>r.outcome==='saber_global');const kinds=[...new Set(ev.map(r=>r.event))];
+  const labels={massacre_after_quiet:'massacre after 5 quiet years',coca_surge:'coca surge',royalties_start:'first mining royalties',palm_arrival:'oil palm arrives'};
+  const colors=[css('--mag'),css('--brown'),'#2c7fb8',css('--ink')];
+  const es=kinds.map((k,i)=>{const r=ev.filter(x=>x.event===k).sort((a,b)=>a.rel_year-b.rel_year);return{name:labels[k]||k,color:colors[i%4],w:2,pts:r.map(x=>[x.rel_year,x.mean]),band:r.map(x=>[x.rel_year,x.mean-1.96*x.se]),band2:r.map(x=>[x.rel_year,x.mean+1.96*x.se])};}).filter(s=>s.pts.length);
+  if(es.length){$('t-ev').textContent='Saber 11 around each arrival, treated minus twins';
+    const lo=Math.min(...es.flatMap(s=>s.band.map(p=>p[1]))),hi=Math.max(...es.flatMap(s=>s.band2.map(p=>p[1])));
+    evEl.innerHTML=es.map((s,i)=>`<div><h3>${esc(s.name)}</h3><div class="fig" id="ev${i}"></div></div>`).join('');
+    es.forEach((s,i)=>line($('ev'+i),[{...s,w:2.5}],{zero:true,y0:lo,ymax:hi,yfmt:v=>v.toFixed(2)}));}
+  // small schools
+  const kn={adult_or_weekend:'adult and weekend programmes',private_other:'other private schools',official_rural:'official rural schools',official_urban:'official urban schools'};
+  const sm=(d.small||[]).sort((a,b)=>b.school_periods-a.school_periods);const smt=sm.reduce((s,r)=>s+r.school_periods,0);
+  if(sm.length){rows($('small'),sm.map(r=>({label:kn[r.kind]||r.kind,share:r.school_periods/sm[0].school_periods,text:(r.school_periods/smt*100).toFixed(0)+'%',m:r.kind==='adult_or_weekend'})));
+    const a=sm.find(r=>r.kind==='adult_or_weekend');if(a)$('t-small').textContent=`${(a.school_periods/smt*100).toFixed(0)}% of schools with very few test takers are adult or weekend programmes`;}
+  // caught, decisions
+  $('caught').innerHTML=d.caught.map(c=>`<li><h3>${esc(c.what)}</h3><span class="note">${esc(c.detail)}</span></li>`).join('');
+  const who={researcher:'the researcher',assistant:'the AI assistant, accepted',both:'both together'};const dm=Math.max(...d.decided_by.map(x=>x.n));
+  rows($('dec'),d.decided_by.sort((a,b)=>b.n-a.n).map(x=>({label:who[x.who]||x.who,share:x.n/dm,text:String(x.n),m:x.who==='assistant'})));
+});
+}
+</script>
+</body>
+</html>
