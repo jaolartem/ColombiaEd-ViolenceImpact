@@ -154,7 +154,7 @@ def download(dataset: str, root: Path, token: str = None, max_pages: int = None,
             state["rows"] += len(buffer)
             state["last_id"] = buffer[-1][":id"]
             buffer = []
-            state_file.write_text(json.dumps(state, indent=1))
+            _save(state_file, state)
             rate = state["rows"] / max(time.time() - t0, 1)
             log(f"  {dataset}: part {state['parts']}, {state['rows']:,} of {state['source_rows']:,} rows "
                 f"({rate:,.0f} rows/s this run)")
@@ -167,12 +167,19 @@ def download(dataset: str, root: Path, token: str = None, max_pages: int = None,
     state["complete"] = True
     state["finished"] = _now()
     state["difference"] = state["rows"] - state["source_rows"]
-    state_file.write_text(json.dumps(state, indent=1))
+    _save(state_file, state)
     verdict = "matches" if state["difference"] == 0 else (
         "above the start count (rows added while downloading)" if state["difference"] > 0 else "SHORT of the source")
     log(f"{dataset}: complete, {state['rows']:,} rows saved, {verdict} ({state['difference']:+,})")
     _manifest(root, state)
     return state
+
+
+def _save(state_file: Path, state: dict):
+    """The resume point, written whole or not at all: a restart mid-write must not leave it broken."""
+    tmp = state_file.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, indent=1))
+    tmp.replace(state_file)
 
 
 def _manifest(root: Path, state: dict):
