@@ -59,6 +59,7 @@ python -m panel.crops            # what each municipality grows (EVA 2007-2025) 
 python -m panel.secop            # SECOP: contracting by entity and year, and every school-service contract
 python -m panel.secop_raw --all  # every SECOP dataset, raw and complete, to DATA_ROOT (config.json data_root; Google Drive I:)
 python -m panel.names entities   # name archaeology: NIT + dependency units, names without NIT, review queue
+python -m panel.secop            # again: contracts attributed by unit (true NIT, names with no NIT), entities placed by their rows
 python -m panel.population       # DANE population by area (urban, rural), 1995-2042
 python -m panel.police_more      # Police: theft (with weapon), extortion, kidnapping, threats, illegal mines
 python -m panel.sanctions        # Procuraduria SIRI: disciplinary sanctions in force

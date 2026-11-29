@@ -147,20 +147,53 @@ def nit(s: pd.Series) -> pd.Series:
     return normalised(s)
 
 
+NAME_COLS = ["nit_de_la_entidad", "nombre_de_la_entidad", "nivel_entidad", "departamento_entidad", "municipio_entidad"]
+
+
+def attribute(*frames):
+    """Each row's entity is the NIT of the contracting unit its published name belongs to
+    (Territorial_Context.ContractingUnitNames, built by panel.names), not the NIT it was filed under: SECOP I
+    filed some mayoralties under a neighbour's NIT, and some names were filed under no NIT at all. Before the
+    names are built (first run), the published NIT stands."""
+    db = connect()
+    names = pd.read_sql("SELECT n.published_nit, n.name, n.level, n.department, n.municipality, u.entity_nit "
+                        "FROM Territorial_Context.ContractingUnitNames n "
+                        "JOIN Territorial_Context.ContractingUnits u ON u.id = n.unit_id", db)
+    db.close()
+    if names.empty:
+        print("  no contracting units yet (run python -m panel.names entities): entities by published NIT")
+        return
+    names.columns = NAME_COLS + ["entity_nit"]
+    names[NAME_COLS] = names[NAME_COLS].fillna("")
+    names = names.drop_duplicates(NAME_COLS)
+    for f in frames:
+        keys = f[NAME_COLS].fillna("")
+        unit_nit = keys.merge(names, on=NAME_COLS, how="left")["entity_nit"].values
+        moved = pd.notna(unit_nit) & (unit_nit != f["nit_de_la_entidad"].fillna("").values)
+        print(f"  {moved.sum():,} rows attributed to another NIT than the one published "
+              f"({f['nit_de_la_entidad'].isna().values[moved].sum():,} of them published with none)")
+        f["nit_de_la_entidad"] = pd.Series(unit_nit, index=f.index).fillna(f["nit_de_la_entidad"])
+
+
 def entities(*frames):
     """One row per NIT, with the name and place under which most of its rows were filed (a NIT is sometimes
     filed under another entity's name)."""
     cols = ["nit_de_la_entidad", "nombre_de_la_entidad", "nivel_entidad", "departamento_entidad", "municipio_entidad"]
-    e = pd.concat([f[cols] for f in frames]).dropna(subset=["nit_de_la_entidad"])
-    e = e.groupby(cols, dropna=False).size().rename("n").reset_index().sort_values("n", ascending=False)
-    e = e.drop_duplicates("nit_de_la_entidad")
-    places = e[["departamento_entidad", "municipio_entidad"]].drop_duplicates()
+    rows = pd.concat([f[cols] for f in frames]).dropna(subset=["nit_de_la_entidad"])
+    rows = rows.groupby(cols, dropna=False).size().rename("n").reset_index().sort_values("n", ascending=False)
+    e = rows.drop_duplicates("nit_de_la_entidad")
+    places = rows[["departamento_entidad", "municipio_entidad"]].drop_duplicates()
     dk = places["departamento_entidad"].map(indepaz.key).replace(DEPARTMENTS)
     mk = [PLACES.get((d, indepaz.key(m)), indepaz.key(m)) for d, m in zip(dk, places["municipio_entidad"])]
     matched, unmatched = indepaz.match_municipalities(pd.DataFrame({"department": dk.values, "municipality": mk, "day": None}))
     places["cod_mpio"] = matched["cod_mpio"].values
-    e = e.merge(places, on=["departamento_entidad", "municipio_entidad"], how="left")
-    e["municipality_id"] = pd.to_numeric(e["cod_mpio"], errors="coerce").astype("Int64")
+    # the municipality with most rows among those that name one: SECOP II often files "No Definido", and the
+    # most-filed name alone left Bogota's own NIT with no municipality
+    rows = rows.merge(places, on=["departamento_entidad", "municipio_entidad"], how="left")
+    rows["municipality_id"] = pd.to_numeric(rows["cod_mpio"], errors="coerce").astype("Int64")
+    home = (rows.dropna(subset=["municipality_id"]).groupby(["nit_de_la_entidad", "municipality_id"])["n"].sum()
+                .reset_index().sort_values("n", ascending=False).drop_duplicates("nit_de_la_entidad"))
+    e = e.merge(home[["nit_de_la_entidad", "municipality_id"]], on="nit_de_la_entidad", how="left")
     print(f"  entities: {len(e):,}; {e['municipality_id'].isna().sum():,} without a municipality "
           f"({len(unmatched):,} places unmatched, e.g. {unmatched['municipality'].head(6).tolist()})")
     e["level"] = e["nivel_entidad"].map(plain).str.strip().replace({"": None})
@@ -177,7 +210,8 @@ def main():
 
     for f in (s, d):
         f["nit_de_la_entidad"] = nit(f["nit_de_la_entidad"])
-    print(f"  {s['nit_de_la_entidad'].isna().sum():,} contracts filed under no NIT ('NO DEFINIDO'): not loaded")
+    attribute(s, d)
+    print(f"  {s['nit_de_la_entidad'].isna().sum():,} contracts with no NIT and no unit: not loaded")
     ent = entities(s, d)
     for f in (s, d):
         f["modalidad_de_contrataci_n"] = f["modalidad_de_contrataci_n"].fillna("No definido")

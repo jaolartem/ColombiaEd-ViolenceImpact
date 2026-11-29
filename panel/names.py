@@ -334,6 +334,8 @@ def build_entities(variants: pd.DataFrame) -> tuple:
         if d.action in ("merge", "own_office"):              # one key into another; a head back to the centre
             v.loc[hit, ["key", "method", "decision"]] = [d.to_key, "decision", d.id]
         elif d.action == "misfiled" and d.true_nit:          # filed under another NIT: belongs to the true one
+            if d.name:                                        # one published name, when it shares the NIT's key
+                hit = (v["published_nit"] == d.nit) & (v["name"] == d.name) & (v["where"] == d.place)
             v.loc[hit, ["nit", "key", "method", "decision"]] = [d.true_nit, d.to_key, "decision", d.id]
         elif d.action == "assign_nit":                        # a name with no NIT
             hit = v["published_nit"].isna() & (v["name"] == d.name) & (v["where"] == d.place)
