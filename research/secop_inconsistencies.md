@@ -3,9 +3,9 @@
 Measured on 2026-11-29 from the SECOP Integrado summary (`rpmr-utcd`, cached in `cache/secop/contracts_*.csv`).
 The cache covers 2004–2026: **16,720,665 distinct contracts**, published as 21,356,197 rows. The rows
 come from the summary query, grouped by system, entity, place, modality, type and contract number.
-The name review that brought these defects to light is in `research/name_decisions.csv`: 1,737 decisions.
+The name review that brought these defects to light is in `research/name_decisions.csv`: 1,767 decisions.
 Two review rounds of the name queue made 1,353 of them. A systematic check of SECOP I places against SECOP II
-registrations made 256, and two agent reviews of misfiled mayoralties made 128. The defects the agents
+registrations made 256, and three agent reviews of misfiled mayoralties made 158. The defects the agents
 reported, row by row, are in `research/name_review/round2_inconsistencies.csv`.
 
 Every figure below counts distinct contracts unless it says rows.
@@ -18,7 +18,7 @@ Every figure below counts distinct contracts unless it says rows.
 | 2 | **No NIT.** The entity's NIT field reads "NO DEFINIDO". | 1,046,621 contracts. Most are SECOP I, with a peak in 2017. | Matched to a NIT by name and place, or by a recorded decision. | 177,237 contracts in 310 names still have no NIT (§3) |
 | 3 | **Check digit glued to the NIT.** "8903990295" instead of 890399029-5. | 556 NITs and 449,681 contracts, from 2012 on, half of them in 2024–2026. 401 of these NITs also appear written correctly. | The DIAN check digit is tested and stripped (`panel.names.nit`). | Fixed |
 | 4 | **Other NIT formats.** Internal dashes, text in the NIT field, NITs too short. | Internal dashes ("800-040-707-1", "890-210704-7"): 2 NITs. Text in the NIT field ("CALDAS - INSTITUCIÓN…"): 55 contracts. Seven-digit numbers: 164 contracts. | Internal dashes are read correctly. The rest are not used. | 219 contracts without a usable NIT |
-| 5 | **Filed under another municipality's NIT.** SECOP I files a mayoralty under the NIT of a neighbour in alphabetical order: Pasto under Pasca's NIT, Duitama under Dosquebradas', Los Santos under Los Patios', La Celia under La Ceja's, Jamundí under Jambaló's, Nóvita under Norcasia's. Some are chains, like Marmato under Mariquita's NIT and Marquetalia under Marmato's. SECOP II does not repeat the error: there each entity registers itself. | **412 names published under 400 NITs, with 1,327,003 contracts, 2005–2025**, now counted at their true NIT (413 `misfiled` decisions). Found by three means. The rules catch a name whose head names another place (28 names). A check of each SECOP I mayoralty name's place against where the same NIT registers itself in SECOP II catches 256 more. Two agent reviews settle the rest, some with the municipality's NIT confirmed on an official page. | Recorded decision `misfiled`, with `true_nit`. It applies by key, or by name and place when the misfiled name shares the NIT's central key. | 33 NITs still carry mayoralties of two municipalities (247,753 contracts, §4) |
+| 5 | **Filed under another municipality's NIT.** SECOP I files a mayoralty under the NIT of a neighbour in alphabetical order: Pasto under Pasca's NIT, Duitama under Dosquebradas', Los Santos under Los Patios', La Celia under La Ceja's, Jamundí under Jambaló's, Nóvita under Norcasia's. Some are chains, like Marmato under Mariquita's NIT and Marquetalia under Marmato's. SECOP II does not repeat the error: there each entity registers itself. | **442 names published under 428 NITs, with 1,444,448 contracts, 2005–2025**, now counted at their true NIT (443 `misfiled` decisions). Found by three means. The rules catch a name whose head names another place (28 names). A check of each SECOP I mayoralty name's place against where the same NIT registers itself in SECOP II catches 256 more. Three agent reviews settle the rest. In the last one, each municipality's NIT is read in the MinSalud SGP payments registry (datos.gov.co) or Función Pública's entity lists, with the check digit verified where the source writes it. Twenty of those NITs never appear in SECOP: SECOP I always filed that mayoralty under a neighbour's NIT. | Recorded decision `misfiled`, with `true_nit`. It applies by key, or by name and place when the misfiled name shares the NIT's central key. | 5 NITs still carry mayoralties of two municipalities (33,067 contracts, §4) |
 | 6 | **Level that contradicts the entity.** The same NIT is published both as NACIONAL and as Territorial, autonomous corporations sometimes carry their own level ("Corporación Autónoma"), and a municipal hospital can be marked NACIONAL. | 333 NITs, 1,478,732 contracts. The agents named 58 cases. | The level is not used to place an entity. A NIT counts as territorial if any of its names says so. | Not corrected at the source |
 | 7 | **Wrong place or "No Definido".** A territorial entity is published in another department, or with no municipality. For example, Ibagué's health unit is placed in Dosquebradas in SECOP I (4,887 rows, 2015–2022), and the CAM of Neiva is placed in Santa Marta (4,231 rows, 2005–2021). | 836 territorial NITs are published in more than one department. The agents named 69 cases. | Each entity is placed in the municipality with the most contracts among its rows that name one, counted after the rows are attributed by unit (§4). A wrong place on a few rows does not move the entity. | Placed |
 | 8 | **Many names for one NIT.** Abbreviations, word order, acronyms, typos, and renamed or merged entities. For example, Hospital de Yopal and Hospital Regional de la Orinoquía, ITSA and IUB, and Consejo Superior de la Judicatura and Rama Judicial. | 3,944 of 10,250 NITs have more than one name. The most has 96 (899999034). The agents named 41 renamed or merged entities. | Names are reduced to a unit key (NIT + dependency) by rules. The agents' decisions settle the rest. | 12,152 units, 3,059 of them in NITs with several units |
@@ -63,17 +63,18 @@ the most contracts among its rows that name one. So the pipeline runs `panel.sec
 | Contracts with no municipality | 1,198,600 (Bogotá's own NIT, 899999061, had none, because its most-filed name says "No Definido") | 65,304 |
 | Value placed in a municipality | 1,840.0 trillion pesos | 2,275.2 trillion pesos |
 
-Against counting by published NIT, **473 of 1,108 municipalities change their contract total for 2004–2026 by
-20% or more**: 168 lose and 305 gain. In 285 of them the change is 50% or more, and 8,420 of 20,680
+Against counting by published NIT, **474 of 1,108 municipalities change their contract total for 2004–2026 by
+20% or more**: 169 lose and 305 gain. In 282 of them the change is 50% or more, and 8,445 of 20,739
 municipality-years change by 20% or more. Seven municipalities that showed no contract now have them.
-Others had shown another municipality's contracts and now drop to almost nothing: Pinillos, Herrán, Útica and
-El Carmen de Atrato each keep less than 3% of what they showed.
+Others had shown another municipality's contracts as their own, and keep about half of that or less:
+San Carlos de Guaroa keeps 6,923 of 14,393, Santiago 3,886 of 8,328, and San Luis de Gaceno 3,562 of 7,645.
 
 **What is left:**
-- **33 NITs** still carry mayoralties of two municipalities, with 247,753 contracts. For those, the agents found
-  no NIT for the municipality the name belongs to, or it is not in `ContractingEntities`. Examples are
-  Nóvita under Norcasia's NIT, San Juan de Arama under San José de la Montaña's, and Funes, whose NIT 800099089
-  publishes nothing. Until they are settled, their contracts count in the municipality that owns the NIT.
-- 16 of the 1,123 municipalities still have no contract attributed to them.
+- **5 NITs** still carry mayoralties of two municipalities, with 33,067 contracts: Tesalia and Tibacuy (800097176),
+  San Juan de Arama and San Juan de Ríoseco (800098205), the Mosquera of Cundinamarca and the Mosquera of Nariño
+  (800099111), Momil under Molagavita's NIT (890205326), and Puerto Libertador under Puerto Leguízamo's
+  (891200513). Until they are settled, their contracts count in the municipality that owns the NIT. Tibacuy, Mosquera
+  and Momil are the municipalities that lose most because of this.
+- 15 of the 1,123 municipalities still have no contract attributed to them.
 - 101 entities have no municipality (65,304 contracts), most of them national.
 - `MunicipalSeries` and `SubIndices` are rebuilt on these tables (`panel.analysis.series`).
