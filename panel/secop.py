@@ -141,9 +141,10 @@ def service(text):
 
 
 def nit(s: pd.Series) -> pd.Series:
-    """The NIT without its check digit ("890905211-1" and "890905211" are Medellin); not a NIT: none."""
-    base = s.astype(str).str.split("-").str[0].str.replace(r"\D", "", regex=True)
-    return base.where(base.str.len().between(8, 12))
+    """The NIT without its check digit ("890905211-1", "8909052111" and "890905211" are Medellin); not a NIT:
+    none. The rule lives in panel.names."""
+    from panel.names import nit as normalised
+    return normalised(s)
 
 
 def entities(*frames):

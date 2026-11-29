@@ -1690,6 +1690,38 @@ CREATE TABLE `Territorial_Context`.`SchoolServiceContracts` ( -- each contract f
     FOREIGN KEY (`modality_id`) REFERENCES `Territorial_Context`.`ContractModalities` (`id`)
 );
 
+-- Name archaeology: who contracted, NIT and dependency (python -m panel.names entities)
+CREATE TABLE `Territorial_Context`.`ContractingUnits` (      -- a NIT and one of its dependencies: the unit that contracted
+    `id`              INT          NOT NULL PRIMARY KEY,
+    `entity_nit`      VARCHAR(30)  NOT NULL,
+    `unit_key`        VARCHAR(255) NOT NULL,                  -- '' the central unit; '@PLACE ...' a head naming another municipality
+    `name`            VARCHAR(255) NOT NULL,                  -- the dependency as most often published; the NIT's name for the central unit
+    `head`            ENUM('', 'municipality', 'department') NOT NULL,   -- the territorial head cut from its names
+    `municipality_id` INT          NULL,                      -- where its most recent rows were filed
+    `meaning`         VARCHAR(255) NULL,                      -- what an acronym or short name stands for (name_decisions.csv)
+    UNIQUE (`entity_nit`, `unit_key`),
+    FOREIGN KEY (`entity_nit`)      REFERENCES `Territorial_Context`.`ContractingEntities` (`nit`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+CREATE TABLE `Territorial_Context`.`ContractingUnitNames` (  -- every published entity name and the unit it belongs to
+    `id`            INT          NOT NULL PRIMARY KEY,
+    `published_nit` VARCHAR(30)  NULL,                        -- normalised; none when SECOP filed it under no NIT
+    `name`          VARCHAR(500) NOT NULL,                    -- as published
+    `level`         VARCHAR(40)  NULL,                        -- as published (SECOP mislabels it: not used to decide)
+    `department`    VARCHAR(100) NULL,                        -- as published
+    `municipality`  VARCHAR(100) NULL,                        -- as published
+    `contracts`     INT          NOT NULL,                    -- filed under this name in the SECOP summary, 2004-2026
+    `first_year`    SMALLINT     NOT NULL,
+    `last_year`     SMALLINT     NOT NULL,
+    `unit_id`       INT          NULL,                        -- none: not settled yet (research/name_review)
+    `method`        ENUM('rule', 'typo', 'decision', 'name_and_place') NOT NULL,   -- typo: merged by names.typo()
+    `decision_id`   VARCHAR(20)  NULL,                        -- research/name_decisions.csv
+    KEY (`unit_id`),
+    KEY (`published_nit`),
+    FOREIGN KEY (`unit_id`) REFERENCES `Territorial_Context`.`ContractingUnits` (`id`)
+);
+
 -- What each municipality grows: every EVA crop, and coca (python -m panel.crops)
 CREATE TABLE `Territorial_Context`.`Crops` (                 -- crops of the agricultural survey (EVA)
     `id`         INT          NOT NULL PRIMARY KEY,

@@ -1,0 +1,66 @@
+pattern,expansion,scope,kind,added_by,note
+\bMIN ?EDUCACION\b,MINISTERIO DE EDUCACION NACIONAL,all,abbreviation,assistant,"Min Educacion, MinEducacion (researcher's example)"
+\bMEN\b,MINISTERIO DE EDUCACION NACIONAL,entity,acronym,assistant,only as an entity name; MEN is also a word fragment elsewhere
+\bSEC ?EDU(C)?\b,SECRETARIA DE EDUCACION,all,abbreviation,assistant,"Sec Edu (researcher's example)"
+\bSED\b,SECRETARIA DE EDUCACION,entity,acronym,assistant,Secretaria de Educacion (Distrital in Bogota)
+\bSEC\b,SECRETARIA,all,abbreviation,assistant,
+\bSRIA\b,SECRETARIA,all,abbreviation,assistant,
+\bMIN\b,MINISTERIO,all,abbreviation,assistant,
+\bMINIST\b,MINISTERIO,all,abbreviation,assistant,
+\bEDUC\b,EDUCACION,all,abbreviation,assistant,
+\bALC\b,ALCALDIA,all,abbreviation,assistant,
+\bGOB\b,GOBERNACION,entity,abbreviation,assistant,
+\bGOBVALLE\b,GOBERNACION DEL VALLE DEL CAUCA,entity,abbreviation,assistant,seen under NIT 890399029
+\bMPIO\b,MUNICIPIO,all,abbreviation,assistant,
+\bMCPIO\b,MUNICIPIO,all,abbreviation,assistant,
+\bMUNIC\b,MUNICIPIO,all,abbreviation,assistant,
+\bDPTO\b,DEPARTAMENTO,all,abbreviation,assistant,
+\bDEPTO\b,DEPARTAMENTO,all,abbreviation,assistant,
+\bADMIN\b,ADMINISTRATIVO,all,abbreviation,assistant,
+\bADTIVO\b,ADMINISTRATIVO,all,abbreviation,assistant,
+\bADMTIVO\b,ADMINISTRATIVO,all,abbreviation,assistant,
+\bADMINISTRATIVA ESPECIAL\b,ADMINISTRATIVA ESPECIAL,all,abbreviation,assistant,kept as is; listed so UAE below expands to the same words
+\bUAE\b,UNIDAD ADMINISTRATIVA ESPECIAL,all,acronym,assistant,
+\bCORP\b,CORPORACION,all,abbreviation,assistant,
+\bINST\b,INSTITUTO,entity,abbreviation,assistant,in entity names INST is an institute; in school names see INST EDUC
+\bINST EDUC(ATIVA)?\b,INSTITUCION EDUCATIVA,all,abbreviation,assistant,
+\bIED\b,INSTITUCION EDUCATIVA DISTRITAL,all,acronym,assistant,Bogota's official schools
+\bIER\b,INSTITUCION EDUCATIVA RURAL,all,acronym,assistant,
+\bIE\b,INSTITUCION EDUCATIVA,all,acronym,assistant,
+\bI E\b,INSTITUCION EDUCATIVA,all,acronym,assistant,I.E. after the dots are removed
+\bCER\b,CENTRO EDUCATIVO RURAL,all,acronym,assistant,
+\bESE\b,EMPRESA SOCIAL DEL ESTADO,all,acronym,assistant,public hospitals
+\bE S E\b,EMPRESA SOCIAL DEL ESTADO,all,acronym,assistant,
+\bESP\b,EMPRESA DE SERVICIOS PUBLICOS,all,acronym,assistant,
+\bE S P\b,EMPRESA DE SERVICIOS PUBLICOS,all,acronym,assistant,
+\bEICE\b,EMPRESA INDUSTRIAL Y COMERCIAL DEL ESTADO,all,acronym,assistant,
+\bE I C E\b,EMPRESA INDUSTRIAL Y COMERCIAL DEL ESTADO,all,acronym,assistant,
+\bDC\b,DISTRITO CAPITAL,all,acronym,assistant,
+\bD C\b,DISTRITO CAPITAL,all,acronym,assistant,
+\bICBF\b,INSTITUTO COLOMBIANO DE BIENESTAR FAMILIAR,entity,acronym,assistant,
+\bSENA\b,SERVICIO NACIONAL DE APRENDIZAJE,entity,acronym,assistant,
+\bIDU\b,INSTITUTO DE DESARROLLO URBANO,entity,acronym,assistant,Bogota
+\bDAGMA\b,DEPARTAMENTO ADMINISTRATIVO DE GESTION DEL MEDIO AMBIENTE,entity,acronym,assistant,Cali
+\bESAP\b,ESCUELA SUPERIOR DE ADMINISTRACION PUBLICA,entity,acronym,assistant,
+\bDANE\b,DEPARTAMENTO ADMINISTRATIVO NACIONAL DE ESTADISTICA,entity,acronym,assistant,
+\bCGR\b,CONTRALORIA GENERAL DE LA REPUBLICA,entity,acronym,assistant,
+\bDIAN\b,DIRECCION DE IMPUESTOS Y ADUANAS NACIONALES,entity,acronym,assistant,
+\bINVIAS\b,INSTITUTO NACIONAL DE VIAS,entity,acronym,assistant,
+\bFDL\b,FONDO DE DESARROLLO LOCAL,entity,acronym,assistant,
+\bCASD\b,CENTRO AUXILIAR DE SERVICIOS DOCENTES,all,acronym,assistant,
+\bINEM\b,INSTITUTO NACIONAL DE EDUCACION MEDIA,all,acronym,assistant,
+\bIPS\b,INSTITUCION PRESTADORA DE SERVICIOS DE SALUD,all,acronym,assistant,
+\bEPS\b,ENTIDAD PROMOTORA DE SALUD,all,acronym,assistant,
+\bSAS\b,SOCIEDAD POR ACCIONES SIMPLIFICADA,contractor,legal_form,assistant,legal form; dropped from the comparison key
+\bLTDA\b,LIMITADA,contractor,legal_form,assistant,legal form; dropped from the comparison key
+\bS EN C\b,SOCIEDAD EN COMANDITA,contractor,legal_form,assistant,
+\bSA\b,SOCIEDAD ANONIMA,contractor,legal_form,assistant,
+\bNO\b(?= ?\d),NUMERO,all,abbreviation,assistant,"No. 3"
+\bALCALDIA LOCAL( DE)? (?P<x>.+)$,LOCALIDAD \g<x>,entity,equivalence,assistant,"TO CONFIRM (researcher): in Bogota the local mayoralty contracts through its Fondo de Desarrollo Local, so both names are one contracting unit"
+\bFONDO( DE)? DESARROLLO LOCAL( DE)? (?P<x>.+)$,LOCALIDAD \g<x>,entity,equivalence,assistant,TO CONFIRM (researcher): see the rule above
+\bSEDE NACIONAL\b,,entity,equivalence,assistant,TO CONFIRM (researcher): a national entity's head office is its central unit
+\bDESPACHO( DEL?)?( ALCALDE| GOBERNADOR)?\b,,entity,equivalence,assistant,TO CONFIRM (researcher): the mayor's or governor's office is the central unit
+^(?P<x>.*\bREGIONAL\b.*?) GRUPO\b.*$,\g<x>,entity,junk,assistant,"internal group of a regional (SENA REGIONAL VALLE Grupo de Apoyo Administrativo Mixto): the unit is the regional; a group with no regional is kept"
+\bOFICIAL\b,,entity,junk,assistant,"(oficial) appended to some names"
+^FONDO( DE)? DESARROLLO LOCAL$,,entity,junk,assistant,"the bare suffix of ALCALDIA LOCAL DE X - FONDO DE DESARROLLO LOCAL"
+\b(S A S|S A|SAS|SA|LTDA|S EN C)\b,,entity,junk,assistant,"legal form (METRO BOGOTA S.A.): not part of the unit"
