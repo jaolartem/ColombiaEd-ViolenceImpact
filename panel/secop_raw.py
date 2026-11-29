@@ -71,6 +71,11 @@ DATASETS = {
 
 
 def data_root(config_file: str = "config.json") -> Path:
+    """DATA_ROOT from the environment first (a local disk while the Drive is busy; the folders move to the
+    Drive afterwards as they are, state files included), then config.json -> data_root."""
+    import os
+    if os.environ.get("DATA_ROOT"):
+        return Path(os.environ["DATA_ROOT"])
     path = Path(config_file)
     if path.is_file():
         root = json.loads(path.read_text(encoding="utf-8")).get("data_root")

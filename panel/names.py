@@ -482,9 +482,18 @@ def load_entities(v, units):
     cur.execute("SELECT nit FROM Territorial_Context.ContractingEntities")
     have = {r[0] for r in cur.fetchall()}
     missing = set(u["nit"]) - have
-    if missing:
-        raise SystemExit(f"{len(missing)} NITs are not in ContractingEntities (run python -m panel.secop first): "
-                         f"{sorted(missing)[:5]}")
+    # a NIT that only a recorded decision names (a mayoralty SECOP I always filed under a neighbour's NIT, its own
+    # NIT read in an official source) enters with its central unit; panel.secop then rebuilds it from its rows
+    by_decision = missing & set(v.loc[v["method"] == "decision", "nit"])
+    if missing - by_decision:
+        raise SystemExit(f"{len(missing - by_decision)} NITs are not in ContractingEntities (run python -m panel.secop "
+                         f"first): {sorted(missing - by_decision)[:5]}")
+    if by_decision:
+        new = (u[u["nit"].isin(by_decision)].sort_values("key").drop_duplicates("nit")
+                 [["nit", "name", "municipality_id"]].assign(level="TERRITORIAL"))
+        load(cur, "Territorial_Context.ContractingEntities", new, ["nit", "name", "level", "municipality_id"])
+        conn.commit()
+        print(f"  {len(new)} NITs named only by a decision added to ContractingEntities")
     cur.execute("SET FOREIGN_KEY_CHECKS = 0")
     for t in ("ContractingUnitNames", "ContractingUnits"):
         cur.execute(f"TRUNCATE Territorial_Context.{t}")
