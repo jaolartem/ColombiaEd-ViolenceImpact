@@ -35,7 +35,11 @@ from panel.load_db import connect
 plt.rcParams.update({'figure.dpi': 110, 'axes.spines.top': False, 'axes.spines.right': False, 'font.size': 9})
 db = connect(); cur = db.cursor()
 def q(sql):
-    cur.execute(sql); return pd.DataFrame(cur.fetchall(), columns=[d[0] for d in cur.description])
+    cur.execute(sql); df = pd.DataFrame(cur.fetchall(), columns=[d[0] for d in cur.description])
+    for c in df.columns:
+        if df[c].dtype == object and df[c].map(lambda v: type(v).__name__ == 'Decimal').any():
+            df[c] = pd.to_numeric(df[c], errors='coerce').astype(float)
+    return df
 gov = q("SELECT code, YEAR(start_date) + (MONTH(start_date) - 1) / 12 a, YEAR(end_date) + (MONTH(end_date) - 1) / 12 b FROM RelationsAndConclusions.Governments")
 def shade(ax):
     for i, r in gov.iterrows():
@@ -150,6 +154,19 @@ axes[2].scatter(d['mean'], d['mean_if_missing_at_p10'], s=3, alpha=0.3); axes[2]
 axes[2].set_xlabel('observed mean (z)'); axes[2].set_ylabel('mean if the missing sat at p10'); axes[2].set_title('selection bound, municipality-periods', fontsize=8)
 fig.tight_layout(); plt.show()
 q('SELECT COUNT(*) school_periods, SUM(takers < 10) below_10_takers, SUM(takers < 10) / COUNT(*) share FROM RelationsAndConclusions.SchoolScores')"""),
+    ("md", """### Small schools as a population of their own
+
+Schools with fewer than 10 takers in a period are neither imputed nor given a mean (decision 49):
+- every school gets an empirical Bayes score, pulled toward schools of its sector, area and peer group in proportion to how few takers it has;
+- the small ones are studied as a population of their own, in four kinds."""),
+    ("code", """sm = q('SELECT period, kind, COUNT(*) schools, SUM(takers) takers, AVG(mean) raw_mean FROM RelationsAndConclusions.SmallSchools GROUP BY 1, 2')
+fig, axes = plt.subplots(1, 2, figsize=(13, 3.3))
+for k, g in sm.groupby('kind'):
+    axes[0].plot(g['period'] / 10, g['schools'], marker='o', ms=2.5, label=k)
+    axes[1].plot(g['period'] / 10, g['raw_mean'], marker='o', ms=2.5, label=k)
+axes[0].set_title('small schools per period, by kind', fontsize=8); axes[1].set_title('mean global z of their takers, by kind', fontsize=8)
+axes[0].legend(fontsize=7); fig.tight_layout(); plt.show()
+q('SELECT kind, COUNT(DISTINCT school_id) schools, SUM(takers) takers, ROUND(AVG(mean), 2) raw_mean FROM RelationsAndConclusions.SmallSchools GROUP BY 1')"""),
     ("md", """## 8. Gaps
 
 These are the urban/rural, official/private and peer-group gaps in the global score (z within the exam period). The question is whether they close or open over time."""),

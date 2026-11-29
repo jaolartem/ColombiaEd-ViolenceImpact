@@ -1526,7 +1526,21 @@ CREATE TABLE `RelationsAndConclusions`.`SchoolScores` (
     `period`    INT    NOT NULL,
     `takers`    INT    NOT NULL,
     `mean`      DOUBLE NULL,                                      -- none below 10 takers
+    `smoothed`    DOUBLE NULL,                                    -- empirical Bayes toward sector, area and peer group
+    `reliability` DOUBLE NULL,                                    -- weight of the school's own mean (0 to 1)
     PRIMARY KEY (`school_id`, `period`)
+);
+CREATE TABLE `RelationsAndConclusions`.`SmallSchools` (        -- schools below 10 takers, a population of their own
+    `school_id`       BIGINT      NOT NULL,
+    `period`          INT         NOT NULL,
+    `municipality_id` INT         NULL,
+    `takers`          INT         NOT NULL,
+    `kind`            ENUM('official_rural', 'official_urban', 'adult_or_weekend', 'private_other') NOT NULL,
+    `sector`          VARCHAR(40) NULL,
+    `area`            VARCHAR(40) NULL,                           -- the area most of its takers study in
+    `mean`            DOUBLE      NULL,                           -- raw, for the population as a whole only
+    PRIMARY KEY (`school_id`, `period`),
+    KEY (`municipality_id`, `period`)
 );
 CREATE TABLE `RelationsAndConclusions`.`CohortExposure` (      -- violence lived from age 6 to 16, by residence
     `municipality_id` INT         NOT NULL,
