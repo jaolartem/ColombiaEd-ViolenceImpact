@@ -7,6 +7,31 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
+| `PopulationByArea` | 107,762 | DANE projections by area: urban (cabecera) and rural (centros poblados y rural disperso) population per municipality and year, 1995-2042. |
+| `PoliceCrimes` | 13 | Crimes of the Police records loaded by panel.police_more (theft by kind, extortion, kidnapping, threats, illegal mines intervened). |
+| `Weapons` | 16 | Weapon or means as the Police records it (arma de fuego, arma blanca, sin empleo de armas, ...). |
+| `PoliceRecords` | 1,955,134 | Police SIEDCO records by municipality, day, crime and weapon: theft 2003 onwards (with weapon from 2010), extortion and kidnapping 2003 onwards, threats 2010-2025, illegal mines 2010 onwards. |
+| `MunicipalAreas` | 1,122 | Area of each municipality in hectares, from the IGAC limits. |
+| `MunicipalNeighbours` | 6,560 | Pairs of municipalities that share a border (IGAC limits); the spatial weights. |
+| `PeerGroups` | 29,180 | Peer group of each municipality and year: law 617 category (fixed, decision 48) x population band (decision 47). |
+| `SeriesMeasures` | 30 | The measures of the series: theme, unit, and direction (+1 higher is worse, -1 higher is better). |
+| `MunicipalSeries` | 692,253 | Every measure per municipality, year and area: value, rate (per 100,000, per inhabitant, per 1,000 ha or share), smoothed rate, z within year, area and peer group, annual change. |
+| `SubIndices` | 102,966 | Sub-index of each theme per municipality, year and area: mean of its measures signed z, when at least half are present. |
+| `SaberSelection` | 24,329 | Who sits Saber 11 per municipality and period: takers, share outside the school, takers per grade-11 pupil and per population aged 16-17, percentiles 10/50/90, and the mean if the missing sat at the 10th percentile. |
+| `SchoolScores` | 150,989 | Mean global z per school and period (none below 10 takers), and every school's empirical Bayes score with its reliability (decision 49). |
+| `SmallSchools` | 15,138 | Schools below 10 takers in a period, classified as official rural, official urban, adult or weekend programmes, or other private (decision 49). |
+| `CohortExposure` | 50,379 | Violence (homicide, armed-conflict victims) lived by each birth cohort in its municipality of residence from age 6 to 16, and the cohort Saber outcome. |
+| `EventTwins` | 4,884 | Treated municipalities of each arrival (palm, coca surge, royalties, massacre) and their 3 nearest twins of the same peer group. |
+| `EventStudy` | 132 | Treated minus twins, relative to the year before, from 5 years before to 5 after, per event and outcome. |
+| `SpatialAutocorrelation` | 98 | Moran's I of each sub-index per year. |
+| `LocalClusters` | 102,684 | LISA cluster of each municipality, year and sub-index. |
+| `ContractorReach` | 94,373 | School-service contractors: municipalities, contracts, value, first and last year (named, decision 42). |
+| `ContractConcentration` | 31,447 | Concentration of school-service contracting per municipality, year and service: contractors, HHI, top share. |
+| `ContractorLinks` | 24,233 | Each contractor links to sanctions and to the company register. |
+| `SeriesBreaks` | 34 | Structural breaks in national series, with the government in office. |
+| `SaberGaps` | 569 | Mean Saber global z per period by area, school sector and peer group. |
+| `VarianceShares` | 57 | Share of the variance of the global z between municipalities, between schools and within schools, raw and after household context. |
+| `TheftByMunicipality` | 20,499 | View over CriminalProceedings: simple theft (article 239, under-reported) and qualified theft (article 240) per municipality and year, attempts left out; never added up (decision 45). |
 | `Departments` | 33 | DANE departments. |
 | `Municipalities` | 1,123 | DANE municipalities (2018 census geography). `id` is the DANE code as a number; every fact joins on it. |
 | `Sexes` | 4 | F, M, U (unknown, not reported, or total). |
@@ -14,7 +39,7 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 | `PopulationBySexAge` | 2,263,002 | The same by sex and age: 5-year bands, single ages 15-19 (the Saber 11 cohort), 80+. |
 | `Governments` | 6 | Presidential terms, 7 August to 7 August: Uribe I and II, Santos I and II, Duque, Petro. |
 | `Government_Phases` | 7 | Terms, with Santos II split at the final peace agreement (24 Nov 2016). |
-| `Sources` | 14 | Institutions the data comes from, with their kind: official record, memory observatory, press-based, census, administrative. |
+| `Sources` | 23 | Institutions the data comes from, with their kind: official record, memory observatory, press-based, census, administrative. |
 | `SourceDatasets` | 42 | Each dataset, file or page read, with its coverage. |
 | `ViolenceIndicators` | 7 | Catalogue of count indicators and the Galtung dimension they belong to (the legend, not a cause). |
 | `ViolenceCases` | 75,725 | Medicina Legal: homicide, suicide, intra-family violence (children; other relatives and older adults), partner and sexual violence, per municipality, year and victim's sex. Definitive 2015-2024, preliminary January 2025 to July 2026. |
@@ -26,12 +51,14 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 | `Crimes` | 1,243 | Each crime under its Fiscalia code, with the article that defines it (aggravations share the article). |
 | `CriminalProceedings` | 2,054,474 | Fiscalia SPOA proceedings by municipality and year of the facts, crime, urban or rural place and grade (consummated, aggravated, attempted), 2004-2026; comparable from 2010 (the accusatory system reached every district by 2008). Reported crimes, not convictions; one death can open more than one proceeding. |
 | `SmoothedValues` | 642,826 | Empirical Bayes value of each rate, mean and share that rests on a base, pulled toward the department; written by `panel.quality`. |
-| `DataQualityFlags` | 124,103 | What the validation of each source found, per municipality, column and period: error, missing, inconsistent, break, small base or extreme. Detail in docs/data_quality.md. |
+| `DataQualityFlags` | 127,501 | What the validation of each source found, per municipality, column and period: error, missing, inconsistent, break, small base or extreme. Detail in docs/data_quality.md. |
 
 ## Physical_violence
 
 | Table | Rows | What it is |
 |---|---:|---|
+| `LandmineEvents` | 39,171 | Descontamina: landmine accidents and incidents per municipality, year and month, 1990-2023. |
+| `LandmineVictims` | 12,390 | Descontamina: each landmine victim (no names) with condition, outcome, sex and age range. |
 | `EventModalities` | 11 | CNMH modalities of armed-conflict violence (massacre, selective killing, forced disappearance, kidnapping, landmines, recruitment, attack on a town, act of war, damage to civilian property, sexual violence, terrorist attack). |
 | `Perpetrators` | 15 | Presumed perpetrators as the source writes them. |
 | `ViolenceEvents` | 372,654 | One row per event: CNMH (all modalities, from 1958), INDEPAZ massacres (2020-), Police massacres (2022-). Date and its precision, municipality, victims, presumed perpetrator, displacement and confinement marks, and the massacre cluster. |
@@ -66,6 +93,7 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
+| `UpperSecondaryEnrolment` | 26,696 | MEN: grade 11 and adult cycle 26 enrolment and approval per municipality, year and sector, 2019-2024 (copied years not loaded). |
 | `ExamPeriods` | 45 | Saber 11 periods, calendar, scale (the exam changed in 2014-2) and government in office. |
 | `MunicipalScores` | 25,717 | Saber 11 per municipality of the school, period and sex, 2010-2022 (ICFES API). A check only: MunicipalScoresMicro, from the microdata, is the canonical table. |
 | `Schools` | 26,553 | Establishments (decision 38): DANE code, latest name and municipality. Those of the MEN directory 2015-2025 and those seen only in the Saber 11 microdata; sector as Saber 11 reports it. |
@@ -96,6 +124,15 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
+| `RestitutionClaims` | 1,043 | URT: land restitution requests, plots and people per municipality of the plot (stock at the cut-off). |
+| `MiningRoyalties` | 79,151 | ANM: royalties paid and volume per municipality, project, mineral and quarter, 2004 onwards. |
+| `MiningTitleHolders` | 12,911 | ANM RUCOM: titles with an authorised operator and their holder (partial until the ANM answers). |
+| `MiningTitleAnnotations` | 37,763 | ANM: acts inscribed on each active title in the National Mining Registry, with dates. |
+| `HydrocarbonProduction` | 119,691 | ANH: monthly crude (barrels) and gas (thousand cubic feet) per municipality, field, contract and operator, 2013 onwards. |
+| `HydrocarbonContracts` | 270 | ANH: hydrocarbon contracts with type, signing date, stage, basin, contractors and operator. |
+| `AlluvialGold` | 298 | MinEnergia/UNODC EVOA: alluvial gold hectares with permits, in transition and illicit, 2014-2020. |
+| `Companies` | 2,490,646 | Confecamaras RUES: legal persons and non-profit entities (and natural persons who are school-service contractors), by NIT, with legal representative. |
+| `CompanyFinancials` | 50,000 | Supersociedades: the 10,000 largest companies each year, with revenue, profit, assets, liabilities and equity. |
 | `Crops` | 318 | Crops of the Evaluaciones Agropecuarias Municipales, named without accents; the two series (2007-2018, 2019-2025) are joined by name: 146 crops are in both, oil palm and sugar cane among them. |
 | `CropAreas` | 372,787 | Area planted and harvested (ha) and production (t) per municipality, year, semester (A, B; Y for crops reported by year) and crop, 2007-2025 (EVA, MinAgricultura and UPRA). |
 | `CocaCultivation` | 4,572 | Coca hectares detected by satellite on 31 December, per municipality, 2001-2024 (SIMCI, UNODC and MinJusticia). |
@@ -115,6 +152,8 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
+| `SanctionTypes` | 54 | Kinds of disciplinary sanction as SIRI writes them. |
+| `Sanctions` | 41,951 | Procuraduria SIRI: disciplinary sanctions in force, with role, position, entity, places, dates and authority; the person is named only in a public role (decision 42). |
 | `StateEntities` | 0 | Every State entity that can hold a responsibility, with its kind and level. |
 | `EntityJurisdictions` | 0 | Connection: entity and the municipalities it acts on, with validity. |
 | `EntityFunctionAssignments` | 0 | Connection: entity and its functions (education, security, justice, victims ...), with validity. |
@@ -133,8 +172,8 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
-| `Decisions` | 42 | The decision log: what was decided, when, by whom (researcher, assistant, both) and why (research/decisions.csv). |
-| `DecisionObjects` | 86 | Connection: decision and the tables, modules or documents it governs. |
+| `Decisions` | 49 | The decision log: what was decided, when, by whom (researcher, assistant, both) and why (research/decisions.csv). |
+| `DecisionObjects` | 102 | Connection: decision and the tables, modules or documents it governs. |
 | `TypologyRuns` | 0 | Each grouping of municipalities: method, base year. |
 | `TypologyMemberships` | 0 | Connection: municipality and its group in a run. |
 | `CaseSelections` | 0 | Connection: group and a municipality chosen as a case, with its role (typical, deviant, twin). |

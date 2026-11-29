@@ -5,16 +5,32 @@ keys, and every foreign key as a relation. Tables of another area appear where t
 
 ## RelationsAndConclusions
 
-25 tables.
+49 tables.
 
 ```mermaid
 erDiagram
+    cohortexposure {
+        int municipality_id PK
+        smallint birth_year PK
+        varchar measure PK
+    }
     constantterritories {
         int id PK
     }
     constantterritorymembers {
         int territory_id PK, FK
         int municipality_id PK, FK
+    }
+    contractconcentration {
+        int municipality_id PK
+        smallint year PK
+        varchar service PK
+    }
+    contractorlinks {
+    }
+    contractorreach {
+        varchar doc PK
+        varchar service PK
     }
     crimes {
         int id PK
@@ -35,6 +51,17 @@ erDiagram
     departments {
         int id PK
     }
+    eventstudy {
+        varchar event PK
+        varchar outcome PK
+        tinyint rel_year PK
+    }
+    eventtwins {
+        varchar event PK
+        int municipality_id PK
+        smallint event_year PK
+        int twin_id PK
+    }
     finalviolenceindex {
         int municipality_id PK, FK
         year year PK
@@ -46,11 +73,19 @@ erDiagram
     governments {
         int id PK
     }
+    localclusters {
+        int municipality_id PK
+        smallint year PK
+        varchar theme PK
+    }
     measures {
         varchar code PK
         varchar source_code FK
         char modality_code FK
         int indicator_id FK
+    }
+    municipalareas {
+        int municipality_id PK, FK
     }
     municipalities {
         int id PK
@@ -59,6 +94,20 @@ erDiagram
     municipallineage {
         int daughter_id PK, FK
         int mother_id PK, FK
+    }
+    municipalneighbours {
+        int municipality_id PK, FK
+        int neighbour_id PK, FK
+    }
+    municipalseries {
+        int municipality_id PK, FK
+        smallint year PK
+        enum area PK
+        varchar measure PK, FK
+    }
+    peergroups {
+        int municipality_id PK, FK
+        smallint year PK
     }
     penalcodechapters {
         int id PK
@@ -79,15 +128,29 @@ erDiagram
         int government_id FK
         int phase_id FK
     }
+    policecrimes {
+        int id PK
+    }
     policedailycases {
         int municipality_id PK, FK
         date day PK
         int indicator_id PK, FK
         char sex_id PK, FK
     }
+    policerecords {
+        int municipality_id PK, FK
+        date day PK
+        int crime_id PK, FK
+        int weapon_id PK, FK
+    }
     population {
         int municipality_id PK, FK
         year year PK
+    }
+    populationbyarea {
+        int municipality_id PK, FK
+        smallint year PK
+        enum area PK
     }
     populationbysexage {
         int municipality_id PK, FK
@@ -95,8 +158,33 @@ erDiagram
         char sex_id PK, FK
         tinyint age_from PK
     }
+    sabergaps {
+        int period PK
+        varchar dimension PK
+        varchar group_value PK
+    }
+    saberselection {
+        int municipality_id PK
+        int period PK
+    }
+    schoolscores {
+        bigint school_id PK
+        int period PK
+    }
+    seriesbreaks {
+        varchar measure PK
+        varchar area PK
+        smallint break_year PK
+    }
+    seriesmeasures {
+        varchar code PK
+    }
     sexes {
         char id PK
+    }
+    smallschools {
+        bigint school_id PK
+        int period PK
     }
     smoothedvalues {
         varchar source_table PK
@@ -111,6 +199,20 @@ erDiagram
     sources {
         int id PK
     }
+    spatialautocorrelation {
+        varchar theme PK
+        smallint year PK
+    }
+    subindices {
+        int municipality_id PK, FK
+        smallint year PK
+        enum area PK
+        enum theme PK
+    }
+    varianceshares {
+        int period PK
+        varchar model PK
+    }
     violencecases {
         int municipality_id PK, FK
         year year PK
@@ -119,6 +221,9 @@ erDiagram
         int dataset_id PK, FK
     }
     violenceindicators {
+        int id PK
+    }
+    weapons {
         int id PK
     }
     constantterritories ||--o{ constantterritorymembers : territory_id
@@ -135,9 +240,15 @@ erDiagram
     }
     eventmodalities ||--o{ measures : modality_code
     violenceindicators ||--o{ measures : indicator_id
+    municipalities ||--o{ municipalareas : municipality_id
     departments ||--o{ municipalities : department_id
     municipalities ||--o{ municipallineage : daughter_id
     municipalities ||--o{ municipallineage : mother_id
+    municipalities ||--o{ municipalneighbours : municipality_id
+    municipalities ||--o{ municipalneighbours : neighbour_id
+    municipalities ||--o{ municipalseries : municipality_id
+    seriesmeasures ||--o{ municipalseries : measure
+    municipalities ||--o{ peergroups : municipality_id
     penalcodetitles ||--o{ penalcodechapters : title_id
     municipalities ||--o{ periodrates : municipality_id
     measures ||--o{ periodrates : measure
@@ -148,11 +259,16 @@ erDiagram
     municipalities ||--o{ policedailycases : municipality_id
     violenceindicators ||--o{ policedailycases : indicator_id
     sexes ||--o{ policedailycases : sex_id
+    municipalities ||--o{ policerecords : municipality_id
+    policecrimes ||--o{ policerecords : crime_id
+    weapons ||--o{ policerecords : weapon_id
     municipalities ||--o{ population : municipality_id
+    municipalities ||--o{ populationbyarea : municipality_id
     municipalities ||--o{ populationbysexage : municipality_id
     sexes ||--o{ populationbysexage : sex_id
     municipalities ||--o{ smoothedvalues : municipality_id
     sources ||--o{ sourcedatasets : source_id
+    municipalities ||--o{ subindices : municipality_id
     municipalities ||--o{ violencecases : municipality_id
     violenceindicators ||--o{ violencecases : indicator_id
     sexes ||--o{ violencecases : sex_id
@@ -161,7 +277,7 @@ erDiagram
 
 ## Physical_violence
 
-9 tables.
+11 tables.
 
 ```mermaid
 erDiagram
@@ -180,6 +296,14 @@ erDiagram
         int event_id PK, FK
         tinyint act_id PK, FK
         int form_id FK
+    }
+    landmineevents {
+        int id PK
+        int municipality_id FK
+    }
+    landminevictims {
+        int id PK
+        int municipality_id FK
     }
     perpetratorgroups {
         int id PK
@@ -209,9 +333,11 @@ erDiagram
     violenceevents ||--o{ eventsimultaneousacts : event_id
     simultaneousacts ||--o{ eventsimultaneousacts : act_id
     actforms ||--o{ eventsimultaneousacts : form_id
-    perpetrators ||--o{ perpetratorgroups : perpetrator_id
     municipalities {
     }
+    municipalities ||--o{ landmineevents : municipality_id
+    municipalities ||--o{ landminevictims : municipality_id
+    perpetrators ||--o{ perpetratorgroups : perpetrator_id
     municipalities ||--o{ physicalviolenceindex : municipality_id
     sourcedatasets {
     }
@@ -310,7 +436,7 @@ erDiagram
 
 ## Education_Outcomes
 
-25 tables.
+26 tables.
 
 ```mermaid
 erDiagram
@@ -420,9 +546,16 @@ erDiagram
         varchar area FK
         int municipality_id FK
         char sex_id FK
+        int residence_municipality_id FK
     }
     studentscores {
         varchar student_id PK, FK
+    }
+    uppersecondaryenrolment {
+        int municipality_id PK, FK
+        smallint year PK
+        enum grade PK
+        enum sector PK
     }
     departments {
     }
@@ -468,7 +601,9 @@ erDiagram
     sexes ||--o{ students : sex_id
     schools ||--o{ students : school_id
     schoolareas ||--o{ students : area
+    municipalities ||--o{ students : residence_municipality_id
     students ||--o{ studentscores : student_id
+    municipalities ||--o{ uppersecondaryenrolment : municipality_id
 ```
 
 ## Student_Context
@@ -504,13 +639,38 @@ erDiagram
 
 ## Territorial_Context
 
-16 tables.
+29 tables.
 
 ```mermaid
 erDiagram
+    alluvialgold {
+        int municipality_id PK, FK
+        smallint year PK
+    }
     cocacultivation {
         int municipality_id PK, FK
         smallint year PK
+    }
+    companies {
+        int id PK
+    }
+    companyfinancials {
+        varchar nit PK
+        smallint year PK
+    }
+    contractingentities {
+        varchar nit PK
+        int municipality_id FK
+    }
+    contractingsummary {
+        varchar entity_nit PK, FK
+        smallint year PK
+        enum system PK
+        int modality_id PK, FK
+        varchar contract_type PK
+    }
+    contractmodalities {
+        int id PK
     }
     cropareas {
         int municipality_id PK, FK
@@ -542,6 +702,29 @@ erDiagram
         int category_id FK
         int source_id FK
     }
+    hydrocarboncontracts {
+        varchar contract PK
+    }
+    hydrocarbonproduction {
+        int municipality_id PK, FK
+        smallint year PK
+        tinyint month PK
+        enum product PK
+        varchar operator PK
+        varchar contract PK
+        varchar field PK
+    }
+    miningroyalties {
+        int id PK
+        int municipality_id FK
+    }
+    miningtitleannotations {
+        int id PK
+    }
+    miningtitleholders {
+        int id PK
+        int municipality_id FK
+    }
     municipalincome {
         int municipality_id PK, FK
         int period PK
@@ -563,6 +746,14 @@ erDiagram
         varchar product PK, FK
         varchar funding_source PK, FK
     }
+    restitutionclaims {
+        int municipality_id PK, FK
+    }
+    schoolservicecontracts {
+        int id PK
+        varchar entity_nit FK
+        int modality_id FK
+    }
     terridatacategories {
         int id PK
         char indicator_code FK
@@ -583,7 +774,11 @@ erDiagram
     }
     municipalities {
     }
+    municipalities ||--o{ alluvialgold : municipality_id
     municipalities ||--o{ cocacultivation : municipality_id
+    municipalities ||--o{ contractingentities : municipality_id
+    contractingentities ||--o{ contractingsummary : entity_nit
+    contractmodalities ||--o{ contractingsummary : modality_id
     municipalities ||--o{ cropareas : municipality_id
     crops ||--o{ cropareas : crop_id
     cuiposectors ||--o{ cuipoproducts : sector_code
@@ -593,6 +788,9 @@ erDiagram
     terridataindicators ||--o{ departmentalindicators : indicator_code
     terridatacategories ||--o{ departmentalindicators : category_id
     terridatasources ||--o{ departmentalindicators : source_id
+    municipalities ||--o{ hydrocarbonproduction : municipality_id
+    municipalities ||--o{ miningroyalties : municipality_id
+    municipalities ||--o{ miningtitleholders : municipality_id
     municipalities ||--o{ municipalincome : municipality_id
     cuipoaccounts ||--o{ municipalincome : account
     cuipofundingsources ||--o{ municipalincome : funding_source
@@ -604,6 +802,9 @@ erDiagram
     municipalities ||--o{ municipalspending : municipality_id
     cuipoproducts ||--o{ municipalspending : product
     cuipofundingsources ||--o{ municipalspending : funding_source
+    municipalities ||--o{ restitutionclaims : municipality_id
+    contractingentities ||--o{ schoolservicecontracts : entity_nit
+    contractmodalities ||--o{ schoolservicecontracts : modality_id
     terridataindicators ||--o{ terridatacategories : indicator_code
     terridatasubcategories ||--o{ terridataindicators : subcategory_id
     terridatadimensions ||--o{ terridatasubcategories : dimension_id
@@ -611,7 +812,7 @@ erDiagram
 
 ## State_Action
 
-31 tables.
+33 tables.
 
 ```mermaid
 erDiagram
@@ -740,6 +941,15 @@ erDiagram
         int objective_id PK, FK
         smallint coder_id PK, FK
     }
+    sanctions {
+        int id PK
+        int entity_municipality_id FK
+        int facts_municipality_id FK
+        int sanction_type_id FK
+    }
+    sanctiontypes {
+        int id PK
+    }
     socialgroups {
         smallint id PK
     }
@@ -802,6 +1012,9 @@ erDiagram
     responsibilities ||--o{ responsibilityobjectives : responsibility_id
     objectives ||--o{ responsibilityobjectives : objective_id
     coders ||--o{ responsibilityobjectives : coder_id
+    sanctiontypes ||--o{ sanctions : sanction_type_id
+    municipalities ||--o{ sanctions : facts_municipality_id
+    municipalities ||--o{ sanctions : entity_municipality_id
     entitykinds ||--o{ stateentities : kind_id
     governmentlevels ||--o{ stateentities : level_id
 ```

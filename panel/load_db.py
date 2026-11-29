@@ -36,7 +36,8 @@ TMP = ROOT / "cache" / "load"
 INDICATOR_IDS = {"homicide": 1, "suicide": 2, "violence_children": 3, "domestic_violence": 4,
                  "partner_violence": 5, "sexual_violence": 6, "sociopolitical_homicide": 7}
 SOURCE_IDS = {"medicina_legal": 1, "police": 2, "cnmh": 3, "indepaz": 4, "dane": 5, "icfes": 6, "men": 7,
-              "minsalud": 8, "icetex": 9, "dnp": 10, "cuipo": 11, "fiscalia": 12, "minagricultura": 13, "simci": 14}
+              "minsalud": 8, "icetex": 9, "dnp": 10, "cuipo": 11, "fiscalia": 12, "minagricultura": 13, "simci": 14, "secop": 15, "descontamina": 16, "urt": 17, "procuraduria": 18,
+              "anm": 19, "anh": 20, "minenergia": 21, "confecamaras": 22, "supersociedades": 23}
 INDEPAZ_DATASET = "indepaz-masacres"
 DEPRIVATIONS = {   # census.py column (Spanish, normalised) -> model column
     "deprivation_analfabetismo": "dep_illiteracy",
@@ -79,7 +80,7 @@ def load(cursor, table: str, df: pd.DataFrame, columns: list):
     path = TMP / (table.replace(".", "__") + ".tsv")
     out = df[columns].copy()
     for c in out.columns:
-        if out[c].dtype == object:
+        if out[c].dtype == object or str(out[c].dtype) == "string":
             out[c] = out[c].map(lambda v: v if not isinstance(v, str) else v.replace("\t", " ").replace("\n", " ").replace("\r", " "))
         elif out[c].dtype == bool:
             out[c] = out[c].astype(int)
