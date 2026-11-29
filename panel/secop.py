@@ -175,6 +175,45 @@ def attribute(*frames):
         f["nit_de_la_entidad"] = pd.Series(unit_nit, index=f.index).fillna(f["nit_de_la_entidad"])
 
 
+# municipalities named after people, whose names also name schools and units ("ESCUELA DE POLICIA SIMON BOLIVAR"):
+# a place only after "MUNICIPIO DE"
+HEROES = {"BOLIVAR", "SUCRE", "SANTANDER", "NARINO", "CALDAS", "CORDOBA", "RICAURTE", "URIBE", "MOSQUERA",
+          "GIRARDOT", "ANZOATEGUI", "TORRES", "OBANDO", "HERRAN", "ARBOLEDA", "SALGAR", "CAICEDO", "PAEZ"}
+
+
+def place_by_department(rows: pd.DataFrame) -> dict:
+    """NIT -> municipality, for entities whose rows name a department but no municipality ("No Definido"): the
+    Distrito Capital is Bogota; otherwise a name that names exactly one municipality of that department, with the
+    department's own name taken out first ("CONCEJO MUNICIPAL DE FUSAGASUGA", "POLICIA METROPOLITANA DE POPAYAN";
+    never "DEPARTAMENTO DE POLICIA SUCRE" -> Sucre). Anything else stays unplaced."""
+    db = connect()
+    mun = pd.read_sql("SELECT m.id, m.name, d.name AS dname FROM RelationsAndConclusions.Municipalities m "
+                      "JOIN RelationsAndConclusions.Departments d ON d.id = m.department_id", db)
+    db.close()
+    words = lambda s: " ".join(re.sub(r"\(.*?\)|[^A-Z0-9 ]", " ", plain(s)).split())
+    mun["dk"] = mun["dname"].map(indepaz.key).replace(DEPARTMENTS)
+    mun["w"] = mun["name"].map(words)
+    out = {}
+    for nit_value, g in rows.groupby("nit_de_la_entidad"):
+        dks = set(g["departamento_entidad"].dropna().map(indepaz.key).replace(DEPARTMENTS)) - {"no definido"}
+        if any("bogota" in d for d in dks):
+            out[nit_value] = 11001
+            continue
+        if len(dks) != 1:
+            continue
+        dk = dks.pop()
+        cand = mun[(mun["dk"] == dk) & (mun["w"].str.len() >= 4)]
+        dname = words(cand["dname"].iloc[0]) if len(cand) else ""
+        hits = set()
+        for name in g["nombre_de_la_entidad"].dropna():
+            text = " " + (words(name).replace(dname, " ") if dname else words(name)) + " "
+            hits |= {r.id for r in cand.itertuples() if f" {r.w} " in text
+                     and (r.w not in HEROES or f" MUNICIPIO DE {r.w} " in text)}
+        if len(hits) == 1:
+            out[nit_value] = hits.pop()
+    return out
+
+
 def entities(*frames):
     """One row per NIT, with the name and place under which most of its rows were filed (a NIT is sometimes
     filed under another entity's name)."""
@@ -194,6 +233,12 @@ def entities(*frames):
     home = (rows.dropna(subset=["municipality_id"]).groupby(["nit_de_la_entidad", "municipality_id"])["n"].sum()
                 .reset_index().sort_values("n", ascending=False).drop_duplicates("nit_de_la_entidad"))
     e = e.merge(home[["nit_de_la_entidad", "municipality_id"]], on="nit_de_la_entidad", how="left")
+    loose = e["municipality_id"].isna()
+    if loose.any():
+        found = place_by_department(rows[rows["nit_de_la_entidad"].isin(e.loc[loose, "nit_de_la_entidad"])])
+        e.loc[loose, "municipality_id"] = e.loc[loose, "nit_de_la_entidad"].map(found).astype("Int64")
+        print(f"  {e.loc[loose, 'municipality_id'].notna().sum():,} entities with no municipality in any row placed "
+              f"by their department (Bogota) or the one municipality of it their names name")
     print(f"  entities: {len(e):,}; {e['municipality_id'].isna().sum():,} without a municipality "
           f"({len(unmatched):,} places unmatched, e.g. {unmatched['municipality'].head(6).tolist()})")
     e["level"] = e["nivel_entidad"].map(plain).str.strip().replace({"": None})

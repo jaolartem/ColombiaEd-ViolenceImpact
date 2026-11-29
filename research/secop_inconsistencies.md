@@ -58,9 +58,9 @@ the most contracts among its rows that name one. So the pipeline runs `panel.sec
 
 | | By published NIT | By unit |
 |---|---|---|
-| Contracts with an entity | 15,673,825 | 16,543,428 (the 869,603 published with no NIT and given one by name and place, or by decision, come in) |
-| Contracts placed in a municipality | 14,475,225 | 16,478,124 |
-| Contracts with no municipality | 1,198,600 (Bogotá's own NIT, 899999061, had none, because its most-filed name says "No Definido") | 65,304 |
+| Contracts with an entity | 15,673,825 | 16,547,553 (the 869,603 published with no NIT and given one by name and place, or by decision, come in) |
+| Contracts placed in a municipality | 14,475,225 | 16,526,720 |
+| Contracts with no municipality | 1,198,600 (Bogotá's own NIT, 899999061, had none, because its most-filed name says "No Definido") | 20,833 |
 | Value placed in a municipality | 1,840.0 trillion pesos | 2,275.2 trillion pesos |
 
 Against counting by published NIT, **475 of 1,108 municipalities change their contract total for 2004–2026 by
@@ -72,6 +72,11 @@ San Carlos de Guaroa keeps 6,923 of 14,393, San Gil 13,709 of 28,067, Génova 5,
 **What is left:**
 - **No NIT** carries mayoralties of two municipalities. The check still flags one NIT, Zapatoca (890204138), but
   only because one of its names is published with Bucaramanga as its place; it is the same municipality.
-- 15 of the 1,123 municipalities still have no contract attributed to them.
-- 101 entities have no municipality (65,304 contracts), most of them national.
+- 12 of the 1,123 municipalities have no contract attributed to them. All 12 are areas with no municipal government (ANM) in Amazonas, Guainía and Vaupés. Bajo Baudó, Río Iró and Unión Panamericana published with no NIT, and now have their own NITs from the SGP registry.
+- 49 entities have no municipality (20,833 contracts): regional offices of national entities named after a whole
+  department or region (ESAP Territorial Caldas, Departamento de Policía Guajira, Fiscalía Regional Caribe). They
+  stay unplaced (decision 73). Entities whose rows name a department but no municipality are placed in Bogotá when
+  the department is the Distrito Capital, or in the one municipality of that department their names name
+  (`panel.secop.place_by_department`; a person's name, such as Bolívar or Sucre, counts only after
+  "municipio de"). That rule places 52 entities.
 - `MunicipalSeries` and `SubIndices` are rebuilt on these tables (`panel.analysis.series`).
