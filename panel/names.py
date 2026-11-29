@@ -120,7 +120,8 @@ def nit(values: pd.Series) -> pd.Series:
     """The NIT without its check digit. "890399029-5" and "8903990295" are both 890399029: a ten-digit
     number that starts like a legal person's NIT (8 or 9) and whose last digit is the check digit of the
     first nine has the digit glued on. A ten-digit cedula (starting with 1) is a person and is kept."""
-    base = values.astype(str).str.split("-").str[0].str.replace(r"\D", "", regex=True)
+    # the check digit after the last dash; "800-040-707-1" is 800040707, not 800
+    base = values.astype(str).str.strip().str.replace(r"-\s*\d\s*$", "", regex=True).str.replace(r"\D", "", regex=True)
     glued = base.map(lambda b: len(b) == 10 and b[0] in "89" and check_digit(b[:9]) == int(b[9]))
     base = base.where(~glued, base.str[:9])
     return base.where(base.str.len().between(8, 12))
@@ -227,7 +228,7 @@ def place_names() -> tuple:
 
 
 def entity_variants(cache="cache/secop") -> pd.DataFrame:
-    """Every published (NIT, name, level, place) with its contracts and years, from the SECOP summary cache."""
+    """Every published (NIT, name, level, place) with its distinct contracts and years, from the SECOP summary cache."""
     frames = []
     for f in sorted(glob.glob(f"{cache}/contracts_*.csv")):
         d = pd.read_csv(f, dtype=str, usecols=["nivel_entidad", "nit_de_la_entidad", "nombre_de_la_entidad",
@@ -235,7 +236,8 @@ def entity_variants(cache="cache/secop") -> pd.DataFrame:
         d["year"] = int(f[-8:-4])
         frames.append(d)
     d = pd.concat(frames, ignore_index=True)
-    d["contracts"] = pd.to_numeric(d["contracts"], errors="coerce").fillna(0)
+    # each cached row is one contract; its "contracts" column counts the rows SECOP repeats it in
+    d["contracts"] = 1
     d["nit"] = nit(d["nit_de_la_entidad"])
     cols = ["nit", "nombre_de_la_entidad", "nivel_entidad", "departamento_entidad", "municipio_entidad"]
     return (d.groupby(cols, dropna=False)
