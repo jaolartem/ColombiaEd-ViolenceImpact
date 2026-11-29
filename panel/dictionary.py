@@ -155,7 +155,7 @@ TABLES = {
         "ObjectiveResources": "Connection: objective and a resource assigned to it, by coder.",
     },
     "Research_Design": {
-        "Decisions": "The decision log: what was decided, when, by whom (researcher, assistant, both) and why (research/decisions.csv).",
+        "Decisions": "The decision log: what was decided, when, who adopted it and who proposed it (researcher, assistant, both; proposed_by empty when not established) and why (research/decisions.csv).",
         "DecisionObjects": "Connection: decision and the tables, modules or documents it governs.",
         "TypologyRuns": "Each grouping of municipalities: method, base year.",
         "TypologyMemberships": "Connection: municipality and its group in a run.",

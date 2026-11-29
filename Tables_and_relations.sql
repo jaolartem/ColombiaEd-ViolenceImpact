@@ -1105,7 +1105,8 @@ CREATE TABLE `Research_Design`.`Decisions` (                -- the decision log:
     `topic_id`      SMALLINT NOT NULL,
     `decision`      TEXT     NOT NULL,
     `reason`        TEXT     NULL,
-    `decided_by`    ENUM('researcher', 'assistant', 'both') NOT NULL,   -- assistant: proposed by the AI and accepted
+    `decided_by`    ENUM('researcher', 'assistant', 'both') NOT NULL,   -- who adopted the decision
+    `proposed_by`   ENUM('researcher', 'assistant', 'both') NULL,       -- who proposed it; NULL when the origin is not established
     `superseded_by` INT      NULL,
     FOREIGN KEY (`topic_id`)      REFERENCES `Research_Design`.`DecisionTopics` (`id`),
     FOREIGN KEY (`superseded_by`) REFERENCES `Research_Design`.`Decisions` (`id`)
