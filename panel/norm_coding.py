@@ -273,6 +273,42 @@ def load_codings(files: list, coder: int):
     print(f"  rejected: {len(rejected):,}" + (f" (see {OUT / 'rejected_excerpts.csv'})" if rejected else ""))
 
 
+# the same office written two ways; the first is kept
+ALIASES = {"Ministerio de Trabajo": "Ministerio del Trabajo"}
+REFERENCES = [("Responsibilities", "entity_id"), ("Resources", "from_entity_id"), ("Resources", "to_entity_id"),
+              ("EntityRelations", "from_entity_id"), ("EntityRelations", "to_entity_id"),
+              ("ExcerptEntityEvents", "entity_id"), ("Problems", "responsible_entity_id"),
+              ("StateEntities", "parent_entity_id"), ("DiscourseParticipants", "entity_id"), ("StateDocuments", "entity_id")]
+
+
+def consolidate():
+    """One office, one row: a unit named without its parent joins the row that names the parent; spelling variants
+    in ALIASES join their canonical name, of the same level. Every reference moves before the duplicate is deleted."""
+    db = connect()
+    db.autocommit = False
+    cur = db.cursor()
+    e = pd.read_sql("SELECT id, name, kind_id, level_id, parent_entity_id parent FROM State_Action.StateEntities", db)
+    e["key"] = e["name"].map(lambda s: plain(ALIASES.get(s, s)))
+    moves = {}
+    for (_, lv), g in e.groupby(["key", "level_id"]):
+        if len(g) < 2:
+            continue
+        keep = g.sort_values("parent", na_position="last").iloc[0]
+        for r in g.itertuples(index=False):
+            same_unit = pd.isna(r.parent) or r.parent == keep["parent"]
+            if r.id != keep["id"] and same_unit and (r.kind_id == keep["kind_id"] or plain(r.name) != plain(keep["name"])
+                                                     or ALIASES.get(r.name)):
+                moves[int(r.id)] = int(keep["id"])
+    for old, new in moves.items():
+        for table, col in REFERENCES:
+            cur.execute(f"UPDATE IGNORE State_Action.{table} SET {col} = %s WHERE {col} = %s", (new, old))
+            cur.execute(f"DELETE FROM State_Action.{table} WHERE {col} = %s", (old,)) if table in ("ExcerptEntityEvents", "EntityRelations") else None
+        cur.execute("DELETE FROM State_Action.StateEntities WHERE id = %s", (old,))
+    db.commit()
+    db.close()
+    print(f"  entities merged: {len(moves)}")
+
+
 def check(files: list):
     """What load would reject, without writing anything: for the coders to fix their own output before handing it in."""
     db = connect()
@@ -299,20 +335,34 @@ def check(files: list):
     db.close()
 
 
-def sample(n: int, seed: int = 85):
-    """A simple random sample of the assistant's excerpts, with blank columns for the researcher's coding."""
+def sample_size(population: int, agreement: float = 0.85, margin: float = 0.06, z: float = 1.96) -> int:
+    """Excerpts needed to estimate the agreement between coders within +-margin at 95%, with the finite population
+    correction: the size comes from the calculation, not from a percentage (decision 72)."""
+    n0 = z * z * agreement * (1 - agreement) / margin ** 2
+    return int(-(-n0 // (1 + (n0 - 1) / population)))
+
+
+def sample(n: int = 0, seed: int = 85):
+    """A simple random sample of the assistant's excerpts, with what the assistant coded and blank columns for the
+    researcher, who codes the force(s) without looking at the assistant's first (the assistant's columns come last)."""
     db = connect()
-    x = pd.read_sql("SELECT x.id excerpt_id, n.number, YEAR(n.issued_on) year, p.label, x.text, "
-                    "GROUP_CONCAT(DISTINCT f.force ORDER BY f.force) assistant_forces "
+    x = pd.read_sql("SELECT x.id excerpt_id, t.code norm_type, n.number, YEAR(n.issued_on) year, p.label, x.text, "
+                    "GROUP_CONCAT(DISTINCT f.`force` ORDER BY f.`force`) assistant_forces, "
+                    "(SELECT GROUP_CONCAT(DISTINCT e.name SEPARATOR '; ') FROM State_Action.ExcerptResponsibilities er "
+                    "  JOIN State_Action.Responsibilities r ON r.id = er.responsibility_id "
+                    "  JOIN State_Action.StateEntities e ON e.id = r.entity_id WHERE er.excerpt_id = x.id) assistant_responsibles, "
+                    "(SELECT GROUP_CONCAT(o.statement SEPARATOR ' | ') FROM State_Action.ExcerptObjectives eo "
+                    "  JOIN State_Action.Objectives o ON o.id = eo.objective_id WHERE eo.excerpt_id = x.id) assistant_objective "
                     "FROM State_Action.NormExcerpts x JOIN State_Action.NormProvisions p ON p.id = x.provision_id "
-                    "JOIN State_Action.Norms n ON n.id = p.norm_id "
+                    "JOIN State_Action.Norms n ON n.id = p.norm_id JOIN State_Action.NormTypes t ON t.id = n.type_id "
                     "JOIN State_Action.ExcerptForces f ON f.excerpt_id = x.id AND f.coder_id = 2 GROUP BY x.id", db)
     db.close()
+    n = n or sample_size(len(x))
     s = x.sample(min(n, len(x)), random_state=seed)
-    s["researcher_forces"] = ""
-    s["researcher_note"] = ""
-    s.to_csv(OUT / "review_sample.csv", index=False)
-    print(f"  review sample: {len(s)} of {len(x):,} excerpts")
+    s.insert(6, "researcher_forces", "")
+    s.insert(7, "researcher_note", "")
+    s.to_csv(OUT / "review_sample.csv", index=False, encoding="utf-8-sig")
+    print(f"  review sample: {len(s)} of {len(x):,} excerpts (agreement within +-6 points at 95%)")
 
 
 if __name__ == "__main__":
@@ -320,9 +370,11 @@ if __name__ == "__main__":
     if cmd == "batches":
         batches(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 25)
     elif cmd == "sample":
-        sample(int(sys.argv[2]))
+        sample(int(sys.argv[2]) if len(sys.argv) > 2 else 0)
     elif cmd == "check":
         check(sys.argv[2:])
+    elif cmd == "consolidate":
+        consolidate()
     else:
         args = sys.argv[2:]
         coder = int(args[args.index("--coder") + 1]) if "--coder" in args else 2

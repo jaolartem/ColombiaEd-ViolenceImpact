@@ -3,7 +3,7 @@ Trajectory maps of public policy (decisions 85 to 93; the form follows Lozano Ay
 laid down (what was discussed, planned, decided and funded, and who had to do it) against the path walked (who
 contracted, who watched, what came of it, and what violence was there at the same time and place).
 
-    python -m panel.analysis.trajectory [path ...]     # writes docs/reports/trajectory/data/<path>.json
+    python -m panel.analysis.trajectory [path ...]     # writes docs/reports/trajectory/data/<path>.json and .js
 
 Level 1 is the national map of a path, 2002-2026, one lane per question:
 
@@ -119,8 +119,8 @@ def money(cur, path):
 
 def responsible(cur, path):
     entities = q(cur, f"""
-        SELECT e.id, e.name, k.code kind, l.code level, par.name parent, r.action_type, MIN(YEAR(n.issued_on)) first_year,
-               MAX(YEAR(n.issued_on)) last_year, COUNT(DISTINCT r.id) responsibilities
+        SELECT e.id, e.name, k.code kind, l.code level, par.name parent, r.action_type, YEAR(n.issued_on) year,
+               COUNT(DISTINCT r.id) responsibilities
         FROM State_Action.Responsibilities r JOIN State_Action.StateEntities e ON e.id = r.entity_id
         LEFT JOIN State_Action.StateEntities par ON par.id = e.parent_entity_id
         JOIN State_Action.EntityKinds k ON k.id = e.kind_id JOIN State_Action.GovernmentLevels l ON l.id = e.level_id
@@ -128,7 +128,8 @@ def responsible(cur, path):
         JOIN State_Action.NormExcerpts x ON x.id = er.excerpt_id JOIN State_Action.NormProvisions p ON p.id = x.provision_id
         JOIN State_Action.Norms n ON n.id = p.norm_id
         JOIN State_Action.NormPaths np ON np.norm_id = n.id JOIN State_Action.PolicyPaths pp ON pp.id = np.path_id
-        WHERE pp.code = '{path}' GROUP BY e.id, r.action_type ORDER BY first_year, responsibilities DESC""")
+        WHERE pp.code = '{path}' AND YEAR(n.issued_on) <= {YEARS[1]}
+        GROUP BY e.id, r.action_type, year ORDER BY year, responsibilities DESC""")
     relations = q(cur, f"""
         SELECT a.name from_entity, b.name to_entity, x.relation, MIN(YEAR(n.issued_on)) year
         FROM State_Action.EntityRelations x JOIN State_Action.StateEntities a ON a.id = x.from_entity_id
@@ -174,9 +175,10 @@ def control(cur):
 def result(cur):
     enrol = q(cur, f"""SELECT year, AVG(net_enrolment) net_enrolment, AVG(dropout) dropout FROM Education_Outcomes.EnrolmentAndDropout
                        WHERE year BETWEEN {YEARS[0]} AND {YEARS[1]} GROUP BY year ORDER BY year""")
+    # calendar A only: calendar B is a few schools; a year whose calendar A is not loaded stays out, as a gap
     takers = q(cur, f"""SELECT p.year, SUM(m.students) takers FROM Education_Outcomes.MunicipalScores m
                         JOIN Education_Outcomes.ExamPeriods p ON p.id = m.exam_period_id
-                        WHERE p.year BETWEEN {YEARS[0]} AND {YEARS[1]} GROUP BY p.year ORDER BY p.year""")
+                        WHERE p.calendar = 'A' AND p.year BETWEEN {YEARS[0]} AND {YEARS[1]} GROUP BY p.year ORDER BY p.year""")
     return {"enrolment": records(enrol), "takers": records(takers)}
 
 
@@ -201,7 +203,11 @@ def build(path: str):
             "result": result(cur), "violence": violence(cur)}
     db.close()
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / f"{path}.json").write_text(json.dumps(data, ensure_ascii=False, default=str), encoding="utf-8")
+    body = json.dumps(data, ensure_ascii=False, default=str)
+    (OUT / f"{path}.json").write_text(body, encoding="utf-8")
+    # the same data as a script, so the page also opens from disk, where a browser will not fetch a local file
+    (OUT / f"{path}.js").write_text(f"window.TRAJECTORY=window.TRAJECTORY||{{}};window.TRAJECTORY[{json.dumps(path)}]={body};",
+                                    encoding="utf-8")
     pn = data["plan_and_norm"]
     print(f"  {path}: {len(pn['milestones'])} norms, {sum(len(m['excerpts']) for m in pn['milestones'])} excerpts shown, "
           f"{len(data['discussion'])} discussion documents, {len(data['responsible']['entities'])} responsibles")

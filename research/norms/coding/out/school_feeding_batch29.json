@@ -1,0 +1,2888 @@
+[
+ {
+  "provision_id": 15418,
+  "excerpts": [
+   {
+    "text": "receso estudiantil las niñ as, niñ os, adolescentes y jóvenes (NNAJ) registrados en la",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "beneficiaries of the PAE school-recess modality",
+     "meaning": "Children, adolescents and youth registered in official enrolment, prioritising those who receive the PAE during academic weeks."
+    },
+    "objective": {
+     "statement": "Children and youth in official enrolment keep receiving food during school recesses",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "children and youth registered in official enrolment",
+       "definition_term": "beneficiaries of the PAE school-recess modality",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Aprender, anualmente publicará el li stado de los territorios priorizados, para lo cual se",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Publishes every year the list of prioritised territories for the recess modality, using information from the DNP and the Hambre Cero programme",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15420,
+  "excerpts": [
+   {
+    "text": "Receso Estudiantil. La modalidad aquí prevista corresponde a una canasta de alimentos",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "PAE school-recess modality",
+     "meaning": "A food basket delivered in each prioritised school recess, providing at least 25% of daily energy and nutrient recommendations, made of six food groups in set quantities for preparation and consumption at home."
+    },
+    "objective": {
+     "statement": "Food baskets cover at least 25% of daily energy and nutrient recommendations during recesses",
+     "type": "definitions",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "la Entidad Territorial Certificada en Educación -ETC deberá, a través del profesional en",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Through its nutrition professional, calculate the basket in proportion to the days of service, analyse local food availability and justify any adjustment in a technical document keeping at least 25% of recommendations",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Parágrafo 3. Las ETC podrán cualificar la canasta, entendido esto como el aumento en el",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Own resources of certified territorial entities to enlarge or improve the recess food basket",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "May improve the basket with own resources",
+      "scope": null,
+      "boundary": "Only if it does not leave the PAE underfunded in academic weeks"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15424,
+  "excerpts": [
+   {
+    "text": "Escolar en Receso Estudiantil. Corresponde a la entrega de un “bono alimentario” por",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "definition": {
+     "term": "exceptional food voucher modality",
+     "meaning": "Delivery of a food voucher by the territorial entity when force majeure or unforeseeable circumstances, duly documented, prevent delivering the basket; it must be redeemed for the basket foods or foods of equal nutritional value, cover all direct and indirect costs and equal the basket's value."
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Deliver a food voucher when the basket cannot be delivered for documented force majeure",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Parágrafo 3. La E TC podrá incrementar el valor del bono alimentario con recursos",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Own resources of the certified territorial entity to raise the voucher's value",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "May raise the voucher's value with own resources",
+      "scope": null,
+      "boundary": "Without underfunding PAE operation in the academic day"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15428,
+  "excerpts": [
+   {
+    "text": "Presupuesto General de la Nación – PGN y los demás recursos que aporten para el efecto",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National budget investment resources plus territorial contributions for the recess modality, pooled in a common pool",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "objective": {
+     "statement": "The recess modality is financed by national investment resources and territorial contributions in a common pool",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "las Entidades Territoriales Certificadas y Entidades Territoriales No Certificadas.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate with non-certified territorial entities the execution of the common pool",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "Aprender, efectuará la asignación y distribución de recursos , y definirá el monto de la",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Assigns and distributes the recess-modality resources and sets the basket amount financed with national investment resources",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "Parágrafo 2. Las ETC podrán ejecutar los recursos de inversión del PGN en los recesos",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Authorises certified territorial entities to use national resources in recesses other than the prioritised ones",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Parágrafo 3. Las Entidades Territoriales no podrán desfinanciar el Programa de",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "The PAE starts on time and covers the forty academic weeks without being underfunded by the recess modality",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15432,
+  "excerpts": [
+   {
+    "text": "Artículo 7. Contratación. Las Entidades Territoriales , a través de la Secretaría de",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Secretaría de Educación",
+      "kind": "education_secretariat",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Contracts the recess modality, promoting local public food purchases, healthy food and fortified foods",
+      "scope": null,
+      "boundary": "Must not affect the pre-contract stage for the timely start of the academic-week PAE (Ley 2167 de 2021)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15434,
+  "excerpts": [
+   {
+    "text": "a) La entrega de las canastas o el bono alimentario debe realizarse al inicio de cada uno",
+    "forces": [
+     "sets_route",
+     "defines"
+    ],
+    "definition": {
+     "term": "delivery of recess baskets",
+     "meaning": "Baskets or vouchers are delivered at the start of each prioritised recess, within its first week, by the PAE operator at schools or points set by the certified territorial entity, to the parent or guardian of the beneficiary."
+    },
+    "objective": {
+     "statement": "Recess baskets reach families within the first week of each recess",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "indicados por la ETC, garantizando en todo caso, la calidad e inocuidad en la prestación",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Sets the distribution points for recess baskets",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Delivery itself is done by the PAE operator, a private actor (no responsibility row)."
+   }
+  ]
+ },
+ {
+  "provision_id": 15435,
+  "excerpts": [
+   {
+    "text": "cargo de las Entidades Territoriales Certificadas en Educación, sin perjuicio de las",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follow up distribution and delivery of recess baskets or vouchers, without prejudice to contract supervision and audit",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "En el caso de los departamentos, deberán coordinar con los municipios no certificados de",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate the follow-up with non-certified municipalities in their jurisdiction",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "como garantes a los rectores, a los integrantes de los Comité de Alimentación Escolar –",
+    "forces": [
+     "discussion_space"
+    ],
+    "note": "Rectors, school feeding committees, municipal ombudsmen, control bodies and oversight groups may join the follow-up as guarantors."
+   },
+   {
+    "text": "Aprender, realizará el seguimiento que estime pertinente para lo cual, las Entidades",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follows up the recess modality as it deems fit and informs surveillance and control bodies when needed",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Send the Unit the information it defines for follow-up",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15439,
+  "excerpts": [
+   {
+    "text": "Artículo 1. Objeto: Definir y establecer los Lineamientos Técnicos, Administrativos, Estándares y",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "object of Res. 374 de 2024",
+     "meaning": "Defines the technical-administrative guidelines, standards and minimum conditions for the PAE service model in schools in dispersed rural areas."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15440,
+  "excerpts": [
+   {
+    "text": "ser aplicadas para las entidades territoriales, los operadores y todos los actores del programa mencionados",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "scope of the dispersed rural PAE model",
+     "meaning": "Applies to territorial entities, operators and all PAE actors, and to parents' associations and community action boards when they act as operators."
+    }
+   },
+   {
+    "text": "y aquellas que se encuentren en territorio indígena, las Entidades Territoriales deberán aplicar lo dispuesto en",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Apply Resolución 18858 de 2018 for differential service in schools with mostly indigenous population or in indigenous territory",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Schools with mostly indigenous population receive differential PAE service",
+     "type": "intervention_instruments",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "schools with mostly indigenous population or in indigenous territory",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15443,
+  "excerpts": [
+   {
+    "text": "Modelo de operación: Conjunto de procesos y acciones que determinan administrativamente la operación",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Modelo de operación",
+     "meaning": "Processes and actions that administratively set PAE operation in contracting and financing; centralised or decentralised by the certified territorial entity, articulated by departments with their non-certified municipalities."
+    }
+   },
+   {
+    "text": "Modelo de atención: Conjunto de procesos y acciones que permiten organizar la atención del PAE con",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Modelo de atención",
+     "meaning": "Processes and actions that organise PAE service with equity regarding population, ethnic and territorial differences."
+    }
+   },
+   {
+    "text": "Olla Comunitaria Rural: Es una estrategia que, en el marco del ejercicio de la autonomía alimentaria, y",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Olla Comunitaria Rural",
+     "meaning": "Strategy of food autonomy and citizen participation allowing PAE beneficiaries' parents to donate food from their own production, additional to what the operator buys, meeting quality and safety criteria."
+    }
+   },
+   {
+    "text": "PAE para las zonas rurales dispersas: Modelo de atención del Programa de Alimentación Escolar,",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "PAE para las zonas rurales dispersas",
+     "meaning": "PAE service model designed for schools in dispersed rural areas, consistent with their geographic and population context."
+    }
+   },
+   {
+    "text": "Plan Alimentario Rural: es una estrategia de planeación alimentaria mediante la cual se determinan los",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Plan Alimentario Rural",
+     "meaning": "Food planning strategy that sets menus for dispersed rural schools according to local food production, supply chains, storage and preparation, food customs and healthy eating."
+    }
+   },
+   {
+    "text": "Proveeduría local de alimentos: abastecimiento de los alimentos necesarios para la preparación de los",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Proveeduría local de alimentos",
+     "meaning": "Supply of food for the supplements from local producers for primary products or local sellers for processed foods."
+    }
+   },
+   {
+    "text": "Sede educativa rural dispersa: son los establecimientos educativos ubicadas en las zonas o territorios",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Sede educativa rural dispersa",
+     "meaning": "Schools located in dispersed, hard-to-reach rural areas according to the education sector's criteria."
+    }
+   },
+   {
+    "text": "Zona de difícil acceso: en relación con la prestación del servicio educativo corresponde a aquellas zonas",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Zona de difícil acceso",
+     "meaning": "Rural area meeting at least one criterion: two or more means of transport usually needed to reach the urban area, no motor road most of the school year, or only one daily public transport frequency."
+    }
+   },
+   {
+    "text": "Zona o territorio rural disperso: Corresponde al territorio que no forma parte ni de la cabecera municipal",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Zona o territorio rural disperso",
+     "meaning": "Territory outside the municipal seat and populated centres, with dispersed dwellings and farms, low residential density, no street layout and generally no public services; each territorial entity defines these areas."
+    }
+   },
+   {
+    "text": "Operadores Externos: Persona natural o jurídica, que es contratada para la prestación del servicio de",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Operadores Externos",
+     "meaning": "Natural or legal person contracted to provide school feeding in dispersed rural schools, who must implement the Rural Food Plan; parents' associations and community action boards may also act as operators (Ley 2167 de 2021)."
+    }
+   },
+   {
+    "text": "Las zonas o territorios rurales dispersos serán definidos por cada Entidad Territorial de acuerdo con la",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Define the dispersed rural areas according to the political division of its territory",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15444,
+  "excerpts": [
+   {
+    "text": "Artículo 4. Objetivo del PAE para las zonas rurales dispersas: Suministrar un complemento alimentario que",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Supply a food supplement that supports access, permanence, lower absenteeism, well-being and food security of officially enrolled students from preschool to upper secondary in dispersed rural schools, during the school calendar, fostering healthy habits and complete educational trajectories",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "officially enrolled students in dispersed rural schools",
+       "definition_term": "Sede educativa rural dispersa",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15445,
+  "excerpts": [
+   {
+    "text": "Entidades Territoriales Certificadas en Educación, para la implementación del presente modelo de atención,",
+    "forces": [
+     "assigns_responsible",
+     "defines"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Prioritise dispersed rural schools that are hard to reach, have documented PAE operating difficulties and total enrolment of 30 or fewer",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "definition": {
+     "term": "inclusion criteria for the dispersed rural PAE model",
+     "meaning": "Hard access, documented PAE operating difficulties, and total school enrolment of 30 students or fewer; applies only to schools not served by an ethnic differential model."
+    },
+    "objective": {
+     "statement": "Small, hard-to-reach dispersed rural schools are prioritised for the rural PAE model",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Matricula total de la sede educativa menor o igual a 30 estudiantes. Lo anterior teniendo en cuenta las",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "enrolment ceiling for the rural model",
+     "meaning": "Schools with total enrolment of 30 students or fewer, since quality and safety risk mitigation is not viable in larger schools."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15447,
+  "excerpts": [
+   {
+    "text": "Artículo 6. Fuentes de financiación: Para la implementación del PAE Rural para zonas rurales dispersas, se",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Funding sources of Resolución 335 de 2021 art. 7 applied to the dispersed rural PAE",
+      "amount": null,
+      "unit": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15448,
+  "excerpts": [
+   {
+    "text": "Territorial Certificada decida transferir recursos a los Fondos de Servicios Educativos, se tendrá en",
+    "forces": [
+     "assigns_money",
+     "sets_route"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "PAE resources transferred by the certified territorial entity to School Services Funds, committed by the spending officer to start operation on time",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Fondos de Servicios Educativos",
+      "to_kind": "school",
+      "to_level": "school"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Fondos de Servicios Educativos",
+      "to_kind": "school",
+      "to_level": "school",
+      "relation": "finances"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15449,
+  "excerpts": [
+   {
+    "text": "Otros actores que harán parte en la operación del PAE corresponden a las Asociaciones de Padres de Familia",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "actors of the dispersed rural PAE",
+     "meaning": "The actors of Decree 1075 Title 10 chapter 4, plus parents' associations or community action boards when they act as operators."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15450,
+  "excerpts": [
+   {
+    "text": "garantizarse a través de modalidad de “preparada en sitio” o “comida caliente transportada”.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "service modality of the dispersed rural model",
+     "meaning": "Only food prepared on site or hot food transported."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15451,
+  "excerpts": [
+   {
+    "text": "a. En el marco de la autonomía territorial, cada entidad debe realizar la priorización de las sedes educativas",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Prioritise dispersed rural schools for the model after technical, financial and administrative analysis and coordinate with actors and community",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "b. Diseñar e implementar una estrategia permanente de socialización y apropiación técnica y conceptual del",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design and run a permanent socialisation strategy of the rural PAE with rectors, parents' associations, community boards, teachers, school feeding committees and families",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "c. Diseñar un Plan de Gestión de Riesgos para la operación del PAE en cada una de las sedes educativas",
+    "forces": [
+     "assigns_responsible",
+     "defines"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design a risk management plan for each prioritised rural school, focused on infrastructure, public services, equipment and kitchenware, to ensure food quality and safety",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "d. Diseñar el Plan Alimentario Rural para zonas rurales dispersas : La entidad territorial definirá la minuta",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design the Rural Food Plan, setting the standard menu and supplement type each year with on-site or transported hot food",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Garantizar el aporte promedio de 650 Kcal/día, para los grados de preescolar y primaria, y de 940",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "nutritional standard of the Rural Food Plan",
+     "meaning": "Average 650 kcal/day for preschool and primary and 940 kcal/day for secondary and upper secondary, with protein at least 16% of energy, all food groups daily per the GABAS, minimum ten menus per cycle approved by the rector, natural foods prioritised and ultra-processed foods excluded."
+    },
+    "objective": {
+     "statement": "Rural PAE supplements provide 650 kcal/day in preschool and primary and 940 kcal/day in secondary",
+     "type": "definitions",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [],
+     "indicators": [
+      {
+       "indicator": "Average energy per supplement, preschool and primary",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 650,
+       "target_year": null,
+       "unit": "kcal/day"
+      },
+      {
+       "indicator": "Average energy per supplement, secondary and upper secondary",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 940,
+       "target_year": null,
+       "unit": "kcal/day"
+      }
+     ]
+    }
+   },
+   {
+    "text": "iv. El profesional de nutrición y dietética de la Entidad Territorial debe realizar el proceso de planeación",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "profesional en nutrición y dietética de la entidad territorial",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Plans at least ten menus per cycle from the standard menu, with foods obtainable from nearby production and markets",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Unit of the territorial entity's PAE team; parent not named generically."
+   },
+   {
+    "text": "e. Diseñar, conjuntamente con el rector y/o al menos un delegado de la APF, el Plan de proveeduría de",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design with the rector and a parents' association delegate the food supply plan, privileging local purchase (Ley 2046 de 2020)",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Rural PAE food is bought locally where the school is located",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "f. Realizar el costeo correspondiente de conformidad con el Decreto 1082 de 2015 o la normatividad que la",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Cost the unit value of the supplement under the Rural Food Plan, consistent with other models to avoid underfunding",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15452,
+  "excerpts": [
+   {
+    "text": "Artículo 11. Etapa de contratación y Alistamiento: La entidad territorial en el marco de sus competencias y",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Define the contracting modality to select the operator for prioritised schools and ensure prospective operators are trained",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Parágrafo 1: Cuando la contratación del PAE para zonas rurales dispersas se realice a través de los Fondos",
+    "forces": [
+     "sets_route"
+    ],
+    "note": "Contracting through School Services Funds with parents' associations or community boards follows Ley 715 de 2001, Decreto 1286 de 2005 and Ley 2166 de 2021; above the minimum amount, ordinary selection rules apply after the certified entity's assessment."
+   }
+  ]
+ },
+ {
+  "provision_id": 15455,
+  "excerpts": [
+   {
+    "text": "Facilitar el ajuste en los menús, por parte del operador, de manera que se puedan armonizar con la",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Approve, through its nutrition professional, adjustments to preparation guides and facilitate menu changes to local availability and harvest seasons",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Garantizar su seguimiento a través de los mecanismos previstos en la ley 1474 de 2011 o las normas",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Guarantee follow-up of the rural PAE through supervision or audit under Ley 1474 de 2011",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Adelantar las acciones de seguimiento para la operación del PAE para zonas rurales dispersas, en las",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follow up operation in prioritised schools with the School Services Funds' spending officers and assess beforehand any follow-up by the funds",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "ordenador del gasto del Fondo de Servicios Educativos",
+      "to_kind": "school",
+      "to_level": "school",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "Los Operadores del PAE para zonas rurales dispersas serán responsables de:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "obligations of rural PAE operators",
+     "meaning": "Hire food handlers who are parents or community residents, train them permanently, implement the risk plan, supply per the Rural Food Plan, guarantee quality and safety under Res. 2674 de 2013, buy locally for immediate consumption, check donated food and manage waste."
+    },
+    "note": "Operators are private actors; no responsibility row."
+   },
+   {
+    "text": "deberán ser objeto de acompañamiento técnico y seguimiento periódico por parte de la Entidad",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Give technical support and periodic follow-up to food handlers hired by rural PAE operators",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15456,
+  "excerpts": [
+   {
+    "text": "Artículo 13. Etapa de Cierre y Evaluación: Corresponde a las acciones de coordinación que se",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate with School Services Funds the liquidation of contracts and evaluation for continuous improvement",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15464,
+  "excerpts": [
+   {
+    "text": "Artículo 1. Objeto. Adoptar los Planes Financieros Territoriales- PFT y establecer los términos de",
+    "forces": [
+     "defines",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Planes Financieros Territoriales of the PAE, with reporting tool and instructions",
+      "amount": null,
+      "unit": null
+     }
+    ],
+    "objective": {
+     "statement": "Certified territorial entities prepare and report territorial financial plans for the PAE",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15465,
+  "excerpts": [
+   {
+    "text": "Territoriales -PFT para el Programa de Alimentación Escolar, adóptese la “Herramienta de Reporte",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Reporting tool and filling instructions for the PAE territorial financial plan",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15466,
+  "excerpts": [
+   {
+    "text": "Certificadas en Educación deberán presentar a la Unidad Administrativa Especial de Alimentación",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Submit the territorial financial plan report to the Unit on the last working day of August each year (22 April 2025 for 2025) and update it when execution differs",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "objective": {
+     "statement": "Territorial PAE financial plans reach the Unit by the last working day of August each year",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15468,
+  "excerpts": [
+   {
+    "text": "instructivo adjunto a la presente resolución, y con carta remisoria de la información suscrita por el",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Secretario responsable del PAE",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Signs the cover letter sending the financial plan information to the Unit",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15469,
+  "excerpts": [
+   {
+    "text": "Artículo 5. Calidad de la información. El reporte de la información solicitada debe ser confiable,",
+    "forces": [
+     "sanctions_or_controls",
+     "defines"
+    ],
+    "definition": {
+     "term": "quality of PAE financial information",
+     "meaning": "Reports must be reliable, truthful, timely and precise; late, incomplete or wrong reporting may be a risk event for SGP-financed services under Decreto 028 de 2008."
+    }
+   },
+   {
+    "text": "informará a los entes de control las situaciones de incumplimiento o inconsistencia en los datos",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Informs control bodies of non-compliance or inconsistencies in reported data, whatever the source of funds",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15471,
+  "excerpts": [
+   {
+    "text": "caso de las ETC Departamentales, deberá consolidar la información de sus municipios no",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Departmental certified entities consolidate the information of their non-certified municipalities",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "municipios no certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee the quality of their own information",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "municipios no certificados",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15473,
+  "excerpts": [
+   {
+    "text": "Artículo 1. OBJETO. Crear el Grupo Interno de Trabajo para el apoyo a las acciones de Inspección",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "entity_events": [
+     {
+      "entity": "Grupo Interno de Trabajo para el apoyo a las acciones de Inspección y Vigilancia de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar",
+      "kind": "agency",
+      "level": "national",
+      "event": "creates"
+     }
+    ],
+    "note": "Internal working group of the Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender."
+   }
+  ]
+ },
+ {
+  "provision_id": 15474,
+  "excerpts": [
+   {
+    "text": "3. Realizar visitas de inspección y vigilancia a las Entidades Territoriales para recopilar",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Grupo Interno de Trabajo para el apoyo a las acciones de Inspección y Vigilancia de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "functional_profile": "Diseñar y mantener actualizados los procedimientos necesarios para la inspección y vigilancia al Programa de Alimentación Escolar; orientar a las entidades territoriales; realizar visitas de inspección y vigilancia; monitorear la ejecución de los recursos; realizar seguimiento a recomendaciones, alertas y hallazgos; diseñar herramientas, tableros de control e indicadores; elaborar informes técnicos periódicos.",
+      "action_type": "control_or_oversee",
+      "action": "Inspects territorial entities to verify compliance with PAE guidelines financed with national resources",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Grupo Interno de Trabajo para el apoyo a las acciones de Inspección y Vigilancia de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "4. Monitorear la ejecución de los recursos destinados a la implementación del Programa de",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Grupo Interno de Trabajo para el apoyo a las acciones de Inspección y Vigilancia de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitors execution of PAE resources in territorial entities and reports alerts and findings",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "2. Orientar a las entidades territoriales en el desarrollo de las operaciones y actividades propias",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Grupo Interno de Trabajo para el apoyo a las acciones de Inspección y Vigilancia de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Guides territorial entities in PAE inspection activities through technical assistance and guides",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5. Realizar seguimiento a las recomendaciones, observaciones, alertas y hallazgos evidenciados",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Grupo Interno de Trabajo para el apoyo a las acciones de Inspección y Vigilancia de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follows up findings notified to territorial entities, defining preventive or corrective actions",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "7. Diseñar e identificar indicadores que permitan adelantar las acciones de control preventivo y",
+    "forces": [
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Control dashboards, tools and indicators for PAE inspection and surveillance",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Grupo Interno de Trabajo para el apoyo a las acciones de Inspección y Vigilancia de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar",
+      "from_kind": "agency",
+      "from_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Grupo Interno de Trabajo para el apoyo a las acciones de Inspección y Vigilancia de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Designs dashboards and indicators for preventive and corrective control of the PAE",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15475,
+  "excerpts": [
+   {
+    "text": "Artículo 3. Asignación de servidores públicos. La Subdirección de Gestión Corporativa – Talento",
+    "forces": [
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Public servants assigned to the inspection working group",
+      "amount": null,
+      "unit": null,
+      "to_entity": "Grupo Interno de Trabajo para el apoyo a las acciones de Inspección y Vigilancia de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Subdirección de Gestión Corporativa",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Communicates to officials their assignment to the working group and assigns the coordinator's functions",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15476,
+  "excerpts": [
+   {
+    "text": "Artículo 4. Coordinación. El grupo interno de trabajo será coordinado por el servidor público que",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Coordinator of the working group (specialised professional, code 2028 grade 23, Subdirección General) with a 20% monthly bonus while coordinating, if not executive or adviser level",
+      "amount": null,
+      "unit": null,
+      "to_entity": "Grupo Interno de Trabajo para el apoyo a las acciones de Inspección y Vigilancia de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15357,
+  "excerpts": [
+   {
+    "text": "Artículo 1. Objeto. Establecer los Lineamientos Técnicos – Administrativos, los Estándares y las",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "object of Res. 0003 de 2026",
+     "meaning": "Sets the technical-administrative guidelines, standards and minimum conditions all actors must meet to operate the PAE."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15358,
+  "excerpts": [
+   {
+    "text": "Artículo 2. Objetivo general del Programa de Alimentación Escolar . Contribuir al acceso con",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Contribute to school access with permanence and well-being of children and youth in the official system, from the second cycle of early education to upper secondary, through an adequate, safe, culturally appropriate food supplement with locally produced, nutritious food, to reduce absenteeism and dropout and help guarantee the right to food",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "children and youth registered in the official education system from the second cycle of early education to upper secondary",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15359,
+  "excerpts": [
+   {
+    "text": "Artículo 3. Enfoques. El Programa de Alimentación Escolar se orienta por un conjunto de enfoques que",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "approaches of the PAE",
+     "meaning": "Human rights (right to adequate food, education, healthy environment and peace), gender, care, territorial, pedagogical and differential approaches guide all stages of the programme."
+    }
+   },
+   {
+    "text": "Reconoce y busca transformar las relaciones desiguales y sexistas que históricamente han ubicado a las",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "gender approach of the PAE",
+     "meaning": "Seeks to transform unequal and sexist relations and to recognise and make visible the central role of mothers, women food handlers and women teachers in care, food and well-being of the school community."
+    }
+   },
+   {
+    "text": "Escolar, se incorpora el concepto de interseccionalidad, reconociendo las múltiples condiciones que",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "differential approach of the PAE",
+     "meaning": "Recognises that individual and social differences (ethnic, territorial, cultural) affect rights, and incorporates intersectionality as a cross-cutting criterion for culturally and socially relevant service."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15360,
+  "excerpts": [
+   {
+    "text": "Artículo 4. Beneficiarios del programa. Los beneficiarios del PAE son la población de Niñas, Niños,",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "beneficiaries of the PAE",
+     "meaning": "Children, adolescents and youth enrolled in the official education system from the second cycle of early education to upper secondary; families may withdraw voluntarily in writing and rejoin later."
+    },
+    "objective": {
+     "statement": "All children and youth enrolled in the official system from preschool to upper secondary are PAE beneficiaries",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "children and youth enrolled in the official education system",
+       "definition_term": "beneficiaries of the PAE",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "institución educativa en el formato definido por la UApA. Así mismo, la familia o persona cuidadora del",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Defines the form for families to withdraw from the PAE",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "orden en que deberán ser atendidas progresivamente las niñas, los niños, los adolescentes y los jóvenes –",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "prioritisation criteria of PAE beneficiaries",
+     "meaning": "Set the order of progressive service toward universal coverage: 100% of preschool second cycle; 100% in Jornada Única; 100% in schools with over 50% indigenous, NARP, conflict-victim or disabled students; rural schools starting with single-teacher schools and hard-to-reach ones; then urban schools from primary upward."
+    },
+    "objective": {
+     "statement": "PAE coverage advances progressively, in strict priority order, toward universality",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "asignados a cada sede educativa debe adelantarse por la Secretaría de Educación o la Secretaría",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Secretaría de Educación o la Secretaría responsable de la operación del PAE",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Determines the population to prioritise and the number of supplements per school using official information systems, in agreement with non-certified entities where applicable",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Secretaría de Educación o la Secretaría responsable de la operación del PAE",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "El resultado de dicho ejercicio debe ser aprobado por el Comité Territorial de Planeación y Seguimiento -",
+    "forces": [
+     "committee_with_responsibilities",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comité Territorial de Planeación y Seguimiento del Programa de Alimentación Escolar",
+      "kind": "committee",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Approves the result of the beneficiary prioritisation exercise",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Comité Territorial de Planeación y Seguimiento del Programa de Alimentación Escolar",
+      "from_kind": "committee",
+      "from_level": "departmental",
+      "to_entity": "Secretaría de Educación o la Secretaría responsable de la operación del PAE",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "1.- El 100% de las niñas y los niños matriculados en los grados correspondientes al segundo ciclo de la",
+    "forces": [
+     "defines"
+    ],
+    "objective": {
+     "statement": "100% of children in preschool (second cycle of early education) are served first",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "children enrolled in preschool second cycle",
+       "definition_term": "prioritisation criteria of PAE beneficiaries",
+       "gender": null
+      }
+     ],
+     "indicators": [
+      {
+       "indicator": "Share of preschool second-cycle enrolment served",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 100,
+       "target_year": null,
+       "unit": "%"
+      }
+     ]
+    }
+   },
+   {
+    "text": "2.- El 100% de las niñas, los niños, adolescentes y jóvenes matriculados en jornada única.",
+    "forces": [
+     "defines"
+    ],
+    "objective": {
+     "statement": "100% of students in Jornada Única are served",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "students in Jornada Única",
+       "definition_term": "prioritisation criteria of PAE beneficiaries",
+       "gender": null
+      }
+     ],
+     "indicators": [
+      {
+       "indicator": "Share of Jornada Única enrolment served",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 100,
+       "target_year": null,
+       "unit": "%"
+      }
+     ]
+    }
+   },
+   {
+    "text": "3.- El 100% de las niñas, los niños, adolescentes y jóvenes matriculados en las sedes educativas con",
+    "forces": [
+     "defines"
+    ],
+    "objective": {
+     "statement": "100% of students in schools where over half the students are indigenous, NARP, conflict victims or disabled are served",
+     "type": "coverage",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "students in schools with majority indigenous, NARP, conflict-victim or disabled population",
+       "definition_term": "prioritisation criteria of PAE beneficiaries",
+       "gender": null
+      }
+     ],
+     "indicators": [
+      {
+       "indicator": "Share of enrolment served in majority ethnic, victim or disabled schools",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 100,
+       "target_year": null,
+       "unit": "%"
+      }
+     ]
+    }
+   },
+   {
+    "text": "4.- Priorizar las niñas, los niños, adolescentes y jóvenes matriculados en las sedes educativas ubicadas en",
+    "forces": [
+     "defines"
+    ],
+    "objective": {
+     "statement": "Rural students are prioritised, starting with single-teacher and hard-to-reach schools, until universal coverage",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "students in rural schools",
+       "definition_term": "prioritisation criteria of PAE beneficiaries",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "5.- Una vez garantizada la atención indicada en los anteriores criterios de priorización, se continuará con",
+    "forces": [
+     "defines"
+    ],
+    "objective": {
+     "statement": "Urban students are served next, from primary upward, until universal coverage",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "urban",
+     "populations": [
+      {
+       "group": "students in urban schools",
+       "definition_term": "prioritisation criteria of PAE beneficiaries",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Parágrafo 1: Los rectores y los Comités de Alimentación Escolar – CAE, teniendo en cuenta el número",
+    "forces": [
+     "assigns_responsible",
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rector del establecimiento educativo",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Proposes justified adjustments to beneficiary prioritisation based on socioeconomic vulnerability (SISBÉN, migrant status), recorded in SIMAT",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Comités de Alimentación Escolar",
+      "kind": "committee",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Proposes justified adjustments to beneficiary prioritisation based on socioeconomic vulnerability, recorded in SIMAT",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Parágrafo 2: La población en programas de adultos y jóvenes en extraedad con atención semipresencial",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "exclusion of adult and over-age programmes",
+     "meaning": "Adults and over-age youth in semi-attendance programmes cannot be prioritised until regular education reaches universal coverage, and serving them cannot underfund the programme."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15363,
+  "excerpts": [
+   {
+    "text": "Artículo 6. Complemento alimentario. Corresponde a los alimentos altamente nutritivos,",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "complemento alimentario",
+     "meaning": "Highly nutritious food, preferably locally produced, supplied to PAE beneficiaries during the school day to complement home food, covering a share of daily energy and nutrient recommendations by level, grade and meal time."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15364,
+  "excerpts": [
+   {
+    "text": "Complemento alimentario jornada mañana/tarde (JM/JT) 20%",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "energy contribution by supplement type",
+     "meaning": "Morning or afternoon supplement: 20% of daily energy recommendations; lunch: 30%; in Jornada Única and hard-to-reach rural areas the supplement must be lunch; preschool children with 6-hour days get 50% and with 8-hour days 70%."
+    },
+    "objective": {
+     "statement": "Supplements cover 20% (morning/afternoon) or 30% (lunch) of daily energy recommendations",
+     "type": "definitions",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": [
+      {
+       "indicator": "Energy contribution of morning/afternoon supplement",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 20,
+       "target_year": null,
+       "unit": "% of RIEN"
+      },
+      {
+       "indicator": "Energy contribution of lunch supplement",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 30,
+       "target_year": null,
+       "unit": "% of RIEN"
+      }
+     ]
+    }
+   },
+   {
+    "text": "deben seguir los lineamientos que establezca el Min isterio de Educación Nacional, cuya implementación",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Sets the guidelines for financing extended preschool supplements with national resources, implemented progressively",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Parágrafo 3: La entidad territorial no podrá entregar más de un complemento alimentario por beneficiario,",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "one supplement per beneficiary rule",
+     "meaning": "A territorial entity may not deliver more than one supplement per beneficiary, nor raise nutritional contribution, until it guarantees universal and continuous coverage during the whole academic calendar."
+    },
+    "objective": {
+     "statement": "Universal, continuous coverage comes before extra supplements or higher nutritional contributions",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "de tal manera que se garantice el aporte nutricional del 100% de las recomendaciones diarias de ingesta",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Manage resources to guarantee 100% of daily nutritional recommendations for beneficiaries in school residences",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National resources assigned by the Unit, financing up to 50% of daily requirements for students in school residences",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "objective": {
+     "statement": "Students in school residences receive 100% of daily energy and nutrient recommendations",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "students in the School Residences Strategy",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15370,
+  "excerpts": [
+   {
+    "text": "Artículo 7. Modelos de atención del servicio. Conjunto de procesos y acciones que permiten organizar",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "service models of the PAE",
+     "meaning": "Indigenous peoples model (SEIP, Res. 18858 de 2018), NARP communities model (Res. 051 de 2025), hard-to-reach rural model (lunch), and conventional PAE for all other official schools."
+    }
+   },
+   {
+    "text": "1.- PAE para pueblos indígenas: Modelo con enfoque étnico diferencial, implementado en los",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "PAE para pueblos indígenas",
+     "meaning": "Ethnic differential model in schools serving mostly indigenous students or located in indigenous territory, under the Indigenous Own Education System and Res. 18858 de 2018, respecting autonomy, worldview and culture."
+    },
+    "objective": {
+     "statement": "Schools serving indigenous peoples receive a PAE adapted to their culture and autonomy",
+     "type": "intervention_instruments",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "indigenous students",
+       "definition_term": "PAE para pueblos indígenas",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "2.- PAE para comunidades negras, afrocolombianas, raizales y palenqueras - NARP: Modelo con enfoque",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "PAE para comunidades NARP",
+     "meaning": "Ethnic differential model in schools in NARP territories, with over 50% NARP enrolment or with a Community Educational Project, under Res. 051 de 2025."
+    },
+    "objective": {
+     "statement": "Schools serving Black, Afro-Colombian, Raizal and Palenquero communities receive a culturally adapted PAE",
+     "type": "intervention_instruments",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "Black, Afro-Colombian, Raizal and Palenquero students",
+       "definition_term": "PAE para comunidades NARP",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "3.- PAE para sedes educativas ubicadas en zonas rurales de difícil acceso: Modelo con enfoque territorial,",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "PAE para zonas rurales de difícil acceso",
+     "meaning": "Territorial model for students in hard-to-reach rural schools (Decree 1075 art. 2.4.4.1.2), guaranteeing a lunch-type supplement; applies only where ethnic models do not."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15372,
+  "excerpts": [
+   {
+    "text": "Artículo 8. Modalidades de atención del servicio. Tipo de proceso, lugar de elaboración, preparación y",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "service modalities of the PAE",
+     "meaning": "Prepared on site; hot transported; industrialised ready-to-eat; PAE home basket (emergencies, recesses, rural itinerancy); food voucher when the basket cannot be delivered."
+    }
+   },
+   {
+    "text": "tanto, las Entidades Territoriales que presten la atención con modalidad Industrializada deben realizar las",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Phase out the industrialised modality progressively by 2030 at the latest and report progress yearly to the Unit",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "objective": {
+     "statement": "The industrialised modality is phased out in favour of on-site or hot transported meals by 2030",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": 2030,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Parágrafo 3: La Entidad Territorial deberá establecer desde la etapa de planeación las situaciones",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set in planning the exceptional situations in which supplements may be eaten outside school with another modality",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Parágrafo 4: Durante las semanas de receso estudiantil definidas en el calendario académico, se",
+    "forces": [
+     "defines"
+    ],
+    "objective": {
+     "statement": "The PAE continues during the longest school recesses in the territorial entities prioritised each year, through the home basket covering at least 25% of daily recommendations",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "distribución y entrega de la “Canasta PAE en casa” en receso estudiantil, estará a cargo de las Entidades",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follow up distribution and delivery of the home basket in recesses; departments coordinate with non-certified municipalities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "Parágrafo 6: La modalidad de atención “Canasta PAE en casa” y “Bono Alimentario” podrá aplicarse en",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "use of home basket and voucher in emergencies",
+     "meaning": "Applicable when a declared emergency affects schooling for more than 10 academic days; for shorter disruptions the industrialised modality is authorised; territorial entities may raise their value with own resources without compromising the PAE."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15379,
+  "excerpts": [
+   {
+    "text": "Artículo 9. Etapas. El PAE se estructura en tres etapas fundamentales 1. planeación, 2. operación y",
+    "forces": [
+     "defines",
+     "sets_route"
+    ],
+    "definition": {
+     "term": "stages of the PAE",
+     "meaning": "Planning (annual operating plan, territorial planning and follow-up committee, structuring and contracting), operation and follow-up, and evaluation, implemented under the Unit's guidelines."
+    }
+   },
+   {
+    "text": "Parágrafo 1: La Entidad Territorial, en el marco de sus competencias y de su autonomía administrativa,",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Define the contracting modality to select the operator, ensuring operators are trained; may use parents' associations, community boards or public-popular partnerships",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "deberán garantizar la vinculación de manipuladoras y manipuladores de alimentos idóneos y suficientes",
+    "forces": [
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Suitable and sufficient food handlers with labour conditions under Ley 2466 de 2025 art. 69, prioritising three years' experience",
+      "amount": null,
+      "unit": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee hiring of suitable and sufficient food handlers with legal labour conditions",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "se prohíbe la suscripción de convenios de voluntariado o cualquier otra forma de contratación o vinculación",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "ban on volunteer food handlers",
+     "meaning": "Food handlers and auxiliary food staff cannot be treated as volunteers; volunteer agreements or any engagement that violates labour and social security rights are prohibited."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15477,
+  "excerpts": [
+   {
+    "text": "Artículo 5. Comunicación y asignación de funciones . La Subdirección de Gestión Corporativa",
+    "forces": [
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Subdirección de Gestión Corporativa",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Communicates to officials their membership of the working group and assigns the coordinator's functions temporarily by memorandum",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15382,
+  "excerpts": [
+   {
+    "text": "1.- Ministerio de Educación Nacional - MEN: Es el ente rector responsable de orientar y articular las",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Governing body that orients and articulates the functions of PAE actors and promotes citizen participation",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "UApA, ejecuta la distribución y seguimiento al uso eficiente de los recursos asignados, al tiempo que brinda",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distributes PAE resources and follows up their efficient use, and gives specialised technical assistance to territorial entities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "delegates_to"
+     },
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "es la encargada de fijar, desarrollar, orientar, hacer seguimiento y evaluar la política pública de alimentación",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Sets, develops, orients, follows up and evaluates the school feeding public policy with differential, life-course, intersectional and territorial approaches",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "3.- Entidades Territoriales Certificadas – ETC: Ostentan la responsabilidad primordial de gestionar el",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Hold primary responsibility for planning, executing and supervising the PAE in their jurisdiction, guaranteeing continuous service throughout the school calendar, contracting operators, ensuring logistics and infrastructure, reporting information and promoting participation",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "The PAE is provided continuously during the whole school calendar in each certified territorial entity",
+     "type": "responsibles",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "destinados a la cofinanciación del programa y la constitución de la bolsa común de recursos en coordinación",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Manage co-financing resources and constitute the common pool with non-certified territorial entities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "facilitación y seguimiento de la operación del Programa de Alimentación Escolar - PAE en las sedes",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rector del establecimiento educativo",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Facilitates and follows up PAE operation in the school: physical spaces, support to operators, verification and certification of deliveries, beneficiary records and participation bodies",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5.- Operador de la prestación del servicio de alimentación: Es el ejecutor directo del servicio de",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Operador de la prestación del servicio de alimentación",
+     "meaning": "Direct executor of school feeding: plans, executes and guarantees the daily supply with quality, safety, timeliness and quantity, hires suitable staff with labour and social security conditions and trains them."
+    },
+    "note": "Private actor; no responsibility row."
+   },
+   {
+    "text": "6.- Organizaciones de base comunitaria: Son grupos, organizaciones o colectivos que comparten",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Organizaciones de base comunitaria",
+     "meaning": "Community groups that work to transform their territory; they participate in citizen participation, social control and oversight and may act as PAE operators, linking the programme with local food systems."
+    }
+   },
+   {
+    "text": "7.- Proveedor(a): persona natural o jurídica que provee o abastece bienes o servicios necesarios para la",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Proveedor",
+     "meaning": "Natural or legal person supplying goods or services needed for PAE operation within the corresponding contracts."
+    }
+   },
+   {
+    "text": "8.- Docentes delegados en el Comité de Alimentación Escolar -CAE: S on los responsables de",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "docentes delegados en el Comité de Alimentación Escolar",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out technical-pedagogical follow-up of the PAE in the school, link actors with the school community and articulate food and nutrition education in the educational project",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "9.- Familia o personas cuidadoras: desempeñan un rol fundamental como representantes de las",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Familia o personas cuidadoras",
+     "meaning": "Families, parents' associations, parents and guardians share responsibility for adequate food, exercise social control, take part in oversight, report through defined channels and may act as operators where the law allows."
+    }
+   },
+   {
+    "text": "10.- Estudiantes y representantes Estudiantiles: desempeñan un rol protagónico como voceros de",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Estudiantes y representantes estudiantiles",
+     "meaning": "Beneficiaries who evaluate acceptability, quality and cultural relevance of food, propose improvements, join school feeding committees, must use food properly, avoid waste and report irregularities."
+    }
+   },
+   {
+    "text": "11. - Personal manipulador de alimentos y/o dinamizadores auxiliares de alimentos son",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Personal manipulador de alimentos",
+     "meaning": "Staff who handle, store, prepare and serve supplements, preferably parents or guardians of students enrolled in the school."
+    }
+   },
+   {
+    "text": "Las entidades territoriales certificadas, los operadores del Programa de Alimentación Escolar y los demás",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Ensure food handlers know the programme and train them permanently in healthy and sustainable food, quality and safety, good manufacturing practices and food handling",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15383,
+  "excerpts": [
+   {
+    "text": "1.- Comité Territorial de Planeación y Seguimiento – CTPS: Es la instancia de planeación y",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comité Territorial de Planeación y Seguimiento del Programa de Alimentación Escolar",
+      "kind": "committee",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Reviews PAE operation, approves the next year's service proposal under the annual operating plan and follows up operation; meets at least three times a year",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Comité Territorial de Planeación y Seguimiento del Programa de Alimentación Escolar",
+      "from_kind": "committee",
+      "from_level": "departmental",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "participación ciudadana cuyo objetivo es efectuar la vigilancia del Programa de Alimentación Escolar,",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comités de Alimentación Escolar",
+      "kind": "committee",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Oversees the PAE in the school to strengthen operation and service to beneficiaries; created yearly in each school and meets every two months",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "3.- Comité Dinamizador PAE: es un espacio de participación conformado por un grupo de actores",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comité Dinamizador PAE",
+      "kind": "committee",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follows up, monitors and controls the PAE in schools serving mostly indigenous students or in indigenous territory, according to each people's own government structures",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Indigenous communities follow up and control the PAE through their own government structures",
+     "type": "processes",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "4.- Mesas Públicas: Son espacios de participación ciudadana que deberán ser convocados, liderados y",
+    "forces": [
+     "discussion_space",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Convene, lead and hold public roundtables on the PAE at least twice per school year for socialisation, follow-up and social control",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15384,
+  "excerpts": [
+   {
+    "text": "Artículo 12. Documentos de esta Resolución. Harán parte integral de la presente Resolución los",
+    "forces": [
+     "defines",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Implementation guide of PAE operation and its eight annexes (diagnosis, structuring and contracting, healthy and sustainable food, local public purchases, quality and safety, financial planning, citizen participation, evaluation)",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15385,
+  "excerpts": [
+   {
+    "text": "Artículo 14. Transición. Los procesos contractuales que se iniciaron con anterioridad a la entrada en",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "transition to Res. 0003 de 2026",
+     "meaning": "Contract processes already started continue under the rule in force when they began; contracts in execution keep their terms unless the parties agree improvements; preschool children with eight-hour days are served under the new rules from its entry into force."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15354,
+  "excerpts": [
+   {
+    "text": "Que el artículo 189 de la Ley 1955 de 2019 creó la Unidad Administrativa Especial de",
+    "forces": [
+     "defines"
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "creates"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "note": "Reported in the considerations: Ley 1955 de 2019 art. 189 created the Unit, attached to the Ministerio de Educación Nacional, to set and develop school feeding policy."
+   },
+   {
+    "text": "Alimentación Escolar – Alimentos para Aprender – UApA, entre otras funciones, la de diseñar",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Designs and adopts instruments for the school feeding policy, sets technical parameters for PAE execution and issues the guidelines (Decreto 218 de 2020 art. 3)",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 15355,
+  "excerpts": [
+   {
+    "text": "ARTÍCULO PRIMERO. Modificar parcialmente y en los aspectos puntuales señalados en",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "adjusted PAE implementation documents",
+     "meaning": "Partially modifies and fully replaces the implementation guide and annexes 1, 2, 3, 5, 6, 7 and 8 of Res. 0003 de 2026: hard-to-reach rural model, risk factors, surplus supplements, food handlers' labour formality, CTPS functioning, critical nutrients, costing methods, funding sources and common pool, public roundtable dates and evaluation indicators."
+    }
+   }
+  ]
+ }
+]

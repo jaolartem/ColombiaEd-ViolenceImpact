@@ -106,7 +106,7 @@ function series(c,rows,key,{color='--series-1',label,unit='',bars=false,h=86}={}
   el('line',{x1:PADL,x2:W-PADR,y1:h-14,y2:h-14,stroke:css('--axis'),'stroke-width':1},s);
   el('text',{x:PADL+2,y:10},s).textContent=fmt(mx)+unit;
   if(bars){const bw=Math.max(4,(x(2003)-x(2002))*0.62);rows.forEach(r=>{const yy=y(+r[key]);el('rect',{x:x(+r.year+0.5)-bw/2,y:yy,width:bw,height:Math.max(1,h-14-yy),rx:2,fill:css(color)},s)})}
-  else{const d=rows.map((r,i)=>(i?'L':'M')+x(+r.year+0.5).toFixed(1)+','+y(+r[key]).toFixed(1)).join('');el('path',{d,fill:'none',stroke:css(color),'stroke-width':2,'stroke-linejoin':'round'},s)}
+  else{const d=rows.map((r,i)=>(i&&+r.year-rows[i-1].year===1?'L':'M')+x(+r.year+0.5).toFixed(1)+','+y(+r[key]).toFixed(1)).join('');el('path',{d,fill:'none',stroke:css(color),'stroke-width':2,'stroke-linejoin':'round'},s)}
   rows.forEach(r=>{const g=el('g',{class:'hit',tabindex:0},s);el('rect',{x:x(+r.year),y:0,width:x(+r.year+1)-x(+r.year),height:h,fill:'transparent'},g);
     if(!bars)el('circle',{cx:x(+r.year+0.5),cy:y(+r[key]),r:3,fill:css(color)},g);
     const html=`<b>${r.year}</b><br>${esc(label)}: ${fmt(+r[key])}${unit}`;g.addEventListener('mousemove',e=>showTip(e,html));g.addEventListener('mouseleave',hideTip);g.addEventListener('focus',e=>{const b=g.getBoundingClientRect();showTip({clientX:b.x+b.width/2,clientY:b.y},html)});g.addEventListener('blur',hideTip)});
@@ -161,11 +161,17 @@ function discussionLane(){
 function responsibleLane(){
   const c=lane('resp',['Who had to do it','Which offices the norms make responsible, and what kind of action each one owes.'],'');
   const es=D.responsible.entities;if(!es.length){empty(c,'Responsibilities not coded yet.');}
-  else{const top=Object.values(es.reduce((a,e)=>{(a[e.name]=a[e.name]||{name:e.name,first:e.first_year,last:e.last_year,n:0,acts:new Set()});const t=a[e.name];t.n+=+e.responsibilities;t.first=Math.min(t.first,e.first_year);t.last=Math.max(t.last,e.last_year);if(e.action_type)t.acts.add(e.action_type);return a},{})).sort((a,b)=>b.n-a.n).slice(0,10);
-    const h=top.length*18+16,s=svg(h);bands(s,h);
-    top.forEach((t,i)=>{const y=6+i*18;const a=x(t.first),b=Math.max(x(t.last+1),a+6);el('rect',{x:a,y,width:b-a,height:10,rx:2,fill:css('--series-1')},s);
-      const lbl=el('text',{x:Math.min(b+4,W-260),y:y+9},s);lbl.textContent=`${t.name.slice(0,60)} (${[...t.acts].join(', ')||'responsible'})`});
-    axis(s,h);c.appendChild(s);}
+  else{const ACT={execute:'executes',coordinate:'coordinates',finance:'finances',control_or_oversee:'controls or oversees',resolve_complaints:'resolves complaints'};
+    const by={};es.forEach(e=>{const t=by[e.name]=by[e.name]||{name:e.name,kind:e.kind,parent:e.parent,n:0,years:{}};t.n+=+e.responsibilities;const y=t.years[e.year]=t.years[e.year]||{n:0,acts:new Set()};y.n+=+e.responsibilities;if(e.action_type)y.acts.add(e.action_type)});
+    const top=Object.values(by).sort((a,b)=>b.n-a.n).slice(0,12);const ROW=26,h=top.length*ROW+16,s=svg(h);bands(s,h);
+    top.forEach((t,i)=>{const y0=4+i*ROW;el('text',{x:PADL+2,y:y0+9},s).textContent=t.name.length>90?t.name.slice(0,88)+'…':t.name;
+      el('line',{x1:PADL,x2:W-PADR,y1:y0+18,y2:y0+18,stroke:css('--grid'),'stroke-width':1},s);
+      Object.entries(t.years).forEach(([yr_,v])=>{const cx=x(Math.max(+yr_,D.years[0])+0.5),r=Math.min(6,2.5+Math.sqrt(v.n));const g=el('g',{class:'hit',tabindex:0},s);
+        el('rect',{x:cx-8,y:y0+10,width:16,height:16,fill:'transparent'},g);el('circle',{cx,cy:y0+18,r,fill:css(t.kind==='committee'?'--series-2':'--series-1'),stroke:css('--surface-1'),'stroke-width':2},g);
+        const html=`<b>${esc(t.name)}</b>${t.parent?'<br>inside '+esc(t.parent):''}<br>${yr_}: ${v.n} responsibilit${v.n>1?'ies':'y'}${v.acts.size?' · '+[...v.acts].map(a=>ACT[a]||a).join(', '):''}`;
+        g.addEventListener('mousemove',e=>showTip(e,html));g.addEventListener('mouseleave',hideTip)})});
+    axis(s,h);c.appendChild(s);
+    $('k-resp').innerHTML=`Each dot: a year a norm gave the office duties; larger, more duties. Norms from before ${D.years[0]} sit on the first column. The green line below: departments and municipalities certified to run their own schools.<br><span class="key"><span class="sw" style="background:${css('--series-1')}"></span>office</span><span class="key"><span class="sw" style="background:${css('--series-2')}"></span>committee</span>`;}
   const cert=D.responsible.certified;if(cert.length){const d=document.createElement('div');c.appendChild(d);series(d,cert,'certified_entities',{label:'education authorities certified to run schools',h:60,color:'--series-3'})}
   const cm=D.responsible.committees;if(cm.length)c.parentElement.querySelector('.n').textContent=`${cm.length} committees with responsibilities under close follow-up.`;
 }
@@ -195,7 +201,7 @@ function controlLane(){
   const im=D.control.impunity||[];if(im.length){const t=im.filter(r=>GOV[r.government]).map(r=>`${GOV[r.government]} ${(r.conviction_rate*100).toFixed(1)}%`).join(' · ');c.parentElement.querySelector('.n').textContent='Share convicted, by government of the facts: '+t+'. Recent cases have had less time to reach trial.'}
 }
 function resultLane(){
-  const c=lane('res',['What came of it','Net enrolment and dropout (municipal average), and how many students sat the Saber 11 exam.'],'');
+  const c=lane('res',['What came of it','Net enrolment and dropout (municipal average), and how many students sat the Saber 11 exam (calendar A).'],'A broken line is a year whose results were requested by a right-of-petition request (derecho de petición); the map updates when they arrive.');
   const a=document.createElement('div'),b=document.createElement('div'),d=document.createElement('div');c.appendChild(a);c.appendChild(b);c.appendChild(d);
   series(a,D.result.enrolment,'net_enrolment',{label:'net enrolment',unit:'%',h:60});
   series(b,D.result.enrolment,'dropout',{label:'dropout',unit:'%',color:'--series-2',h:60});
@@ -213,7 +219,7 @@ function glossary(){
   $('table').innerHTML='<table><tr><th>Date</th><th>Norm</th><th>Title</th><th>Articles</th><th>Coded forces</th></tr>'+D.plan_and_norm.milestones.map(m=>`<tr><td>${m.issued_on}</td><td><a href="${esc(m.source_url)}" target="_blank" rel="noopener">${esc(m.type.replace('_',' '))} ${esc(m.number)}</a></td><td>${esc((m.title||'').slice(0,120))}</td><td>${m.provisions}</td><td>${Object.entries(m.forces||{}).map(([k,v])=>esc(FORCE[k]||k)+' '+v).join('; ')}</td></tr>`).join('')+'</table>';
 }
 const path=new URLSearchParams(location.search).get('path')||'school_feeding';
-fetch(`data/${encodeURIComponent(path)}.json`).then(r=>r.json()).then(d=>{D=d;
+new Promise((ok,ko)=>{const s=document.createElement('script');s.src=`data/${encodeURIComponent(path)}.js`;s.onload=()=>window.TRAJECTORY&&window.TRAJECTORY[path]?ok(window.TRAJECTORY[path]):ko(new Error('no data'));s.onerror=ko;document.head.appendChild(s)}).then(d=>{D=d;
   const y0=D.years[0],y1=D.years[1]+1;x=v=>PADL+(v-y0)/(y1-y0)*(W-PADL-PADR);
   const nice=D.name.replace(/_/g,' ');$('title').textContent=`${nice[0].toUpperCase()+nice.slice(1)} in Colombia, ${D.years[0]}-${D.years[1]}: the path laid down and the path walked`;document.title='Trajectory map: '+nice;
   govStrip();discussionLane();normsLane();moneyLane();responsibleLane();executionLane();controlLane();resultLane();violenceLane();glossary();
