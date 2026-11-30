@@ -67,6 +67,13 @@ DATASETS = {
     "wwhe-4sq8": "SECOP II locations",
     "usqp-5nsn": "Tienda Virtual del Estado (TVEC) orders",
     "3hdv-smhz": "Tienda Virtual del Estado (TVEC) items",
+    "7fix-nd37": "SECOP I additions",
+    "tauh-5jvn": "SECOP I bidders",
+    # where each SECOP I document can be downloaded (evidence copies, B1b); no listing covers files created in
+    # 2017-2019 (8b5z-um32, titled "hasta 2019", returns empty rows)
+    "74ni-nmpe": "SECOP I file listing to 2016",
+    "8kpz-m6cc": "SECOP I file listing 2020-2022",
+    "ps88-5e3v": "SECOP I file listing 2023 onwards",
 }
 
 

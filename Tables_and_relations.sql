@@ -1792,6 +1792,141 @@ CREATE TABLE `Territorial_Context`.`LegalRepresentations` (  -- who signs for a 
     FOREIGN KEY (`representative_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
     FOREIGN KEY (`represented_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
 );
+CREATE TABLE `Territorial_Context`.`PublicOffices` (         -- politically exposed persons (Funcion Publica, 3qxn-uc22)
+    `id`              INT          NOT NULL PRIMARY KEY,
+    `document`        VARCHAR(20)  NOT NULL,
+    `party_id`        INT          NULL,                       -- the same person in SECOP, if they appear there
+    `name`            VARCHAR(255) NULL,                       -- named in their public role (decisions 42, 61)
+    `office`          VARCHAR(160) NULL,
+    `entity_name`     VARCHAR(255) NULL,
+    `municipality_id` INT          NULL,                       -- where a mayor signs as spending officer, or the one municipality the entity names
+    `starts`          DATE         NULL,
+    `ends`            DATE         NULL,
+    KEY (`document`),
+    KEY (`municipality_id`),
+    FOREIGN KEY (`party_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`CampaignDonations` (     -- campaign income, territorial elections 2019 (CNE Cuentas Claras, jgra-rz2t)
+    `id`                 INT          NOT NULL PRIMARY KEY,
+    `election_year`      SMALLINT     NOT NULL,
+    `office`             VARCHAR(80)  NULL,                    -- Alcaldia, Concejo, Gobernacion, Asamblea, JAL
+    `department`         VARCHAR(100) NULL,
+    `municipality`       VARCHAR(100) NULL,
+    `municipality_id`    INT          NULL,
+    `candidate_document` VARCHAR(20)  NULL,
+    `candidate_party_id` INT          NULL,
+    `candidate_name`     VARCHAR(255) NULL,
+    `party_name`         VARCHAR(255) NULL,
+    `donor_document`     VARCHAR(20)  NULL,
+    `donor_party_id`     INT          NULL,                    -- the donor as a SECOP party, if it contracts with the State
+    `donor_name`         VARCHAR(255) NULL,
+    `donor_kind`         VARCHAR(80)  NULL,
+    `concept`            VARCHAR(255) NULL,
+    `value`              DOUBLE       NULL,
+    `received`           DATE         NULL,
+    KEY (`municipality_id`),
+    KEY (`donor_party_id`),
+    KEY (`candidate_document`),
+    FOREIGN KEY (`donor_party_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
+    FOREIGN KEY (`candidate_party_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`SecopContracts` (        -- SECOP II contracts (jbjy-vk9h), one row per contract
+    `id`                  VARCHAR(40)   NOT NULL PRIMARY KEY,  -- id_contrato
+    `process_id`          VARCHAR(40)   NULL,                  -- proceso_de_compra (SecopProcesses.id)
+    `reference`           VARCHAR(120)  NULL,
+    `entity_nit`          VARCHAR(30)   NULL,
+    `entity_name`         VARCHAR(255)  NULL,
+    `contract_type`       VARCHAR(60)   NULL,
+    `modality`            VARCHAR(80)   NULL,
+    `status`              VARCHAR(40)   NULL,
+    `signed`              DATE          NULL,
+    `starts`              DATE          NULL,
+    `ends`                DATE          NULL,
+    `value`               DOUBLE        NULL,                  -- pesos; below 0 or above 10 trillion not loaded
+    `paid`                DOUBLE        NULL,
+    `days_added`          INT           NULL,
+    `unspsc`              VARCHAR(20)   NULL,
+    `spend_kind`          VARCHAR(20)   NULL,                  -- Inversion, Funcionamiento
+    `funds_pgn`           DOUBLE        NULL,                  -- national budget
+    `funds_sgp`           DOUBLE        NULL,                  -- Sistema General de Participaciones
+    `funds_sgr`           DOUBLE        NULL,                  -- royalties
+    `funds_territorial`   DOUBLE        NULL,                  -- own funds of mayoralties, governorships, indigenous reserves
+    `funds_credit`        DOUBLE        NULL,
+    `funds_own`           DOUBLE        NULL,
+    `post_conflict`       TINYINT(1)    NOT NULL DEFAULT 0,
+    `contractor_id`       INT           NULL,
+    `spending_officer_id` INT           NULL,
+    `supervisor_id`       INT           NULL,
+    `payment_officer_id`  INT           NULL,
+    `school_service`      ENUM('school_feeding','school_transport','school_buildings','other_education') NULL,  -- panel.school_services
+    `object`              VARCHAR(1000) NULL,
+    `url`                 VARCHAR(255)  NULL,
+    KEY (`entity_nit`, `signed`),
+    KEY (`process_id`),
+    KEY (`contractor_id`),
+    KEY (`spending_officer_id`),
+    KEY (`supervisor_id`),
+    KEY (`school_service`),
+    FOREIGN KEY (`contractor_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
+    FOREIGN KEY (`spending_officer_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
+    FOREIGN KEY (`supervisor_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
+    FOREIGN KEY (`payment_officer_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`SecopProcesses` (        -- SECOP II processes (p6dx-8zbt): competition and award
+    `id`             VARCHAR(40)  NOT NULL PRIMARY KEY,        -- id_del_proceso
+    `reference`      VARCHAR(120) NULL,
+    `entity_nit`     VARCHAR(30)  NULL,
+    `entity_name`    VARCHAR(255) NULL,
+    `modality`       VARCHAR(80)  NULL,
+    `contract_type`  VARCHAR(60)  NULL,
+    `phase`          VARCHAR(60)  NULL,
+    `status`         VARCHAR(60)  NULL,
+    `published`      DATE         NULL,
+    `awarded_on`     DATE         NULL,
+    `base_price`     DOUBLE       NULL,
+    `awarded_value`  DOUBLE       NULL,
+    `invited`        INT          NULL,                        -- suppliers invited
+    `interested`     INT          NULL,                        -- suppliers that expressed interest
+    `responses`      INT          NULL,                        -- responses to the procedure
+    `unique_bidders` INT          NULL,                        -- unique suppliers that bid
+    `awarded`        TINYINT(1)   NOT NULL DEFAULT 0,
+    `awardee_id`     INT          NULL,
+    `unspsc`         VARCHAR(20)  NULL,
+    `name`           VARCHAR(500) NULL,
+    `url`            VARCHAR(255) NULL,
+    KEY (`entity_nit`, `published`),
+    KEY (`awardee_id`),
+    FOREIGN KEY (`awardee_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`SecopBidders` (          -- who bid in each SECOP II process (hgi6-6wh3)
+    `process_id` VARCHAR(40) NOT NULL,
+    `party_id`   INT         NOT NULL,
+    PRIMARY KEY (`process_id`, `party_id`),
+    KEY (`party_id`),
+    FOREIGN KEY (`party_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`SecopContractEvents` (   -- additions (cb9c-h8sn) and suspensions (u99c-7mfm)
+    `id`          INT          NOT NULL PRIMARY KEY,
+    `contract_id` VARCHAR(40)  NOT NULL,
+    `event`       ENUM('addition','suspension') NOT NULL,
+    `kind`        VARCHAR(80)  NULL,
+    `on_date`     DATE         NULL,
+    `detail`      VARCHAR(500) NULL,
+    KEY (`contract_id`)
+);
+CREATE TABLE `Territorial_Context`.`SecopFines` (            -- fines and sanctions on contractors (4n4q-k399, it5q-hg94)
+    `id`           INT          NOT NULL PRIMARY KEY,
+    `system`       ENUM('SECOPI','SECOPII') NOT NULL,
+    `entity_nit`   VARCHAR(30)  NULL,
+    `party_id`     INT          NULL,
+    `contract_ref` VARCHAR(120) NULL,
+    `resolution`   VARCHAR(120) NULL,
+    `value`        DOUBLE       NULL,
+    `on_date`      DATE         NULL,
+    `kind`         VARCHAR(80)  NULL,
+    KEY (`party_id`),
+    FOREIGN KEY (`party_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
 
 -- What each municipality grows: every EVA crop, and coca (python -m panel.crops)
 CREATE TABLE `Territorial_Context`.`Crops` (                 -- crops of the agricultural survey (EVA)
@@ -2111,3 +2246,150 @@ ALTER TABLE Education_Outcomes.HigherEdEnrolment
   ADD FOREIGN KEY (sector_id) REFERENCES Education_Outcomes.HigherEdSectors (id),
   ADD FOREIGN KEY (level_id) REFERENCES Education_Outcomes.HigherEdLevels (id);
 ALTER TABLE Education_Outcomes.SaberProByMunicipality ADD FOREIGN KEY (periodo) REFERENCES Education_Outcomes.SaberProPeriods (id);
+CREATE TABLE `Structural_Violence`.`DisplacementRegistry` (  -- RUV (UARIV krnc-8azs), latest cut; trend and composition, never alone (decision 56)
+    `municipality_id` INT         NOT NULL,
+    `year`            SMALLINT    NOT NULL,
+    `life_stage`      VARCHAR(60) NOT NULL,                    -- ciclo vital (e.g. 6-11, 12-17)
+    `expelled`        INT         NOT NULL,                    -- people displaced from this municipality (occurrence)
+    `arrived`         INT         NOT NULL,                    -- people who arrived here displaced
+    `events`          INT         NOT NULL,
+    `cut`             DATE        NOT NULL,
+    PRIMARY KEY (`municipality_id`, `year`, `life_stage`)
+);
+CREATE TABLE `Structural_Violence`.`MassDisplacementEvents` ( -- OCHA Colombia mass displacements (50+ people or 10+ families), HDX
+    `id`              INT      NOT NULL PRIMARY KEY,
+    `municipality_id` INT      NOT NULL,
+    `year`            SMALLINT NOT NULL,
+    `month`           TINYINT  NULL,
+    `people`          INT      NULL,
+    `minors`          INT      NULL,
+    `events`          INT      NULL,
+    KEY (`municipality_id`, `year`)
+);
+CREATE TABLE `RelationsAndConclusions`.`DisplacementAgreement` ( -- sources that agree a municipality-year had displacement
+    `municipality_id` INT      NOT NULL,
+    `year`            SMALLINT NOT NULL,
+    `expelled`        INT      NOT NULL,                       -- RUV, people expelled
+    `ruv_rate`        DOUBLE   NULL,                           -- per 100,000
+    `ruv_z`           DOUBLE   NULL,                           -- robust z against the municipality's own years
+    `ocha_events`     INT      NOT NULL,
+    `ocha_people`     INT      NOT NULL,
+    `cnmh_events`     INT      NOT NULL,                       -- CNMH events with forced displacement as a simultaneous act
+    `cnmh_persons`    INT      NOT NULL,
+    `fiscalia_180`    INT      NOT NULL,                       -- Fiscalia proceedings, forced displacement (art. 180)
+    `ruv_signal`      TINYINT  NOT NULL,                       -- z >= 3 and >= 100 per 100,000
+    `ocha_signal`     TINYINT  NOT NULL,
+    `cnmh_signal`     TINYINT  NOT NULL,
+    `fiscalia_signal` TINYINT  NOT NULL,                       -- 5 or more proceedings
+    `sources`         TINYINT  NOT NULL,
+    `confidence`      ENUM('high','single','none') NOT NULL,   -- high: two sources or more agree
+    PRIMARY KEY (`municipality_id`, `year`)
+);
+CREATE TABLE `RelationsAndConclusions`.`ProceedingOutcomes` ( -- Fiscalia defendants (piva-db2c) by stage and state
+    `municipality_id` INT         NOT NULL,
+    `year`            SMALLINT    NOT NULL,                    -- year of the facts
+    `crime_title`     VARCHAR(40) NOT NULL,                    -- PUBLIC ADMINISTRATION, DEMOCRATIC PARTICIPATION
+    `stage`           VARCHAR(40) NOT NULL,                    -- Indagacion, Investigacion, Juicio, Ejecucion De Penas (convicted)
+    `status`          VARCHAR(20) NOT NULL,                    -- Activo, Inactivo
+    `persons`         INT         NOT NULL,
+    PRIMARY KEY (`municipality_id`, `year`, `crime_title`, `stage`, `status`)
+);
+CREATE TABLE `RelationsAndConclusions`.`ControlSources` (     -- control-body datasets on datos.gov.co: what exists
+    `dataset`   VARCHAR(20)  NOT NULL PRIMARY KEY,
+    `name`      VARCHAR(255) NULL,
+    `publisher` VARCHAR(255) NULL,
+    `updated`   DATE         NULL,
+    `kind`      VARCHAR(40)  NULL
+);
+CREATE TABLE `RelationsAndConclusions`.`InfluenceGroups` (    -- who held power over contracting, by municipality and term (decision 57)
+    `municipality_id`   INT        NOT NULL,
+    `term`              CHAR(9)    NOT NULL,                   -- mayoral term, e.g. 2020-2023
+    `contracts`         INT        NOT NULL,
+    `value`             DOUBLE     NULL,
+    `contractors`       INT        NOT NULL,
+    `hhi`               DOUBLE     NULL,                       -- concentration of value among contractors (0-1)
+    `top5_share`        DOUBLE     NULL,
+    `persistent_share`  DOUBLE     NULL,                       -- value to contractors who contracted here the term before
+    `top5_reach`        DOUBLE     NULL,                       -- municipalities where the top five contract, same term
+    `group_share`       DOUBLE     NULL,                       -- value to consortia and temporary unions
+    `donor_contractors` INT        NULL,                       -- 2020-2023 only: 2019 municipal campaign donors who contracted here
+    `donor_share`       DOUBLE     NULL,
+    `top_officer_share` DOUBLE     NULL,                       -- value signed by the top spending officer
+    `spending_officers` INT        NOT NULL,
+    PRIMARY KEY (`municipality_id`, `term`)
+);
+CREATE TABLE `RelationsAndConclusions`.`InfluenceLinks` (     -- the parties behind each measure, with the contracts that make the link
+    `municipality_id` INT     NOT NULL,
+    `term`            CHAR(9) NOT NULL,
+    `party_id`        INT     NOT NULL,
+    `link`            ENUM('top_contractor','persistent_contractor','donor_contractor','spending_officer') NOT NULL,
+    `contracts`       INT     NOT NULL,
+    `value`           DOUBLE  NULL,
+    `share`           DOUBLE  NULL,
+    PRIMARY KEY (`municipality_id`, `term`, `party_id`, `link`),
+    KEY (`party_id`),
+    FOREIGN KEY (`party_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `RelationsAndConclusions`.`TrendAlerts` (        -- two years or more below the municipality's own trend (decision 52)
+    `municipality_id` INT         NOT NULL,
+    `measure`         VARCHAR(20) NOT NULL,                    -- saber_takers, pupils
+    `start_year`      SMALLINT    NOT NULL,
+    `end_year`        SMALLINT    NOT NULL,
+    `years`           TINYINT     NOT NULL,
+    `depth`           DOUBLE      NULL,                        -- lowest robust z in the run
+    `coca`            TINYINT     NOT NULL,                    -- candidates that moved in the window (1 = moved)
+    `monoculture`     TINYINT     NOT NULL,
+    `mining`          TINYINT     NOT NULL,
+    `oil`             TINYINT     NOT NULL,
+    `violence`        TINYINT     NOT NULL,
+    `displacement`    TINYINT     NOT NULL,
+    `school_closures` TINYINT     NOT NULL,
+    `candidates`      TINYINT     NOT NULL,
+    PRIMARY KEY (`municipality_id`, `measure`, `start_year`)
+);
+CREATE TABLE `RelationsAndConclusions`.`CommodityEducation` ( -- within-municipality change in commodity intensity vs education
+    `outcome`        VARCHAR(20) NOT NULL,
+    `commodity`      VARCHAR(20) NOT NULL,                     -- log(1 + per 1,000 inhabitants)
+    `coef`           DOUBLE      NULL,
+    `se`             DOUBLE      NULL,                         -- clustered by municipality
+    `p`              DOUBLE      NULL,
+    `n`              INT         NULL,
+    `municipalities` INT         NULL,
+    `years`          VARCHAR(12) NULL,
+    PRIMARY KEY (`outcome`, `commodity`)
+);
+CREATE TABLE `RelationsAndConclusions`.`ImpunityRates` (      -- crimes against the public administration, Fiscalia defendants
+    `municipality_id` INT         NOT NULL,
+    `government`      VARCHAR(20) NOT NULL,
+    `persons`         INT         NOT NULL,
+    `convicted`       INT         NOT NULL,                    -- reached Ejecucion de Penas
+    `archived`        INT         NOT NULL,                    -- inactive in Indagacion
+    `conviction_rate` DOUBLE      NULL,
+    `archive_rate`    DOUBLE      NULL,
+    PRIMARY KEY (`municipality_id`, `government`)
+);
+CREATE TABLE `RelationsAndConclusions`.`InfluenceDescriptives` ( -- concentration and persistence by municipality category and term
+    `term`               CHAR(9)     NOT NULL,
+    `category`           VARCHAR(20) NOT NULL,
+    `municipalities`     INT         NOT NULL,
+    `median_hhi`         DOUBLE      NULL,
+    `median_top5`        DOUBLE      NULL,
+    `median_persistence` DOUBLE      NULL,
+    `median_group_share` DOUBLE      NULL,
+    PRIMARY KEY (`term`, `category`)
+);
+CREATE TABLE `Territorial_Context`.`ContractDocuments` (     -- copies of contract documents kept as evidence (B1b)
+    `system`         ENUM('SECOPI','SECOPII') NOT NULL,
+    `document_id`    VARCHAR(30)  NOT NULL,                    -- the platform's file id
+    `constancia`     VARCHAR(40)  NULL,                        -- SECOP I process (numero de constancia)
+    `reason`         VARCHAR(40)  NULL,                        -- why it was captured: school_service, interventoria, ...
+    `file_name`      VARCHAR(160) NULL,
+    `size_published` BIGINT       NULL,
+    `size_saved`     BIGINT       NULL,
+    `sha256`         CHAR(64)     NULL,
+    `captured_at`    DATETIME     NULL,                        -- UTC
+    `path`           VARCHAR(400) NULL,
+    `status`         VARCHAR(30)  NOT NULL,                    -- captured, not_retrievable, http_NNN, error
+    PRIMARY KEY (`system`, `document_id`),
+    KEY (`constancia`)
+);
