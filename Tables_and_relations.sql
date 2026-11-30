@@ -1830,48 +1830,9 @@ CREATE TABLE `Territorial_Context`.`CampaignDonations` (     -- campaign income,
     FOREIGN KEY (`donor_party_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
     FOREIGN KEY (`candidate_party_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
 );
-CREATE TABLE `Territorial_Context`.`SecopContracts` (        -- SECOP II contracts (jbjy-vk9h), one row per contract
-    `id`                  VARCHAR(40)   NOT NULL PRIMARY KEY,  -- id_contrato
-    `process_id`          VARCHAR(40)   NULL,                  -- proceso_de_compra (SecopProcesses.id)
-    `reference`           VARCHAR(120)  NULL,
-    `entity_nit`          VARCHAR(30)   NULL,
-    `entity_name`         VARCHAR(255)  NULL,
-    `contract_type`       VARCHAR(60)   NULL,
-    `modality`            VARCHAR(80)   NULL,
-    `status`              VARCHAR(40)   NULL,
-    `signed`              DATE          NULL,
-    `starts`              DATE          NULL,
-    `ends`                DATE          NULL,
-    `value`               DOUBLE        NULL,                  -- pesos; below 0 or above 10 trillion not loaded
-    `paid`                DOUBLE        NULL,
-    `days_added`          INT           NULL,
-    `unspsc`              VARCHAR(20)   NULL,
-    `spend_kind`          VARCHAR(20)   NULL,                  -- Inversion, Funcionamiento
-    `funds_pgn`           DOUBLE        NULL,                  -- national budget
-    `funds_sgp`           DOUBLE        NULL,                  -- Sistema General de Participaciones
-    `funds_sgr`           DOUBLE        NULL,                  -- royalties
-    `funds_territorial`   DOUBLE        NULL,                  -- own funds of mayoralties, governorships, indigenous reserves
-    `funds_credit`        DOUBLE        NULL,
-    `funds_own`           DOUBLE        NULL,
-    `post_conflict`       TINYINT(1)    NOT NULL DEFAULT 0,
-    `contractor_id`       INT           NULL,
-    `spending_officer_id` INT           NULL,
-    `supervisor_id`       INT           NULL,
-    `payment_officer_id`  INT           NULL,
-    `school_service`      ENUM('school_feeding','school_transport','school_buildings','other_education') NULL,  -- panel.school_services
-    `object`              VARCHAR(1000) NULL,
-    `url`                 VARCHAR(255)  NULL,
-    KEY (`entity_nit`, `signed`),
-    KEY (`process_id`),
-    KEY (`contractor_id`),
-    KEY (`spending_officer_id`),
-    KEY (`supervisor_id`),
-    KEY (`school_service`),
-    FOREIGN KEY (`contractor_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
-    FOREIGN KEY (`spending_officer_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
-    FOREIGN KEY (`supervisor_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
-    FOREIGN KEY (`payment_officer_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
-);
+-- Territorial_Context.SecopContracts is not a table: the typed SECOP II contracts (jbjy-vk9h) are Parquet files on
+-- the Drive, <data root>/secop_typed/SecopContracts/, listed in RelationsAndConclusions.DataFiles and read with
+-- panel.secop_tables.typed_contracts() (owner's rule, 2026-11-30: full records stay as files, the database points to them).
 CREATE TABLE `Territorial_Context`.`SecopProcesses` (        -- SECOP II processes (p6dx-8zbt): competition and award
     `id`             VARCHAR(40)  NOT NULL PRIMARY KEY,        -- id_del_proceso
     `reference`      VARCHAR(120) NULL,
@@ -2720,3 +2681,54 @@ JOIN `State_Action`.`EntityKinds` k ON k.id = e.kind_id AND k.code = 'committee'
 INSERT IGNORE INTO `State_Action`.`EntityKinds` (`id`, `code`, `name`) VALUES
     (15, 'territorial_council', 'Departmental assembly or municipal or district council'),
     (16, 'ethnic_authority', 'Indigenous reserve or authority, or Afro-Colombian community council');
+
+-- 84 (P8): the index of contracting logics; 0/1 flags, NULL where a flag cannot be measured (decision 65) -----------
+CREATE TABLE `RelationsAndConclusions`.`ContractFlags` (
+    `contract_id`           INT      NOT NULL PRIMARY KEY,        -- Territorial_Context.SchoolServiceContracts.id
+    `direct_award`          TINYINT  NULL,
+    `single_bidder`         TINYINT  NULL,                        -- competitive processes only
+    `short_publication`     TINYINT  NULL,                        -- below the 10th percentile of days to award, same modality and year
+    `additions`             TINYINT  NULL,
+    `sanctioned_contractor` TINYINT  NULL,                        -- SECOP fine or SIRI sanction on or before signing
+    `reciprocal_oversight`  TINYINT  NULL,
+    `donor_contractor`      TINYINT  NULL,                        -- 2019 campaign donor in the municipality, signed 2020-2023
+    `days_to_award`         INT      NULL,
+    `flags_measured`        TINYINT  NOT NULL,
+    `flags_raised`          TINYINT  NOT NULL,
+    FOREIGN KEY (`contract_id`) REFERENCES `Territorial_Context`.`SchoolServiceContracts` (`id`)
+);
+CREATE TABLE `RelationsAndConclusions`.`ContractLogicIndex` (
+    `municipality_id`             INT      NOT NULL,
+    `year`                        SMALLINT NOT NULL,
+    `service`                     ENUM('school_feeding','school_transport','school_buildings','other_education') NOT NULL,
+    `contracts`                   INT      NOT NULL,
+    `value`                       DOUBLE   NULL,
+    `flags_measured`              INT      NOT NULL,
+    `flags_raised`                INT      NOT NULL,
+    `logic_index`                 DOUBLE   NULL,                  -- flags raised over flags measured
+    `misfiled_entity`             TINYINT  NOT NULL,              -- an entity of the municipality published under another NIT
+    `direct_award_share`          DOUBLE   NULL,
+    `single_bidder_share`         DOUBLE   NULL,
+    `short_publication_share`     DOUBLE   NULL,
+    `additions_share`             DOUBLE   NULL,
+    `sanctioned_contractor_share` DOUBLE   NULL,
+    `reciprocal_oversight_share`  DOUBLE   NULL,
+    `donor_contractor_share`      DOUBLE   NULL,
+    PRIMARY KEY (`municipality_id`, `year`, `service`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+
+-- Full records stay as files on the Drive; the database lists them (owner's rule, 2026-11-30) ------------------------
+CREATE TABLE `RelationsAndConclusions`.`DataFiles` (
+    `id`         INT          NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `dataset`    VARCHAR(40)  NOT NULL,                       -- datos.gov.co id
+    `kind`       ENUM('raw','typed') NOT NULL,                -- as downloaded, or typed by panel.secop_tables
+    `name`       VARCHAR(120) NOT NULL,
+    `drive_path` VARCHAR(500) NOT NULL UNIQUE,                -- path inside Google Drive ("My Drive/...")
+    `drive_url`  VARCHAR(255) NULL,                           -- the web link, once the file id is known
+    `rows`       BIGINT       NOT NULL,
+    `bytes`      BIGINT       NOT NULL,
+    `sha256`     CHAR(64)     NULL,
+    `written_at` DATETIME     NULL,
+    KEY (`dataset`, `kind`)
+);

@@ -158,7 +158,13 @@ def execution(cur, path):
                  ROW_NUMBER() OVER (PARTITION BY YEAR(signed) ORDER BY SUM(value) DESC) rk
           FROM Territorial_Context.SchoolServiceContracts WHERE service = '{SERVICE[path]}' AND contractor_document IS NOT NULL
             AND YEAR(signed) BETWEEN {YEARS[0]} AND {YEARS[1]} GROUP BY year, contractor_document) t GROUP BY year ORDER BY year""")
-    return {"modality": records(by_kind), "concentration": records(top)}
+    flags = q(cur, f"""
+        SELECT YEAR(c.signed) year, AVG(f.single_bidder) single_bidder, AVG(f.additions) additions,
+               AVG(f.sanctioned_contractor) sanctioned, AVG(f.donor_contractor) donor,
+               SUM(f.flags_raised) / NULLIF(SUM(f.flags_measured), 0) logic_index
+        FROM RelationsAndConclusions.ContractFlags f JOIN Territorial_Context.SchoolServiceContracts c ON c.id = f.contract_id
+        WHERE c.service = '{SERVICE[path]}' AND YEAR(c.signed) BETWEEN {YEARS[0]} AND {YEARS[1]} GROUP BY year ORDER BY year""")
+    return {"modality": records(by_kind), "concentration": records(top), "flags": records(flags)}
 
 
 def control(cur):

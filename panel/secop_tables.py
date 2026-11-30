@@ -1,10 +1,13 @@
 """
 Raw SECOP II datasets loaded as typed tables, one row per source record, keyed by the source's own id.
 
-- Territorial_Context.SecopContracts      jbjy-vk9h  one row per contract: entity, process, parties (contractor,
-                                                     spending officer, supervisor, payment officer), type, modality,
-                                                     status, dates, value and paid, funding sources, UNSPSC, the
-                                                     school-service class (panel.school_services) and the object.
+- SecopContracts (Parquet on the Drive, not in the database)  jbjy-vk9h  one row per contract: entity, process,
+                                                     parties (contractor, spending officer, supervisor, payment
+                                                     officer), type, modality, status, dates, value and paid, funding
+                                                     sources, UNSPSC, the school-service class and the object. The
+                                                     files are under <data root>/secop_typed/SecopContracts/ and each
+                                                     one is listed in RelationsAndConclusions.DataFiles; read them
+                                                     with typed_contracts().
 - Territorial_Context.SecopProcesses      p6dx-8zbt  one row per process: base price, invited and responding
                                                      suppliers (a measure of competition), award and awardee.
 - Territorial_Context.SecopBidders        hgi6-6wh3  who bid in each process.
@@ -103,12 +106,85 @@ def contracts():
     c["days_added"] = c["days_added"].astype("Int64")
     print(f"  contracts: {len(c):,} ({dup.sum():,} repeated ids dropped); with a contractor party: "
           f"{c['contractor_id'].notna().mean():.1%}; school services: {c['school_service'].notna().sum():,}")
-    cols = ["id", "process_id", "reference", "entity_nit", "entity_name", "contract_type", "modality", "status",
-            "signed", "starts", "ends", "value", "paid", "days_added", "unspsc", "spend_kind", "funds_pgn",
-            "funds_sgp", "funds_sgr", "funds_territorial", "funds_credit", "funds_own", "post_conflict",
-            "contractor_id", "spending_officer_id", "supervisor_id", "payment_officer_id", "school_service",
-            "object", "url"]
-    write("SecopContracts", c, cols)
+    write_files("SecopContracts", "jbjy-vk9h", c)
+
+
+TYPED = "secop_typed"
+
+
+def drive_path(path, root) -> str:
+    """Where a file sits inside Google Drive ("My Drive/..."), or its local path when it is not on the Drive yet."""
+    if "My Drive" in root.parts:
+        parts = path.parts[path.parts.index("My Drive"):]
+        return "/".join(parts)
+    return str(path)
+
+
+def register_raw():
+    """Every raw Parquet part on the Drive, listed in RelationsAndConclusions.DataFiles with its rows and size; the
+    rows come from the Parquet footer, so nothing is downloaded."""
+    import pyarrow.parquet as pq
+    from panel.secop_raw import DATASETS, data_root
+    root = data_root()
+    rows = []
+    for folder in sorted((root / "secop_raw").iterdir()):
+        if not folder.is_dir():
+            continue
+        for path in sorted(folder.glob("part-*.parquet")):
+            rows.append({"dataset": folder.name, "kind": "raw", "name": DATASETS.get(folder.name, folder.name)[:120],
+                         "drive_path": drive_path(path, root), "rows": pq.read_metadata(path).num_rows,
+                         "bytes": path.stat().st_size, "sha256": None, "written_at": None})
+    db = connect()
+    cur = db.cursor()
+    cur.execute("DELETE FROM RelationsAndConclusions.DataFiles WHERE kind = 'raw'")
+    load(cur, "RelationsAndConclusions.DataFiles", pd.DataFrame(rows),
+         ["dataset", "kind", "name", "drive_path", "rows", "bytes", "sha256", "written_at"])
+    db.commit()
+    db.close()
+    print(f"  raw files registered: {len(rows):,} in {len({r['dataset'] for r in rows})} datasets")
+
+
+def write_files(name: str, dataset: str, df: pd.DataFrame, rows_per_file: int = 500_000):
+    """A typed table kept as Parquet files on the Drive instead of the database (the owner's rule: the database
+    holds what is analysed; the full records stay as files and the database points to them)."""
+    import hashlib
+    from datetime import datetime, timezone
+    from panel.secop_raw import data_root
+    root = data_root()
+    folder = root / TYPED / name
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("part-*.parquet"):
+        old.unlink()
+    rows = []
+    for i in range(0, len(df), rows_per_file):
+        path = folder / f"part-{i // rows_per_file + 1:05d}.parquet"
+        part = df.iloc[i:i + rows_per_file]
+        part.to_parquet(path, index=False, compression="zstd")
+        rows.append({"dataset": dataset, "kind": "typed", "name": name,
+                     "drive_path": drive_path(path, root),
+                     "rows": len(part), "bytes": path.stat().st_size,
+                     "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+                     "written_at": datetime.now(timezone.utc).replace(tzinfo=None)})
+    db = connect()
+    cur = db.cursor()
+    cur.execute("DELETE FROM RelationsAndConclusions.DataFiles WHERE kind = 'typed' AND name = %s", (name,))
+    load(cur, "RelationsAndConclusions.DataFiles", pd.DataFrame(rows),
+         ["dataset", "kind", "name", "drive_path", "rows", "bytes", "sha256", "written_at"])
+    db.commit()
+    db.close()
+    print(f"  {name}: {len(df):,} rows in {len(rows)} files under {folder}")
+
+
+def typed_contracts(columns: list = None) -> pd.DataFrame:
+    """SECOP II contracts, typed, from their Parquet files on the Drive (or the local copy)."""
+    import os
+    from pathlib import Path
+    from panel.secop_raw import data_root
+    for root in (data_root(), Path(os.environ.get("LOCAL_DATA_ROOT", r"E:\Datos\ColombiaEd-ViolenceImpact-local"))):
+        files = sorted((root / TYPED / "SecopContracts").glob("part-*.parquet"))
+        if files:
+            return pd.concat([pd.read_parquet(f, columns=columns) for f in files], ignore_index=True)
+    raise SystemExit("SecopContracts is not written yet: run python -m panel.secop_tables contracts")
 
 
 def processes():
@@ -219,7 +295,7 @@ def write(table: str, df: pd.DataFrame, cols: list):
 
 
 if __name__ == "__main__":
-    steps = {"contracts": contracts, "processes": processes, "bidders": bidders, "events": events, "fines": fines}
+    steps = {"files": register_raw, "contracts": contracts, "processes": processes, "bidders": bidders, "events": events, "fines": fines}
     arg = sys.argv[1] if len(sys.argv) > 1 else "all"
     for name, fn in steps.items():
         if arg in (name, "all"):

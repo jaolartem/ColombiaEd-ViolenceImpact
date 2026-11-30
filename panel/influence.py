@@ -1,7 +1,7 @@
 """
 Influence group analysis (decision 53, renamed by 57): who held power over contracting in each municipality and term.
 
-From SECOP II contracts (Territorial_Context.SecopContracts) of territorial entities placed in a municipality
+From SECOP II contracts (Parquet files on the Drive, panel.secop_tables.typed_contracts) of territorial entities placed in a municipality
 (Territorial_Context.ContractingEntities), by mayoral term (2016-2019, 2020-2023, 2024-2027):
 
 - RelationsAndConclusions.InfluenceGroups, one row per municipality and term: contracts, value, contractors; the
@@ -21,6 +21,7 @@ import numpy as np
 import pandas as pd
 
 from panel.load_db import connect, load
+from panel.secop_tables import typed_contracts
 
 TERMS = [("2016-2019", "2016-01-01", "2019-12-31"), ("2020-2023", "2020-01-01", "2023-12-31"),
          ("2024-2027", "2024-01-01", "2027-12-31")]
@@ -35,11 +36,12 @@ def term_of(day: pd.Series) -> pd.Series:
 
 def main():
     db = connect()
-    c = pd.read_sql("SELECT c.id, c.entity_nit, c.signed, c.value, c.contractor_id, c.spending_officer_id, "
-                    "e.municipality_id, p.kind FROM Territorial_Context.SecopContracts c "
-                    "JOIN Territorial_Context.ContractingEntities e ON e.nit = c.entity_nit "
-                    "LEFT JOIN Territorial_Context.Parties p ON p.id = c.contractor_id "
-                    "WHERE e.level = 'TERRITORIAL' AND e.municipality_id IS NOT NULL", db)
+    # the contracts are files on the Drive, not a table (panel.secop_tables.typed_contracts)
+    c = typed_contracts(["id", "entity_nit", "signed", "value", "contractor_id", "spending_officer_id"])
+    ents = pd.read_sql("SELECT nit entity_nit, municipality_id FROM Territorial_Context.ContractingEntities "
+                       "WHERE level = 'TERRITORIAL' AND municipality_id IS NOT NULL", db)
+    kinds = pd.read_sql("SELECT id contractor_id, kind FROM Territorial_Context.Parties", db)
+    c = c.merge(ents, on="entity_nit").merge(kinds, on="contractor_id", how="left")
     donors = pd.read_sql("SELECT municipality_id, donor_party_id, SUM(value) donated FROM Territorial_Context.CampaignDonations "
                          "WHERE office = 'Municipal' AND donor_party_id IS NOT NULL AND municipality_id IS NOT NULL "
                          "GROUP BY municipality_id, donor_party_id", db)

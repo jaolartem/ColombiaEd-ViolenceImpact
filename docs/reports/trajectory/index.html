@@ -191,7 +191,9 @@ function executionLane(){
   const rows=Object.keys(tot).map(y=>({year:+y,direct:tot[y]?(dir[y]||0)/tot[y]*100:null}));const a=document.createElement('div'),b=document.createElement('div');c.appendChild(a);c.appendChild(b);
   series(a,rows,'direct',{label:'value awarded directly',unit:'%',h:64});
   series(b,con.map(r=>({year:r.year,top5:r.top5_share*100})),'top5',{label:'value to the five largest contractors',unit:'%',color:'--series-2',h:64});
-  $('k-exec').innerHTML=`<span class="key"><span class="sw" style="background:${css('--series-1')}"></span>direct award</span><br><span class="key"><span class="sw" style="background:${css('--series-2')}"></span>top five contractors</span>`;
+  const fl=(D.execution.flags||[]).map(r=>({year:r.year,idx:r.logic_index==null?null:r.logic_index*100,single:r.single_bidder==null?null:r.single_bidder*100}));
+  if(fl.some(r=>r.idx!=null)){const d1=document.createElement('div');c.appendChild(d1);series(d1,fl,'idx',{label:'contracting-logic index: share of measurable warning flags raised',unit:'%',color:'--series-3',h:64})}
+  $('k-exec').innerHTML=`<span class="key"><span class="sw" style="background:${css('--series-1')}"></span>direct award</span><br><span class="key"><span class="sw" style="background:${css('--series-2')}"></span>top five contractors</span>`+(fl.length?`<br><span class="key"><span class="sw" style="background:${css('--series-3')}"></span>contracting-logic index</span><br>Flags: direct award, a single bidder, an unusually fast award, additions, a sanctioned contractor, reciprocal oversight, a campaign donor. Each is a warning to look at, not proof of wrongdoing.`:'');
 }
 function controlLane(){
   const c=lane('ctrl',['Who watched, and what they found','Disciplinary sanctions in force by year they took effect, and people investigated by the Attorney General for crimes against the public administration, by year of the facts. All sectors.'],'');
