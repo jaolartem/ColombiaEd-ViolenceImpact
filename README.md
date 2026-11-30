@@ -37,7 +37,7 @@ The project takes symmetric sociology as its frame. It assumes no structure that
 
 **Time.** Every dated fact is placed in a government: Uribe I and II, Santos I and II, the latter split into negotiation and implementation of the peace agreement, Duque, and Petro. This gives the long-term comparison from 2002 to 2026.
 
-The model is in `Tables_and_relations.sql` (ten schemas). What each table holds, its coverage and the known problems of the data are in [`docs/data_dictionary.md`](docs/data_dictionary.md); what the validation of each source found, municipality by municipality, is in [`docs/data_quality.md`](docs/data_quality.md). The review of the model and its pending fixes are in [`docs/model_review.md`](docs/model_review.md); every decision taken, with who took it and why, is in [`research/decisions.csv`](research/decisions.csv). The machine the project runs on and what it can run are in [`docs/computing_environment.md`](docs/computing_environment.md).
+The model is in `Tables_and_relations.sql` (ten schemas). What each table holds, its coverage and the known problems of the data are in [`docs/data_dictionary.md`](docs/data_dictionary.md); what the validation of each source found, municipality by municipality, is in [`docs/data_quality.md`](docs/data_quality.md). The review of the model and its pending fixes are in [`docs/model_review.md`](docs/model_review.md); every decision taken, with who took it and why, is in [`research/decisions.csv`](research/decisions.csv). The machine the project runs on and what it can run are in [`docs/computing_environment.md`](docs/computing_environment.md). The current work plan, approved by the researcher, is in [`docs/work_plan.md`](docs/work_plan.md).
 
 ## :inbox_tray: Getting the Data
 
