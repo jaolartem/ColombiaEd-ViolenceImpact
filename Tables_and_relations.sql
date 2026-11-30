@@ -1612,6 +1612,25 @@ CREATE TABLE `RelationsAndConclusions`.`ContractorLinks` (
     `detail` VARCHAR(255) NULL,
     KEY (`doc`)
 );
+CREATE TABLE `RelationsAndConclusions`.`OversightLinks` (     -- the contract each interventoria watches (decision 51)
+    `oversight_contract` VARCHAR(40) NOT NULL,                 -- SECOP II id_contrato of the interventoria
+    `watched_contract`   VARCHAR(40) NOT NULL,                 -- SECOP II id_contrato of the work or consultancy it watches
+    `entity_nit`         VARCHAR(30) NOT NULL,
+    `method`             ENUM('reference','text') NOT NULL,    -- the cited contract number, or the most alike object
+    `score`              DOUBLE      NOT NULL,                 -- 1 for a reference; TF-IDF cosine for text
+    PRIMARY KEY (`oversight_contract`),
+    KEY (`watched_contract`)
+);
+CREATE TABLE `RelationsAndConclusions`.`ReciprocalOversight` ( -- parties that oversee each other's contracts
+    `party_a`  INT NOT NULL,
+    `party_b`  INT NOT NULL,
+    `a_over_b` INT NOT NULL,                                   -- oversight contracts of a over contracts of b
+    `b_over_a` INT NOT NULL,
+    `via`      ENUM('direct','group') NOT NULL,                -- group: through a consortium or temporary union one belongs to
+    PRIMARY KEY (`party_a`, `party_b`),
+    FOREIGN KEY (`party_a`) REFERENCES `Territorial_Context`.`Parties` (`id`),
+    FOREIGN KEY (`party_b`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
 CREATE TABLE `RelationsAndConclusions`.`SeriesBreaks` (
     `measure`     VARCHAR(40) NOT NULL,
     `area`        VARCHAR(10) NOT NULL,
@@ -1721,6 +1740,57 @@ CREATE TABLE `Territorial_Context`.`ContractingUnitNames` (  -- every published 
     KEY (`unit_id`),
     KEY (`published_nit`),
     FOREIGN KEY (`unit_id`) REFERENCES `Territorial_Context`.`ContractingUnits` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`Parties` (               -- one identity per document: a natural or legal person or a group
+    `id`            INT          NOT NULL PRIMARY KEY,
+    `document`      VARCHAR(20)  NULL UNIQUE,                  -- digits; a NIT without its check digit (NULL: a group with no NIT)
+    `secop_code`    VARCHAR(20)  NULL UNIQUE,                  -- a group's SECOP II code (Grupos de Proveedores), which ties it to its members
+    `document_type` VARCHAR(40)  NULL,                         -- the type most used with it in SECOP
+    `kind`          ENUM('natural','legal','group','unknown') NOT NULL,
+    `name`          VARCHAR(255) NULL                          -- its most used name (named in its public role: decision 42, 61)
+);
+CREATE TABLE `Territorial_Context`.`PartyNames` (            -- every name a document was published under
+    `id`         INT          NOT NULL PRIMARY KEY,
+    `party_id`   INT          NOT NULL,
+    `name`       VARCHAR(255) NOT NULL,
+    `uses`       INT          NOT NULL,                        -- contracts or roles that carry this name
+    `first_year` SMALLINT     NOT NULL,
+    `last_year`  SMALLINT     NOT NULL,
+    KEY (`party_id`),
+    FOREIGN KEY (`party_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`PartyRoles` (            -- what a party did for a contracting entity in a year
+    `party_id`   INT         NOT NULL,
+    `role`       ENUM('contractor','spending_officer','supervisor','payment_officer') NOT NULL,
+    `entity_nit` VARCHAR(30) NOT NULL,                         -- the contracting entity as SECOP II publishes it ('' if none)
+    `year`       SMALLINT    NOT NULL,                         -- year signed
+    `name_matches` TINYINT(1) NOT NULL DEFAULT 1,              -- 0: published under a name unlike the party's (a mistyped document); left out of analyses
+    `contracts`  INT         NOT NULL,
+    `value`      DOUBLE      NULL,                             -- contractors only; above 10 trillion pesos not counted
+    PRIMARY KEY (`party_id`, `role`, `entity_nit`, `year`, `name_matches`),
+    KEY (`entity_nit`, `year`),
+    FOREIGN KEY (`party_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`GroupMembers` (          -- who makes up a consortium or temporary union (ceth-n4bn)
+    `group_id`  INT        NOT NULL,
+    `member_id` INT        NOT NULL,
+    `share`     DOUBLE     NULL,                               -- participation, percent
+    `is_leader` TINYINT(1) NOT NULL DEFAULT 0,
+    PRIMARY KEY (`group_id`, `member_id`),
+    KEY (`member_id`),
+    FOREIGN KEY (`group_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
+    FOREIGN KEY (`member_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`LegalRepresentations` (  -- who signs for a contracting company or group
+    `representative_id` INT      NOT NULL,
+    `represented_id`    INT      NOT NULL,
+    `contracts`         INT      NOT NULL,
+    `first_year`        SMALLINT NOT NULL,
+    `last_year`         SMALLINT NOT NULL,
+    PRIMARY KEY (`representative_id`, `represented_id`),
+    KEY (`represented_id`),
+    FOREIGN KEY (`representative_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
+    FOREIGN KEY (`represented_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
 );
 
 -- What each municipality grows: every EVA crop, and coca (python -m panel.crops)
