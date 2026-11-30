@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trajectory map: school feeding in Colombia, 2002-2026</title>
+<style>
+.viz-root{color-scheme:light;--surface-1:#fcfcfb;--surface-2:#f2f1ee;--text-primary:#0b0b0b;--text-secondary:#52514e;--text-muted:#77756f;--grid:#e3e2de;--axis:#b9b7b0;
+  --series-1:#2a78d6;--series-2:#eb6834;--series-3:#1baf7a;--neutral:#a3a19a;--band:#efeee9;--band-2:#f7f6f3;--accent:#2a78d6}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#242422;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#9a988f;--grid:#33332f;--axis:#55544e;
+  --series-1:#3987e5;--series-2:#d95926;--series-3:#199e70;--neutral:#77756f;--band:#2a2a27;--band-2:#21211f;--accent:#3987e5}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#242422;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#9a988f;--grid:#33332f;--axis:#55544e;
+  --series-1:#3987e5;--series-2:#d95926;--series-3:#199e70;--neutral:#77756f;--band:#2a2a27;--band-2:#21211f;--accent:#3987e5}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.viz-root{background:var(--surface-1);color:var(--text-primary);min-height:100vh}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px}
+h2{font-size:16px;margin:0}
+p{margin:6px 0}
+.lede{color:var(--text-secondary);max-width:820px}
+.muted{color:var(--text-muted);font-size:13px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:18px 0 8px}
+.how div{background:var(--surface-2);padding:10px 12px;border-radius:6px;font-size:13px;color:var(--text-secondary)}
+.how b{color:var(--text-primary)}
+.lane{display:grid;grid-template-columns:230px 1fr;gap:14px;border-top:1px solid var(--grid);padding:12px 0}
+.lane .q{font-size:13px;color:var(--text-secondary)}
+.lane .n{font-size:12px;color:var(--text-muted);margin-top:4px}
+.lane .k{font-size:12px;color:var(--text-muted);margin-top:6px}
+.key{display:inline-flex;align-items:center;gap:5px;margin-right:10px;white-space:nowrap}
+.sw{width:10px;height:10px;border-radius:2px;display:inline-block}
+svg{display:block;width:100%;overflow:visible}
+svg text{fill:var(--text-muted);font-size:11px}
+.axis text{fill:var(--text-secondary)}
+.gov text{fill:var(--text-secondary);font-size:11px}
+.hit{cursor:pointer}
+.hit:focus{outline:none}
+.hit:focus-visible circle,.hit:focus-visible rect{stroke:var(--text-primary);stroke-width:2}
+#tip{position:fixed;pointer-events:none;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--grid);border-radius:6px;padding:7px 9px;font-size:12px;max-width:320px;box-shadow:0 2px 10px rgba(0,0,0,.12);display:none;z-index:9}
+#panel{background:var(--surface-2);border-radius:8px;padding:14px 16px;margin:14px 0;display:none}
+#panel h3{margin:0 0 4px;font-size:15px}
+#panel blockquote{margin:8px 0;padding:6px 10px;border-left:3px solid var(--accent);background:var(--surface-1);font-size:13px;white-space:pre-wrap}
+#panel .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:9px;background:var(--surface-1);color:var(--text-secondary);margin-right:4px}
+#panel a{color:var(--accent)}
+.empty{font-size:13px;color:var(--text-muted);font-style:italic;padding-top:8px}
+details{margin-top:24px}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;font-size:12px;margin-top:8px;width:100%}
+th,td{border-bottom:1px solid var(--grid);padding:3px 6px;text-align:left;vertical-align:top}
+dl.gloss{display:grid;grid-template-columns:200px 1fr;gap:4px 14px;font-size:13px}
+dl.gloss dt{font-weight:600}
+dl.gloss dd{margin:0;color:var(--text-secondary)}
+</style>
+</head>
+<body class="viz-root">
+<div class="wrap">
+  <p class="muted" id="kicker">Trajectory map · level 1 · national</p>
+  <h1 id="title">School feeding in Colombia, 2002-2026: the path laid down and the path walked</h1>
+  <p class="lede">Each band below answers one question, on the same time line. The top bands are <b>the path laid down</b>:
+    what was discussed, what the plans and norms decided, the money and who had to do it. The bottom bands are <b>the path walked</b>:
+    how it was contracted, who watched, what came of it and how much violence there was at the same time.
+    Shaded columns are the presidential terms. Click a mark on the norms band to read the article itself.</p>
+  <div class="how">
+    <div><b>An objective is effective</b> when a norm gives it money, a responsible office or a route with responsible offices; if it gives nothing, it is an <b>aspiration</b>.</div>
+    <div><b>Reading coincidences.</b> Two lines that move together in time are something to explain with the case, not proof that one caused the other.</div>
+    <div><b>Every number comes from public records</b> and every article from its official text; no person is named.</div>
+  </div>
+  <div id="panel" aria-live="polite"></div>
+  <div id="lanes"></div>
+  <details><summary>Glossary</summary>
+    <dl class="gloss" id="gloss"></dl>
+  </details>
+  <details><summary>The norms as a table</summary><div id="table"></div></details>
+  <p class="muted" style="margin-top:24px">Model after Lozano Ayala (2008), <i>Aspectos sobre política pública</i>. Sources: official texts of norms (Función Pública, Secretaría del Senado, DNP, Corte Constitucional, Unidad de Alimentos para Aprender), SECOP I and II, DNP investment projects, MEN, ICFES, Procuraduría, Fiscalía, RUV, OCHA, CNMH. Coding of the norms by the assistant, sampled for the researcher's review.</p>
+</div>
+<div id="tip" role="tooltip"></div>
+<script>
+const $=id=>document.getElementById(id);
+const css=v=>getComputedStyle(document.body).getPropertyValue(v).trim();
+const fmt=n=>n==null?'–':Math.abs(n)>=1e12?(n/1e12).toFixed(1)+' trillion':Math.abs(n)>=1e9?(n/1e9).toFixed(1)+' billion':Math.abs(n)>=1e6?(n/1e6).toFixed(1)+' million':Math.abs(n)>=1e3?Math.round(n).toLocaleString('en'):(+n).toFixed(n<1?3:1);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const FORCE={assigns_money:'assigns money',assigns_responsible:'assigns a responsible',assigns_other_resource:'assigns another resource',removes_or_reassigns:'removes or reassigns',sets_route:'sets a route',committee_with_responsibilities:'committee that answers for something',discussion_space:'discussion space (no one answers)',defines:'defines',programmatic:'aspiration only',sanctions_or_controls:'sanctions or controls'};
+const GOV={uribe_1:'Uribe I',uribe_2:'Uribe II',santos_1:'Santos I',santos_2:'Santos II',duque:'Duque',petro:'Petro'};
+const W=900,PADL=8,PADR=8;
+let D,x;
+const tip=$('tip');
+function showTip(e,html){tip.innerHTML=html;tip.style.display='block';const r=tip.getBoundingClientRect();let l=e.clientX+14,t=e.clientY+14;if(l+r.width>innerWidth-8)l=e.clientX-r.width-14;if(t+r.height>innerHeight-8)t=e.clientY-r.height-14;tip.style.left=l+'px';tip.style.top=t+'px'}
+function hideTip(){tip.style.display='none'}
+function svg(h){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox',`0 0 ${W} ${h}`);s.setAttribute('preserveAspectRatio','none');s.style.height=h+'px';return s}
+function el(tag,attrs,parent){const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const k in attrs)n.setAttribute(k,attrs[k]);if(parent)parent.appendChild(n);return n}
+function bands(s,h){
+  const g=el('g',{class:'gov'},s);
+  D.governments.forEach((gv,i)=>{const a=Math.max(x(yr(gv.start_date)),PADL),b=Math.min(x(yr(gv.end_date)),W-PADR);if(b<=a)return;
+    el('rect',{x:a,y:0,width:b-a,height:h,fill:i%2?css('--band-2'):css('--band')},g)});
+}
+function yr(d){const t=new Date(d);return t.getFullYear()+(t.getMonth()+t.getDate()/31)/12}
+function lane(id,question,note){
+  const row=document.createElement('div');row.className='lane';
+  row.innerHTML=`<div><h2>${question[0]}</h2><div class="q">${question[1]}</div><div class="n">${note||''}</div><div class="k" id="k-${id}"></div></div><div id="c-${id}"></div>`;
+  $('lanes').appendChild(row);return $('c-'+id);
+}
+function empty(c,text){c.innerHTML=`<div class="empty">${text}</div>`}
+function series(c,rows,key,{color='--series-1',label,unit='',bars=false,h=86}={}){
+  rows=rows.filter(r=>r[key]!=null);if(!rows.length){empty(c,'No data in the records for these years.');return}
+  const s=svg(h);bands(s,h);const mx=Math.max(...rows.map(r=>+r[key]))||1;const y=v=>h-14-(v/mx)*(h-26);
+  el('line',{x1:PADL,x2:W-PADR,y1:h-14,y2:h-14,stroke:css('--axis'),'stroke-width':1},s);
+  el('text',{x:PADL+2,y:10},s).textContent=fmt(mx)+unit;
+  if(bars){const bw=Math.max(4,(x(2003)-x(2002))*0.62);rows.forEach(r=>{const yy=y(+r[key]);el('rect',{x:x(+r.year+0.5)-bw/2,y:yy,width:bw,height:Math.max(1,h-14-yy),rx:2,fill:css(color)},s)})}
+  else{const d=rows.map((r,i)=>(i?'L':'M')+x(+r.year+0.5).toFixed(1)+','+y(+r[key]).toFixed(1)).join('');el('path',{d,fill:'none',stroke:css(color),'stroke-width':2,'stroke-linejoin':'round'},s)}
+  rows.forEach(r=>{const g=el('g',{class:'hit',tabindex:0},s);el('rect',{x:x(+r.year),y:0,width:x(+r.year+1)-x(+r.year),height:h,fill:'transparent'},g);
+    if(!bars)el('circle',{cx:x(+r.year+0.5),cy:y(+r[key]),r:3,fill:css(color)},g);
+    const html=`<b>${r.year}</b><br>${esc(label)}: ${fmt(+r[key])}${unit}`;g.addEventListener('mousemove',e=>showTip(e,html));g.addEventListener('mouseleave',hideTip);g.addEventListener('focus',e=>{const b=g.getBoundingClientRect();showTip({clientX:b.x+b.width/2,clientY:b.y},html)});g.addEventListener('blur',hideTip)});
+  axis(s,h);c.appendChild(s);
+}
+function axis(s,h){const g=el('g',{class:'axis'},s);for(let y=D.years[0];y<=D.years[1];y+=2){el('text',{x:x(y+0.5),y:h-2,'text-anchor':'middle'},g).textContent="'"+String(y).slice(2)}}
+function govStrip(){
+  const h=22,s=svg(h);bands(s,h);const g=el('g',{class:'gov'},s);
+  D.governments.forEach(gv=>{const a=Math.max(x(yr(gv.start_date)),PADL),b=Math.min(x(yr(gv.end_date)),W-PADR);if(b<=a)return;el('text',{x:(a+b)/2,y:15,'text-anchor':'middle'},g).textContent=GOV[gv.code]||gv.code});
+  const row=document.createElement('div');row.className='lane';row.innerHTML='<div><h2>Presidential terms</h2></div><div id="c-gov"></div>';$('lanes').appendChild(row);$('c-gov').appendChild(s);
+}
+function forceClass(m){const f=m.forces||{};if(!Object.keys(f).length)return['--neutral','not coded yet'];
+  if(f.assigns_money||f.assigns_responsible||f.assigns_other_resource||f.sets_route||f.committee_with_responsibilities||f.removes_or_reassigns||f.sanctions_or_controls)return['--series-1','gives money, a responsible or a route'];
+  if(f.defines)return['--series-3','defines'];return['--neutral','aspiration or discussion space only']}
+function normsLane(){
+  const c=lane('norm',['The plan and the norm','What was planned, decided and promised? Each mark is a norm, plan, CONPES or ruling; its size is the number of articles.'],'');
+  const ms=D.plan_and_norm.milestones;if(!ms.length){empty(c,'No norms loaded for this path.');return}
+  const h=150,s=svg(h);bands(s,h);
+  const lanes={development_plan:0,law:1,legislative_act:1,decree:2,conpes:3,resolution:4,circular:4,ruling:5,other:4,technical_norm:4,sector_plan:0};
+  const names=['Development plans','Laws','Decrees','CONPES','Resolutions and guidelines','Court rulings'];
+  names.forEach((n,i)=>{el('text',{x:PADL+2,y:14+i*22},s).textContent=n});
+  ms.forEach(m=>{const row=lanes[m.type]??4;const cx=x(yr(m.issued_on));const cy=10+row*22;const r=Math.min(9,3+Math.sqrt(m.provisions||1)/2.2);const [col,cls]=forceClass(m);
+    const g=el('g',{class:'hit',tabindex:0,role:'button','aria-label':`${m.type} ${m.number} of ${m.year}`},s);
+    el('circle',{cx,cy,r:r+5,fill:'transparent'},g);el('circle',{cx,cy,r,fill:css(col),stroke:css('--surface-1'),'stroke-width':2},g);
+    const html=`<b>${esc(m.type.replace('_',' '))} ${esc(m.number)} of ${m.year}</b><br>${esc((m.title||'').slice(0,160))}<br><span style="color:${css('--text-muted')}">${cls} · click to read</span>`;
+    g.addEventListener('mousemove',e=>showTip(e,html));g.addEventListener('mouseleave',hideTip);g.addEventListener('click',()=>open(m));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(m)}})});
+  axis(s,h);c.appendChild(s);
+  $('k-norm').innerHTML=[['--series-1','gives money, a responsible or a route'],['--series-3','defines'],['--neutral','aspiration only, or not coded yet']].map(([v,t])=>`<span class="key"><span class="sw" style="background:${css(v)}"></span>${t}</span>`).join('<br>');
+  const st=D.plan_and_norm.objective_status;if(st.length){const eff=st.filter(r=>r.status==='effective').reduce((a,r)=>a+(+r.n),0),asp=st.filter(r=>r.status!=='effective').reduce((a,r)=>a+(+r.n),0);
+    c.parentElement.querySelector('.n').textContent=`${eff} effective objectives and ${asp} aspirations coded so far.`}
+}
+function open(m){
+  const p=$('panel');const ex=m.excerpts||[];
+  p.innerHTML=`<h3>${esc(m.type.replace('_',' '))} ${esc(m.number)} of ${m.year}${m.government?' · '+(GOV[m.government]||m.government):''}</h3><div>${esc(m.title)}</div>
+   <p class="muted">${m.provisions} articles or parts · <a href="${esc(m.source_url)}" target="_blank" rel="noopener">official text</a></p>
+   ${ex.length?ex.map(e=>`<div><span class="tag">${esc(e.label)}</span>${String(e.forces||'').split(',').filter(Boolean).map(f=>`<span class="tag">${esc(FORCE[f]||f)}</span>`).join('')}
+     <blockquote>${esc(e.text)}</blockquote>${e.responsibles?`<div class="muted">Who must act: ${esc(e.responsibles)}</div>`:''}${e.defines?`<div class="muted">Defines: ${esc(e.defines)}</div>`:''}</div>`).join(''):'<p class="muted">Not coded yet.</p>'}
+   <p><a href="#" onclick="document.getElementById('panel').style.display='none';return false">Close</a></p>`;
+  p.style.display='block';p.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function discussionLane(){
+  const c=lane('disc',['The discussion','What was debated or evaluated, where, and about which norm?'],'Where the speakers and their outcome are coded, the mark tells whether the proposal reached the norm.');
+  const ds=D.discussion;if(!ds.length){empty(c,'No discussion documents linked to this path yet.');return}
+  const h=70,s=svg(h);bands(s,h);const BR={legislative:['--series-1','Congress, assemblies, councils'],control:['--series-2','control bodies'],executive:['--series-3','government and planning'],judicial:['--neutral','courts'],none:['--neutral','outside the State']};
+  const seen={};ds.forEach(d=>{if(!d.year)return;const k=d.year;seen[k]=(seen[k]||0)+1;const cx=x(+d.year+0.5),cy=h-20-(seen[k]-1)*11;const [col]=BR[d.branch]||BR.none;
+    const g=el('g',{class:'hit',tabindex:0},s);el('rect',{x:cx-6,y:cy-6,width:12,height:12,fill:'transparent'},g);el('rect',{x:cx-4,y:cy-4,width:8,height:8,rx:2,fill:css(col),opacity:d.has_text?1:.45},g);
+    const html=`<b>${esc(d.kind.replace('_',' '))}, ${d.year}</b><br>${esc((d.title||'').slice(0,140))}<br>${esc(d.venue)} · ${esc(d.relation)} ${esc(d.norms)}${d.has_text?'':'<br><i>text not open</i>'}`;
+    g.addEventListener('mousemove',e=>showTip(e,html));g.addEventListener('mouseleave',hideTip);g.addEventListener('click',()=>window.open(d.source_url,'_blank','noopener'))});
+  axis(s,h);c.appendChild(s);
+  $('k-disc').innerHTML=Object.values(BR).slice(0,4).map(([v,t])=>`<span class="key"><span class="sw" style="background:${css(v)}"></span>${t}</span>`).join('<br>')+'<br>faded: text not open';
+}
+function responsibleLane(){
+  const c=lane('resp',['Who had to do it','Which offices the norms make responsible, and what kind of action each one owes.'],'');
+  const es=D.responsible.entities;if(!es.length){empty(c,'Responsibilities not coded yet.');}
+  else{const top=Object.values(es.reduce((a,e)=>{(a[e.name]=a[e.name]||{name:e.name,first:e.first_year,last:e.last_year,n:0,acts:new Set()});const t=a[e.name];t.n+=+e.responsibilities;t.first=Math.min(t.first,e.first_year);t.last=Math.max(t.last,e.last_year);if(e.action_type)t.acts.add(e.action_type);return a},{})).sort((a,b)=>b.n-a.n).slice(0,10);
+    const h=top.length*18+16,s=svg(h);bands(s,h);
+    top.forEach((t,i)=>{const y=6+i*18;const a=x(t.first),b=Math.max(x(t.last+1),a+6);el('rect',{x:a,y,width:b-a,height:10,rx:2,fill:css('--series-1')},s);
+      const lbl=el('text',{x:Math.min(b+4,W-260),y:y+9},s);lbl.textContent=`${t.name.slice(0,60)} (${[...t.acts].join(', ')||'responsible'})`});
+    axis(s,h);c.appendChild(s);}
+  const cert=D.responsible.certified;if(cert.length){const d=document.createElement('div');c.appendChild(d);series(d,cert,'certified_entities',{label:'education authorities certified to run schools',h:60,color:'--series-3'})}
+  const cm=D.responsible.committees;if(cm.length)c.parentElement.querySelector('.n').textContent=`${cm.length} committees with responsibilities under close follow-up.`;
+}
+function moneyLane(){
+  const c=lane('money',['The money','How much went into this path each year: investment projects funded, and contracts signed (pesos of each year).'],'');
+  const pr=D.money.projects,ct=D.money.contracts;
+  const byYear={};ct.forEach(r=>{byYear[r.year]=(byYear[r.year]||0)+(+r.value||0)});const crow=Object.entries(byYear).map(([year,value])=>({year:+year,value}));
+  const a=document.createElement('div'),b=document.createElement('div');c.appendChild(a);c.appendChild(b);
+  if(pr.length)series(a,pr,'amount',{label:'investment projects, money in force',bars:true,h:70});else empty(a,'Investment projects not loaded yet.');
+  series(b,crow,'value',{label:'school-service contracts signed',bars:true,color:'--series-2',h:70});
+  $('k-money').innerHTML=`<span class="key"><span class="sw" style="background:${css('--series-1')}"></span>investment projects</span><br><span class="key"><span class="sw" style="background:${css('--series-2')}"></span>contracts (SECOP I and II)</span>`;
+}
+function executionLane(){
+  const c=lane('exec',['How it was contracted','Share of the year\'s contract value awarded directly, without competition, and share that went to the five largest contractors.'],'');
+  const mod=D.execution.modality||[],con=D.execution.concentration||[];if(!mod.length){empty(c,'No contracts for this path.');return}
+  const tot={},dir={};mod.forEach(r=>{tot[r.year]=(tot[r.year]||0)+(+r.value||0);if(r.kind==='direct_award')dir[r.year]=(dir[r.year]||0)+(+r.value||0)});
+  const rows=Object.keys(tot).map(y=>({year:+y,direct:tot[y]?(dir[y]||0)/tot[y]*100:null}));const a=document.createElement('div'),b=document.createElement('div');c.appendChild(a);c.appendChild(b);
+  series(a,rows,'direct',{label:'value awarded directly',unit:'%',h:64});
+  series(b,con.map(r=>({year:r.year,top5:r.top5_share*100})),'top5',{label:'value to the five largest contractors',unit:'%',color:'--series-2',h:64});
+  $('k-exec').innerHTML=`<span class="key"><span class="sw" style="background:${css('--series-1')}"></span>direct award</span><br><span class="key"><span class="sw" style="background:${css('--series-2')}"></span>top five contractors</span>`;
+}
+function controlLane(){
+  const c=lane('ctrl',['Who watched, and what they found','Disciplinary sanctions in force by year they took effect, and people investigated by the Attorney General for crimes against the public administration, by year of the facts. All sectors.'],'');
+  const a=document.createElement('div'),b=document.createElement('div');c.appendChild(a);c.appendChild(b);
+  series(a,D.control.sanctions,'sanctions',{label:'disciplinary sanctions',bars:true,h:60});
+  series(b,D.control.proceedings,'persons',{label:'people investigated',bars:true,color:'--series-2',h:60});
+  const im=D.control.impunity||[];if(im.length){const t=im.filter(r=>GOV[r.government]).map(r=>`${GOV[r.government]} ${(r.conviction_rate*100).toFixed(1)}%`).join(' · ');c.parentElement.querySelector('.n').textContent='Share convicted, by government of the facts: '+t+'. Recent cases have had less time to reach trial.'}
+}
+function resultLane(){
+  const c=lane('res',['What came of it','Net enrolment and dropout (municipal average), and how many students sat the Saber 11 exam.'],'');
+  const a=document.createElement('div'),b=document.createElement('div'),d=document.createElement('div');c.appendChild(a);c.appendChild(b);c.appendChild(d);
+  series(a,D.result.enrolment,'net_enrolment',{label:'net enrolment',unit:'%',h:60});
+  series(b,D.result.enrolment,'dropout',{label:'dropout',unit:'%',color:'--series-2',h:60});
+  series(d,D.result.takers,'takers',{label:'Saber 11 takers',color:'--series-3',h:60});
+}
+function violenceLane(){
+  const c=lane('viol',['Violence at the same time','Average violence index of the municipalities, and municipalities where two independent sources agree there was forced displacement.'],'A coincidence to explain with the case, not a cause.');
+  const a=document.createElement('div'),b=document.createElement('div');c.appendChild(a);c.appendChild(b);
+  series(a,D.violence.index,'violence_index',{label:'violence index (mean)',h:60});
+  series(b,D.violence.displacement,'municipalities',{label:'municipalities with agreed displacement',bars:true,color:'--series-2',h:60});
+}
+function glossary(){
+  const g=[['Path','The route money and duties follow to reach schools: here, school feeding (the PAE).'],['PAE','Programa de Alimentación Escolar, the school feeding programme.'],['CONPES','National Council for Economic and Social Policy: its documents set policy and split the school-feeding money.'],['SGP','Sistema General de Participaciones, the money the nation transfers to departments and municipalities.'],['Certified education authority','A department or municipality that runs its own schools (Law 715 of 2001).'],['SECOP','The public procurement record (I up to its replacement, II since 2015).'],['Direct award','A contract given without competition.'],['Committee that answers for something','A committee a norm makes responsible for a result; one that only discusses is a discussion space.'],['Aspiration','An objective with no money, no responsible office and no route.']];
+  $('gloss').innerHTML=g.map(([t,d])=>`<dt>${t}</dt><dd>${d}</dd>`).join('');
+  $('table').innerHTML='<table><tr><th>Date</th><th>Norm</th><th>Title</th><th>Articles</th><th>Coded forces</th></tr>'+D.plan_and_norm.milestones.map(m=>`<tr><td>${m.issued_on}</td><td><a href="${esc(m.source_url)}" target="_blank" rel="noopener">${esc(m.type.replace('_',' '))} ${esc(m.number)}</a></td><td>${esc((m.title||'').slice(0,120))}</td><td>${m.provisions}</td><td>${Object.entries(m.forces||{}).map(([k,v])=>esc(FORCE[k]||k)+' '+v).join('; ')}</td></tr>`).join('')+'</table>';
+}
+const path=new URLSearchParams(location.search).get('path')||'school_feeding';
+fetch(`data/${encodeURIComponent(path)}.json`).then(r=>r.json()).then(d=>{D=d;
+  const y0=D.years[0],y1=D.years[1]+1;x=v=>PADL+(v-y0)/(y1-y0)*(W-PADL-PADR);
+  const nice=D.name.replace(/_/g,' ');$('title').textContent=`${nice[0].toUpperCase()+nice.slice(1)} in Colombia, ${D.years[0]}-${D.years[1]}: the path laid down and the path walked`;document.title='Trajectory map: '+nice;
+  govStrip();discussionLane();normsLane();moneyLane();responsibleLane();executionLane();controlLane();resultLane();violenceLane();glossary();
+}).catch(e=>{$('lanes').innerHTML='<div class="empty">The data for this map could not be read.</div>';console.error(e)});
+</script>
+</body>
+</html>

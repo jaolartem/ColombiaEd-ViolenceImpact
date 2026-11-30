@@ -1,29 +1,43 @@
 # Work plan: from the path laid down to the path walked
 
-Approved by the researcher on 2026-11-30. The Spanish original is in the shared project folder,
-`entregas\plan_2026-11-30.md`.
+Approved by the researcher on 2026-11-30 and extended on 2026-11-30 with decisions 86–93 (proposals P20–P27, from a
+full reading of Lozano Ayala, 2008, *Aspectos sobre política pública*). The Spanish originals are in the shared
+project folder, `entregas\`.
+
+The core of the model comes from Lozano Ayala (2008) (decision 93): the objective as a desired state with assigned
+resources, the typology of objectives, the principle of symmetry, the space of controversy with its venues, the
+matrix of contracts and the trajectory maps. The project's own contribution is the scale, the question of violence,
+the nested design, coding the normative force, the chain of derivation and the crossing with public registers.
 
 ## Order of work
 
-1. **Close the previous plan** (section 0) without opening anything new in its phases.
-2. **Bring the pending requests** from the Claude.ai project (section 2) into the current plan.
-3. **Run phase N**, the normative logic (section 3). It is the base of everything that follows.
-4. **Redesign the deliverables as trajectory maps** (section 6), linked to all the information.
+1. **Close the previous plan** (section 0), in the background.
+2. **Apply the model of decisions 86–93** (section 1b) before any provision is coded.
+3. **Run phase N**, the normative logic (section 3), school feeding first.
+4. **From the promise to the contract**, the formal against the real network (P13), the index of contracting logics
+   (P8), councils and Congress (P5–P7).
+5. **The deliverables as trajectory maps** (section 6).
 
 ## 0. Closing the previous plan
 
-| Piece | What is left |
+| Piece | State |
 |---|---|
-| B1, typed tables | Finish loading SECOP II processes and contracts |
-| B1, raw download | Finish SECOP Integrado (`rpmr-utcd`) and the three SECOP I file listings, then move what was downloaded to E: onto the Drive (I:) |
-| B2, SECOP I | Build the parties with stable ids, adding the SECOP I contractors |
-| B3, SECOP I | Build `SchoolServiceContracts` with the measured classifier over SECOP Integrado |
-| B4, SECOP I | Run interventoria linking over SECOP I |
-| B5 | Run the influence groups once the contracts are loaded; run politics again to link more parties |
-| B1b | Start the SECOP I evidence copies once the listings are complete |
-| E | Run phase E again, with the school-closure candidate fixed and the influence descriptives |
-| Record | Load decisions 77 onwards into the database; update the inconsistencies document and the data dictionary; push |
+| B1, typed tables | SECOP II contracts loading; processes, bidders, events and fines loaded |
+| B1, raw download | SECOP Integrado (`rpmr-utcd`) complete, 23,131,764 rows; move E: to I: once the backup session is told |
+| B2–B5, E | The chain runs once the contracts are loaded: parties → secop → oversight → politics → influence → phase E |
+| B1b | SECOP I evidence copies running |
+| Record | Decisions up to 93 in the database; inconsistencies document and dictionary after the chain |
 | Portfolio | Replaced by the trajectory maps (section 6) |
+
+## Phase N, state
+
+| Step | State |
+|---|---|
+| N2, N2b (model) | Applied: decisions 85 to 92 in `State_Action` |
+| N3, N3b (inventories) | 162 norms (137 verified), 34 discussion documents, 44 gaps |
+| N4 (texts) | 137 norms, 15,133 provisions, 328 amendments; CONPES and plan bases in parts; rulings split by their RESUELVE |
+| Discussion documents | 34 loaded with 19 venues and 40 norm links; 20 with text, 14 gaps (subscription site or the server refused) |
+| N5 (coding) | School feeding: 666 provisions in 27 batches, coded by the assistant; the other paths follow |
 
 ## Context
 
@@ -40,7 +54,7 @@ text of each one:
 
 | What | Question it answers | Table |
 |---|---|---|
-| **Objective** | What future state is sought? | `Objectives`, typed by the seven kinds of change of the researcher's thesis: coverage, financing criteria, definitions, intervention instruments, processes, responsibles, times and deadlines |
+| **Objective** | What future state is sought? | `Objectives`, typed by the seven kinds of change of the researcher's thesis, after Lozano Ayala (2008): coverage, financing criteria, definitions, intervention instruments, processes, responsibles, times and deadlines |
 | **Resource** | What is put in to reach it, how much, from whom to whom? | `Resources`: money, staff, time, authority, information, infrastructure |
 | **Responsible** | Which concrete entity must do it, how far, and where does another's begin? | `Responsibilities` → `StateEntities` |
 | **Problem** (optional) | What uncomfortable fact does the norm want to solve, and how does it explain it? | `Problems` |
@@ -134,6 +148,22 @@ assistant), so the agreement between the two can be measured.
    The decision structure itself is modelled as entities with responsibilities, when a norm gives them some (CONPES,
    CONFIS, the royalties OCAD, the territorial planning councils, the school-feeding committees), so that it shows
    which body decides what, who sits on it, and where it crosses another.
+
+## 1b. After Lozano (2008): decisions 86–93
+
+| Decision | What it adds | Where |
+|---|---|---|
+| 86 (P20) | A force of its own: the provision **sanctions or controls**; it makes an objective when it names who does | `ExcerptForces`, `DiscourseExcerptForces` |
+| 87 (P21) | The network goes down to the **organisational unit** (a directorate inside a ministry), with its literal functional profile; each responsibility has its **kind of action** (execute, coordinate, finance, control or oversee, resolve complaints); the **relations** a provision sets between entities | `StateEntities.parent_entity_id`, `functional_profile`, `source_provision_id`; `Responsibilities.action_type`; `EntityRelations`; view `CommitteeFollowUp` |
+| 88 (P22) | Each objective's **target population** (with the definition that fixes who belongs, and gender when the norm distinguishes) and **territorial scope** | `ObjectivePopulations`, `Objectives.territorial_scope` |
+| 89 (P23) | The **space of controversy**: the venue with its nature, branch, location and profile; who took part; the interest group each speaker represents; the **outcome** of each proposal (reached the norm, negotiated, neutralised) | `DiscourseVenues`, `DiscourseParticipants`, `DiscourseSpeakers.interest_group`, `DiscourseExcerptCodings.outcome` |
+| 90 (P24) | The whole **problem**: consequences, expected impacts, proposed solution, stage (design or implementation), implementation type and who must solve it | `Problems` |
+| 91 (P25) | Each **investment project year by year** (unit, amount, funding sources, beneficiaries, scope, objectives, results, progress and limits) and each **goal's observed value** year by year | `InvestmentProjectYears`, `InvestmentProjectFunding`, `ObjectiveIndicatorValues` |
+| 92 (P26) | **Court rulings** enter as norms through their orders; **State documents that are not norms** (management reports, diagnoses, booklets, manuals, guides) are recorded with their place of production | `Norms` (type `ruling`), `StateDocuments` |
+| 93 (P27) | The register and the articles **cite Lozano Ayala (2008)** for what is his | `Research_Design.Decisions` (7, 33, 68, 70, 85 carry the citation) |
+
+The codebook (`research/norms/coding/codebook.md`) and the loader (`panel/norm_coding.py`) carry all of it; the
+loader rejects whole any excerpt that is not literal or uses a code outside its catalogue.
 
 ## 2. The requests from the Claude.ai project
 

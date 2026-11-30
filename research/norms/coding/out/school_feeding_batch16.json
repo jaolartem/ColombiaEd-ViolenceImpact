@@ -1,0 +1,1984 @@
+[
+ {
+  "provision_id": 15349,
+  "excerpts": [
+   {
+    "text": "ORDENAR a la Alcaldía Municipal de Ventaquemada (Boyacá) y al Departamento\nde Boyacá y al Ministerio de Educación que, en el término de diez (10) días\nhábiles siguientes a la notificación de esta providencia, en ejercicio de sus\ncompetencias constitucionales y legales, adopten las medidas técnicas,\nadministrativas y financieras pertinentes",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "The protected students reach school transport without paying for it, on the way to and from school.",
+     "type": "financing_criteria",
+     "path": "school_transport",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "students protected by the tutela",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Municipio de Ventaquemada",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Adopt technical, administrative and financial measures so the protected students use school transport free of charge.",
+      "scope": "within 10 working days of notification",
+      "boundary": "within its constitutional and legal competences"
+     },
+     {
+      "entity": "Departamento de Boyacá",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Adopt technical, administrative and financial measures so the protected students use school transport free of charge.",
+      "scope": "within 10 working days of notification",
+      "boundary": "within its constitutional and legal competences"
+     },
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Adopt technical, administrative and financial measures so the protected students use school transport free of charge.",
+      "scope": "within 10 working days of notification",
+      "boundary": "within its constitutional and legal competences"
+     }
+    ],
+    "note": "Order Segundo; the order names the municipality as Alcaldía Municipal de Ventaquemada."
+   },
+   {
+    "text": "ORDENAR a la Institución Educativa San Antonio de Padua, ubicada en\nVentaquemada (Boyacá) que, inmediatamente después de la notificación de esta\nSentencia, se abstenga de realizar cobro periódico y obligatorio por concepto\nde alimentación escolar o por cualquier otro criterio similar",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "No periodic, compulsory charge for school feeding is made to the protected students, their parents or guardians, or the other students of the school.",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "students of the school",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Institución Educativa San Antonio de Padua",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Abstain from any periodic and compulsory charge for school feeding or similar concept.",
+      "scope": "the protected students, their parents or guardians and all other students of the school",
+      "boundary": "immediately after notification"
+     }
+    ],
+    "note": "Order Tercero."
+   }
+  ]
+ },
+ {
+  "provision_id": 15350,
+  "excerpts": [
+   {
+    "text": "en el término de 7 días hábiles siguientes a la notificación de\nesta sentencia, primero, identifique el concepto del médico tratante en que se\nhubiere determinado la dieta especial que requiere la menor de edad",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "EPS Sanitas",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Identify the treating physician's concept on the special diet the child needs and, with the guardian's authorisation, send it to the department and the municipality so the school menu is adapted.",
+      "scope": "within 7 working days of notification",
+      "boundary": null
+     }
+    ],
+    "note": "EPS Sanitas is a private health insurer; no kind in the catalogue fits, coded as agency. Diagnosis and child's name left out."
+   }
+  ]
+ },
+ {
+  "provision_id": 15351,
+  "excerpts": [
+   {
+    "text": "ORDENAR al\nDepartamento de Boyacá y al Municipio de Ventaquemada (Boyacá) que, en el\ntérmino de 3 días hábiles, siguientes a la recepción del concepto médico de que\ntrata el anterior numeral, si aún no lo han hecho, adelanten las gestiones\ntécnicas, administrativas y financieras para que",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "The menu cycle supplied to the protected student is adapted to her diagnosis according to the treating physician's concept.",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "student protected by the tutela",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Departamento de Boyacá",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out the technical, administrative and financial steps to adapt the school menu cycle to the student's medical concept.",
+      "scope": "within 3 working days of receiving the medical concept",
+      "boundary": null
+     },
+     {
+      "entity": "Municipio de Ventaquemada",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out the technical, administrative and financial steps to adapt the school menu cycle to the student's medical concept.",
+      "scope": "within 3 working days of receiving the medical concept",
+      "boundary": null
+     }
+    ],
+    "note": "Order Quinto."
+   }
+  ]
+ },
+ {
+  "provision_id": 15352,
+  "excerpts": [
+   {
+    "text": "COMPULSAR COPIAS de la presente sentencia y del expediente T-6.807.844 a la\nProcuraduría General de la Nación, al Ministerio de Educación Nacional y a la\nFiscalía General de la República, en procura de que se determine si existe\nlugar a iniciar investigaciones por la supuesta gestión irregular del Programa\nde Alimentación Escolar (PAE) en la Institución Educativa San Antonio de Padua\nde Ventaquemada y, en caso de constatar viabilidad de la misma, proceder de\nconformidad.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Procuraduría General de la Nación",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Determine whether to open investigations into the alleged irregular management of the PAE in the school and proceed accordingly.",
+      "scope": "Institución Educativa San Antonio de Padua",
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Determine whether to open investigations into the alleged irregular management of the PAE in the school and proceed accordingly.",
+      "scope": "Institución Educativa San Antonio de Padua",
+      "boundary": null
+     },
+     {
+      "entity": "Fiscalía General de la Nación",
+      "kind": "court",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Determine whether to open investigations into the alleged irregular management of the PAE in the school and proceed accordingly.",
+      "scope": "Institución Educativa San Antonio de Padua",
+      "boundary": null
+     }
+    ],
+    "note": "Order Sexto. The ruling says 'Fiscalía General de la República'; coded under its official name, kind court (judicial branch)."
+   }
+  ]
+ },
+ {
+  "provision_id": 11806,
+  "excerpts": [
+   {
+    "text": "d. Haber sido objeto de incumplimiento contractual o de imposición de dos (2) o más multas, con una o varias entidades, cuando se trate de contratos cuyo objeto esté relacionado con el Programa de Alimentación Escolar. Esta inhabilidad se extenderá por un término de diez (10) años",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "objective": {
+     "statement": "Contractors with a breach or two or more fines in contracts related to the PAE are barred from contracting with the State for ten years.",
+     "type": "processes",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Literal d, added by Law 2195 of 2022. The inhability operates by law through the Registro Único de Proponentes; the provision names no sanctioning entity, so no responsibility is coded."
+   }
+  ]
+ },
+ {
+  "provision_id": 12111,
+  "excerpts": [
+   {
+    "text": "Créase la unidad administrativa especial de alimentación escolar, como una entidad adscrita al Ministerio de Educación Nacional, con autonomía administrativa, personería jurídica y patrimonio independiente",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "creates"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "resources": [
+     {
+      "type": "authority",
+      "description": "Administrative autonomy, legal personality and independent patrimony",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ],
+    "note": "The unit is attached (adscrita) to the Ministry; coded as reports_to."
+   },
+   {
+    "text": "tendrá como objeto fijar y desarrollar la política en materia de alimentación escolar",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set and develop school feeding policy.",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "1) Fortalecer los esquemas de financiación del Programa de Alimentación Escolar",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "PAE financing schemes are strengthened.",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Pursue specific objective 1: PAE financing schemes are strengthened.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "2) Definir esquemas para promover la transparencia en la contratación del Programa de Alimentación Escolar",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Schemes promoting transparency in PAE contracting are defined.",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Pursue specific objective 2: Schemes promoting transparency in PAE contracting are defined.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "3) Ampliar su cobertura y garantizar la continuidad con criterios técnicos de focalización",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "PAE coverage is expanded and its continuity guaranteed with technical targeting criteria.",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Pursue specific objective 3: PAE coverage is expanded and its continuity guaranteed with technical targeting criteria.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "4) Garantizar la calidad e inocuidad de la alimentación escolar",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Quality and safety of school food are guaranteed.",
+     "type": "intervention_instruments",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Pursue specific objective 4: Quality and safety of school food are guaranteed.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5) Proponer modelos de operación para fortalecer la territorialidad en esta materia",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Operation models that strengthen the territorial dimension of school feeding are proposed.",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Pursue specific objective 5: Operation models that strengthen the territorial dimension of school feeding are proposed.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El patrimonio de la entidad estará integrado por fuentes del Presupuesto General de la Nación, fuentes locales y otras fuentes.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Patrimony of the unit from the General Budget of the Nation, local sources and other sources",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   },
+   {
+    "text": "La Unidad estará administrada y dirigida por un gerente de libre nombramiento y remoción del Presidente de la República, por un consejo directivo, integrado por el Ministro de Educación, quien lo presidirá",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Consejo Directivo de la Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Administer and direct the unit together with its manager.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Consejo Directivo de la Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "committee",
+      "from_level": "national",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "supervises"
+     },
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Consejo Directivo de la Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "The manager is freely appointed by the President; the Minister of Education presides the board."
+   },
+   {
+    "text": "La entidad deberá entrar en funcionamiento en el año 2020.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "The school feeding unit starts operating in 2020.",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": 2020,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 10871,
+  "excerpts": [
+   {
+    "text": "establecer condiciones e instrumentos de abastecimiento alimentario para que todos los programas públicos de suministro y distribución de alimentos promuevan la participación de pequeños productores locales y productores locales agropecuarios cuyos sistemas productivos pertenezcan a la Agricultura Campesina, Familiar y Comunitaria<1>, o de sus organizaciones legalmente constituidas.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "All public food supply and distribution programmes promote the participation of small local producers and producers of family, peasant and community agriculture.",
+     "type": "intervention_instruments",
+     "path": "local_procurement",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "small local agricultural producers",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "family, peasant and community agriculture producers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Law 2046 of 2020 sets local purchase rules for every public food programme, the PAE among them."
+   }
+  ]
+ },
+ {
+  "provision_id": 10872,
+  "excerpts": [
+   {
+    "text": "Los mecanismos, condiciones e instrumentos que promuevan o establezcan la participación de pequeños productores agropecuarios pertenecientes a comunidades étnicas o de productores agropecuarios pertenecientes a comunidades étnicas cuyo sistema productivo pertenezca a la Agricultura Campesina, Familiar o Comunitaria<1> en el mercado de compras públicas locales de alimentos, harán parte de normas específicas para cada una de estas comunidades, las cuales serán consultadas previamente a fin de respetar sus usos y costumbres, así como sus derechos colectivos",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Participation of agricultural producers from ethnic communities in local public food purchases is governed by specific norms consulted beforehand with each community.",
+     "type": "intervention_instruments",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "small agricultural producers from ethnic communities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 10873,
+  "excerpts": [
+   {
+    "text": "Las disposiciones que aquí se establecen, serán obligatorias para las entidades públicas del nivel nacional, departamental, distrital, municipal, sociedades de economía mixta, y entidades privadas que manejen recursos públicos y operen en el territorio nacional, que demanden de forma directa o a través de interpuesta persona, alimentos para el abastecimiento y para suministro de productos de origen agropecuario, cumpliendo con los requisitos sanitarios que establezca la normatividad vigente.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "sujetos obligados de la Ley 2046 de 2020",
+     "meaning": "National, departmental, district and municipal public entities, mixed-economy companies and private entities managing public resources that demand food for supply, directly or through a third party, meeting the sanitary requirements in force."
+    },
+    "note": "Law 2046 of 2020 sets local purchase rules for every public food programme, the PAE among them."
+   }
+  ]
+ },
+ {
+  "provision_id": 10874,
+  "excerpts": [
+   {
+    "text": "Agricultura Campesina, Familiar y Comunitaria (ACFC)<1>: Sistema de producción y organización gestionado y operado por mujeres, hombres, familias, y comunidades campesinas, indígenas, negras, afrodescendientes, raizales y palenqueras que conviven en los territorios rurales del país.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Agricultura Campesina, Familiar y Comunitaria (ACFC)",
+     "meaning": "A production and organisation system managed and operated by women, men, families and peasant, indigenous, black, Afro-descendant, raizal and palenquero communities living in the country's rural territories."
+    }
+   },
+   {
+    "text": "Pequeño Productor: Se consideran pequeños productores aquellas personas naturales que cumplan con los requisitos consagrados en el artículo 2.1.2.2.8 del Decreto número 1071 de 2015, modificado por el artículo 1o del Decreto número 691 de 2018, o la norma que los modifique o los sustituya.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Pequeño Productor",
+     "meaning": "Natural persons meeting the requirements of article 2.1.2.2.8 of Decree 1071 of 2015, as amended by Decree 691 of 2018, or the norm replacing it."
+    }
+   },
+   {
+    "text": "Circuitos cortos de comercialización: Forma de comercio basada en la venta directa de productos frescos o de temporada, sin intermediario o reduciendo al mínimo la intermediación entre productores y consumidores.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Circuitos cortos de comercialización",
+     "meaning": "Trade based on direct sale of fresh or seasonal products without intermediaries or with minimal intermediation between producers and consumers."
+    }
+   },
+   {
+    "text": "Compra local de alimentos: Es la acción de adquirir uno o varios alimentos ofrecidos por pequeños productores agropecuarios y productores cuyos sistemas productivos pertenezcan a la Agricultura Campesina, Familiar y Comunitaria<1>, o de sus organizaciones legalmente constituidas dentro de la zona geográfica para la compra local de alimentos que cumplan con los requisitos sanitarios en materia de calidad e inocuidad.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Compra local de alimentos",
+     "meaning": "Buying food offered by small agricultural producers and family, peasant and community agriculture producers or their legally constituted organisations within the geographic zone for local purchase, meeting sanitary quality and safety requirements."
+    }
+   },
+   {
+    "text": "Sistema Participativo de Garantía (SPG): Sistemas de garantía desarrollados a través de la relación y participación directa entre los productores, los consumidores, y otros miembros de la comunidad, quienes verifican, entre sí el origen y la condición de los productos agroecológicos, y a través del sistema, garantizan la producción, comercialización y consumo de estos productos en el mercado local y regional.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Sistema Participativo de Garantía (SPG)",
+     "meaning": "Guarantee systems built on direct participation of producers, consumers and community members, who verify among themselves the origin and condition of agroecological products in local and regional markets."
+    }
+   },
+   {
+    "text": "Zona geográfica para la compra pública local de alimentos: Es la extensión de territorio dentro de la cual son producidos, comercializados y consumidos alimentos primarios y transformados, provenientes de pequeños productores, agropecuarios y productores cuyos sistemas productivos pertenezcan a la Agricultura Campesina, Familiar y Comunitaria<1>, o de sus organizaciones y destinados a los programas institucionales de los sujetos de que trata el artículo 3 de la presente ley.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Zona geográfica para la compra pública local de alimentos",
+     "meaning": "The territory within which primary and processed food from small producers and family, peasant and community agriculture producers is produced, traded and consumed and destined to the institutional programmes of the entities in article 3."
+    }
+   },
+   {
+    "text": "Comité intersectorial e interinstitucional departamental de derecho a la alimentación de seguridad alimentaria y nutricional: Es una instancia para el diseño, formulación, concentración, coordinación, implementación y seguimiento de la política pública de seguridad alimentaria y nutricional de un departamento.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Comité intersectorial e interinstitucional departamental de derecho a la alimentación de seguridad alimentaria y nutricional",
+     "meaning": "A body for designing, formulating, coordinating, implementing and following up a department's food and nutrition security policy."
+    }
+   },
+   {
+    "text": "Zonas más Afectadas por el Conflicto Armado (Zomac): Es el conjunto de municipios que sean considerados como más afectados por el conflicto armado, definidos por el Decreto número 1650 de 2017, o aquellas normas que lo sustituyan, modifiquen o complementen.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Zonas más Afectadas por el Conflicto Armado (Zomac)",
+     "meaning": "The municipalities considered most affected by the armed conflict, as defined by Decree 1650 of 2017 or the norms replacing it."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 10875,
+  "excerpts": [
+   {
+    "text": "Créase la Mesa Técnica Nacional de Compras Públicas Locales de Alimentos, como instancia articuladora de la política de compras públicas locales de alimentos.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Articulate the local public food purchase policy.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "kind": "committee",
+      "level": "national",
+      "event": "creates"
+     }
+    ],
+    "note": "Coded as a committee with responsibilities because the law tasks it with certifying supply shortfalls (art. 7) and reporting to Congress (art. 12)."
+   },
+   {
+    "text": "El Gobierno Nacional, a través del Ministerio de Agricultura y Desarrollo Rural, reglamentará en un término no mayor a seis (6) meses contados a partir de la entrada en vigencia de la presente ley las disposiciones para la conformación y funcionamiento de la Mesa Técnica Nacional de Compras Públicas Locales de Alimentos.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "The make-up and functioning of the national technical table on local public food purchases are regulated within six months.",
+     "type": "times_and_deadlines",
+     "path": "local_procurement",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Agricultura y Desarrollo Rural",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate the make-up and functioning of the national technical table.",
+      "scope": null,
+      "boundary": "within six months of the law's entry into force"
+     }
+    ],
+    "note": "Law 2046 of 2020 sets local purchase rules for every public food programme, the PAE among them."
+   },
+   {
+    "text": "deberá incluir un mecanismo que garantice la participación paritaria de hombres y mujeres representantes de las organizaciones de pequeños productores, de agricultura familiar y campesinas y agrarias de carácter nacional.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Delegations to the national technical table are elected with equal participation of men and women representing small producer, family farming, peasant and agrarian organisations.",
+     "type": "processes",
+     "path": "local_procurement",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "representatives of small producer and peasant organisations",
+       "definition_term": null,
+       "gender": "women"
+      },
+      {
+       "group": "representatives of small producer and peasant organisations",
+       "definition_term": null,
+       "gender": "men"
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Agricultura y Desarrollo Rural",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Include in the regulation a mechanism guaranteeing gender parity in the election of delegations.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 10877,
+  "excerpts": [
+   {
+    "text": "El Gobierno nacional diseñará e implementará planes, programas y acciones pedagógicas y de seguimiento para capacitar a Alcaldías, Gobernaciones y participantes de los espacios territoriales de articulación definidos por la Mesa Técnica Nacional de Compras Públicas Locales de Alimentos, así como a pequeños productores y productores de la Agricultura Campesina, Familiar o Comunitaria<1> y organizaciones en los siguientes ejes temáticos",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Mayors' offices, governorships, territorial articulation spaces, small producers and their organisations are trained in food sovereignty, agroecology, food loss, fair trade, sanitary norms and project management.",
+     "type": "intervention_instruments",
+     "path": "local_procurement",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "small local agricultural producers",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "family, peasant and community agriculture producers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design and implement pedagogical and follow-up plans, programmes and actions to train territorial authorities and producers.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Law 2046 of 2020 sets local purchase rules for every public food programme, the PAE among them."
+   }
+  ]
+ },
+ {
+  "provision_id": 10878,
+  "excerpts": [
+   {
+    "text": "a) Las Entidades a que hace referencia el artículo 3 de la presente ley, que contraten con recursos públicos la adquisición, suministro y entrega de alimentos en cualquiera de sus modalidades de atención, están en la obligación de adquirir localmente alimentos comprados a pequeños productores agropecuarios locales y/o a productores de la Agricultura Campesina, Familiar o Comunitaria<1> locales y sus organizaciones en un porcentaje mínimo del 30% del valor total de los recursos del presupuesto de cada entidad destinados a la compra de alimentos.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "At least 30% of each entity's food purchase budget is spent on food bought locally from small producers and family, peasant and community agriculture producers.",
+     "type": "financing_criteria",
+     "path": "local_procurement",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "small local agricultural producers",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "family, peasant and community agriculture producers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Minimum share of each entity's food purchase budget to be spent on local small and family-farming producers",
+      "amount": 30,
+      "unit": "% of food purchase budget",
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades compradoras de alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Buy at least 30% of the food purchase budget locally from small and family-farming producers.",
+      "scope": "entities contracting food with public resources",
+      "boundary": null
+     }
+    ],
+    "note": "Generic actors of all levels (art. 3) coded as one generic entity, kind agency, level national. Law 2046 of 2020 sets local purchase rules for every public food programme, the PAE among them."
+   },
+   {
+    "text": "Cuando la oferta de alimentos producidos por pequeños productores y/o productores de la Agricultura Campesina, Familiar o Comunitaria<1> local sea inferior al porcentaje mínimo de que trata el presente literal, las entidades deberán informar de dicha situación a la Mesa Técnica Nacional de Compras Públicas quien certificará dicha situación y realizará las gestiones necesarias para otorgar un listado de pequeños productores y/o productores de la Agricultura Campesina, Familiar o Comunitaria<1> no locales a quienes puede acudir para suplir el porcentaje restante.",
+    "forces": [
+     "sets_route",
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades compradoras de alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report to the national technical table when local supply is below the minimum percentage.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify the shortfall and provide a list of non-local small and family-farming producers to cover the remaining percentage.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades compradoras de alimentos",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "b) Las entidades compradoras de alimentos a que hace referencia el artículo 3º deberán establecer en sus pliegos de condiciones un puntaje mínimo del 10% de los puntos asignables a la calificación de las propuestas, los cuales serán asignados proporcionalmente a aquellos proponentes que se obliguen a adquirir productos provenientes de pequeños productores agropecuarios locales y/o a productores de la Agricultura Campesina, Familiar o Comunitaria<1> locales y sus organizaciones, en una proporción mayor al mínimo exigido por la entidad contratante.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Bid documents assign at least 10% of the points to bidders committing to buy from local small and family-farming producers above the minimum required.",
+     "type": "processes",
+     "path": "local_procurement",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades compradoras de alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set in bid documents a minimum of 10% of the points for bidders committing to buy above the minimum from local small producers.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "d) La entidad pública establecerá en sus estudios previos, la zona geográfica para la compra pública local de alimentos a pequeños productores agropecuarios y/o a productores de la Agricultura Campesina, Familiar o Comunitaria<1> locales o sus organizaciones, con base en los siguientes criterios",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades compradoras de alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set in the preliminary studies the geographic zone for local public food purchase, using coverage, road connectivity, short circuits, land use, food availability and presence of producers as criteria.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "PARÁGRAFO 2o. Todas las entidades descritas en el artículo 3 de la presente ley que desarrollen actividades misionales en las Zomac, tendrán como prioridad la adquisición de alimentos provenientes de cada una de las Zomac en donde se encuentran ejerciendo sus actividades.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Entities with missions in the municipalities most affected by the armed conflict give priority to buying food from those municipalities.",
+     "type": "financing_criteria",
+     "path": "local_procurement",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "producers in the municipalities most affected by the armed conflict",
+       "definition_term": "Zonas más Afectadas por el Conflicto Armado (Zomac)",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades compradoras de alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Give priority to food produced in each Zomac where the entity operates.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 10882,
+  "excerpts": [
+   {
+    "text": "Todos los sujetos de que trata el artículo 3 de la presente ley que desarrollen programas o acciones en que se ofrezcan o dispensen alimentos, sin detrimento de sus objetivos y programas misionales, están obligadas a diseñar o adecuar minutas alimentarias y menús teniendo en cuenta el enfoque cultural y los hábitos alimentarios de la población de cada zona geográfica para la compra pública local de alimentos, priorizando el abastecimiento con productos locales provenientes de pequeños productores locales y de productores pertenecientes a la Agricultura Campesina, Familiar o Comunitaria<1> y sus organizaciones, con enfoque diferencial y tomando en consideración el concepto que deberá rendir el Comité Departamental de Seguridad Alimentaria y Nutricional respectivo, o a falta de este, de las Secretarías Departamentales de Agricultura o quien haga sus veces.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "Food menus of public programmes follow the cultural approach and eating habits of each zone and prioritise local products from small and family-farming producers.",
+     "type": "intervention_instruments",
+     "path": "local_procurement",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "small local agricultural producers",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "family, peasant and community agriculture producers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades compradoras de alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design or adapt food menus with a cultural and differential approach, prioritising local products.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Comité Departamental de Seguridad Alimentaria y Nutricional",
+      "kind": "committee",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Render a concept on the menus designed by the entities.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Secretarías Departamentales de Agricultura",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Render the concept on menus where there is no departmental food security committee.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Law 2046 of 2020 sets local purchase rules for every public food programme, the PAE among them."
+   }
+  ]
+ },
+ {
+  "provision_id": 10883,
+  "excerpts": [
+   {
+    "text": "El Gobierno nacional en el marco de la Mesa Técnica Nacional de Compras Públicas Locales de Alimentos en coordinación con el Invima, dentro de los seis (6) meses siguientes a su conformación, deberá establecer un conjunto unificado y normalizado de fichas técnicas que contengan las especificaciones que deben cumplir los alimentos procesados y no procesados de origen agropecuario, de forma tal que estén sujetos a la normatividad sanitaria vigente y no se establezcan características excluyentes a la producción proveniente de pequeños productores locales y productores de la Agricultura Campesina, Familiar y Comunitaria<1> y sus organizaciones.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "A unified set of technical sheets for processed and unprocessed food is established, subject to sanitary rules and without specifications that exclude small and family-farming producers.",
+     "type": "intervention_instruments",
+     "path": "local_procurement",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Establish unified technical sheets for food of agricultural origin.",
+      "scope": null,
+      "boundary": "within six months of the technical table's formation"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Gobierno Nacional",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "Done within the national technical table and in coordination with Invima. Law 2046 of 2020 sets local purchase rules for every public food programme, the PAE among them."
+   }
+  ]
+ },
+ {
+  "provision_id": 10885,
+  "excerpts": [
+   {
+    "text": "el Gobierno nacional, en el marco de la Mesa Técnica Nacional de Compras Públicas de Alimentos, dentro de los seis (6) meses siguientes a su conformación, deberá diseñar e implementar los mecanismos financieros y contractuales necesarios para que el valor de sus ventas sea recibido contra entrega del producto.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Small and family-farming producers receive the value of their sales upon delivery of the product.",
+     "type": "processes",
+     "path": "local_procurement",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "small local agricultural producers",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "family, peasant and community agriculture producers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design and implement financial and contractual mechanisms for payment upon delivery.",
+      "scope": null,
+      "boundary": "within six months of the technical table's formation"
+     }
+    ],
+    "note": "Law 2046 of 2020 sets local purchase rules for every public food programme, the PAE among them."
+   }
+  ]
+ },
+ {
+  "provision_id": 10886,
+  "excerpts": [
+   {
+    "text": "El Gobierno nacional, en el marco de la Mesa Técnica Nacional de Compras Públicas Locales de Alimentos, deberá diseñar un sistema de información pública que articule los diferentes datos relacionados con pequeños productores locales agropecuarios y productores pertenecientes a la Agricultura Campesina, Familiar y Comunitaria<1> con el objetivo de apoyar de forma técnica la toma de decisiones de todos sus actores y que garantice la trazabilidad del proceso de participación de la producción local.",
+    "forces": [
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Public information system on small local producers and family-farming producers, usable as a platform for local public food purchases",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design a public information system articulating data on small local and family-farming producers.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Law 2046 of 2020 sets local purchase rules for every public food programme, the PAE among them."
+   },
+   {
+    "text": "PARÁGRAFO. El Gobierno nacional, a través del Ministerio de Agricultura y Desarrollo Rural y el Ministerio de Tecnologías de Información y las Comunicaciones, en el marco de la Mesa Técnica Nacional de Compras Públicas Locales, contará con un término improrrogable de un (1) año para establecer el diseño del sistema de que trata el presente artículo y para consolidar y poner a disposición del público datos abiertos en los términos de la ley y las políticas de datos abiertos y Gobierno en Línea.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "The information system is designed and its data published as open data within one year.",
+     "type": "times_and_deadlines",
+     "path": "local_procurement",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Agricultura y Desarrollo Rural",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design the information system and publish open data.",
+      "scope": null,
+      "boundary": "non-extendable term of one year"
+     },
+     {
+      "entity": "Ministerio de Tecnologías de la Información y las Comunicaciones",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design the information system and publish open data.",
+      "scope": null,
+      "boundary": "non-extendable term of one year"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 10888,
+  "excerpts": [
+   {
+    "text": "la Mesa Técnica Nacional de Compras Públicas Locales de Alimentos rendirá anualmente en los quince (15) primeros días del mes de octubre de cada año, un informe detallado sobre la implementación de la estrategia de compras públicas locales descrita en esta normatividad y el apoyo brindado a pequeños productores locales y productores de la agricultura campesina, familiar y comunitaria<1> y sus organizaciones en la inserción al mercado de compras institucionales.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report annually to Congress, in the first fifteen days of October, on the implementation of the local public purchase strategy and support to producers.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "from_kind": "committee",
+      "from_level": "national",
+      "to_entity": "Congreso de la República",
+      "to_kind": "congress",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 10889,
+  "excerpts": [
+   {
+    "text": "El Departamento Administrativo Nacional de Estadística monitoreará el comportamiento del precio de los productos de que trata la presente ley y reportará de manera trimestral sus hallazgos.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Administrativo Nacional de Estadística",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitor the prices of the products covered by the law and report quarterly.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "la Superintendencia de Industria y Comercio, verificará que en el marco de la presente ley y tomando en consideración las disposiciones de la misma, se respeten la libre competencia económica, los derechos de los consumidores y el cumplimiento de aspectos concernientes con metrología legal y reglamentos técnicos, así como la actividad valuadora.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Superintendencia de Industria y Comercio",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Verify free competition, consumer rights, legal metrology, technical regulations and valuation activity under the law.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Departamento Administrativo Nacional de Estadística publicará en su página web los resultados del monitoreo al que se hace referencia en el presente artículo, y remitirá a la Mesta Técnica Nacional de Compras Públicas Locales de Alimentos dichos resultados.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Administrativo Nacional de Estadística",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Publish the monitoring results on its website and send them to the national technical table.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Departamento Administrativo Nacional de Estadística",
+      "from_kind": "administrative_department",
+      "from_level": "national",
+      "to_entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12419,
+  "excerpts": [
+   {
+    "text": "La Unidad Administrativa Especial de Alimentación Escolar creada en el artículo 189 de la Ley 1955 de 2019, es una entidad adscrita al Ministerio de Educación Nacional, con autonomía administrativa, personería jurídica y patrimonio independiente, la cual se denominará - Alimentos para Aprender - cuya sede será la ciudad de Bogotá D.G.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Alimentos para Aprender",
+     "meaning": "Name of the Special Administrative Unit for School Feeding created by article 189 of Law 1955 of 2019, attached to the Ministry of Education with administrative autonomy, legal personality and independent patrimony, seated in Bogotá."
+    },
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "renames"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "La entidad podrá contar con direcciones territoriales, cuando la necesidad del servicio así lo requiera.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "authority",
+      "description": "Power to have territorial directorates when service needs require it",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12420,
+  "excerpts": [
+   {
+    "text": "tiene como objeto fijar y desarrollar la política en materia de alimentación escolar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set and develop school feeding policy.",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "1} Fortalecer los esquemas de financiación del Programa de Alimentación Escolar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "PAE financing schemes are strengthened.",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Pursue specific objective 1: PAE financing schemes are strengthened.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "2} Definir esquemas para promover la transparencia en la contratación del Programa de Alimentación Escolar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Schemes promoting transparency in PAE contracting are defined.",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Pursue specific objective 2: Schemes promoting transparency in PAE contracting are defined.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "3} Ampliar su cobertura y garantizar la continuidad con criterios técnicos de focalización.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "PAE coverage is expanded and its continuity guaranteed with technical targeting criteria.",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Pursue specific objective 3: PAE coverage is expanded and its continuity guaranteed with technical targeting criteria.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "4} Garantizar la calidad e inocuidad de la alimentación escolar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Quality and safety of school food are guaranteed.",
+     "type": "intervention_instruments",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Pursue specific objective 4: Quality and safety of school food are guaranteed.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5) Proponer modelos de operación para fortalecer la territorialidad en esta materia.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Operation models that strengthen the territorial dimension of school feeding are proposed.",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Pursue specific objective 5: Operation models that strengthen the territorial dimension of school feeding are proposed.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12421,
+  "excerpts": [
+   {
+    "text": "1. Fijar, desarrollar, hacer seguimiento y evaluar, bajo la directriz del Ministerio de Educación Nacional, la política en materia de alimentación escolar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set, develop, follow up and evaluate school feeding policy under the Ministry's directive.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "2. Diseñar y adoptar instrumentos y herramientas, para que las entidades territoriales, implementen y ejecuten la política, y adopten los programas y los proyectos en materia de alimentación escolar, teniendo en cuenta las características específicas de la población escolar en cada entidad territorial.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design and adopt instruments so territorial entities implement school feeding policy, programmes and projects.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "4. Fijar, en coordinación con Ministerio de Salud, Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, Instituto Colombiano de Bienestar Familiar- IGBF y demás entidades competentes en la materia, los parámetros técnicos que permitan ejecutar el Programa de Alimentación Escolar en condiciones de calidad e inocuidad de los alimentos.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Set, with health and food safety authorities, technical parameters for executing the PAE with food quality and safety.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Ministerio de Salud y Protección Social",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "coordinates"
+     },
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "coordinates"
+     },
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Instituto Colombiano de Bienestar Familiar",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "5. Gestionar los recursos y adelantar las acciones para fortalecer la financiación del Programa de Alimentación Escolar en todo el territorio nacional y ampliar su cobertura, atendiendo los criterios de focalización y priorización que fije el Consejo Directivo.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Manage resources to strengthen PAE financing nationwide and expand coverage under the board's targeting criteria.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "6. Distribuir a las entidades territoriales, los recursos del Presupuesto General de la Nación destinados a cofinanciar la operación del Programa de Alimentación Escolar, atendiendo los criterios de focalización que fije el Consejo Directivo.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distribute to territorial entities the national budget resources that co-finance PAE operation, following the board's targeting criteria.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "General Budget of the Nation resources that co-finance PAE operation, distributed to territorial entities by targeting criteria",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ]
+   },
+   {
+    "text": "7. Brindar asistencia técnica a las entidades territoriales para la adecuada implementación de la política de alimentación escolar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Give technical assistance to territorial entities for implementing school feeding policy.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "8. Establecer indicadores de monitoreo de la implementación de la política y ejecución del Programa de Alimentación Escolar, y diseñar las intervenciones necesarias para su mejora continua.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Set monitoring indicators for policy implementation and PAE execution and design improvement interventions.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "9. Hacer seguimiento a la ejecución de los recursos asignados para el desarrollo del programa de Alimentación Escolar, para lo cual podrá solicitar la información que se requiera, e informar a los organismos de control para que adelanten las acciones a que haya lugar en el marco de sus competencias.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follow up the execution of PAE resources, request information and inform control bodies.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "10. Incentivar la contratación transparente y de participación plural, generando una sana competencia en las compras locales, en beneficio de la calidad y cobertura del Programa de Alimentación Escolar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Encourage transparent, plural contracting and healthy competition in local purchases.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "12. Diseñar y gestionar el sistema de información del Programa de Alimentación Escolar y articularlo con los sistemas de información públicos que recogen datos relativos a la política de alimentación escolar, y su implementación en el territorio.",
+    "forces": [
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design and manage the PAE information system and link it with public information systems.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "PAE information system",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   },
+   {
+    "text": "13. Promover la participación ciudadana o cualquier otra modalidad de control social que constituya o integre la ciudadanía, para que contribuyan a la transparencia en la prestación del servicio de alimentación escolar en el país.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Promote citizen participation and social control for transparency in school feeding.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "16. Absolver consultas en relación con la aplicación de normas sobre alimentación escolar y expedir lineamientos para su implementación.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Answer queries on school feeding norms and issue implementation guidelines.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   }
+  ]
+ }
+]

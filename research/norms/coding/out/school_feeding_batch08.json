@@ -1,0 +1,2040 @@
+[
+ {
+  "provision_id": 14364,
+  "excerpts": [
+   {
+    "text": "programas de alimentación escola r, priorizando para la ampliación de cobertura el logro de",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "National budget school feeding resources prioritise universal coverage in the municipalities with the highest NBI poverty",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "municipalities with the highest poverty index",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "a) Articular las acciones que desarrollen los diferentes agentes que intervienen en la",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Colombiano de Bienestar Familiar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Articulate the actions of the agents executing the special school feeding allocation",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "b) Implementar a partir del año 2009 en coordinación con el Ministerio de Educación",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource",
+     "sanctions_or_controls"
+    ],
+    "objective": {
+     "statement": "A monitoring system tracks school feeding resources from all sources, coverage reached and efficiency",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": 2009,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "information",
+      "description": "Monitoring and follow-up system of school feeding resources in official schools",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Instituto Colombiano de Bienestar Familiar",
+      "to_entity": null,
+      "from_kind": "agency",
+      "from_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Colombiano de Bienestar Familiar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Implement from 2009, with the MEN, a monitoring system of school feeding resources, coverage and efficiency",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Instituto Colombiano de Bienestar Familiar",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "a) Realizar los ajustes presupuestales a que haya lugar, con base en la distribución",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Make the budget adjustments required by the approved distribution",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "b) Reportar la información necesaria para monitorear las coberturas alcanzadas y la",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report the information needed to monitor school feeding coverage and efficiency in the set deadlines and formats",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Instituto Colombiano de Bienestar Familiar",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "c) Realizar la presupuestación y ejecución de los recursos del SGP acorde con la",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Budget and execute SGP resources efficiently to avoid risk events under the SGP monitoring, follow-up and control strategy",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "e) En el caso de departamento con municipios nuevos, brindar la asistencia técnica",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Give technical assistance to parent and new segregated municipalities to guarantee continuity of services",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12766,
+  "excerpts": [
+   {
+    "text": "El presente decreto tiene por objeto crear la Comisión Intersectorial de Seguridad Alimentaria y Nutricional -CISAN- la cual tendrá a su cargo la coordinación y seguimiento de la Política Nacional de Seguridad Alimentaria y Nutricional -PNSAN-, siendo instancia de concertación entre los diferentes sectores involucrados en el desarrollo de la misma.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "objective": {
+     "statement": "The national food and nutrition security policy is coordinated and monitored by an intersectoral commission",
+     "type": "responsibles",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate and monitor the National Food and Nutrition Security Policy as the concertation body among sectors",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "kind": "committee",
+      "level": "national",
+      "event": "creates"
+     }
+    ],
+    "note": "Food and nutrition security policy (CONPES 113 of 2008, Decree 2055 of 2009), read as the food_safety path."
+   }
+  ]
+ },
+ {
+  "provision_id": 12767,
+  "excerpts": [
+   {
+    "text": "La Comisión lntersectorial de Seguridad Alimentaria y Nutricional (CISAN) estará conformada por los siguientes funcionarios:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional (CISAN)",
+     "meaning": "Body formed by the President or delegate, the ministers of Agriculture, Health, Trade, Education, Environment and Housing, the directors of DNP, the Presidency, Prosperidad Social and ICBF, and a member of the Colombian Association of Nutrition Faculties"
+    }
+   },
+   {
+    "text": "El Presidente de la República o su delegado, quien la presidirá.",
+    "forces": [
+     "committee_with_responsibilities",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Presidente de la República",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Preside over the CISAN",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Presidente de la República",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12771,
+  "excerpts": [
+   {
+    "text": "1. Coordinar la Política Nacional de Seguridad Alimentaria y Nutricional y servir como instancia de concertación entre los diferentes agentes de la misma. 2. Coordinar la elaboración del Plan Nacional de Seguridad Alimentaria y Nutricional - PLAN SAN.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate the national food and nutrition security policy and the drafting of the PLAN SAN",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Food and nutrition security policy (CONPES 113 of 2008, Decree 2055 of 2009), read as the food_safety path."
+   },
+   {
+    "text": "3. Concertar el Plan Nacional de Seguridad Alimentaria y Nutricional sobre la base de las líneas de políticas establecidas en el Documento Conpes 113 de 2008, o el documento que lo reemplace, con los sectores de la sociedad civil organizada que tengan relación con el tema.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Agree the PLAN SAN with organised civil society on the basis of CONPES 113 of 2008",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5. Promover el desarrollo y la implementación del Plan Nacional de Seguridad Alimentaria y Nutricional -PLAN SAN- con las entidades territoriales.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Promote the development and implementation of the PLAN SAN with territorial entities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "from_kind": "committee",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "9. Proponer los mecanismos e instrumentos de seguimiento, evaluación e intercambio de experiencias sobre seguridad alimentaria y nutricional, que propicien la unificación de criterios de medición y la estandarización de indicadores en los ámbitos local, regional y nacional.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Propose monitoring, evaluation and experience-exchange mechanisms that unify measurement criteria and standardise indicators",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "11. Promover la creación del Observatorio de Seguridad Alimentaria y Nutricional - OBSAN.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Promote the creation of the Food and Nutrition Security Observatory (OBSAN)",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "12. Propiciar la conformación de instancias de seguimiento y control de los proyectos por parte de las comunidades directamente involucradas, así como de rendición de cuentas por parte de las entidades responsables en los diferentes ámbitos de la seguridad alimentaria y nutricional.",
+    "forces": [
+     "committee_with_responsibilities",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Foster community oversight bodies for projects and accountability by responsible entities",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12772,
+  "excerpts": [
+   {
+    "text": "La Comisión Intersectorial de Seguridad Alimentaria y Nutricional -CISAN- contará con el apoyo de una Secretaría Técnica, encargada de articular las políticas, iniciativas y acciones técnicas que surjan en la Comisión, entre esta y las entidades que la integran.",
+    "forces": [
+     "assigns_responsible",
+     "defines"
+    ],
+    "definition": {
+     "term": "Secretaría Técnica de la CISAN",
+     "meaning": "Support unit of the commission in charge of articulating the policies, initiatives and technical actions arising in the commission, between it and its member entities"
+    }
+   },
+   {
+    "text": "La Secretaría Técnica de la Comisión será ejercida por la Dirección General de Salud Pública o, quien haga sus veces del Ministerio de la Protección Social.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección General de Salud Pública",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de la Protección Social",
+      "functional_profile": "encargada de articular las políticas, iniciativas y acciones técnicas que surjan en la Comisión, entre esta y las entidades que la integran",
+      "action_type": "coordinate",
+      "action": "Exercise the Technical Secretariat of the CISAN",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Dirección General de Salud Pública",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Dirección General de Salud Pública",
+      "kind": "ministry",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "La Secretaría Técnica convocará grupos de profesionales delegados de las entidades que hacen parte de la Comisión Intersectorial de Seguridad Alimentaria y Nutricional -CISAN- con los cuales se integrarán equipos técnicos encargados de apoyar a la Comisión, gestionar sus decisiones y llevar propuestas a la misma.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Technical teams of professionals delegated by member entities to support the commission",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "to_kind": "committee",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección General de Salud Pública",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de la Protección Social",
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Convene delegated professionals into technical teams supporting the commission",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12775,
+  "excerpts": [
+   {
+    "text": "1. Presentar el Plan Nacional de Seguridad Alimentaria y Nutricional - PLAN SAN y el cronograma de trabajo a la Comisión Intersectorial de Seguridad Alimentaria y Nutricional -CISAN- para su aprobación.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección General de Salud Pública",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de la Protección Social",
+      "functional_profile": "encargada de articular las políticas, iniciativas y acciones técnicas que surjan en la Comisión, entre esta y las entidades que la integran",
+      "action_type": "execute",
+      "action": "Present the PLAN SAN and the work schedule to the CISAN for approval",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "The Dirección General de Salud Pública acts as Technical Secretariat of the CISAN (article 4)."
+   },
+   {
+    "text": "2. Proponer un sistema de monitoreo y evaluación de la política y el PLAN SAN, a través de metas, indicadores, instrumentos de acompañamiento y fuentes de recursos que permitan hacer seguimiento a su ejecución.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección General de Salud Pública",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de la Protección Social",
+      "functional_profile": "encargada de articular las políticas, iniciativas y acciones técnicas que surjan en la Comisión, entre esta y las entidades que la integran",
+      "action_type": "control_or_oversee",
+      "action": "Propose a monitoring and evaluation system of the policy and the PLAN SAN with goals, indicators and funding sources",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "The Dirección General de Salud Pública acts as Technical Secretariat of the CISAN (article 4)."
+   },
+   {
+    "text": "3. Presentar informes periódicos a la Comisión Intersectorial de Seguridad Alimentaria y Nutricional -CISAN- sobre los avances en la política adoptada en el Plan Nacional de Seguridad Alimentaria y Nutricional -PLAN SAN-, así como las que le asigne.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección General de Salud Pública",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de la Protección Social",
+      "functional_profile": "encargada de articular las políticas, iniciativas y acciones técnicas que surjan en la Comisión, entre esta y las entidades que la integran",
+      "action_type": "execute",
+      "action": "Present periodic progress reports to the CISAN",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "The Dirección General de Salud Pública acts as Technical Secretariat of the CISAN (article 4)."
+   },
+   {
+    "text": "5. Monitorear y evaluar los impactos de la política en el Plan Nacional de Seguridad Alimentaria y Nutricional -PLAN SAN- en el plano nacional e internacional que permita medir sus avances e impactos.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección General de Salud Pública",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de la Protección Social",
+      "functional_profile": "encargada de articular las políticas, iniciativas y acciones técnicas que surjan en la Comisión, entre esta y las entidades que la integran",
+      "action_type": "control_or_oversee",
+      "action": "Monitor and evaluate the impacts of the policy in the PLAN SAN",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "The Dirección General de Salud Pública acts as Technical Secretariat of the CISAN (article 4)."
+   },
+   {
+    "text": "11. Proponer a las entidades competentes la asistencia técnica que se brinda a las entidades territoriales en materia de seguridad alimentaria y nutricional, y monitorearla.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección General de Salud Pública",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de la Protección Social",
+      "functional_profile": "encargada de articular las políticas, iniciativas y acciones técnicas que surjan en la Comisión, entre esta y las entidades que la integran",
+      "action_type": "coordinate",
+      "action": "Propose and monitor technical assistance to territorial entities in food and nutrition security",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "The Dirección General de Salud Pública acts as Technical Secretariat of the CISAN (article 4)."
+   },
+   {
+    "text": "12. Articular y estimular la creación de políticas y planes en las entidades territoriales.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección General de Salud Pública",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de la Protección Social",
+      "functional_profile": "encargada de articular las políticas, iniciativas y acciones técnicas que surjan en la Comisión, entre esta y las entidades que la integran",
+      "action_type": "coordinate",
+      "action": "Articulate and stimulate food security policies and plans in territorial entities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "The Dirección General de Salud Pública acts as Technical Secretariat of the CISAN (article 4)."
+   }
+  ]
+ },
+ {
+  "provision_id": 12776,
+  "excerpts": [
+   {
+    "text": "La Comisión Intersectorial de Seguridad Alimentaria y Nutricional -CISAN- se reunirá por derecho propio cada seis (6) meses, previa convocatoria realizada por la Secretaría Técnica, con una antelación no menor a quince (15) días hábiles, a su celebración y extraordinariamente a solicitud del presidente de la Comisión cuando se estime necesario.",
+    "forces": [
+     "sets_route",
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección General de Salud Pública",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de la Protección Social",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Convene the CISAN at least fifteen working days before each six-monthly meeting",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La Comisión Intersectorial de Seguridad Alimentaria -CISAN sesionará con la mitad más uno de sus miembros y las decisiones se tomarán por mayoría simple.",
+    "forces": [
+     "sets_route"
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14365,
+  "excerpts": [
+   {
+    "text": "Sistema General de Participaciones para 2010 ascien den a $23 billones. Este valor se calcula con",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Total SGP 2010",
+      "amount": 23,
+      "unit": "COP billion",
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14367,
+  "excerpts": [
+   {
+    "text": "corresponde al Departamento Nacional de Planeación realizar la distribución de los recursos",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distribute the eleven twelfths of the 2010 SGP, to be approved by the Conpes for Social Policy",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Propósito General y las asignaciones especiales para resguardos indígenas, alimentación escolar y",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "100% of the 2010 eleven twelfths of the school feeding special allocation distributed",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "el valor correspondiente a los recursos del 1,6% adicional que el Acto Legislativo 04/07 destina a",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Additional 1.6% SGP growth for education in 2010",
+      "amount": 1.6,
+      "unit": "percent",
+      "from_entity": null,
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14378,
+  "excerpts": [
+   {
+    "text": "para las once doceavas, pero no se aplicó a la última doceava. En consecuencia se debe realizar el",
+    "forces": [
+     "removes_or_reassigns"
+    ],
+    "problem": {
+     "fact": "The 2007 hold-harmless guarantee for the general-purpose participation was applied to the eleven twelfths but not to the last twelfth of 2009 in Conpes Social 130",
+     "explanation": "Distribution error in the previous Conpes",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Adjust the distribution of the last twelfth",
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "Departamento Nacional de Planeación",
+     "responsible_kind": "administrative_department",
+     "responsible_level": "national"
+    }
+   },
+   {
+    "text": "última doceava de 2009, por cuanto no ha sido posib le acreditar la distribución de los recursos a",
+    "forces": [
+     "assigns_money"
+    ],
+    "problem": {
+     "fact": "The FONPET received a net global sum for the last twelfth of 2009 that it could not credit to each territorial entity's sub-account",
+     "explanation": "The Ministry of Finance transferred a net amount mixing negative and positive values",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Register the sum globally and redistribute with the corrected annex",
+     "stage": "implementation",
+     "implementation_type": "information",
+     "responsible_entity": "Fondo Nacional de Pensiones de las Entidades Territoriales",
+     "responsible_kind": "agency",
+     "responsible_level": "national"
+    }
+   },
+   {
+    "text": "que este excedente sea reintegrado por el FONPET a la Dirección General de Crédito Público y",
+    "forces": [
+     "assigns_responsible",
+     "removes_or_reassigns"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Excess transferred to FONPET to be returned to the Treasury",
+      "amount": 126270630,
+      "unit": "COP",
+      "from_entity": "Fondo Nacional de Pensiones de las Entidades Territoriales",
+      "to_entity": "Dirección General de Crédito Público y Tesoro Nacional",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_kind": "ministry",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Fondo Nacional de Pensiones de las Entidades Territoriales",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Return the excess transfer with its yields to the Dirección General de Crédito Público y Tesoro Nacional",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Resguardos indígenas, para alimentación escolar y p ara municipios ribereños el Río Magdalena.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "100% of the 2010 school feeding special allocation distributed in this Conpes",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14379,
+  "excerpts": [
+   {
+    "text": "alimentación escolar a distribuir entre los municipios y distritos, asciende a $113.374 millones de",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding special allocation 2010",
+      "amount": 113374,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "a. 95% por el criterio de equidad ($98.730 millones), distribuidos así: 80% de",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "95% of the 2010 school feeding allocation is distributed by equity (80% enrolment weighted by NBI, 20% enrolment expanded by dispersion)",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2010,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "95% of the 2010 school feeding allocation by equity",
+      "amount": 98730,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "b. 5% por el criterio de eficiencia ($5.196 millones), entendida como el incentivo a",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "5% of the 2010 school feeding allocation rewards territorial entities that reduce school dropout",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2010,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "5% of the 2010 school feeding allocation by efficiency (dropout reduction)",
+      "amount": 5196,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "información certificada por el Ministerio de Educación Nacional 23 .",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify the dropout information used for the efficiency criterion",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "asciende a $117.909 millones. El valor correspondie nte a las once doceavas es de $108.083",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special allocation for indigenous reserves 2010",
+      "amount": 117909,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "resguardos indígenas",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14380,
+  "excerpts": [
+   {
+    "text": "2007, los municipios beneficiarios de estos recurso s deben dirigirlos a “financiar, promover y",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Magdalena riverside allocation directed to reforestation, wastewater treatment, flow management and land purchase",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "municipios ribereños del río Magdalena",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "0.52% del SGP 0.5% del SGP 0.08% del SGP 2.9% del SGP",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding special allocation: 0.5% of the SGP, transferred to districts and municipalities",
+      "amount": 0.5,
+      "unit": "percent of SGP",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14383,
+  "excerpts": [
+   {
+    "text": "Ministerio de Hacienda y Crédito Público, el total de las doce doce avas del S GP para el 2011 asciende a $2 4.4",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Total SGP 2011 (twelve twelfths) as certified by the Ministry of Finance",
+      "amount": 24.4,
+      "unit": "COP billion",
+      "from_entity": null,
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify the total SGP for 2011",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "(3%)1; ii) 3% de crecimiento real; y iii) 1.8% de crecimiento adicional con destino al sector educación.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Additional 1.8% growth for the education sector in 2011",
+      "amount": 1.8,
+      "unit": "percent",
+      "from_entity": null,
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14385,
+  "excerpts": [
+   {
+    "text": "financiar servicios de Salud Pública por parte de las entidades territoriales afectadas por la ola invernal.",
+    "forces": [
+     "assigns_money",
+     "removes_or_reassigns"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Additional health share (25% instead of 24.5%) for public health services of territorial entities affected by the rainy season",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "declarada por el Decreto 4580 de 2010, modificó de manera transitoria los porcentajes anteriormente señalados, en",
+    "forces": [
+     "removes_or_reassigns"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Transitory 2011 change of sectoral shares: health 25% and general purpose 11.1% (Decree 017 of 2011)",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "Alimentación Escolar 0,50",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding special allocation: 0.50% of the SGP",
+      "amount": 0.5,
+      "unit": "percent of SGP",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14386,
+  "excerpts": [
+   {
+    "text": "2.3 Alimentación Escolar 110.162 10.015 120.177",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding special allocation 2011 (twelve twelfths)",
+      "amount": 120177,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "del magisterio y calidad para gratuidad de los estudiante s de transición y primaria, quedando por distribuir de las",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Quality resources for free education of transition and primary pupils in 2011",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14401,
+  "excerpts": [
+   {
+    "text": "aplique), el diez por ciento (10%) se destina al Fondo Nacional de Pensiones de las Entidades Territoriales, Fonpet,",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "10% of the general-purpose participation to the Fonpet to provision territorial pension liabilities",
+      "amount": 10,
+      "unit": "percent",
+      "from_entity": "distritos y municipios",
+      "to_entity": "Fondo Nacional de Pensiones de las Entidades Territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   },
+   {
+    "text": "Así mismo, el Ministerio de Hacienda y Crédito Público certificó que 7331 municipios han cumplido con los",
+    "forces": [
+     "assigns_responsible",
+     "removes_or_reassigns"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Certify the municipalities without pension liabilities or under debt restructuring that are exempted from the Fonpet deduction",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14402,
+  "excerpts": [
+   {
+    "text": "distribuir entre los m unicipios y distritos, asciende a $120.077 millones, de los cuales este Conpes Social distribuye",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding special allocation 2011",
+      "amount": 120077,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "note": "The text gives COP 120,077 million; the component table of the same Conpes (Part 4) gives 120,177."
+   },
+   {
+    "text": "95% por el criterio de equidad ($104.655 millones), se distribuye así: 80% de acuerdo con la matrícula de",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "95% of the 2011 school feeding allocation is distributed by equity (enrolment weighted by NBI and expanded by dispersion)",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2011,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "95% of the 2011 school feeding allocation by equity",
+      "amount": 104655,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "5% por el criterio de eficiencia ($5.508 millones), entendida como el incentivo a cada entidad territorial que",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "5% of the 2011 school feeding allocation by efficiency (dropout reduction)",
+      "amount": 5508,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Una vez efectuada la distribución con base en est os criterios, a cada municipio y distrito se le realiza el",
+    "forces": [
+     "removes_or_reassigns"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Adjustment of each municipality's 2011 school feeding allocation set by Conpes Social 136",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14404,
+  "excerpts": [
+   {
+    "text": "e) Informar al CONPES, en coordinación con el Ministerio de Hacienda y Crédito Público - Dirección de",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección de Apoyo Fiscal",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de Hacienda y Crédito Público",
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Inform the CONPES jointly on the temporary assumption of education competences in Chocó and Putumayo",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Dirección de Apoyo Fiscal",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Consejo Nacional de Política Económica y Social",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "note": "The requested entity that reports with the Dirección de Apoyo Fiscal is named before this excerpt, outside the provision."
+   },
+   {
+    "text": "b) Adelantar todos los trámites necesarios para realizar los giros a los Departamentos en los casos en",
+    "forces": [
+     "assigns_responsible",
+     "removes_or_reassigns"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Ambiente, Vivienda y Desarrollo Territorial",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Process water and sanitation transfers to departments where municipalities were decertified",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "b) Reportar la información necesaria para monitorear las coberturas alcanzadas y la eficiencia en el uso",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report the information needed to monitor school feeding coverage and efficiency in the set deadlines and formats",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "c) Realizar la presupuestación y ejecución de los recursos del SGP de acuerdo con la normatividad",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Budget and execute SGP resources efficiently to avoid risk events under the SGP monitoring and control strategy",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "e) Seguir los lineamientos del Ministerio de Educa ción Nacional con relación a la ejecución y",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Follow MEN guidelines on executing the SGP education participation",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "f) En el caso de los municipios que reciben recursos de la asignación especial para Resguardos",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios que reciben recursos de la asignación especial para Resguardos Indígenas",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Communicate to the reserve authorities the amount allocated to them",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13025,
+  "excerpts": [
+   {
+    "text": "El Instituto Colombiano de Bienestar Familiar -ICBF- priorizará su presupuesto en forma creciente para ser destinado a la financiación de la estrategia de atención a la primera infancia.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "ICBF budget increasingly finances the early-childhood care strategy",
+     "type": "financing_criteria",
+     "path": "early_childhood",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "children from gestation to 5 years and 11 months",
+       "definition_term": "atención integral a la primera infancia",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Growing share of the ICBF budget for the early-childhood care strategy",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Instituto Colombiano de Bienestar Familiar",
+      "to_entity": null,
+      "from_kind": "agency",
+      "from_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Colombiano de Bienestar Familiar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Prioritise its budget increasingly for the early-childhood strategy",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Integral early-childhood care (Law 1450 of 2011, article 136)."
+   },
+   {
+    "text": "La Comisión Intersectorial para la Atención Integral a la Primera Infancia definirá el mecanismo y los plazos para poner en marcha la estrategia de ajuste de oferta programática.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comisión Intersectorial para la Atención Integral a la Primera Infancia",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Define the mechanism and deadlines of the strategy to adjust the early-childhood programme offer",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Entiéndase atención integral a la primera infancia, como la prestación del servicio y atención dirigida a los niños y niñas desde la gestación hasta los 5 años y 11 meses, de edad, con criterios de calidad y de manera articulada, brindando intervenciones en las diferentes dimensiones del Desarrollo Infantil Temprano en salud, nutrición, educación inicial, cuidado y protección.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "atención integral a la primera infancia",
+     "meaning": "Service and care for children from gestation to 5 years and 11 months, with quality criteria and articulated interventions in health, nutrition, early education, care and protection"
+    }
+   },
+   {
+    "text": "Con el fin de alcanzar las coberturas universales en el Programa de Alimentación Escolar -PAE-, el Gobierno Nacional trasladará del Instituto Colombiano de Bienestar Familiar (ICBF) al Ministerio de Educación Nacional (MEN), la orientación, ejecución y articulación del programa, sobre la base de estándares mínimos de obligatorio cumplimiento para su prestación, de manera concurrente con las entidades territoriales.",
+    "forces": [
+     "removes_or_reassigns",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Reach universal coverage of the school feeding programme under minimum mandatory standards, with the MEN in charge",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Transfer the orientation, execution and articulation of the PAE from the ICBF to the MEN",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Orient, execute and articulate the PAE concurrently with territorial entities, under minimum mandatory standards",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "Para el efecto, el MEN realizará la revisión, actualización y definición de los lineamientos técnicos-administrativos, de los estándares, y de las condiciones para la prestación del servicio para la ejecución del Programa, que serán aplicados por las entidades territoriales, los actores y operadores del programa.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "MEN",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Review, update and define the technical-administrative guidelines, standards and service conditions of the PAE",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Apply the PAE guidelines, standards and service conditions set by the MEN",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El PAE se financiará con recursos de diferentes fuentes.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding programme financed from different sources",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "El MEN cofinanciará sobre la base de los estándares mínimos definidos para su prestación, para lo cual podrá celebrar contratos de aporte en los términos del artículo 127 del Decreto 2388 de 1979 y promoverá esquemas de bolsa común con los recursos de las diferentes fuentes que concurran en el financiamiento del Programa.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "The MEN co-finances the PAE on minimum standards and pools resources from different sources",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "MEN co-financing of the PAE on minimum standards, through contribution contracts and common-pool schemes",
+      "amount": null,
+      "unit": null,
+      "from_entity": "MEN",
+      "to_entity": "entidades territoriales",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "MEN",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Co-finance the PAE, sign contribution contracts and promote common-pool schemes with all funding sources",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Las entidades territoriales podrán ampliar cupos y/o cualificar la complementación con recursos diferentes a las asignaciones del SGP.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Non-SGP territorial resources to expand places or improve food complementation",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "to_entity": null,
+      "from_kind": "mayoralty",
+      "from_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "En ningún caso podrá haber ampliación de coberturas y/o cualificación del programa, mientras no se garantice la continuidad de los recursos destinados a financiar dicha ampliación y/o cualificación.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "PAE coverage expansions or improvements are made only when their continued financing is guaranteed",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13602,
+  "excerpts": [
+   {
+    "text": "Los programas y proyectos de alimentación escolar y régimen subsidiado que en virtud de las normas sobre regalías vigentes antes de la expedición de la presente ley, sean financiados con recursos de regalías directas por las entidades territoriales a que se refiere el inciso segundo del artículo 361 de la Constitución Política, serán cofinanciados por la Nación en el monto necesario para alcanzar la media nacional,",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Royalty-producing territorial entities that financed school feeding with direct royalties reach the national average coverage with national co-financing",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "royalty-producing territorial entities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "National co-financing of school feeding and subsidised health programmes previously financed with direct royalties, up to the national average",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "to_entity": "entidades territoriales productoras",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "y los que sean financiados con recursos de regalías por las entidades territoriales que al entrar en vigencia de la presente ley tengan cobertura por encima del promedio nacional recibirán el monto necesario para mantener la media nacional más un cinco por ciento (5%) adicional, por un periodo de diez (10) años contados a partir de la entrada en vigencia de la presente ley.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Territorial entities above the national average keep the national average plus 5% for ten years",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Amount needed to keep the national average plus 5% for ten years in entities above the average",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "to_entity": "entidades territoriales productoras",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14415,
+  "excerpts": [
+   {
+    "text": "el artículo 145 de la Ley 1530 de 2012. Como tal, define las entidades territoriales beneficiarias,",
+    "forces": [
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "Keep school feeding and subsidised health coverage in royalty-producing territorial entities under a defined methodology",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "escolar, solicita al Ministerio de Educación Nacion al adelantar las acciones tendientes al registro",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "objective": {
+     "statement": "The SIMAT registers school feeding population and places by modality with all funding sources",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "information",
+      "description": "Registry in the Sistema Integrado de Matrícula (SIMAT) of school feeding population and places by modality",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "to_entity": null,
+      "from_kind": "ministry",
+      "from_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Register in SIMAT the population and places of the school feeding programme by modality and funding source",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14416,
+  "excerpts": [
+   {
+    "text": "Para determinar las entidades territoriales objeto de cofinanciación, se cruza el universo\nde las entidades territoriales productoras de recur sos naturales no renovables, con la información\nde los departamentos, distritos y municipios que financiaron el régimen subsidiado de salud y los\nprogramas de alimentación escolar con recursos de regalías en la vigencia 2011.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "entidades territoriales objeto de cofinanciación",
+     "meaning": "Territorial entities producing non-renewable natural resources that financed subsidised health or school feeding with royalties in 2011"
+    },
+    "note": "Spans four lines of the source; it is the full definition."
+   }
+  ]
+ },
+ {
+  "provision_id": 14417,
+  "excerpts": [
+   {
+    "text": "naturales no renovables será certificada, por parte del Servicio Geológico Colombiano y la",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Servicio Geológico Colombiano",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify the territorial entities producing non-renewable natural resources",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Agencia Nacional de Hidrocarburos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify the territorial entities producing hydrocarbons",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Formulario Único Territorial – FUT consolidado para la vigencia 2011. En todo caso, la",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "FUT 2011 as source on royalty investment in subsidised health and school feeding",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "cofinanciación entregada por Gobierno Nacional no p odrá exceder el monto total de los recursos",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "National co-financing does not exceed the 2011 direct-royalty investment indexed by the food price index",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Las coberturas medias nacional y territoriales las determina y certifica el Ministerio de",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Determine and certify national and territorial average coverage of the subsidised health regime",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14418,
+  "excerpts": [
+   {
+    "text": "Corresponde al Ministerio de Salud y Protección Soc ial la aplicación de la metodología",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Apply the methodology to set annual co-financing of the subsidised regime",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Ministerio de Hacienda y Crédito Público, quien apr opiará los recursos en el presupuesto general",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Appropriate the co-financing in the national budget and transfer it to the Fosyga solidarity sub-account",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "2010 ascendieron a $113 mil millones y en 2011 a $120 mil millones; el Instituto Colombiano de",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP school feeding special allocation 2010 (COP 113 billion) and 2011 (COP 120 billion)",
+      "amount": 120,
+      "unit": "COP billion",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Bienestar Familiar - ICBF por su parte, durante 201 0, destinó recursos cercanos a los $503 mil",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "ICBF school feeding resources in 2010, a little over 4 million rations per day for 180 days",
+      "amount": 503,
+      "unit": "COP billion",
+      "from_entity": "Instituto Colombiano de Bienestar Familiar",
+      "to_entity": null,
+      "from_kind": "agency",
+      "from_level": "national"
+     }
+    ]
+   },
+   {
+    "text": "existe un sistema de información que consolide el n úmero de beneficiarios de los programas de\nalimentación escolar relacionados con la fuente de financiación respectiva, y por lo tanto es\nimposible conocer la cobertura real.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "cobertura real del programa de alimentación escolar",
+     "meaning": "Number of school feeding beneficiaries consolidated across all funding sources, which no information system currently records"
+    },
+    "problem": {
+     "fact": "No information system consolidates school feeding beneficiaries by funding source, so real coverage cannot be known",
+     "explanation": "School feeding is financed from many sources (SGP, ICBF, royalties, own resources, credit)",
+     "consequences": "Real coverage is unknown",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "information",
+     "responsible_entity": null,
+     "responsible_kind": null,
+     "responsible_level": null
+    },
+    "note": "Spans three lines of the source."
+   },
+   {
+    "text": "homogéneas; en el caso del ICBF, no todas las racio nes corresponden uno a uno con niños",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "ración",
+     "meaning": "Unit of food delivered; in ICBF interventions rations do not correspond one-to-one to children because some receive two (breakfast and snack)"
+    },
+    "problem": {
+     "fact": "ICBF rations do not correspond one-to-one with children in the official system because some children receive a double ration",
+     "explanation": "Interventions are not homogeneous",
+     "consequences": "Ration counts overstate the children covered",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "information",
+     "responsible_entity": "Instituto Colombiano de Bienestar Familiar",
+     "responsible_kind": "agency",
+     "responsible_level": "national"
+    }
+   }
+  ]
+ }
+]

@@ -115,6 +115,30 @@ def main():
     d["moran"] = records(q(cur, "SELECT theme, year, moran_i FROM RelationsAndConclusions.SpatialAutocorrelation ORDER BY theme, year"))
     sel = q(cur, "SELECT period, SUM(takers) takers, SUM(outside_share * takers) / SUM(takers) outside FROM RelationsAndConclusions.SaberSelection GROUP BY 1 ORDER BY 1")
     d["selection"] = records(sel)
+    # SECOP in depth, displacement and control (plan phases B to E)
+    mis = q(cur, "SELECT COUNT(*) names, SUM(n.contracts) contracts FROM Territorial_Context.ContractingUnitNames n "
+                 "JOIN Territorial_Context.ContractingUnits u ON u.id = n.unit_id WHERE n.published_nit <> u.entity_nit")
+    d["misfiled"] = {"names": int(mis["names"][0] or 0), "contracts": int(mis["contracts"][0] or 0)}
+    val = ROOT / "research" / "school_review" / "validation_labelled.csv"
+    if val.is_file():
+        v = pd.read_csv(val)
+        tp = (v.w * (v.pred & v.truth)).sum(); fp = (v.w * (v.pred & ~v.truth)).sum(); fn = (v.w * (~v.pred & v.truth)).sum()
+        otp = (v.w * (v.old & v.truth)).sum(); ofp = (v.w * (v.old & ~v.truth)).sum(); ofn = (v.w * (~v.old & v.truth)).sum()
+        d["school_measure"] = {"precision": float(tp / (tp + fp)), "recall": float(tp / (tp + fn)),
+                               "old_precision": float(otp / (otp + ofp)), "old_recall": float(otp / (otp + ofn))}
+    ov = q(cur, "SELECT (SELECT COUNT(*) FROM RelationsAndConclusions.OversightLinks) links, "
+                "(SELECT COUNT(*) FROM RelationsAndConclusions.ReciprocalOversight) reciprocal, "
+                "(SELECT COUNT(*) FROM RelationsAndConclusions.ReciprocalOversight WHERE via = 'group') via_group")
+    d["oversight"] = records(ov)[0]
+    d["displacement"] = records(q(cur, "SELECT year, SUM(confidence = 'high') high, SUM(confidence = 'single') single "
+                                       "FROM RelationsAndConclusions.DisplacementAgreement WHERE year BETWEEN 2000 AND 2025 GROUP BY year ORDER BY year"))
+    d["impunity"] = records(q(cur, "SELECT government, SUM(persons) persons, SUM(convicted) / SUM(persons) conviction, "
+                                   "SUM(archived) / SUM(persons) archived FROM RelationsAndConclusions.ImpunityRates GROUP BY government"))
+    inf = q(cur, "SELECT term, top5_share, persistent_share, group_share FROM RelationsAndConclusions.InfluenceGroups WHERE contracts >= 50")
+    d["influence"] = records(inf.groupby("term", as_index=False).agg(municipalities=("top5_share", "size"),
+                                                                      top5=("top5_share", "median"),
+                                                                      persistence=("persistent_share", "median"))) if len(inf) else []
+    d["alerts"] = records(q(cur, "SELECT measure, COUNT(*) n FROM RelationsAndConclusions.TrendAlerts GROUP BY measure"))
     d["caught"] = [
         {"what": "SECOP repeats contracts", "detail": "one 2019 contract filed 204,736 times; contracts are now counted once each"},
         {"what": "MEN school directory, 2023", "detail": "codes truncated at the source; 16,157 of 18,023 establishments rebuilt by an exact match, the rest left out"},

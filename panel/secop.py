@@ -251,7 +251,12 @@ def main():
     s["rows"] = pd.to_numeric(s["contracts"], errors="coerce")
     s["contracts"] = 1
     where = " OR ".join(f"upper(objeto_del_proceso) like '%{k}%'" for k in KEYWORDS)
-    d = yearly("school_services", DETAIL, where, None, token)
+    # school services: every SECOP Integrado row the measured classifier marks (panel.school_services, decision 76),
+    # once the full download is there; until then, the fixed phrases of the summary query
+    from panel import school_services
+    d = school_services.integrado()
+    if d is None:
+        d = yearly("school_services", DETAIL, where, None, token)
 
     for f in (s, d):
         f["nit_de_la_entidad"] = nit(f["nit_de_la_entidad"])
@@ -296,7 +301,8 @@ def main():
                           "note": "negative or above 2 trillion pesos for one school contract; value not loaded"})
     flags = pd.concat([flags, rep_flags], ignore_index=True)
     d.loc[bad, "value"] = None
-    d["service"] = d["objeto_del_proceso"].map(service)
+    if "service" not in d.columns:
+        d["service"] = d["objeto_del_proceso"].map(service)
     d["modality_id"] = d["modalidad_de_contrataci_n"].str.strip().str.slice(0, 160).map(mod_id)
     d["signed"] = pd.to_datetime(d["fecha_de_firma_del_contrato"], errors="coerce").dt.date
     d["contract_number"] = d["numero_del_contrato"].fillna(d["numero_de_proceso"]).astype(str).str.slice(0, 120)

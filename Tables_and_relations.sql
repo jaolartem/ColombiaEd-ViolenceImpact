@@ -2393,3 +2393,330 @@ CREATE TABLE `Territorial_Context`.`ContractDocuments` (     -- copies of contra
     PRIMARY KEY (`system`, `document_id`),
     KEY (`constancia`)
 );
+-- Normative logic (decision 85): new catalogue entries, paths, forces, definitions, discussion, plans to contracts
+INSERT INTO `State_Action`.`NormTypes` (`id`, `code`, `name`) VALUES
+    (11, 'ordinance', 'Departmental ordinance or agreement'),
+    (12, 'municipal_agreement', 'Municipal or district agreement'),
+    (13, 'technical_norm', 'Technical norm or guideline (e.g. school-feeding technical and administrative guidelines)');
+INSERT INTO `State_Action`.`EntityKinds` (`id`, `code`, `name`) VALUES
+    (14, 'committee', 'Committee, council or commission (a responsible only when a norm gives it responsibilities)');
+CREATE TABLE `State_Action`.`PolicyPaths` (                 -- the paths contracts move along; they come out of the reading (decision 85)
+    `id`            SMALLINT     NOT NULL PRIMARY KEY,
+    `code`          VARCHAR(40)  NOT NULL UNIQUE,
+    `name`          VARCHAR(160) NOT NULL,
+    `first_norm_id` INT          NULL,                       -- the norm where the path first appeared in the reading
+    `note`          TEXT         NULL,
+    FOREIGN KEY (`first_norm_id`) REFERENCES `State_Action`.`Norms` (`id`)
+);
+CREATE TABLE `State_Action`.`NormPaths` (                   -- connection: norm - path it rules
+    `norm_id` INT      NOT NULL,
+    `path_id` SMALLINT NOT NULL,
+    PRIMARY KEY (`norm_id`, `path_id`),
+    FOREIGN KEY (`norm_id`) REFERENCES `State_Action`.`Norms` (`id`),
+    FOREIGN KEY (`path_id`) REFERENCES `State_Action`.`PolicyPaths` (`id`)
+);
+ALTER TABLE `State_Action`.`Objectives` ADD COLUMN `path_id` SMALLINT NULL AFTER `type_id`,
+    ADD FOREIGN KEY (`path_id`) REFERENCES `State_Action`.`PolicyPaths` (`id`);
+CREATE TABLE `State_Action`.`ExcerptForces` (               -- the normative force of an excerpt; it can carry several (decision 85)
+    `excerpt_id` INT      NOT NULL,
+    `force`      ENUM('assigns_money', 'assigns_responsible', 'assigns_other_resource', 'removes_or_reassigns',
+                      'sets_route', 'committee_with_responsibilities', 'discussion_space', 'defines',
+                      'programmatic') NOT NULL,
+    `coder_id`   SMALLINT NOT NULL,
+    PRIMARY KEY (`excerpt_id`, `force`, `coder_id`),
+    FOREIGN KEY (`excerpt_id`) REFERENCES `State_Action`.`NormExcerpts` (`id`),
+    FOREIGN KEY (`coder_id`)   REFERENCES `State_Action`.`Coders` (`id`)
+);
+CREATE TABLE `State_Action`.`Definitions` (                 -- what a norm or a speaker says something is (central, decision 85)
+    `id`      INT          NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `term`    VARCHAR(255) NOT NULL,                         -- beneficiary, school feeding, ration, rural school ...
+    `meaning` TEXT         NOT NULL
+);
+CREATE TABLE `State_Action`.`ExcerptDefinitions` (
+    `excerpt_id` INT NOT NULL, `definition_id` INT NOT NULL, `coder_id` SMALLINT NOT NULL,
+    PRIMARY KEY (`excerpt_id`, `definition_id`, `coder_id`),
+    FOREIGN KEY (`excerpt_id`)    REFERENCES `State_Action`.`NormExcerpts` (`id`),
+    FOREIGN KEY (`definition_id`) REFERENCES `State_Action`.`Definitions` (`id`),
+    FOREIGN KEY (`coder_id`)      REFERENCES `State_Action`.`Coders` (`id`)
+);
+CREATE TABLE `State_Action`.`ObjectiveDerivations` (        -- connection: an objective cascaded down from another
+    `child_id`  INT      NOT NULL,
+    `parent_id` INT      NOT NULL,
+    `norm_id`   INT      NULL,                               -- the norm that carries it down
+    `coder_id`  SMALLINT NOT NULL,
+    PRIMARY KEY (`child_id`, `parent_id`, `coder_id`),
+    FOREIGN KEY (`child_id`)  REFERENCES `State_Action`.`Objectives` (`id`),
+    FOREIGN KEY (`parent_id`) REFERENCES `State_Action`.`Objectives` (`id`),
+    FOREIGN KEY (`norm_id`)   REFERENCES `State_Action`.`Norms` (`id`),
+    FOREIGN KEY (`coder_id`)  REFERENCES `State_Action`.`Coders` (`id`)
+);
+CREATE TABLE `State_Action`.`ObjectiveIndicators` (         -- a plan's goal: indicator, baseline and target
+    `id`            INT          NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `objective_id`  INT          NOT NULL,
+    `indicator`     VARCHAR(500) NOT NULL,
+    `baseline`      DOUBLE       NULL,
+    `baseline_year` SMALLINT     NULL,
+    `target`        DOUBLE       NULL,
+    `target_year`   SMALLINT     NULL,
+    `unit`          VARCHAR(80)  NULL,
+    FOREIGN KEY (`objective_id`) REFERENCES `State_Action`.`Objectives` (`id`)
+);
+CREATE TABLE `State_Action`.`DiscourseDocuments` (          -- what was discussed: debates, studies, evaluations, press specials
+    `id`              INT          NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `kind`            ENUM('senate_debate', 'chamber_debate', 'assembly_session', 'council_session', 'academic_study',
+                           'technical_report', 'evaluation', 'control_report', 'press_special', 'other') NOT NULL,
+    `title`           VARCHAR(500) NOT NULL,
+    `venue`           VARCHAR(255) NULL,                     -- Senate plenary, First Committee, a council, a journal, a newspaper
+    `published_on`    DATE         NULL,
+    `source_url`      VARCHAR(500) NULL,
+    `sha256`          CHAR(64)     NULL,
+    `captured_at`     DATETIME     NULL,
+    `municipality_id` INT          NULL,                     -- councils and local press
+    `text`            MEDIUMTEXT   NULL,
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
+CREATE TABLE `State_Action`.`DiscourseSpeakers` (           -- who speaks or writes
+    `id`              INT          NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `name`            VARCHAR(255) NOT NULL,                 -- named in their public role (decision 61)
+    `role`            VARCHAR(255) NULL,                     -- senator, councillor, minister, researcher, journalist
+    `political_party` VARCHAR(160) NULL,
+    `party_id`        INT          NULL,                     -- the same person in SECOP
+    `public_office_id` INT         NULL,                     -- the same person in the PEP list
+    FOREIGN KEY (`party_id`)         REFERENCES `Territorial_Context`.`Parties` (`id`),
+    FOREIGN KEY (`public_office_id`) REFERENCES `Territorial_Context`.`PublicOffices` (`id`)
+);
+CREATE TABLE `State_Action`.`DiscourseExcerpts` (           -- the literal piece of what was said that a coding rests on
+    `id`          INT        NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `document_id` INT        NOT NULL,
+    `speaker_id`  INT        NULL,
+    `start_char`  INT        NULL,
+    `end_char`    INT        NULL,
+    `text`        TEXT       NOT NULL,
+    `stance`      ENUM('supports', 'opposes', 'neutral', 'unclear') NULL,
+    FOREIGN KEY (`document_id`) REFERENCES `State_Action`.`DiscourseDocuments` (`id`),
+    FOREIGN KEY (`speaker_id`)  REFERENCES `State_Action`.`DiscourseSpeakers` (`id`)
+);
+CREATE TABLE `State_Action`.`DiscourseExcerptCodings` (     -- the same categories as the norms: what the speaker proposed
+    `excerpt_id` INT      NOT NULL,
+    `element`    ENUM('objective', 'problem', 'responsibility', 'resource', 'definition') NOT NULL,
+    `element_id` INT      NOT NULL,
+    `coder_id`   SMALLINT NOT NULL,
+    PRIMARY KEY (`excerpt_id`, `element`, `element_id`, `coder_id`),
+    FOREIGN KEY (`excerpt_id`) REFERENCES `State_Action`.`DiscourseExcerpts` (`id`),
+    FOREIGN KEY (`coder_id`)   REFERENCES `State_Action`.`Coders` (`id`)
+);
+CREATE TABLE `State_Action`.`DiscourseExcerptForces` (
+    `excerpt_id` INT      NOT NULL,
+    `force`      ENUM('assigns_money', 'assigns_responsible', 'assigns_other_resource', 'removes_or_reassigns',
+                      'sets_route', 'committee_with_responsibilities', 'discussion_space', 'defines',
+                      'programmatic') NOT NULL,
+    `coder_id`   SMALLINT NOT NULL,
+    PRIMARY KEY (`excerpt_id`, `force`, `coder_id`),
+    FOREIGN KEY (`excerpt_id`) REFERENCES `State_Action`.`DiscourseExcerpts` (`id`),
+    FOREIGN KEY (`coder_id`)   REFERENCES `State_Action`.`Coders` (`id`)
+);
+CREATE TABLE `State_Action`.`DiscourseNormLinks` (          -- which discussion preceded, debated or evaluated which norm
+    `document_id` INT      NOT NULL,
+    `norm_id`     INT      NOT NULL,
+    `relation`    ENUM('preceded', 'debated', 'evaluated', 'criticised') NOT NULL,
+    `coder_id`    SMALLINT NOT NULL,
+    PRIMARY KEY (`document_id`, `norm_id`, `relation`, `coder_id`),
+    FOREIGN KEY (`document_id`) REFERENCES `State_Action`.`DiscourseDocuments` (`id`),
+    FOREIGN KEY (`norm_id`)     REFERENCES `State_Action`.`Norms` (`id`),
+    FOREIGN KEY (`coder_id`)    REFERENCES `State_Action`.`Coders` (`id`)
+);
+CREATE TABLE `State_Action`.`InvestmentProjects` (          -- investment projects (BPIN): the bridge from plan to contract
+    `bpin`         VARCHAR(20)  NOT NULL PRIMARY KEY,
+    `name`         VARCHAR(1000) NULL,
+    `entity_nit`   VARCHAR(30)  NULL,
+    `sector`       VARCHAR(160) NULL,
+    `source`       VARCHAR(160) NULL,                        -- national budget, SGP, royalties (OCAD), own funds
+    `value`        DOUBLE       NULL,
+    `first_year`   SMALLINT     NULL,
+    `last_year`    SMALLINT     NULL,
+    `objective_id` INT          NULL,                        -- the plan objective it answers to, when coded
+    KEY (`entity_nit`),
+    FOREIGN KEY (`objective_id`) REFERENCES `State_Action`.`Objectives` (`id`)
+);
+CREATE TABLE `State_Action`.`ProjectContracts` (            -- connection: investment project - contract
+    `bpin`        VARCHAR(20) NOT NULL,
+    `contract_id` VARCHAR(60) NOT NULL,                      -- SECOP II id_contrato, or SECOPI:<contract number>
+    `source`      VARCHAR(40) NOT NULL,                      -- DNP-ProyectosContratos, SECOP I BPIN
+    PRIMARY KEY (`bpin`, `contract_id`),
+    KEY (`contract_id`),
+    FOREIGN KEY (`bpin`) REFERENCES `State_Action`.`InvestmentProjects` (`bpin`)
+);
+CREATE TABLE `State_Action`.`AcquisitionPlans` (            -- what each entity said it would buy (Annual Acquisition Plan)
+    `id`          INT           NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `entity_nit`  VARCHAR(30)   NULL,
+    `year`        SMALLINT      NOT NULL,
+    `description` VARCHAR(1000) NULL,
+    `unspsc`      VARCHAR(20)   NULL,
+    `value`       DOUBLE        NULL,
+    `modality`    VARCHAR(80)   NULL,
+    `expected_on` DATE          NULL,
+    KEY (`entity_nit`, `year`)
+);
+CREATE OR REPLACE VIEW `State_Action`.`ObjectiveStatus` AS   -- effective: a resource, a responsible or a route with responsibles; else aspirational
+SELECT o.id AS objective_id, o.path_id, o.type_id,
+       EXISTS (SELECT 1 FROM `State_Action`.`ObjectiveResources` r WHERE r.objective_id = o.id) AS has_resource,
+       EXISTS (SELECT 1 FROM `State_Action`.`ResponsibilityObjectives` r WHERE r.objective_id = o.id) AS has_responsible,
+       CASE WHEN EXISTS (SELECT 1 FROM `State_Action`.`ObjectiveResources` r WHERE r.objective_id = o.id)
+              OR EXISTS (SELECT 1 FROM `State_Action`.`ResponsibilityObjectives` r WHERE r.objective_id = o.id)
+            THEN 'effective' ELSE 'aspirational' END AS status
+FROM `State_Action`.`Objectives` o;
+
+-- N2b: the normative model after Lozano Ayala (2008), decisions 86 to 92 ------------------------------------------
+
+-- 86: a provision that sanctions or controls
+ALTER TABLE `State_Action`.`ExcerptForces` MODIFY `force` ENUM('assigns_money','assigns_responsible','assigns_other_resource',
+    'removes_or_reassigns','sets_route','committee_with_responsibilities','discussion_space','defines','programmatic',
+    'sanctions_or_controls') NOT NULL;
+ALTER TABLE `State_Action`.`DiscourseExcerptForces` MODIFY `force` ENUM('assigns_money','assigns_responsible','assigns_other_resource',
+    'removes_or_reassigns','sets_route','committee_with_responsibilities','discussion_space','defines','programmatic',
+    'sanctions_or_controls') NOT NULL;
+
+-- 87: the network goes down to the organisational unit; each responsibility says what kind of action it is
+ALTER TABLE `State_Action`.`StateEntities`
+    ADD COLUMN `parent_entity_id`    INT  NULL,                -- a unit inside its entity (a directorate inside the ministry)
+    ADD COLUMN `functional_profile`  TEXT NULL,                -- the unit's functions, literal from the norm
+    ADD COLUMN `source_provision_id` INT  NULL,                -- the provision the unit or its profile comes from
+    ADD FOREIGN KEY (`parent_entity_id`)    REFERENCES `State_Action`.`StateEntities` (`id`),
+    ADD FOREIGN KEY (`source_provision_id`) REFERENCES `State_Action`.`NormProvisions` (`id`);
+ALTER TABLE `State_Action`.`Responsibilities`
+    ADD COLUMN `action_type` ENUM('execute','coordinate','finance','control_or_oversee','resolve_complaints') NULL AFTER `entity_id`;
+CREATE TABLE `State_Action`.`EntityRelations` (             -- what a provision sets between two entities or units
+    `id`             INT      NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `from_entity_id` INT      NOT NULL,
+    `to_entity_id`   INT      NOT NULL,
+    `relation`       ENUM('coordinates','reports_to','finances','supervises','delegates_to') NOT NULL,
+    `excerpt_id`     INT      NOT NULL,
+    `coder_id`       SMALLINT NOT NULL,
+    UNIQUE KEY (`from_entity_id`, `to_entity_id`, `relation`, `excerpt_id`, `coder_id`),
+    FOREIGN KEY (`from_entity_id`) REFERENCES `State_Action`.`StateEntities` (`id`),
+    FOREIGN KEY (`to_entity_id`)   REFERENCES `State_Action`.`StateEntities` (`id`),
+    FOREIGN KEY (`excerpt_id`)     REFERENCES `State_Action`.`NormExcerpts` (`id`),
+    FOREIGN KEY (`coder_id`)       REFERENCES `State_Action`.`Coders` (`id`)
+);
+
+-- 88: to whom an objective is addressed and where
+ALTER TABLE `State_Action`.`Objectives`
+    ADD COLUMN `territorial_scope` ENUM('national','departmental','municipal','rural','urban','school') NULL;
+CREATE TABLE `State_Action`.`ObjectivePopulations` (        -- connection: objective - the population it is addressed to
+    `objective_id`  INT      NOT NULL,
+    `group_id`      SMALLINT NOT NULL,
+    `definition_id` INT      NULL,                           -- the definition that fixes who belongs
+    `gender`        ENUM('women','men','all') NULL,          -- only when the norm distinguishes
+    `coder_id`      SMALLINT NOT NULL,
+    PRIMARY KEY (`objective_id`, `group_id`, `coder_id`),
+    FOREIGN KEY (`objective_id`)  REFERENCES `State_Action`.`Objectives` (`id`),
+    FOREIGN KEY (`group_id`)      REFERENCES `State_Action`.`SocialGroups` (`id`),
+    FOREIGN KEY (`definition_id`) REFERENCES `State_Action`.`Definitions` (`id`),
+    FOREIGN KEY (`coder_id`)      REFERENCES `State_Action`.`Coders` (`id`)
+);
+
+-- 89: the space of controversy
+CREATE TABLE `State_Action`.`DiscourseVenues` (             -- where a discussion happens: plenary, committee, council, table, outlet
+    `id`                 INT          NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `name`               VARCHAR(255) NOT NULL UNIQUE,
+    `nature`             ENUM('state','non_state','illegal') NOT NULL,
+    `branch`             ENUM('legislative','executive','judicial','control','none') NOT NULL DEFAULT 'none',
+    `level_id`           TINYINT      NULL,
+    `organisational_location` VARCHAR(255) NULL,             -- the body it belongs to
+    `functional_profile` TEXT         NULL,
+    FOREIGN KEY (`level_id`) REFERENCES `State_Action`.`GovernmentLevels` (`id`)
+);
+ALTER TABLE `State_Action`.`DiscourseDocuments`
+    ADD COLUMN `venue_id` INT NULL AFTER `venue`,
+    ADD FOREIGN KEY (`venue_id`) REFERENCES `State_Action`.`DiscourseVenues` (`id`);
+ALTER TABLE `State_Action`.`DiscourseSpeakers`
+    ADD COLUMN `interest_group` VARCHAR(255) NULL;            -- the group the speaker represents
+CREATE TABLE `State_Action`.`DiscourseParticipants` (       -- who took part in the venue on that occasion
+    `id`          INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `document_id` INT NOT NULL,
+    `speaker_id`  INT NULL,
+    `entity_id`   INT NULL,
+    `role`        VARCHAR(160) NULL,
+    UNIQUE KEY (`document_id`, `speaker_id`, `entity_id`),
+    FOREIGN KEY (`document_id`) REFERENCES `State_Action`.`DiscourseDocuments` (`id`),
+    FOREIGN KEY (`speaker_id`)  REFERENCES `State_Action`.`DiscourseSpeakers` (`id`),
+    FOREIGN KEY (`entity_id`)   REFERENCES `State_Action`.`StateEntities` (`id`)
+);
+ALTER TABLE `State_Action`.`DiscourseExcerptCodings`
+    ADD COLUMN `outcome` ENUM('in_norm','negotiated','neutralised','unknown') NULL;  -- what became of the proposal
+
+-- 90: the whole problem
+ALTER TABLE `State_Action`.`Problems`
+    ADD COLUMN `consequences`          TEXT NULL,
+    ADD COLUMN `expected_impacts`      TEXT NULL,
+    ADD COLUMN `proposed_solution`     TEXT NULL,
+    ADD COLUMN `stage`                 ENUM('design','implementation') NULL,
+    ADD COLUMN `implementation_type`   ENUM('financial_resources','information','technical_norms','technical_processes',
+                                            'coordination','citizen_participation') NULL,
+    ADD COLUMN `responsible_entity_id` INT NULL,
+    ADD FOREIGN KEY (`responsible_entity_id`) REFERENCES `State_Action`.`StateEntities` (`id`);
+
+-- 91: an investment project year by year, and a goal's observed value year by year
+CREATE TABLE `State_Action`.`InvestmentProjectYears` (
+    `bpin`                VARCHAR(20)  NOT NULL,
+    `year`                SMALLINT     NOT NULL,
+    `executing_unit`      VARCHAR(255) NULL,
+    `amount`              DOUBLE       NULL,
+    `beneficiaries`       INT          NULL,
+    `beneficiaries_note`  VARCHAR(500) NULL,
+    `geographic_scope`    VARCHAR(255) NULL,
+    `objectives`          TEXT         NULL,
+    `results`             TEXT         NULL,
+    `progress_and_limits` TEXT         NULL,
+    `source_url`          VARCHAR(500) NULL,
+    PRIMARY KEY (`bpin`, `year`),
+    FOREIGN KEY (`bpin`) REFERENCES `State_Action`.`InvestmentProjects` (`bpin`)
+);
+CREATE TABLE `State_Action`.`InvestmentProjectFunding` (
+    `bpin`   VARCHAR(20)  NOT NULL,
+    `year`   SMALLINT     NOT NULL,
+    `source` VARCHAR(160) NOT NULL,                          -- national budget, SGP, royalties, own funds, credit
+    `amount` DOUBLE       NULL,
+    PRIMARY KEY (`bpin`, `year`, `source`),
+    FOREIGN KEY (`bpin`, `year`) REFERENCES `State_Action`.`InvestmentProjectYears` (`bpin`, `year`)
+);
+CREATE TABLE `State_Action`.`ObjectiveIndicatorValues` (
+    `indicator_id` INT          NOT NULL,
+    `year`         SMALLINT     NOT NULL,
+    `observed`     DOUBLE       NULL,
+    `source`       VARCHAR(255) NOT NULL,                    -- the table or document the value comes from
+    PRIMARY KEY (`indicator_id`, `year`),
+    FOREIGN KEY (`indicator_id`) REFERENCES `State_Action`.`ObjectiveIndicators` (`id`)
+);
+
+-- 92: State documents that are not norms, with the place they were produced
+CREATE TABLE `State_Action`.`StateDocuments` (
+    `id`               INT          NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `kind`             ENUM('management_report','diagnosis','booklet','manual','guide','other') NOT NULL,
+    `title`            VARCHAR(500) NOT NULL,
+    `issued_on`        DATE         NULL,
+    `entity_id`        INT          NULL,                    -- the unit or entity that produced it
+    `sector`           VARCHAR(160) NULL,
+    `branch`           ENUM('executive','legislative','judicial','control','electoral','other') NULL,
+    `level_id`         TINYINT      NULL,
+    `affects`          VARCHAR(500) NULL,                    -- to whom it is addressed
+    `source_url`       VARCHAR(500) NULL,
+    `sha256`           CHAR(64)     NULL,
+    `capture_path`     VARCHAR(500) NULL,
+    FOREIGN KEY (`entity_id`) REFERENCES `State_Action`.`StateEntities` (`id`),
+    FOREIGN KEY (`level_id`)  REFERENCES `State_Action`.`GovernmentLevels` (`id`)
+);
+
+-- committees and the relations they sit in, for close follow-up (decisions 85 and 87)
+CREATE OR REPLACE VIEW `State_Action`.`CommitteeFollowUp` AS
+SELECT e.id AS committee_id, e.name,
+       (SELECT COUNT(*) FROM `State_Action`.`Responsibilities` r WHERE r.entity_id = e.id) AS responsibilities,
+       (SELECT COUNT(*) FROM `State_Action`.`EntityRelations` x WHERE x.from_entity_id = e.id OR x.to_entity_id = e.id) AS relations,
+       (SELECT COUNT(DISTINCT x.to_entity_id) FROM `State_Action`.`EntityRelations` x WHERE x.from_entity_id = e.id AND x.relation = 'coordinates') AS coordinates
+FROM `State_Action`.`StateEntities` e
+JOIN `State_Action`.`EntityKinds` k ON k.id = e.kind_id AND k.code = 'committee';
+
+-- 87: the norms also make assemblies, councils and ethnic authorities responsible
+INSERT IGNORE INTO `State_Action`.`EntityKinds` (`id`, `code`, `name`) VALUES
+    (15, 'territorial_council', 'Departmental assembly or municipal or district council'),
+    (16, 'ethnic_authority', 'Indigenous reserve or authority, or Afro-Colombian community council');

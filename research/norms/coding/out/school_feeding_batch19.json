@@ -1,0 +1,320 @@
+[
+ {
+  "provision_id": 14894,
+  "excerpts": [
+   {
+    "text": "ya que impedía que el complemento alimentario de PAE se suministrara",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "legal obstacle to PAE at home",
+     "meaning": "Ordinary law prevented the PAE food complement from being supplied in homes and during school recess."
+    },
+    "problem": {
+     "fact": "Ordinary law prevented the PAE food complement from being supplied at home and during school recess, and did not let departments receive quality resources directly.",
+     "explanation": "PAE was legally tied to school premises and quality resources could only be transferred to municipalities.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Decree 533 of 2020 allows PAE at home and direct transfer of equity/quality resources to departments.",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": null
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14895,
+  "excerpts": [
+   {
+    "text": "el PAE se financia con rentas exógenas",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "PAE financing",
+     "meaning": "The PAE is financed with exogenous revenues (transfers from the Nation)."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14897,
+  "excerpts": [
+   {
+    "text": "que, en el caso de los municipios no certificados, los recursos serán\nadministrados por el respectivo departamento.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamento",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Administers the education resources assigned to non-certified municipalities.",
+      "scope": "non-certified municipalities of the department",
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP education resources (equity criterion) of non-certified municipalities, administered by the department",
+      "amount": null,
+      "unit": null,
+      "to_entity": "departamento",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ],
+    "note": "Conditional exequibility of art. 2 of Decreto Legislativo 533 de 2020."
+   }
+  ]
+ },
+ {
+  "provision_id": 14801,
+  "excerpts": [
+   {
+    "text": "calamidad pública alude a un evento o episodio traumático, derivado de causas",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "calamidad pública",
+     "meaning": "A traumatic event of natural or technical origin that gravely alters the economic, social or ecological order and occurs unexpectedly."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14810,
+  "excerpts": [
+   {
+    "text": "la alimentación escolar es una garantía de acceso y\npermanencia de los niños, niñas y adolescentes en el sistema educativo",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "alimentación escolar",
+     "meaning": "A guarantee of access to and permanence of children and adolescents in the education system, recognised in Colombian law."
+    }
+   },
+   {
+    "text": "focalización y cobertura del Programa de Alimentación Escolar a los establecimientos",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "PAE limited to school premises",
+     "meaning": "Art. 19 of Law 1176 of 2007 limits PAE targeting and coverage to schools."
+    },
+    "problem": {
+     "fact": "Art. 19 of Law 1176 of 2007 limits PAE targeting and coverage to schools, so children at home during the COVID-19 pandemic could not receive school feeding.",
+     "explanation": "Schools were closed during the health emergency.",
+     "consequences": "Children lose their school meals during the pandemic recess.",
+     "expected_impacts": null,
+     "proposed_solution": "Allow PAE for home consumption (Decree 470 of 2020).",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": null
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14811,
+  "excerpts": [
+   {
+    "text": "norma que sólo permite el giro de estos recursos a\nlos municipios.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "restriction on quality resources transfer",
+     "meaning": "Art. 17 of Law 715 of 2001 only allows quality resources to be transferred to municipalities."
+    },
+    "problem": {
+     "fact": "Quality resources of the SGP education share could only be transferred to municipalities, although departments contract and operate PAE for non-certified municipalities.",
+     "explanation": "Art. 17 (4) of Law 715 of 2001.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Transfer equity and quality resources also to departments during the emergency.",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": null
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14814,
+  "excerpts": [
+   {
+    "text": "consistente en recursos destinados\na complementar el financiamiento de actividades que contribuyan al mejoramiento\nde la calidad educativa",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "criterio de equidad (SGP educación)",
+     "meaning": "Resources intended to complement the financing of activities that contribute to improving education quality."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14815,
+  "excerpts": [
+   {
+    "text": "pudieran transferirlos a los departamentos, se necesitaba que celebraran",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "inter-administrative agreement requirement",
+     "meaning": "Municipalities had to sign inter-administrative agreements to transfer PAE resources to departments."
+    },
+    "problem": {
+     "fact": "Resources entered the municipalities and could reach the departments only through inter-administrative agreements.",
+     "explanation": "Arts. 16 and 17 of Law 715 of 2001 route quality resources to municipalities.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "coordination",
+     "responsible_entity": "departamento",
+     "responsible_kind": "governorship",
+     "responsible_level": "departmental"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14816,
+  "excerpts": [
+   {
+    "text": "evitar la suspensión del PAE por dificultades en el pago de los contratos",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "risk of PAE suspension",
+     "meaning": "PAE may be suspended because of difficulties paying contracts in non-certified municipalities."
+    },
+    "problem": {
+     "fact": "Risk that PAE is suspended because of difficulties in paying contracts for non-certified municipalities.",
+     "explanation": "Departments lacked direct access to the resources.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "financial_resources",
+     "responsible_entity": "departamento",
+     "responsible_kind": "governorship",
+     "responsible_level": "departmental"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14819,
+  "excerpts": [
+   {
+    "text": "cuando existen dificultades para financiar el programa, las entidades",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "PAE financing shortfall",
+     "meaning": "When PAE financing is insufficient, territorial entities use own and royalty resources."
+    },
+    "problem": {
+     "fact": "When there are difficulties financing PAE, territorial entities use own resources and General Royalties System resources.",
+     "explanation": "SGP resources for PAE are insufficient.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "financial_resources",
+     "responsible_entity": null
+    }
+   },
+   {
+    "text": "constituía un desconocimiento del artículo 356 de la CP que exige que la",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "unfunded decentralisation of PAE",
+     "meaning": "The assumption of PAE by territorial entities disregarded art. 356 of the Constitution, which requires decentralised competences to come with sufficient resources."
+    },
+    "problem": {
+     "fact": "Territorial entities assumed PAE without the sufficient resources that art. 356 of the Constitution requires.",
+     "explanation": "Decentralisation of competences without matching resources.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "financial_resources",
+     "responsible_entity": null
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14820,
+  "excerpts": [
+   {
+    "text": "el Decreto\n1122 de 2011 no aclaró si allí se incluían o no a los municipios no\ncertificados.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "ambiguity of Decree 1122 of 2011",
+     "meaning": "Decree 1122 of 2011 did not clarify whether non-certified municipalities were included in the quality-resource rule."
+    },
+    "problem": {
+     "fact": "Decree 1122 of 2011 did not clarify whether non-certified municipalities were included in the allocation of quality resources.",
+     "explanation": "Art. 17.3 of Law 715 assigns quality resources to municipalities.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "technical_norms",
+     "responsible_entity": null
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14834,
+  "excerpts": [
+   {
+    "text": "se pretende combatir la ineficacia en el programa y los sobrecostos, a través",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "PAE inefficiency and cost overruns",
+     "meaning": "Inefficiency and cost overruns in the PAE that the decree seeks to fight."
+    },
+    "problem": {
+     "fact": "Inefficiency and cost overruns in the PAE.",
+     "explanation": "Territorial execution without binding national guidelines.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Obligation to follow the guidelines of the Unidad Administrativa Especial de Alimentación Escolar.",
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+     "responsible_kind": "agency",
+     "responsible_level": "national"
+    }
+   }
+  ]
+ }
+]

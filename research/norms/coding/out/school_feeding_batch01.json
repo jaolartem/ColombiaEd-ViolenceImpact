@@ -1,0 +1,2625 @@
+[
+ {
+  "provision_id": 5962,
+  "excerpts": [
+   {
+    "text": "El Sistema General de Participaciones está constituido por los recursos que la Nación transfiere por mandato de los artículos 356 y 357 de la Constitución Política a las entidades territoriales, para la financiación de los servicios cuya competencia se les asigna en la presente ley.",
+    "forces": [
+     "defines",
+     "assigns_money"
+    ],
+    "definition": {
+     "term": "Sistema General de Participaciones",
+     "meaning": "The resources the Nation transfers to territorial entities under articles 356 and 357 of the Constitution to finance the services assigned to them by this law."
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Constitutional transfers of the General System of Participations to finance the services assigned to territorial entities",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5963,
+  "excerpts": [
+   {
+    "text": "sin que en ningún caso el monto sea inferior a diez punto novecientos sesenta y dos (10.962) billones de pesos de 2001",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Floor of the 2002 base of the General System of Participations",
+      "amount": 10962000000000,
+      "unit": "COP of 2001",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Del total de recursos que conforman el Sistema General de Participaciones, previamente se deducirá cada año un monto equivalente al 4% de dichos recursos.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Annual prior deduction of 4% of the SGP for special allocations",
+      "amount": 4,
+      "unit": "% of SGP",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "0.5% a los distritos y municipios para programas de alimentación escolar de conformidad con el artículo 76.17 de la presente Ley",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Finance school feeding programmes of districts and municipalities with a special allocation of the SGP",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "students in the jurisdiction of districts and municipalities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special SGP allocation for school feeding programmes",
+      "amount": 0.5,
+      "unit": "% of SGP",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "0.52% para los resguardos indígenas que se distribuirán y administrará de acuerdo a la presente Ley",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special SGP allocation for indigenous reserves (resguardos indígenas)",
+      "amount": 0.52,
+      "unit": "% of SGP",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "2.9% al Fondo Nacional de Pensiones de las Entidades Territoriales, Fonpet, creado por la Ley 549 de 1999 con el fin de cubrir los pasivos pensionales de salud, educación y otros sectores.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special SGP allocation to Fonpet to cover pension liabilities",
+      "amount": 2.9,
+      "unit": "% of SGP",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "Fondo Nacional de Pensiones de las Entidades Territoriales",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   },
+   {
+    "text": "Estos recursos serán descontados directamente por el Ministerio de Hacienda y Crédito Público en la liquidación anual, antes de la distribución del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Deducts the special allocations directly in the annual settlement",
+      "scope": "national",
+      "boundary": "before the distribution of the SGP"
+     }
+    ]
+   },
+   {
+    "text": "La distribución de los recursos para alimentación escolar será realizada de conformidad con el reglamento que expida el Gobierno Nacional",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Issues the regulation for distributing the school feeding allocation",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5966,
+  "excerpts": [
+   {
+    "text": "1. Una participación con destinación específica para el sector educación, que se denominará participación para educación.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "participación para educación",
+     "meaning": "The earmarked share of the SGP for the education sector."
+    }
+   },
+   {
+    "text": "4. Una participación de propósito general",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "participación de propósito general",
+     "meaning": "The general-purpose share of the SGP."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 5967,
+  "excerpts": [
+   {
+    "text": "1. Un 58.5% corresponderá a la participación para educación.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Education share of the SGP after special deductions",
+      "amount": 58.5,
+      "unit": "% of SGP",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "4. Un 11.6% corresponderá a la participación de propósito general.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "General-purpose share of the SGP after special deductions",
+      "amount": 11.6,
+      "unit": "% of SGP",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5968,
+  "excerpts": [
+   {
+    "text": "5.1. Formular las políticas y objetivos de desarrollo para el sector educativo y dictar normas para la organización y prestación del servicio.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Formulates education sector policies and objectives and issues norms for the service",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5.3. Impulsar, coordinar, financiar, cofinanciar y evaluar programas, planes y proyectos de inversión de orden nacional en materia de educación, con recursos diferentes de los del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Promotes, coordinates, finances and evaluates national education investment programmes",
+      "scope": "national",
+      "boundary": "with resources other than the SGP; not for staff"
+     }
+    ]
+   },
+   {
+    "text": "5.4. Definir, diseñar, reglamentar y mantener un sistema de información del sector educativo.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Education sector information system",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Defines, designs, regulates and maintains the education information system",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5.9. Evaluar la gestión financiera, técnica y administrativa del sector educativo en las entidades territoriales y el impacto de su actividad en la sociedad. Esta facultad se podrá delegar en los departamentos, con respecto a los municipios no certificados.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Evaluates the financial, technical and administrative management of the education sector in territorial entities",
+      "scope": "national",
+      "boundary": "may delegate to departments for non-certified municipalities"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "delegates_to"
+     }
+    ]
+   },
+   {
+    "text": "5.10. Prestar asistencia técnica y administrativa a las entidades territoriales, cuando a ello haya lugar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Provides technical and administrative assistance to territorial entities",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5.11. Vigilar el cumplimiento de las políticas nacionales y las normas del sector en los distritos, departamentos, municipios, resguardos indígenas y/o entidades territoriales indígenas. Esta facultad la podrá delegar en los departamentos, con respecto a los municipios no certificados.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Oversees compliance with national education policies and norms in territorial entities and indigenous reserves",
+      "scope": "national",
+      "boundary": "may delegate to departments for non-certified municipalities"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "delegates_to"
+     }
+    ]
+   },
+   {
+    "text": "5.13. Distribuir los recursos para educación del Sistema General de Participaciones, conforme a los criterios establecidos en la presente ley.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distributes the SGP education resources according to the law's criteria",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5.15. Definir anualmente la asignación por alumno, tanto de funcionamiento como de calidad, para la prestación del servicio educativo financiado con recursos del Sistema General de Participaciones, de acuerdo con las tipologías educativas y la disponibilidad de recursos del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Defines each year the per-student allocation for operation and quality",
+      "scope": "national",
+      "boundary": "according to educational typologies and available SGP resources"
+     }
+    ]
+   },
+   {
+    "text": "5.17. Definir la canasta educativa.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Defines the education basket (canasta educativa)",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5.19. Establecer los requisitos para la certificación de los municipios, y decidir sobre la certificación de los municipios menores a cien mil habitantes de conformidad con el artículo 20 de la presente ley.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Sets certification requirements for municipalities and decides on certification of municipalities under 100,000 inhabitants",
+      "scope": "national",
+      "boundary": "under article 20"
+     }
+    ]
+   },
+   {
+    "text": "5.20. Establecer incentivos para los distritos, municipios e instituciones educativas por el logro de metas en cobertura, calidad y eficiencia en el uso de los recursos.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Sets incentives for districts, municipalities and schools that meet coverage, quality and efficiency targets",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5.22. Cofinanciar la evaluación de logros. A cada departamento, distrito o municipio se podrá distribuir cada tres años una suma para evaluar el logro educativo de acuerdo con la metodología que señale el Ministerio de Educación Nacional. El 80% será financiado por la Nación y el 20% por la entidad territorial.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National share of the cost of evaluating educational achievement every three years",
+      "amount": 80,
+      "unit": "% of cost",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     },
+     {
+      "type": "money",
+      "description": "Territorial share of the cost of evaluating educational achievement",
+      "amount": 20,
+      "unit": "% of cost",
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Cofinances the evaluation of educational achievement",
+      "scope": "national",
+      "boundary": "methodology set by the Ministry of National Education"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5969,
+  "excerpts": [
+   {
+    "text": "6.1.1. Prestar asistencia técnica educativa, financiera y administrativa a los municipios, cuando a ello haya lugar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Provides educational, financial and administrative technical assistance to municipalities",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "6.1.2. Administrar y responder por el funcionamiento, oportunidad y calidad de la información educativa departamental y suministrar la información a la Nación en las condiciones que se requiera.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Departmental education information",
+      "amount": null,
+      "unit": null,
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Nación",
+      "to_kind": "presidency",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Administers departmental education information and supplies it to the Nation",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Nación",
+      "to_kind": "presidency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "6.1.4. Certificar a los municipios que cumplen los requisitos para asumir la administración autónoma de los recursos del Sistema General de Participaciones. Si el municipio cumple los requisitos para ser certificado y el departamento no lo certifica, podrá solicitarla a la Nación.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certifies municipalities that meet the requirements to administer SGP resources autonomously",
+      "scope": "departmental",
+      "boundary": null
+     },
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "resolve_complaints",
+      "action": "Decides on certification when a qualifying municipality is not certified by its department",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "6.2.1. Dirigir, planificar; y prestar el servicio educativo en los niveles de preescolar, básica, media en sus distintas modalidades, en condiciones de equidad, eficiencia y calidad, en los términos definidos en la presente ley.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Directs, plans and provides preschool, basic and secondary education in non-certified municipalities",
+      "scope": "non-certified municipalities",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "6.2.2. Administrar y distribuir entre los municipios de su jurisdicción los recursos financieros provenientes del Sistema General de Participaciones, destinados a la prestación de los servicios educativos a cargo del Estado, atendiendo los criterios establecidos en la presente ley.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Administers and distributes SGP education resources among the municipalities of its jurisdiction",
+      "scope": "non-certified municipalities",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "6.2.3. <Aparte en letra itálica subrayada CONDICIONALMENTE exequible> Administrar, ejerciendo las facultades señaladas en el artículo 153 de la Ley 115 de 1994, las instituciones educativas y el personal docente y administrativo de los planteles educativos, sujetándose a la planta de cargos adoptada de conformidad con la presente ley. Para ello, realizará concursos, efectuará los nombramientos del personal requerido, administrará los ascensos, sin superar en ningún caso el monto de los recursos disponibles en el Sistema General de Participaciones y trasladará docentes entre los municipios, preferiblemente entre los limítrofes, sin más requisito legal que la expedición de los respectivos actos administrativos debidamente motivados.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Teaching and administrative staff of schools in non-certified municipalities",
+      "amount": null,
+      "unit": null,
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Administers schools and their staff: holds competitions, appoints, manages promotions and transfers teachers",
+      "scope": "non-certified municipalities",
+      "boundary": "without exceeding available SGP resources"
+     }
+    ]
+   },
+   {
+    "text": "6.2.4. Participar con recursos propios en la financiación de los servicios educativos a cargo del Estado, en la cofinanciación de programas y proyectos educativos y en las inversiones de infraestructura, calidad y dotación.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Departmental own resources for education services, programmes and infrastructure",
+      "amount": null,
+      "unit": null,
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Participates with own resources in financing education services and investments",
+      "scope": "departmental",
+      "boundary": "may not create permanent costs for the SGP"
+     }
+    ]
+   },
+   {
+    "text": "6.2.5. Mantener la cobertura actual y propender a su ampliación.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Maintain current education coverage and seek its expansion",
+     "type": "coverage",
+     "path": "education_service",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Maintains and expands education coverage",
+      "scope": "non-certified municipalities",
+      "boundary": null
+     }
+    ],
+    "note": "General provision of the public education service (coverage, quality, staff), outside the listed paths."
+   },
+   {
+    "text": "6.2.7. Ejercer la inspección, vigilancia y supervisión de la educación en su jurisdicción, en ejercicio de la delegación que para tal fin realice el Presidente de la República.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Inspects, oversees and supervises education in its jurisdiction",
+      "scope": "departmental",
+      "boundary": "by delegation of the President"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Presidente de la República",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "delegates_to"
+     }
+    ]
+   },
+   {
+    "text": "6.2.10. Distribuir entre los municipios los docentes, directivos y empleados administrativos, de acuerdo con las necesidades del servicio, de conformidad con el reglamento.",
+    "forces": [
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Teachers, directors and administrative staff distributed among municipalities",
+      "amount": null,
+      "unit": null,
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Distributes teachers, directors and administrative staff among municipalities",
+      "scope": "non-certified municipalities",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "6.2.13. Vigilar la aplicación de la regulación nacional sobre las tarifas de matrículas, pensiones, derechos académicos y otros cobros en los establecimientos educativos.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Oversees application of national regulation on school fees and charges",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Algunas de estas competencias, salvo la de nominación y traslado de personal entre municipios, se podrán delegar en los municipios no certificados que cumplan con los parámetros establecidos por la Nación.",
+    "forces": [
+     "removes_or_reassigns"
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "delegates_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5970,
+  "excerpts": [
+   {
+    "text": "7.1. Dirigir, planificar y prestar el servicio educativo en los niveles de preescolar, básica y media, en condiciones de equidad, eficiencia y calidad, en los términos definidos en la presente ley.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Directs, plans and provides preschool, basic and secondary education",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "7.2. Administrar y distribuir entre los establecimientos educativos de su jurisdicción los recursos financieros provenientes del Sistema General de Participaciones, destinados a la prestación de los servicios educativos a cargo del Estado, atendiendo los criterios establecidos en la presente ley y en el reglamento.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Administers and distributes SGP education resources among the schools of its jurisdiction",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "distritos y municipios certificados",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "instituciones educativas estatales",
+      "to_kind": "school",
+      "to_level": "school",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "7.3. <Aparte subrayado CONDICIONALMENTE exequible> Administrar, ejerciendo las facultades señaladas en el artículo 153 de la Ley 115 de 1994, las instituciones educativas, el personal docente y administrativo de los planteles educativos, sujetándose a la planta de cargos adoptada de conformidad con la presente ley. Para ello, realizará concursos, efectuará los nombramientos del personal requerido, administrará los ascensos, sin superar en ningún caso el monto de los recursos de la participación para educación del Sistema General de Participaciones asignado a la respectiva entidad territorial y trasladará docentes entre instituciones educativas, sin más requisito legal que la expedición de los respectivos actos administrativos debidamente motivados.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Teaching and administrative staff of schools of the certified entity",
+      "amount": null,
+      "unit": null,
+      "from_entity": "distritos y municipios certificados",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "instituciones educativas estatales",
+      "to_kind": "school",
+      "to_level": "school"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Administers schools and staff: holds competitions, appoints, manages promotions and transfers teachers",
+      "scope": "municipal",
+      "boundary": "within the SGP education share assigned to the entity"
+     }
+    ]
+   },
+   {
+    "text": "7.5. Podrán participar con recursos propios en la financiación de los servicios educativos a cargo del Estado y en la cofinanciación de programas y proyectos educativos y en las inversiones de infraestructura, calidad y dotación.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Own resources of certified districts and municipalities for education",
+      "amount": null,
+      "unit": null,
+      "from_entity": "distritos y municipios certificados",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "7.6. Mantener la actual cobertura y propender a su ampliación.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Maintain current education coverage and seek its expansion",
+     "type": "coverage",
+     "path": "education_service",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Maintains and expands education coverage",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "note": "General provision of the public education service (coverage, quality, staff), outside the listed paths."
+   },
+   {
+    "text": "7.8. Ejercer la inspección, vigilancia y supervisión de la educación en su jurisdicción, en ejercicio de la delegación que para tal fin realice el Presidente de la República.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Inspects, oversees and supervises education in its jurisdiction",
+      "scope": "municipal",
+      "boundary": "by delegation of the President"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Presidente de la República",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "distritos y municipios certificados",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "delegates_to"
+     }
+    ]
+   },
+   {
+    "text": "7.10. Administrar el Sistema de Información Educativa Municipal o Distrital y suministrar la información al departamento y a la Nación con la calidad y en la oportunidad que señale el reglamento.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Municipal or district education information system",
+      "amount": null,
+      "unit": null,
+      "from_entity": "distritos y municipios certificados",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Nación",
+      "to_kind": "presidency",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Administers the municipal or district education information system and reports to department and Nation",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "distritos y municipios certificados",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "reports_to"
+     },
+     {
+      "from_entity": "distritos y municipios certificados",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Nación",
+      "to_kind": "presidency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "7.13. Vigilar la aplicación de la regulación nacional sobre las tarifas de matrículas, pensiones, derechos académicos y cobros periódicos en las instituciones educativas.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Oversees application of national regulation on school fees and charges",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5971,
+  "excerpts": [
+   {
+    "text": "8.1. Administrar y distribuir los recursos del Sistema General de Participaciones que se le asignen para el mantenimiento y mejoramiento de la calidad.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios no certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Administers and distributes the SGP resources assigned for maintaining and improving quality",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "8.2. Trasladar plazas y docentes entre sus instituciones educativas, mediante acto administrativo debidamente motivado.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Teaching posts and teachers moved among the municipality's schools",
+      "amount": null,
+      "unit": null,
+      "from_entity": "municipios no certificados",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "instituciones educativas estatales",
+      "to_kind": "school",
+      "to_level": "school"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios no certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Transfers teaching posts and teachers among its schools",
+      "scope": "municipal",
+      "boundary": "by reasoned administrative act"
+     }
+    ]
+   },
+   {
+    "text": "8.3. Podrán participar con recursos propios en la financiación de los servicios educativos a cargo del Estado y en las inversiones de infraestructura, calidad y dotación.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Own resources of non-certified municipalities for education",
+      "amount": null,
+      "unit": null,
+      "from_entity": "municipios no certificados",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "8.4. Suministrar la información al departamento y a la Nación con la calidad y en la oportunidad que señale el reglamento.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios no certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Supplies education information to the department and the Nation",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "municipios no certificados",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "reports_to"
+     },
+     {
+      "from_entity": "municipios no certificados",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Nación",
+      "to_kind": "presidency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5972,
+  "excerpts": [
+   {
+    "text": "Institución educativa es un conjunto de personas y bienes promovida por las autoridades públicas o por particulares, cuya finalidad será prestar un año de educación preescolar y nueve grados de educación básica como mínimo, y la media.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "institución educativa",
+     "meaning": "A set of people and assets promoted by public authorities or private parties to provide at least one year of preschool, nine grades of basic education and secondary education."
+    }
+   },
+   {
+    "text": "Las que no ofrecen la totalidad de dichos grados se denominarán centros educativos y deberán asociarse con otras instituciones con el fin de ofrecer el ciclo de educación básica completa a los estudiantes.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "centro educativo",
+     "meaning": "A school that does not offer all those grades; it must associate with other institutions to offer the full basic cycle."
+    }
+   },
+   {
+    "text": "Por motivos de utilidad pública o interés social, las instituciones educativas departamentales que funcionen en los distritos o municipios certificados serán administradas por los distritos y municipios certificados.",
+    "forces": [
+     "removes_or_reassigns",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Administers departmental schools located in its territory",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "PARÁGRAFO 2o. Las deudas por servicios públicos de las instituciones educativas cuya administración se traspase de los departamentos a los distritos y municipios certificados, causadas con anterioridad a la fecha del traspaso, serán pagadas por los departamentos.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Pays utility debts of transferred schools incurred before the transfer",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "PARÁGRAFO 3o. Los Establecimientos Públicos educativos del orden nacional que funcionan con recursos del presupuesto nacional, serán traspasados con los recursos a las respectivas entidades territoriales, conservando su autonomía administrativa.",
+    "forces": [
+     "removes_or_reassigns"
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5977,
+  "excerpts": [
+   {
+    "text": "10.4. Formular planes anuales de acción y de mejoramiento de calidad, y dirigir su ejecución.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rector o director de las instituciones educativas",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Formulates annual action and quality improvement plans and directs their execution",
+      "scope": "school",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "10.6. Realizar el control sobre el cumplimiento de las funciones correspondientes al personal docente y administrativo y reportar las novedades e irregularidades del personal a la secretaría de educación distrital, municipal, departamental o quien haga sus veces.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rector o director de las instituciones educativas",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Controls the performance of teaching and administrative staff and reports irregularities",
+      "scope": "school",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "rector o director de las instituciones educativas",
+      "from_kind": "school",
+      "from_level": "school",
+      "to_entity": "secretaría de educación distrital, municipal, departamental",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "10.13. Suministrar información oportuna al departamento, distrito o municipio, de acuerdo con sus requerimientos.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rector o director de las instituciones educativas",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Supplies timely information to the territorial entity",
+      "scope": "school",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "10.14. Responder por la calidad de la prestación del servicio en su institución.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rector o director de las instituciones educativas",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Answers for the quality of the service in the school",
+      "scope": "school",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "10.15. Rendir un informe al Consejo Directivo de la Institución Educativa al menos cada seis meses.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rector o director de las instituciones educativas",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Reports to the school's governing board at least every six months",
+      "scope": "school",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "rector o director de las instituciones educativas",
+      "from_kind": "school",
+      "from_level": "school",
+      "to_entity": "Consejo Directivo del establecimiento educativo",
+      "to_kind": "committee",
+      "to_level": "school",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "10.16. Administrar el Fondo de Servicios Educativos y los recursos que por incentivos se le asignen, en los términos de la presente ley.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rector o director de las instituciones educativas",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Administers the school's Educational Services Fund and incentive resources",
+      "scope": "school",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El desempeño de los rectores y directores será evaluado anualmente por el departamento, distrito o municipio, atendiendo el reglamento que para tal fin expida el Gobierno Nacional.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamento, distrito o municipio",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Evaluates principals and directors annually",
+      "scope": "departmental",
+      "boundary": "under national regulation"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamento, distrito o municipio",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "rector o director de las instituciones educativas",
+      "to_kind": "school",
+      "to_level": "school",
+      "relation": "supervises"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5979,
+  "excerpts": [
+   {
+    "text": "Las instituciones educativas estatales podrán administrar Fondos de Servicios Educativos en los cuales se manejarán los recursos destinados a financiar gastos distintos a los de personal, que faciliten el funcionamiento de la institución.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Educational Services Funds for non-staff operating expenses of state schools",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "instituciones educativas estatales",
+      "to_kind": "school",
+      "to_level": "school"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "instituciones educativas estatales",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "May administer an Educational Services Fund for non-staff expenses",
+      "scope": "school",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5980,
+  "excerpts": [
+   {
+    "text": "Las entidades estatales que tengan a su cargo establecimientos educativos deben abrir en su contabilidad una cuenta para cada uno de ellos, con el propósito de dar certidumbre a los Consejos Directivos acerca de los ingresos que pueden esperar, y facilitarles que ejerzan, con los rectores o directores, la capacidad de orientar el gasto en la forma que mejor cumpla los propósitos del servicio educativo dentro de las circunstancias propias de cada establecimiento.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money",
+     "defines"
+    ],
+    "definition": {
+     "term": "Fondo de Servicios Educativos",
+     "meaning": "An account opened in the accounting of the state entity in charge of schools, one per school, to give the governing board certainty about expected income and let it steer spending with the principal."
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades estatales que tengan a su cargo establecimientos educativos",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Opens an accounting account (Educational Services Fund) for each school",
+      "scope": "school",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5981,
+  "excerpts": [
+   {
+    "text": "Los actos y contratos de cuantía superior a veinte (20) salarios mínimos mensuales se regirán por las reglas de la contratación estatal, teniendo en cuenta su valor y naturaleza, y las circunstancias en las que se celebren. El Gobierno Nacional podrá indicar los casos en los cuales la cuantía señalada en el presente inciso será menor. Jurisprudencia Vigencia El rector o director celebrará los contratos que hayan de pagarse con cargo a los recursos vinculados a los Fondos, en las condiciones y dentro de los límites que fijen los reglamentos.",
+    "forces": [
+     "sets_route",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rector o director de las instituciones educativas",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Signs the contracts paid from the Educational Services Fund",
+      "scope": "school",
+      "boundary": "contracts above 20 monthly minimum wages follow state contracting rules"
+     }
+    ]
+   },
+   {
+    "text": "el Consejo Directivo de cada establecimiento podrá señalar, con base en la experiencia y en el análisis concreto de las necesidades del establecimiento, los trámites, garantías y constancias que deben cumplirse para que el rector o director celebre cualquier acto o contrato que cree, extinga o modifique obligaciones que deban registrarse en el Fondo, y cuya cuantía sea inferior a veinte (20) salarios mínimos mensuales. El Consejo puede exigir, además, que ciertos actos o contratos requieran una autorización suya específica.",
+    "forces": [
+     "committee_with_responsibilities",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Consejo Directivo del establecimiento educativo",
+      "kind": "committee",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Sets the procedures, guarantees and records for contracts under 20 minimum wages and may require its specific authorisation",
+      "scope": "school",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Consejo Directivo del establecimiento educativo",
+      "from_kind": "committee",
+      "from_level": "school",
+      "to_entity": "rector o director de las instituciones educativas",
+      "to_kind": "school",
+      "to_level": "school",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "Habrá siempre información pública sobre las cuentas del Fondo en las condiciones que determine el reglamento. La omisión en los deberes de información será falta grave disciplinaria para quien incurra en ella.",
+    "forces": [
+     "sanctions_or_controls"
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5982,
+  "excerpts": [
+   {
+    "text": "Las entidades territoriales incluirán en sus respectivos presupuestos, apropiaciones para cada Fondo de servicios educativos en los establecimientos educativos a su cargo, tanto de la participación para educación como de recursos propios.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Budget appropriations for each school's Educational Services Fund from the education share and own resources",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "instituciones educativas estatales",
+      "to_kind": "school",
+      "to_level": "school"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Includes appropriations for each Educational Services Fund in its budget",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "instituciones educativas estatales",
+      "to_kind": "school",
+      "to_level": "school",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "El Consejo Directivo en cada establecimiento elaborará un presupuesto de ingresos y gastos para el Fondo, en absoluto equilibrio.",
+    "forces": [
+     "committee_with_responsibilities",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Consejo Directivo del establecimiento educativo",
+      "kind": "committee",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Prepares a balanced income and expenditure budget for the Fund",
+      "scope": "school",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Consejo Directivo no podrá aumentar el presupuesto de ingresos sin autorización del Distrito o Municipio al que pertenece el establecimiento.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Distrito o Municipio al que pertenece el establecimiento",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Authorises increases in the Fund's income budget",
+      "scope": "school",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Distrito o Municipio al que pertenece el establecimiento",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Consejo Directivo del establecimiento educativo",
+      "to_kind": "committee",
+      "to_level": "school",
+      "relation": "supervises"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5983,
+  "excerpts": [
+   {
+    "text": "Los recursos de la participación para educación del Sistema General de Participaciones se destinarán a financiar la prestación del servicio educativo atendiendo los estándares técnicos y administrativos, en las siguientes actividades:",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP education share earmarked for staff, infrastructure, education basket and quality",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "15.2. Construcción de la infraestructura, mantenimiento, pago de servicios públicos y funcionamiento de las instituciones educativas.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP education share for school construction, maintenance, utilities and operation",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "instituciones educativas estatales",
+      "to_kind": "school",
+      "to_level": "school"
+     }
+    ]
+   },
+   {
+    "text": "Una vez cubiertos los costos de la prestación del servicio educativo, los departamentos, distritos y municipios destinarán recursos de la participación en educación al pago de transporte escolar cuando las condiciones geográficas lo requieran para garantizar el acceso y la permanencia en el sistema educativo de niños pertenecientes a los estratos más pobres.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Guarantee access to and permanence in school of the poorest children by paying school transport where geography requires it",
+     "type": "financing_criteria",
+     "path": "school_transport",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "children of the poorest strata",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP education share for school transport once service costs are covered",
+      "amount": null,
+      "unit": null,
+      "from_entity": "departamentos, distritos y municipios",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos, distritos y municipios",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Allocate education share resources to school transport",
+      "scope": "where geographic conditions require it",
+      "boundary": "only after covering service provision costs"
+     }
+    ]
+   },
+   {
+    "text": "Con cargo a los recursos de la participación para educación del Sistema General de Participaciones, se financiará por una sola vez el faltante establecido para el cubrimiento de los costos de nómina de los docentes de los departamentos y de los convenios de cobertura educativa a diciembre 31 de 2001, siempre y cuando los recursos propios de los respectivos departamentos hayan sido insuficientes para cumplir con estas obligaciones. Para ello deberán someterse a planes de racionalización educativa y presentar para validación del Ministerio de Educación, información sobre el déficit a financiar.",
+    "forces": [
+     "assigns_money",
+     "sets_route"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "One-off financing of departments' teacher payroll and coverage agreement shortfall at 31 December 2001",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Submit to education rationalisation plans and present deficit information",
+      "scope": "departmental",
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Validates the deficit information presented by departments",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5987,
+  "excerpts": [
+   {
+    "text": "La participación para educación del Sistema General de Participaciones será distribuida por municipios y distritos atendiendo los criterios que se señalan a continuación. En el caso de municipios no certificados los recursos serán administrados por el respectivo Departamento.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Administers the education share of non-certified municipalities",
+      "scope": "non-certified municipalities",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Se entiende por tipología un conjunto de variables que caracterizan la prestación del servicio educativo en los niveles de preescolar, básica y media, de acuerdo con metodologías diferenciadas por zona rural y urbana.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "tipología",
+     "meaning": "A set of variables that characterise the provision of preschool, basic and secondary education, with methodologies differentiated by rural and urban zone."
+    }
+   },
+   {
+    "text": "La Nación definirá la metodología para el cálculo de la asignación por alumno y anualmente fijará su valor atendiendo las diferentes tipologías, sujetándose a la disponibilidad de los recursos del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Defines the per-student allocation methodology and sets its value each year",
+      "scope": "national",
+      "boundary": "subject to available SGP resources"
+     }
+    ]
+   },
+   {
+    "text": "La población atendida será la población efectivamente matriculada en el año anterior, financiada con recursos del Sistema General de Participaciones.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "población atendida",
+     "meaning": "The population actually enrolled the previous year and financed with SGP resources."
+    }
+   },
+   {
+    "text": "Cuando la Nación constate que debido a deficiencias de la información, una entidad territorial recibió más recursos de los que le correspondería de conformidad con la fórmula establecida en el presente artículo, su participación deberá reducirse hasta el monto que efectivamente le corresponda. Cuando esta circunstancia se presente, los recursos girados en exceso se deducirán de la asignación del año siguiente.",
+    "forces": [
+     "sanctions_or_controls",
+     "removes_or_reassigns"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Reduces the share of an entity that received excess resources due to information deficiencies",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Después de determinar la participación por población atendida, el Conpes* anualmente, previo análisis técnico, distribuirá el saldo de los recursos disponibles atendiendo alguno o algunos de los siguientes criterios.",
+    "forces": [
+     "committee_with_responsibilities",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Conpes para la Política Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distributes the remaining education resources each year by population to be served and equity",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "A cada distrito o municipio se podrá distribuir una suma residual que se distribuirá de acuerdo con el indicador de pobreza certificado por el DANE.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Residual education amount distributed by the poverty indicator",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio de Educación Nacional determinará las Entidades Territoriales Certificadas en Educación a las que les resulte aplicable la suspensión prevista en este parágrafo con fundamento en solicitudes explícitas que incluyan información objetiva y verificable sobre las afectaciones derivadas del sismo.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Determines which certified entities get the suspension of the 2026 enrolment-audit deduction",
+      "scope": "national",
+      "boundary": "based on explicit, verifiable requests"
+     }
+    ],
+    "problem": {
+     "fact": "Certified territorial entities were affected by an earthquake",
+     "explanation": "The earthquake affected the 2026 enrolment reported in SIMAT, so audit deductions would penalise affected entities",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Suspend the deduction from the 2026 enrolment audit for affected entities",
+     "stage": "implementation",
+     "implementation_type": "information",
+     "responsible_entity": "Ministerio de Educación Nacional",
+     "responsible_kind": "ministry",
+     "responsible_level": "national"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 5989,
+  "excerpts": [
+   {
+    "text": "Los distritos y municipios certificados recibirán directamente los recursos de la participación para educación.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Education share transferred directly",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "distritos y municipios certificados",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Los recursos de la participación para educación en los municipios no certificados y los corregimientos departamentales, serán transferidos al respectivo departamento.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Education share of non-certified municipalities and departmental corregimientos",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "Los recursos de calidad serán girados directamente a los municipios y no podrán ser utilizados para gastos de personal de cualquier naturaleza.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Quality resources transferred directly to municipalities, not for staff",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5990,
+  "excerpts": [
+   {
+    "text": "Los departamentos, los distritos y los municipios certificados administrarán los recursos del Sistema General de Participaciones en cuentas* especiales e independientes de los demás ingresos de las entidades territoriales.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos, distritos y municipios certificados",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Administer SGP resources in special accounts separate from other income",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "PARÁGRAFO 1o. Las sumas correspondientes a los aportes patronales y del afiliado, de seguridad social y parafiscales de las entidades territoriales por concepto del personal docente de las instituciones educativas estatales, se descontarán directamente de los recursos de la participación para educación del Sistema General de Participaciones. La Nación contará con un plazo no mayor de dos años para perfeccionar el proceso de descuentos, con la información de las entidades territoriales.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Employer and social security contributions for teachers discounted from the education share",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Perfects the process of direct discounts of teachers' contributions",
+      "scope": "national",
+      "boundary": "within two years"
+     }
+    ]
+   },
+   {
+    "text": "PARÁGRAFO 2o. Los recursos que correspondan al Fondo de Prestaciones Sociales del Magisterio, incluidos los del Fonpet, serán descontados directamente por parte del Ministerio de Hacienda y Crédito Público, y girados al Fondo.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Resources of the teachers' social benefits fund discounted and transferred",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Hacienda y Crédito Público",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Fondo Nacional de Prestaciones Sociales del Magisterio",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Discounts and transfers the resources of the teachers' social benefits fund",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Hacienda y Crédito Público",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Fondo Nacional de Prestaciones Sociales del Magisterio",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "finances"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5995,
+  "excerpts": [
+   {
+    "text": "En la oportunidad que señale el reglamento en cada año, los departamentos, distritos y municipios suministrarán al Ministerio de Educación la información del respectivo año relativa a los factores indispensables para el cálculo de los costos y de los incentivos del año siguiente.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos, distritos y municipios",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Supply each year the information needed to calculate costs and incentives",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos, distritos y municipios",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Los funcionarios de los departamentos, distritos y municipios que no proporcionen la información en los plazos establecidos por el Ministerio de Educación incurrirán en falta disciplinaria y serán objeto de las sanciones correspondientes, establecidas en el Régimen Disciplinario Unico.",
+    "forces": [
+     "sanctions_or_controls"
+    ]
+   },
+   {
+    "text": "En caso que la entidad territorial no proporcione la información, para el cálculo de la distribución de los recursos se tomará la información estimada por el Ministerio de Educación y la respectiva entidad no participará en la distribución de recursos por población por atender en condiciones de eficiencia y por equidad.",
+    "forces": [
+     "sanctions_or_controls",
+     "removes_or_reassigns"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Uses its own estimate when an entity does not report, and excludes it from efficiency and equity distribution",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5996,
+  "excerpts": [
+   {
+    "text": "Son entidades territoriales certificadas en virtud de la presente ley, los departamentos y los distritos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "entidades territoriales certificadas",
+     "meaning": "The departments and districts, certified by this law."
+    },
+    "entity_events": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "event": "certifies"
+     },
+     {
+      "entity": "distritos",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "event": "certifies"
+     }
+    ]
+   },
+   {
+    "text": "La Nación certificará a los municipios con más de cien mil habitantes antes de finalizar el año 2002.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certifies municipalities with more than 100,000 inhabitants",
+      "scope": "national",
+      "boundary": "before the end of 2002"
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "municipios con más de cien mil habitantes",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "event": "certifies"
+     }
+    ]
+   },
+   {
+    "text": "Le corresponde a los departamentos decidir sobre la certificación de los municipios menores de cien mil habitantes, que llenen los requisitos.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Decides on certification of municipalities under 100,000 inhabitants that meet requirements",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Si contados seis meses desde la presentación de la solicitud no ha sido resuelta o ha sido rechazada, el municipio podrá acudir a la Nación para que ésta decida sobre la respectiva certificación.",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "resolve_complaints",
+      "action": "Decides on certification when the department has not resolved or rejected the request after six months",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los municipios certificados deberán demostrar, cuando lo requiera el Gobierno Nacional, que mantienen la capacidad necesaria para administrar el servicio público de educación. Aquellos municipios que no logren acreditar su capacidad, perderán la certificación.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Requires certified municipalities to prove their capacity to administer education",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "municipios certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "event": "decertifies"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5997,
+  "excerpts": [
+   {
+    "text": "Los compromisos que adquieran los departamentos, distritos y municipios certificados para la prestación de los servicios educativos a su cargo, cuando se adquieran con recursos del Sistema General de Participaciones, no podrán superar el monto de la participación para educación, en la respectiva vigencia fiscal, certificada por el Departamento Nacional de Planeación, para cada entidad territorial.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Certifies the education share of each territorial entity for the fiscal year",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "departamentos, distritos y municipios certificados",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Keep education commitments within the SGP education share",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "No procederá ningún reconocimiento que supere este límite, los que se realicen no tendrán validez y darán lugar a responsabilidad fiscal para el funcionario que ordene el respectivo gasto.",
+    "forces": [
+     "sanctions_or_controls"
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5998,
+  "excerpts": [
+   {
+    "text": "Cuando para la debida prestación del servicio educativo se requiera el traslado de un docente o directivo docente, este se ejecutará discrecionalmente y por acto debidamente motivado por la autoridad nominadora departamental, distrital o del municipio certificado cuando se efectúe dentro de la misma entidad territorial.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridad nominadora departamental, distrital o del municipio certificado",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Transfers teachers and directors by reasoned act within the same territorial entity",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Cuando se trate de traslados entre departamentos, distritos o municipios certificados se requerirá, además del acto administrativo debidamente motivado, un convenio interadministrativo entre las entidades territoriales.",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Sign an inter-administrative agreement for transfers between territorial entities",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Gobierno Nacional reglamentará esta disposición.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Regulates teacher transfers",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 5999,
+  "excerpts": [
+   {
+    "text": "Los municipios no certificados o los corregimientos departamentales no podrán vincular o contratar docentes, directivos docentes ni funcionarios administrativos para el sector educativo, o contratar bajo cualquier modalidad personas o instituciones para la prestación del servicio; dicha función será exclusiva del respectivo dep artamento.",
+    "forces": [
+     "removes_or_reassigns",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Exclusively hires teachers, directors and administrative staff for non-certified municipalities and corregimientos",
+      "scope": "non-certified municipalities",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Toda contratación de personal para la prestación del servicio educativo con recursos propios, deberá garantizar que al menos la cohorte completa de estudiantes de educación básica sea atendida, para lo cual se deberá realizar un estudio financiero que soporte la autorización de las vigencias futuras por parte de las asambleas o concejos, y la aprobación de éstas por parte de las respectivas corporaciones.",
+    "forces": [
+     "sets_route",
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Ensure that staff hired with own resources serves at least the complete cohort of basic education students",
+     "type": "coverage",
+     "path": "education_service",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "basic education students",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "asambleas o concejos",
+      "kind": "congress",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Authorise future budget commitments backed by a financial study",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "General provision of the public education service (coverage, quality, staff), outside the listed paths. Assemblies and councils coded with kind congress for lack of a territorial legislative kind."
+   },
+   {
+    "text": "En ningún caso los docentes, directivos docentes y los administrativos vinculados o contratados con recursos propios podrán ser financiados con cargo al Sistema General de Participaciones, sin perjuicio de la responsabilidad penal y civil, disciplinaria y fiscal de quienes ordenen y ejecuten la vinculación o contratación.",
+    "forces": [
+     "sanctions_or_controls"
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6000,
+  "excerpts": [
+   {
+    "text": "Los departamentos, distritos y municipios podrán destinar hasta un uno por ciento (1.0%) durante los años 2002 al 2005 y uno punto veinticinco (1.25%) durante los años 2006 al 2008, del incremento real de los recursos del sector, a financiar ascensos en el escalafón, previo certificado de la disponibilidad presupuestal.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Share of the real increase of sector resources for promotions in the teaching scale, 2002-2005",
+      "amount": 1.0,
+      "unit": "% of real increase",
+      "from_entity": "departamentos, distritos y municipios",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": null
+     },
+     {
+      "type": "money",
+      "description": "Share of the real increase of sector resources for promotions in the teaching scale, 2006-2008",
+      "amount": 1.25,
+      "unit": "% of real increase",
+      "from_entity": "departamentos, distritos y municipios",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "Los docentes que laboran en áreas rurales de difícil acceso podrán tener estímulos consistentes en bonificación, capacitación, y tiempo, entre otros, de conformidad con el reglamento que para la aplicación de este artículo expida el Gobierno Nacional.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Give incentives to teachers working in hard-to-reach rural areas",
+     "type": "intervention_instruments",
+     "path": "education_service",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "teachers in hard-to-reach rural areas",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Regulates incentives for teachers in hard-to-reach rural areas",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "General provision of the public education service (coverage, quality, staff), outside the listed paths."
+   }
+  ]
+ },
+ {
+  "provision_id": 6002,
+  "excerpts": [
+   {
+    "text": "Las divisiones, unidades administrativas o unidades similares creadas por las entidades territoriales estarán a cargo de funcionarios sometidos al régimen ordinario de carrera administrativa.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "directores de divisiones o unidades administrativas territoriales",
+     "meaning": "Heads of divisions or administrative units created by territorial entities, who are subject to the ordinary administrative career regime."
+    }
+   }
+  ]
+ }
+]

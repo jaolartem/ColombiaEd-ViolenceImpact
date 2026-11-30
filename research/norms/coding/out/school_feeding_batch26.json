@@ -1,0 +1,1677 @@
+[
+ {
+  "provision_id": 13369,
+  "excerpts": [
+   {
+    "text": "El empleador deberá otorgar el reconocimiento de un auxilio de conectividad para teletrabajadores y teletrabajadoras que devenguen menos de dos (2) salarios mínimos legales mensuales vigentes, en reemplazo del auxilio de transporte.",
+    "forces": [
+     "assigns_money",
+     "defines"
+    ],
+    "definition": {
+     "term": "auxilio de conectividad",
+     "meaning": "An allowance employers must pay teleworkers earning less than two minimum wages instead of the transport allowance, equal to the transport allowance and adjusted yearly; not salary, but a base for social benefits."
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Connectivity allowance for teleworkers earning under two minimum wages, equal to the transport allowance",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13370,
+  "excerpts": [
+   {
+    "text": "Las relaciones laborales con teletrabajadores y teletrabajadoras transnacionales cuyo contrato de trabajo se haya celebrado en el territorio colombiano, se regirá por las leyes colombianas.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "teletrabajo transnacional bajo ley colombiana",
+     "meaning": "Labour relations with transnational teleworkers whose contract was concluded in Colombia are governed by Colombian law."
+    }
+   },
+   {
+    "text": "Las Administradoras de Riesgos Laborales deberán garantizar la cobertura respecto de los accidentes de trabajo y enfermedades laborales de los teletrabajadores y teletrabajadoras transnacionales en el país donde se encuentren prestando el servicio.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "note": "Occupational risk insurers (administradoras de riesgos laborales) have no kind in the catalogue; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13371,
+  "excerpts": [
+   {
+    "text": "Las empresas podrán promover la transición de puestos de trabajo presenciales a la implementación de diferentes modalidades de trabajo a distancia en los territorios que cuenten con conectividad de internet y accederán a los incentivos reglamentados por el Gobierno nacional dentro del año siguiente a la aprobación de la presente Ley, para tal fin.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Companies move on-site jobs to remote-work modalities in territories with internet connectivity, with incentives",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate incentives for companies that move on-site jobs to remote-work modalities",
+      "scope": "national",
+      "boundary": "within the year after the law is approved"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13372,
+  "excerpts": [
+   {
+    "text": "El ingreso de animales de asistencia, apoyo emocional o uso terapéutico deberá ser permitido por el empleador o la empleadora siempre y cuando el trabajador o la trabajadora presente el certificado que soporte la necesidad de apoyo físico, psicológico o emocional.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "ingreso de animales de asistencia al trabajo",
+     "meaning": "Employers must allow assistance, emotional-support or therapy animals when the worker presents a certificate from a psychologist or psychiatrist."
+    }
+   },
+   {
+    "text": "El Ministerio del Trabajo, en coordinación con el Ministerio de Salud y Protección Social, expedirá dentro de los doce (12) meses siguientes a la entrada en vigencia de la presente ley, los lineamientos para asegurar la tenencia responsable de animales en entornos laborales, que incluirán como mínimo: condiciones de salud animal, medidas de bioseguridad, protocolos de convivencia, responsabilidades del empleador y del trabajador, y procedimientos ante situaciones de emergencia o conflicto.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Issue guidelines on responsible keeping of animals in workplaces",
+      "scope": "national",
+      "boundary": "within twelve months, with the Health Ministry"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio del Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Ministerio de Salud y Protección Social",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13374,
+  "excerpts": [
+   {
+    "text": "El Estado, a través del Ministerio del Trabajo y en coordinación con la Unidad del Servicio Público de Empleo, el SENA y demás entidades competentes, implementará una política pública de protección y transición laboral ante la automatización, con el fin de mitigar el impacto social y económico de la sustitución de empleos causada por el avance tecnológico.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "A permanent public policy of labour protection and transition mitigates the social and economic impact of job substitution by automation",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "workers at risk of automation",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Implement the public policy of labour protection and transition in the face of automation",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Unidad del Servicio Público de Empleo",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate with the Labour Ministry the automation transition policy",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "SENA",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate with the Labour Ministry the automation transition policy",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "problem": {
+     "fact": "Substitution of jobs caused by technological advance and automation",
+     "explanation": "",
+     "consequences": "Social and economic impact on displaced workers",
+     "expected_impacts": "Mitigated impact through protection and labour transition",
+     "proposed_solution": "Permanent, preventive and adaptive public policy articulated with the Public Employment System",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": "Ministerio del Trabajo",
+     "responsible_kind": "ministry",
+     "responsible_level": "national"
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "Como parte de esta política, el Estado garantizará la identificación de sectores en riesgo, orientación a trabajadores, una ruta pública de reconversión y empleabilidad.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "política pública de protección laboral ante la automatización",
+     "meaning": "Policy that includes identifying sectors at risk, guiding workers and a public route of reskilling and employability; companies may join voluntarily through agreements with the Labour Ministry."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13375,
+  "excerpts": [
+   {
+    "text": "El estado, en coordinación con las empresas que realicen explotación minera, petrolera y actividades asociadas con la generación de energías que esté en proceso de descarbonización, de transición o de cambio de matriz mineroenergética por renuncia o cambio de operación o actividad, promoverá y respaldará la formulación de planes de cierre y protección de derechos laborales para todos los trabajadores posiblemente afectados.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Closure plans protect the labour rights of all workers possibly affected by decarbonisation and energy transition",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "workers in mining, oil and energy activities under transition",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "Esta política pública deberá contener como mínimo los incentivos, los mecanismos de protección, los instrumentos de reconversión laboral y las fuentes de financiación del gobierno nacional para cumplir con la protección laboral de los trabajadores.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "política de protección laboral frente a la transición energética",
+     "meaning": "A policy that must contain at least incentives, protection mechanisms, labour reconversion instruments and national government financing sources to protect workers."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13376,
+  "excerpts": [
+   {
+    "text": "Las cuestiones relativas al funcionamiento de la asamblea, tales como sus atribuciones exclusivas, uso de medios tecnológicos, épocas de celebración de reuniones, reglas de representación de los socios, reglamento de las sesiones, quórum, debates y votaciones.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "contenido de los estatutos sindicales sobre la asamblea",
+     "meaning": "Union statutes must regulate the functioning of the assembly: exclusive powers, use of technology, meeting times, representation, rules of sessions, quorum, debates and votes."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13377,
+  "excerpts": [
+   {
+    "text": "Las organizaciones sindicales y de empleadores promoverán la participación e inclusión, en condiciones de igualdad, de las mujeres a fin de lograr progresivamente su representación paritaria y/o proporcional a la integración del sector.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Women progressively reach parity or proportional representation in union and employer organisations",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "women",
+       "definition_term": null,
+       "gender": "women"
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13378,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Salud y Protección Social y el Ministerio del Trabajo desarrollarán los ajustes técnicos en la planilla integrada de liquidación de aportes o el sistema que lo reemplace, para permitir la afiliación y cotización de trabajadores y trabajadoras, dependientes e independientes, cuyos contratos especiales requieran de un trato particular y se puedan realizar de manera efectiva pagos a tiempo parcial o de forma concurrente ante la existencia de uno o más contratante.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Technical adjustments to the PILA so workers with special contracts can join and contribute part-time or with several contracting parties",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Salud y Protección Social",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Make technical adjustments to the PILA for part-time and concurrent contributions",
+      "scope": "national",
+      "boundary": "regulate within six months"
+     },
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Make technical adjustments to the PILA for part-time and concurrent contributions",
+      "scope": "national",
+      "boundary": "regulate within six months"
+     }
+    ]
+   },
+   {
+    "text": "El Gobierno nacional, reglamentará, en un plazo no mayor a seis (6) meses, contados a partir de la entrada en vigencia de la presente ley, los mecanismos que faciliten y garanticen la afiliación al sistema de seguridad social el empleador agropecuario y sus trabajadores dependientes.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Agricultural employers and their workers join social security in an agile, direct and free way",
+     "type": "processes",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "agricultural employers and workers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate mechanisms that guarantee social security affiliation of agricultural employers and their workers",
+      "scope": "rural",
+      "boundary": "within six months"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13380,
+  "excerpts": [
+   {
+    "text": "Las acciones correspondientes a los derechos regulados en este Código prescriben en tres (3) años",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "prescripción de acciones laborales",
+     "meaning": "Actions on rights regulated by the Labour Code lapse after three years, counted from when the obligation becomes enforceable, save special rules."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13381,
+  "excerpts": [
+   {
+    "text": "el Ministerio del Trabajo impulsará un programa de acompañamiento y fortalecimiento a micro y pequeñas empresas, así como un programa para promover la formalización laboral, con miras a garantizar la implementación de la presente Ley.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Micro and small enterprises are supported and labour formalisation is promoted to implement the labour reform",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "micro and small enterprises",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Promote a support programme for micro and small enterprises and a labour formalisation programme",
+      "scope": "national",
+      "boundary": "within twelve months"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13382,
+  "excerpts": [
+   {
+    "text": "Tiene como objetivo fundamental facilitar la formalización laboral y reducir la carga administrativa para los empleadores, ofreciendo un marco jurídico más beneficioso para todas las partes involucradas, así como generar mayores rendimientos en la cuenta de cesantías en favor de los trabajadores.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Labour formalisation is easier, employers carry less administrative burden and workers get higher returns on severance accounts",
+     "type": "processes",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "El empleador podrá aportar mensualmente con destino al fondo de cesantías el 8.33% del salario base de liquidación",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "consignación anticipada de cesantías",
+     "meaning": "Monthly deposit by the employer of 8.33% of the settlement wage into the severance fund, which is not a partial payment of severance."
+    }
+   },
+   {
+    "text": "el Ministerio de Salud y Protección Social hará las reglamentaciones correspondientes respecto de la Planilla Integrada de Liquidación de Aportes (PILA).",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate the PILA for advance monthly severance deposits",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13384,
+  "excerpts": [
+   {
+    "text": "las personas que se encuentren vinculadas laboralmente podrán permanecer en el régimen subsidiado de salud por un plazo de 6 meses, siempre y cuando pertenezca a la población en pobreza extrema, pobreza moderada y vulnerabilidad, conforme a la focalización que establezca el Gobierno nacional.",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Newly hired workers in poverty or vulnerability keep subsidised health coverage for six months, to foster formalisation",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "workers in extreme or moderate poverty and vulnerability",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set the targeting of the population in poverty and vulnerability that may keep subsidised health coverage",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "Los trabajadores rurales del sector agropecuario que sean formalizados mediante el contrato especial agropecuario mantendrán su afiliación al régimen subsidiado de salud como mecanismo de protección social para la superación de la pobreza",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "afiliación subsidiada de trabajadores agropecuarios formalizados",
+     "meaning": "Rural agricultural workers formalised under the special agricultural contract keep their subsidised health affiliation as a social protection mechanism."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13387,
+  "excerpts": [
+   {
+    "text": "El Ministerio del Trabajo a través de la Unidad de Servicio Público fomentará un programa para la promoción de la empleabilidad a través del cual se creen los servicios de gestión y colocación de empleo específicos para aquellas personas que culminen, aprueben y se titulen o certifiquen en programas de cualificación del Ministerio de Educación y el Ministerio del Trabajo, para fortalecer la transición de los procesos educativos al sistema laboral.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Graduates of qualification programmes of the Education and Labour ministries move from education into employment through specific placement services",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "graduates of qualification programmes",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "older adult workers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Promote an employability programme creating placement services for graduates of qualification programmes",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Unidad de Servicio Público",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Run the employability programme for the Labour Ministry",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio del Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Unidad de Servicio Público",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "delegates_to"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "Este programa será socializado en la Comisión Permanente de Concertación de Políticas Salariales y Laborales, y ante dicho espacio se presentará un informe anual sobre el cumplimiento de metas y medición de impacto.",
+    "forces": [
+     "discussion_space"
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio del Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Comisión Permanente de Concertación de Políticas Salariales y Laborales",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "note": "The commission receives the yearly report on goals and impact; it answers for no result."
+   }
+  ]
+ },
+ {
+  "provision_id": 13390,
+  "excerpts": [
+   {
+    "text": "El Instituto Colombiano de Bienestar Familiar (ICBF) vinculará de forma progresiva a las madres comunitarias que estén en las modalidades de primera infancia del ICBF y trabajadores(as) de los hogares infantiles de la modalidad institucional en su planta de personal en calidad de trabajadoras oficiales.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Community mothers and workers of children's homes join the ICBF staff as official workers",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": 2029,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "community mothers",
+       "definition_term": null,
+       "gender": "women"
+      },
+      {
+       "group": "workers of institutional children's homes",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Instituto Colombiano de Bienestar Familiar (ICBF)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Progressively hire community mothers and workers of children's homes on its staff as official workers",
+      "scope": "national",
+      "boundary": "full implementation by 2029, subject to budget availability"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "A su vez las madres sustitutas serán formalizadas laboralmente y devengarán un salario mínimo.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Substitute mothers are formally employed and earn a minimum wage",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": 2029,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "substitute mothers",
+       "definition_term": null,
+       "gender": "women"
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Minimum wage for formalised substitute mothers",
+      "amount": 1,
+      "unit": "monthly minimum wage",
+      "from_entity": "Instituto Colombiano de Bienestar Familiar (ICBF)",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "El ICBF establecerá la progresividad para la vinculación de las y los trabajadores en un término no mayor a doce (12) meses",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Colombiano de Bienestar Familiar (ICBF)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set the schedule for the progressive hiring of community mothers, children's home workers and substitute mothers",
+      "scope": "national",
+      "boundary": "within twelve months"
+     }
+    ]
+   },
+   {
+    "text": "se considerará como meta la implementación total para el año 2029",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Full hiring of community mothers, children's home workers and substitute mothers on the ICBF staff",
+     "type": "times_and_deadlines",
+     "path": "labor",
+     "horizon_year": 2029,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "community mothers",
+       "definition_term": null,
+       "gender": "women"
+      },
+      {
+       "group": "substitute mothers",
+       "definition_term": null,
+       "gender": "women"
+      }
+     ],
+     "indicators": [
+      {
+       "indicator": "Share of community mothers, children's home workers and substitute mothers on ICBF staff",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 100,
+       "target_year": 2029,
+       "unit": "%"
+      }
+     ]
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "La implementación del presente artículo se realizará de forma progresiva en armonía con la disponibilidad presupuestal de la entidad en cada vigencia fiscal, el Marco Fiscal de Mediano Plazo y el Marco de Gasto de Mediano Plazo.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "The hiring is financed progressively within the entity's yearly budget and the medium-term fiscal and expenditure frameworks",
+     "type": "financing_criteria",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13395,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional a través de la Unidad Administrativa Especial de Alimentación Escolar (UAPA), garantizarán que en la operación del Programa de Alimentación Escolar (PAE), se formalice laboralmente a las personas manipuladoras de alimentos, en virtud de la garantía de sus derechos laborales y de seguridad social, lo anterior conforme al Marco Fiscal de Mediano plazo.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Food handlers of the School Feeding Programme are formally employed with labour and social security rights",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": 2028,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "PAE food handlers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee, through the UApA, that PAE food handlers are formally employed in the programme's operation",
+      "scope": "national",
+      "boundary": "according to the Medium-Term Fiscal Framework"
+     },
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee that PAE food handlers are formally employed in the programme's operation",
+      "scope": "national",
+      "boundary": "according to the Medium-Term Fiscal Framework"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "delegates_to"
+     }
+    ]
+   },
+   {
+    "text": "La formalización laboral a la que hace referencia este artículo se hará en cuatro (4) años o antes si las circunstancias financieras así lo permiten:",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "All PAE food handlers are formalised within four years: up to 25% in 2025, 50% in 2026, 75% in 2027 and 100% in 2028",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": 2028,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "PAE food handlers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": [
+      {
+       "indicator": "Share of PAE food handlers formally employed",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 25,
+       "target_year": 2025,
+       "unit": "%"
+      },
+      {
+       "indicator": "Share of PAE food handlers formally employed",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 50,
+       "target_year": 2026,
+       "unit": "%"
+      },
+      {
+       "indicator": "Share of PAE food handlers formally employed",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 75,
+       "target_year": 2027,
+       "unit": "%"
+      },
+      {
+       "indicator": "Share of PAE food handlers formally employed",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 100,
+       "target_year": 2028,
+       "unit": "%"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13396,
+  "excerpts": [
+   {
+    "text": "La Superintendencia de Vigilancia y Seguridad Privada o quien haga sus veces dentro de los 30 días siguientes a la entrada en vigencia de la presente ley deberá expedir el acto administrativo correspondiente que actualice la tarifa mínima regulada de los servicios de vigilancia y seguridad privada, garantizando el cubrimiento de las modificaciones laborales que esta ley genere",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Superintendencia de Vigilancia y Seguridad Privada",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Update the regulated minimum fee of private security services to cover the labour changes of the law",
+      "scope": "national",
+      "boundary": "within thirty days"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14205,
+  "excerpts": [
+   {
+    "text": "UApA, como entidad encargada de fijar y desarrollar la política pública en Alimentación Escolar",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "UApA",
+     "meaning": "The entity in charge of setting and developing school feeding public policy for the country and monitoring the School Feeding Programme (PAE)."
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Set and develop school feeding public policy and monitor the PAE",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "garantizar la implementación y ejecución del PAE desde el primer día y durante la totalidad del",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "The PAE is implemented from the first day and throughout the 2026 school calendar in every jurisdiction",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": 2026,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "students served by the PAE in official schools",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas y no certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out efficiently and timely the integral planning needed to run the PAE from the first day of the 2026 calendar",
+      "scope": "departmental",
+      "boundary": "school year 2026"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas y no certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14206,
+  "excerpts": [
+   {
+    "text": "Las Entidades Territoriales, a través del líder o coordinador del PAE, deberán convocar y reunir",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "The CTPS meets in August 2025 to receive the PAE status report and the integral planning proposal for 2026",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": 2025,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "líder o coordinador del PAE",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": "entidades territoriales",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Convene the CTPS in August 2025 and present the PAE status report, based on the yearly diagnosis, and the integral planning proposal for 2026",
+      "scope": "departmental",
+      "boundary": "report by 31 August 2025"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "líder o coordinador del PAE",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Comité Territorial de Planeación y Seguimiento (CTPS)",
+      "to_kind": "committee",
+      "to_level": "departmental",
+      "relation": "reports_to"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "proyección del aumento progresivo de la cobertura en puntos porcentuales con relación a",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "objective": {
+     "statement": "PAE coverage rises progressively in percentage points over the previous year towards universality",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": 2026,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "students served by the PAE in official schools",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Comité Territorial de Planeación y Seguimiento (CTPS)",
+      "kind": "committee",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Decide on the prioritisation of schools and grades by attention model and the projected progressive increase of coverage",
+      "scope": "departmental",
+      "boundary": "by 31 August 2025"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14207,
+  "excerpts": [
+   {
+    "text": "calendario escolar que incluya estudio técnico y definición de las fuentes de financiación",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "objective": {
+     "statement": "Resources for the PAE are planned for the whole school calendar with a technical study and defined financing sources",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2026,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Comité Territorial de Planeación y Seguimiento (CTPS)",
+      "kind": "committee",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Decide on the planning and management of resources for the PAE throughout the school calendar, with defined financing sources",
+      "scope": "departmental",
+      "boundary": "by 31 August 2025"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "• Plan operativo y cronograma para la contratación de la operación del PAE de forma",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "objective": {
+     "statement": "PAE operation is contracted on time, in line with the start of the school calendar",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": 2026,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Comité Territorial de Planeación y Seguimiento (CTPS)",
+      "kind": "committee",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Decide on the operating plan and schedule for contracting the PAE operation",
+      "scope": "departmental",
+      "boundary": "by 31 August 2025"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "• Establecer el número y perfiles idóneos del equipo PAE territorial para cada una de las",
+    "forces": [
+     "committee_with_responsibilities",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Territorial PAE team with suitable number and profiles for each stage of operation",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comité Territorial de Planeación y Seguimiento (CTPS)",
+      "kind": "committee",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Set the number and profiles of the territorial PAE team for each stage of operation",
+      "scope": "departmental",
+      "boundary": "by 31 August 2025"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "Los integrantes del Comité Territorial de Planeación y Seguimiento (CTPS) deberán revisar,",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comité Territorial de Planeación y Seguimiento (CTPS)",
+      "kind": "committee",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Review, adjust when needed and endorse the integral planning report of the PAE leader, stressing next year's planning",
+      "scope": "departmental",
+      "boundary": "by 31 August 2025"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "con cuatro (4) meses para adelantar todos los procesos y actividades que permitan materializar",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "The PAE starts on time in 2026 and continues throughout the school calendar",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": 2026,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "students served by the PAE in official schools",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out all processes and activities that materialise the endorsed plan",
+      "scope": "departmental",
+      "boundary": "four months from September 2025"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "a la implementación del PAE, solicitará a partir del 1 de septiembre de 202 5, copia del informe",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Request from 1 September 2025 a copy of the CTPS-endorsed report and the minutes, to verify them",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14208,
+  "excerpts": [
+   {
+    "text": "Escolar – PAE a través de la conformación del mecanismo de Bolsa Común, que deberá atender",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Bolsa Común",
+     "meaning": "Mechanism through which PAE implementation and execution is decentralised, which must address at least the matters of the technical, administrative and financial annex of the PAE guidelines."
+    },
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "que realizará la ETC departamental cuando la contratación y operación del Programa esté a cargo",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidad territorial certificada en educación departamental",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follow up the PAE when non-certified municipalities contract and operate it; the follow-up actions go in the planning report",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidad territorial certificada en educación departamental",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados en educación",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "la atención a la primera infancia en itinerancia para la ruralidad y ruralidad dispersa, podrán",
+    "forces": [
+     "defines"
+    ],
+    "objective": {
+     "statement": "Children in itinerant early-childhood care in rural and dispersed rural areas receive school feeding",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "early childhood in itinerant rural care",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "del servicio del PAE, tienen la obligación de realizar los procesos que garanticen el talento humano",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "PAE staff hired on time for all stages of operation (planning and start, contracting, execution and follow-up, closure and evaluation)",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee and hire on time the PAE staff for every stage of the programme's operation",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "también aplica para los municipios no certificados en educación que operan el Programa, en",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios no certificados en educación",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee and hire on time the PAE staff when they operate the programme, in coordination with the department",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidad territorial certificada en educación departamental",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados en educación",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14209,
+  "excerpts": [
+   {
+    "text": "El talento humano a cargo del PAE, debe liderar entre otros asuntos de acuerdo con la necesidad",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "equipo PAE",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": "entidades territoriales",
+      "functional_profile": "el proceso de priorización, el reporte de información a través de los diferentes sistemas oficiales y en general, todas las actividades que soportan las etapas de operación del Programa; así como los cinco (5) ejes estructurales previstos en la Resolución 00335 de 2021",
+      "action_type": "execute",
+      "action": "Lead prioritisation, information reporting in official systems and all activities supporting the stages of PAE operation and its five structural axes",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "corresponde a la ETC departamental, verificar la conformación del equipo humano idóneo por",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidad territorial certificada en educación departamental",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Verify that non-certified municipalities contracting the PAE form a suitable PAE team",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidad territorial certificada en educación departamental",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados en educación",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "actualmente el Programa se encuentra estructurado a través de cuatro (4) modelos de atención",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "modelos de atención del PAE",
+     "meaning": "The four attention models through which the PAE is structured; they are not optional for territorial entities, which must prioritise schools and target population by each model's criteria."
+    },
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "oportuna el proceso de concertación con las autoridades indígenas (no con operadores)",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "School feeding in schools serving mainly indigenous students follows a plan agreed with the indigenous authorities",
+     "type": "processes",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "indigenous students",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out in good time, within planning, the concertation with indigenous authorities (not operators), with work plans and schedules to apply Resolution 18858 of 2018",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14210,
+  "excerpts": [
+   {
+    "text": "y en coordinación con la Autoridad Indígena correspondiente garantizar los cinco componentes",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Differential school feeding for indigenous peoples is guaranteed according to the SEIP and each people's culture",
+     "type": "intervention_instruments",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "students in schools serving mainly indigenous population or in indigenous territory",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee, with the indigenous authority, the five components of Resolution 18858 of 2018 and prepare a technical document with diagnosis, prioritisation of schools and the indigenous own-government structure",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "El Plan Alimentario Indígena Propio (PAIP), una vez concertado, deberá incorporarse de manera",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Plan Alimentario Indígena Propio (PAIP)",
+     "meaning": "The indigenous own food plan which, once agreed, must be explicitly incorporated into the documents and prior studies supporting PAE contracting."
+    },
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "son las autoridades indígenas quienes definen a quien\nautorizan como operador indígena para prestar el servicio",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "operador indígena",
+     "meaning": "The operator the indigenous authorities, through their own government, authorise to provide the PAE service."
+    },
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "consecuencia, la ETC debe garantizar el debido proceso respecto a la ritualidad contractual ya",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee due process in contracting, whether with an indigenous or an external operator, respecting what was agreed",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14211,
+  "excerpts": [
+   {
+    "text": "entre las Entidades Territoriales y las autoridades indígenas de cada territorio, aportando las",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Conduct the concertation directly with the indigenous authorities and keep evidence (minutes, attendance lists, photographs) of agreements",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "oportuna el proceso de concertación con las autoridades étnicas de comunidades negras,",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "School feeding in schools with Black, Afro-Colombian, Raizal and Palenquero population follows a plan agreed with their ethnic authorities",
+     "type": "processes",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "Black, Afro-Colombian, Raizal and Palenquero students",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out in good time the concertation with ethnic authorities or community councils of Black, Afro-Colombian, Raizal and Palenquero communities to apply Resolution 051 of 2025",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "principal es contribuir al acceso con permanencia y bienestar de los NNA matriculados en los",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Children and adolescents enrolled in schools with Black, Afro-Colombian, Raizal and Palenquero population access and stay in school with well-being through a culturally relevant food complement",
+     "type": "coverage",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "Black, Afro-Colombian, Raizal and Palenquero enrolled children and adolescents",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "Certificada (ETC), en coordinación con la autoridad étnica correspondiente, deberá adelantar las",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out with the ethnic authority the minimum actions to implement the PAE with ethnic differential focus, starting with a socialisation and training schedule",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA) addressed to governors, mayors and PAE secretaries of certified and non-certified territorial entities. Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ }
+]

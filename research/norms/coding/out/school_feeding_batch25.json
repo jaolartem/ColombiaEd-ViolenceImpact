@@ -1,0 +1,1726 @@
+[
+ {
+  "provision_id": 13308,
+  "excerpts": [
+   {
+    "text": "Las empresas de plataformas digitales de reparto deberán informar a los trabajadores y trabajadoras digitales sobre:",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row."
+   },
+   {
+    "text": "Las empresas de plataformas digitales de reparto solamente tratarán datos personales de los trabajadores y trabajadoras digitales en servicios de reparto para finalidades que estén contempladas en la autorización de tratamiento de datos personales aceptada por el trabajador o trabajadora digital",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "tratamiento de datos personales de trabajadores digitales de reparto",
+     "meaning": "Platform companies may process delivery workers' personal data only for the purposes covered by the data-processing authorisation the worker accepted."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13309,
+  "excerpts": [
+   {
+    "text": "Las empresas de plataformas digitales de reparto supervisarán y evaluarán periódicamente el impacto que tienen en las condiciones de trabajo las decisiones individuales adoptadas o apoyadas por los sistemas automatizados de supervisión y toma de decisiones.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row."
+   },
+   {
+    "text": "Los trabajadores y trabajadoras digitales de servicios de reparto tendrán derecho a solicitar revisión humana de cualquier decisión hecha o soportada por un sistema automatizado de toma de decisiones que impacte sus condiciones de prestación del servicio.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "revisión humana de decisiones automatizadas",
+     "meaning": "The right of delivery workers to request human review of any decision made or supported by an automated system that affects their service conditions."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13310,
+  "excerpts": [
+   {
+    "text": "El Ministerio del Trabajo a través del Servicio Nacional de Aprendizaje (SENA), en articulación con los Ministerios de Educación Nacional, el Ministerio de Ambiente y Desarrollo Sostenible y el Ministerio de Agricultura y Desarrollo Rural, diseñarán, formularán e implementarán un programa de formación para el trabajo rural que permita evaluar, acreditar, legitimar, reconocer, homologar y certificar los saberes y conocimientos empíricos ancestrales y en actividades pecuarias, agrícolas, forestales, hortícolas, acuícolas, apícolas, silviculturales, pesqueras, agroecológicas u otras semejantes.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "A rural work-training programme evaluates, accredits and certifies ancestral and empirical knowledge in farming, forestry, fishing and similar activities",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "rural workers with empirical and ancestral knowledge",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Design, formulate and implement, through SENA, a rural work-training programme certifying empirical and ancestral knowledge",
+      "scope": "rural",
+      "boundary": null
+     },
+     {
+      "entity": "Servicio Nacional de Aprendizaje (SENA)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Implement the rural work-training programme for the Labour Ministry",
+      "scope": "rural",
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Take part in designing the rural work-training programme",
+      "scope": "rural",
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Ambiente y Desarrollo Sostenible",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Take part in designing the rural work-training programme",
+      "scope": "rural",
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Agricultura y Desarrollo Rural",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Take part in designing the rural work-training programme",
+      "scope": "rural",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio del Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Servicio Nacional de Aprendizaje (SENA)",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "delegates_to"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "reglamentarán los mecanismos que permitan el desarrollo de prácticas y pasantías profesionales en la zona rural.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate, with the Labour and Agriculture ministries and SENA, mechanisms for professional internships in rural areas",
+      "scope": "rural",
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate mechanisms for professional internships in rural areas",
+      "scope": "rural",
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Agricultura",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate mechanisms for professional internships in rural areas",
+      "scope": "rural",
+      "boundary": null
+     },
+     {
+      "entity": "Servicio Nacional de Aprendizaje - SENA",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate mechanisms for professional internships in rural areas; sign agreements with small producers",
+      "scope": "rural",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "será implementado, de manera preferencial, en los municipios con Programas de Desarrollo con Enfoque Territorial (PDET).",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "The rural work-training programme reaches PDET municipalities first",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "residents of PDET municipalities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13314,
+  "excerpts": [
+   {
+    "text": "El trabajo de la mujer rural y campesina será especialmente protegido, y se deberá reconocer la dimensión productiva, social y comunitaria de su trabajo. Deberán ser remuneradas por el trabajo que realizan en la preparación de alimentos, el cuidado de personas, animales y de cultivos, y las demás que desarrollen de manera subordinada, en relación con sus empleadores.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "trabajo femenino rural y campesino",
+     "meaning": "Work of rural and peasant women, specially protected, whose productive, social and community dimension must be recognised; food preparation and care of people, animals and crops done under subordination must be paid."
+    },
+    "objective": {
+     "statement": "Rural and peasant women are paid for the food preparation and care work they do under subordination",
+     "type": "definitions",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "rural and peasant women",
+       "definition_term": "trabajo femenino rural y campesino",
+       "gender": "women"
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "El Ministerio del Trabajo reglamentará la forma en que la mujer rural y campesina accederá al sistema de seguridad social integral cuando no lo hagan de manera contributiva.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Rural and peasant women access integral social security when they cannot contribute",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "rural and peasant women",
+       "definition_term": null,
+       "gender": "women"
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate how rural and peasant women access integral social security on a non-contributory basis, recognising their occupational risks",
+      "scope": "rural",
+      "boundary": null
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "El Ministerio del Trabajo implementará mecanismos de sensibilización dirigidos a las mujeres rurales y campesinas, con el fin de facilitar la comprensión y el ejercicio pleno de sus derechos laborales.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Implement awareness mechanisms so rural and peasant women understand and exercise their labour rights",
+      "scope": "rural",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13316,
+  "excerpts": [
+   {
+    "text": "los trabajadores y las trabajadoras del servicio doméstico deben ser vinculadas mediante contrato de trabajo escrito, en cualquiera de sus modalidades respetando las garantías y los derechos a los que haya lugar, de conformidad con las normas laborales existentes y registrada en la Planilla Integrada de Liquidación de Aportes (PILA)",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "formalización del trabajo doméstico remunerado",
+     "meaning": "Domestic workers must be hired by a written employment contract registered in the PILA; the registration gives publicity and is not a condition of the contract's validity."
+    },
+    "objective": {
+     "statement": "Paid domestic work is formalised with written contracts registered in PILA",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "domestic workers",
+       "definition_term": "formalización del trabajo doméstico remunerado",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "El Ministerio de Tecnologías de la Información y las Comunicaciones, en el término de doce (12) meses, contados a partir de la entrada en vigencia de la presente Ley, desarrollará los lineamientos para crear un sistema de información para dicho registro, conforme a la política de Gobierno Digital y la reglamentación que el Ministerio de Salud y Protección Social expida para tal efecto.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Information system for registering domestic work contracts",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Tecnologías de la Información y las Comunicaciones",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Tecnologías de la Información y las Comunicaciones",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Develop the guidelines for an information system to register domestic work contracts",
+      "scope": "national",
+      "boundary": "within twelve months, following the Health Ministry regulation"
+     },
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Issue the regulation for the domestic work registration system",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La Mesa de Seguimiento del Convenio 189 de la Organización Internacional del Trabajo (OIT), de la Comisión Permanente de Concertación de Políticas Salariales y Laborales creada por la Ley 1788 de 2016, para hacerle seguimiento a lo establecido en el presente artículo, deberá contar con la participación de las organizaciones más representativas de trabajadoras y trabajadores del servicio doméstico, con el fin de discutir y promover acciones favorables a la formalización laboral.",
+    "forces": [
+     "discussion_space"
+    ],
+    "note": "Follow-up table that discusses and promotes actions on domestic-work formalisation with workers' organisations; no result is assigned to it."
+   }
+  ]
+ },
+ {
+  "provision_id": 13318,
+  "excerpts": [
+   {
+    "text": "Las microempresas y hogares podrán realizar pagos a la seguridad social a tiempo parcial, que en todo caso deberán computarse en semanas finalizando cada mes.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "cotización a tiempo parcial",
+     "meaning": "Social security payments micro-enterprises and households may make for part-time work, computed in weeks at the end of each month."
+    }
+   },
+   {
+    "text": "El Gobierno nacional priorizará y protegerá a los sectores de hotelería, restaurantes, bares, agricultura, turismo y transporte, droguerías y farmacias.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Prioritise and protect the hotel, restaurant, bar, agriculture, tourism, transport and pharmacy sectors in part-time contribution",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Las medidas adoptadas en el presente artículo serán objeto de inspección, vigilancia y control de la Unidad de Gestión Pensional y Parafiscal.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad de Gestión Pensional y Parafiscal",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Inspect, monitor and control the part-time contribution measures for micro-enterprises and households",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Gobierno nacional reglamentará en un plazo máximo de (12) meses contados a partir de la vigencia de la presente ley, el programa de incentivos para el acceso a créditos de los microempresas que demuestren el pago a seguridad social de sus trabajadores y trabajadoras en periodo superior a seis (6) meses.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Micro-enterprises that pay their workers' social security for over six months get incentives to access credit",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "micro-enterprises",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate the credit-access incentive programme for micro-enterprises paying social security",
+      "scope": "national",
+      "boundary": "within twelve months"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "El Ministerio del Trabajo deberá revisar cada dos (2) años, la priorización de sectores previo estudio y caracterización de los más vulnerables conforme a las estadísticas del DANE.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Review every two years the prioritisation of sectors after studying the most vulnerable with DANE statistics",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Gobierno nacional reglamentará en un periodo de 6 meses partir de la vigencia de esta ley el programa de empleo nocturno (PEN), a través del cual se incentivará la generación de puestos de trabajo que atiendan a las necesidades de las ciudades 24 horas.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Night jobs are created to serve 24-hour cities",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "urban",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate the night employment programme (PEN)",
+      "scope": "urban",
+      "boundary": "within six months"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "Las prestaciones económicas del Sistema General de Seguridad Social en Salud para las personas que realicen cotizaciones a tiempo parcial, conforme a lo establecido en esta ley, podrán ser reconocidas en los montos que determine la reglamentación del Ministerio de Salud y Protección Social, la cual deberá expedirse dentro de los doce (12) meses siguientes a la entrada en vigencia de la presente ley, teniendo en cuenta la sostenibilidad fiscal del sistema.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate the amounts of health-system cash benefits for part-time contributors",
+      "scope": "national",
+      "boundary": "within twelve months, considering fiscal sustainability"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13326,
+  "excerpts": [
+   {
+    "text": "Créase el beneficio CREA EMPLEO para empleadores que contraten nuevos puestos de trabajo.",
+    "forces": [
+     "defines",
+     "assigns_money"
+    ],
+    "definition": {
+     "term": "beneficio CREA EMPLEO",
+     "meaning": "A monthly payment to employers for each new job for women, young people and people over 50, up to six months, while DANE unemployment exceeds the OECD average."
+    }
+   },
+   {
+    "text": "Este beneficio, financiado con recursos del Presupuesto General de la Nación asignados al Ministerio del Trabajo, se otorgará por un máximo de seis (6) meses por cada nuevo empleo a mujeres, jóvenes, personas mayores de 50 años con un pago mensual mientras la tasa de desempleo certificada por el DANE sea superior al promedio de la tasa de desempleo en países OCDE.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "New formal jobs are created for women, young people and people over 50",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "women",
+       "definition_term": "beneficio CREA EMPLEO",
+       "gender": "women"
+      },
+      {
+       "group": "young people",
+       "definition_term": "beneficio CREA EMPLEO",
+       "gender": null
+      },
+      {
+       "group": "people over 50",
+       "definition_term": "beneficio CREA EMPLEO",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "CREA EMPLEO monthly payment per new job, up to six months, from the General Budget of the Nation",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio del Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Grant the CREA EMPLEO benefit with General Budget resources",
+      "scope": "national",
+      "boundary": "up to six months per new job while unemployment exceeds the OECD average"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "Podrán ser beneficiarias aquellas Empresas con hasta 50 empleados al momento de la postulación; o empresas con más empleados cuyo crecimiento en ventas comparando los dos últimos años sea inferior o igual al IPC.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "beneficiarias del beneficio CREA EMPLEO",
+     "meaning": "Companies with up to 50 employees when applying, or larger companies whose sales growth over the last two years is at most the CPI."
+    }
+   },
+   {
+    "text": "El beneficio del que trata este artículo será de hasta el 25% de un salario mínimo legal mensual vigente por cada nuevo empleo de acuerdo a disponibilidad presupuestal. En caso de multiplicidad de empleadores cada empleado se contabilizará una sola vez, el aporte se otorgará al primero verificado por la UGPP.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "CREA EMPLEO benefit per new job, subject to budget availability",
+      "amount": 25,
+      "unit": "% of monthly minimum wage per new job",
+      "from_entity": "Ministerio del Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ]
+   },
+   {
+    "text": "Las entidades financieras realizarán la dispersión de los recursos en coordinación con el Ministerio del Trabajo.",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate with financial institutions the disbursement of CREA EMPLEO resources",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Financial institutions (private) disburse; employers apply through them."
+   },
+   {
+    "text": "A su vez la Unidad Administrativa Especial de Gestión Pensional y Contribuciones Parafiscales de la Protección Social (UGPP) establecerá la forma a través de la cual se dará el intercambio de información con las entidades financieras, sin que sea necesario la recepción de los formularios físicos o digitales.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Gestión Pensional y Contribuciones Parafiscales de la Protección Social (UGPP)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set how information is exchanged with financial institutions for CREA EMPLEO",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio del Trabajo, mediante un Manual Operativo vinculante, establecerá el calendario, el detalle operativo del mecanismo de transferencia, y la certificación, restitución y devolución de recursos o subsanación de errores.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Issue a binding operating manual with the calendar, transfer mechanism, certification, restitution and return of CREA EMPLEO resources",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Para efectos de validar el cumplimiento de requisitos de los postulantes al beneficio CREA EMPLEO, las siguientes entidades deberán enviar la información correspondiente a la Unidad Administrativa Especial de Gestión Pensional y Contribuciones Parafiscales de la Protección Social (UGPP): El Ministerio de Salud y Protección Social deberá enviar la base de datos de la Planilla Integrada de Liquidación de Aportes (PILA), la base de datos del Registro Único de Afiliados (RUAF), y, el listado de operaciones de horario extendido correspondiente al último día de postulación de cada ciclo.",
+    "forces": [
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "PILA and RUAF databases and extended-hours operations list to validate CREA EMPLEO applicants",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Salud y Protección Social",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Unidad Administrativa Especial de Gestión Pensional y Contribuciones Parafiscales de la Protección Social (UGPP)",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Send the PILA and RUAF databases to the UGPP to validate CREA EMPLEO applicants",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Unidad Administrativa Especial de Gestión Pensional y Contribuciones Parafiscales de la Protección Social (UGPP)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Validate that CREA EMPLEO applicants meet the requirements",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Salud y Protección Social",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Unidad Administrativa Especial de Gestión Pensional y Contribuciones Parafiscales de la Protección Social (UGPP)",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "La Dirección de Impuestos y Aduanas Nacionales deberá enviar el listado de los patrimonios autónomos declarantes de renta y complementarios. La Registraduría Nacional del Estado Civil respecto de la información sobre edad y sexo, relativa a los trabajadores (dependientes y asociados) vinculados al programa.",
+    "forces": [
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "List of autonomous trusts filing income tax, sent to the UGPP",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Dirección de Impuestos y Aduanas Nacionales",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Unidad Administrativa Especial de Gestión Pensional y Contribuciones Parafiscales de la Protección Social (UGPP)",
+      "to_kind": "agency",
+      "to_level": "national"
+     },
+     {
+      "type": "information",
+      "description": "Age and sex of workers linked to the programme, sent to the UGPP",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Registraduría Nacional del Estado Civil",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Unidad Administrativa Especial de Gestión Pensional y Contribuciones Parafiscales de la Protección Social (UGPP)",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección de Impuestos y Aduanas Nacionales",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Send the UGPP the list of autonomous trusts filing income tax",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Registraduría Nacional del Estado Civil",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Send the UGPP age and sex data of workers in the programme",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio del Trabajo, establecerá a través de resolución, el proceso de desistimiento, restitución, devolución y compensación del aporte estatal del beneficio crea empleo.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set by resolution the withdrawal, restitution, return and compensation process of the CREA EMPLEO state contribution",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Aquellas personas que reciban uno o más incentivos o aportes estatales, sin el cumplimiento de los requisitos establecidos para tal fin y no lo informen a la autoridad competente; o las reciban de forma fraudulenta, incurrirán en las responsabilidades disciplinarias, fiscales y penales a las que hubiere lugar.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "note": "Disciplinary, fiscal and criminal liability for improper receipt; no sanctioning body named in this clause."
+   },
+   {
+    "text": "esta deberá adelantar el proceso de cobro coactivo en contra de aquellos beneficiarios que reciban uno o más aportes estatales de forma improcedente, para lo cual, se aplicará el procedimiento y sanciones establecidos en el Estatuto Tributario para las devoluciones improcedentes.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Gestión Pensional y Contribuciones Parafiscales de la Protección Social (UGPP)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Pursue coercive collection against beneficiaries who received CREA EMPLEO contributions improperly",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13338,
+  "excerpts": [
+   {
+    "text": "En el primer año de vigencia de esta ley, el estado formulará una política pública de apoyo al trabajo agropecuario.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "A public policy supports farm work so that workers of agricultural production units enjoy their constitutional and legal rights",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "agricultural workers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "el Gobierno nacional, a través del Ministerio del Trabajo y Ministerio de Agricultura, presentará al Congreso de la República un proyecto de ley que regule los contratos agropecuarios y el jornal agropecuario.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Present to Congress, with the Agriculture Ministry, a bill regulating agricultural contracts and the agricultural day wage",
+      "scope": "national",
+      "boundary": "within six months, after consultation with the agricultural sectors"
+     },
+     {
+      "entity": "Ministerio de Agricultura",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Present to Congress, with the Labour Ministry, a bill regulating agricultural contracts and the agricultural day wage",
+      "scope": "national",
+      "boundary": "within six months"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13340,
+  "excerpts": [
+   {
+    "text": "Las personas trabajadoras extranjeras sin consideración de su situación migratoria en el país gozarán de las mismas garantías laborales concedidas a las nacionales, salvo las limitaciones que establezcan la Constitución o la Ley.",
+    "forces": [
+     "defines"
+    ],
+    "objective": {
+     "statement": "Foreign workers enjoy the same labour guarantees as nationals regardless of migration status",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "migrant workers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "definition": {
+     "term": "garantías laborales de trabajadores migrantes",
+     "meaning": "Foreign workers, whatever their migration status, have the same labour guarantees as nationals, save constitutional or legal limits."
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "para lo cual el Ministerio de Relaciones Exteriores reglamentará el proceso correspondiente dentro de los siguientes 6 meses de la entrada en vigencia de esta Ley.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Relaciones Exteriores",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate the migration regularisation process of workers with an employment contract",
+      "scope": "national",
+      "boundary": "within six months"
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio de Educación Nacional determinará tas profesiones y los requisitos que tendrán esta exigencia.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Determine the regulated professions and requirements for foreign workers to prove academic and professional suitability",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13343,
+  "excerpts": [
+   {
+    "text": "Las entidades que formulen e implementen políticas y programas de atención a emergencias, reforestación y forestación, deberán contar con un mínimo del 50% de los puestos de trabajo que se requieran cubiertos por personal de la región, campesinos, indígenas, población NARP, personas sujetas de especial protección, víctimas del conflicto armado o residentes en municipios con Programas de Desarrollo con Enfoque Territorial (PDET) o Zonas Más Afectadas por el Conflicto Armado (ZOMAC), o las figuras que los reemplacen.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "At least 50% of jobs in emergency, reforestation and afforestation programmes go to local people, peasants, indigenous and NARP people, specially protected persons, conflict victims and residents of PDET or ZOMAC municipalities",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "local residents",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "peasants",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "indigenous people",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "NARP population",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "victims of the armed conflict",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "residents of PDET and ZOMAC municipalities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades que formulen e implementen políticas y programas de atención a emergencias, reforestación y forestación",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Fill at least 50% of required jobs with local and specially protected personnel",
+      "scope": "municipal",
+      "boundary": "neighbouring municipalities, then the whole country, when local personnel is lacking"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13345,
+  "excerpts": [
+   {
+    "text": "deberán ser vinculados y vinculadas por estas mediante contrato de trabajo especial",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "contrato de trabajo especial de deportistas profesionales",
+     "meaning": "The special employment contract by which clubs, leagues and federations hire professional athletes and technical staff, setting the conditions of each sport, exclusivity, transfer, image rights and anti-doping compliance."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13347,
+  "excerpts": [
+   {
+    "text": "Dentro de los doce (12) meses siguientes a la entrada en vigencia de la presente Ley, los Ministerios de Trabajo e Interior propiciarán los espacios de participación que permitan construir el instrumento normativo para determinar los tipos de protección, las modalidades y las condiciones para la garantía del trabajo decente y digno de las comunidades indígenas, negras, afrodescendientes, palenqueras, raizales y Rrom, conforme a su cosmovisión, usos y costumbres",
+    "forces": [
+     "discussion_space",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "A normative instrument sets the types of protection, modalities and conditions for decent work of ethnic communities according to their worldview",
+     "type": "definitions",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "indigenous, Black, Afro-descendant, Palenquero, Raizal and Rrom communities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Open participation spaces to build the normative instrument on decent work of ethnic communities",
+      "scope": "national",
+      "boundary": "within twelve months"
+     },
+     {
+      "entity": "Ministerio del Interior",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Open participation spaces to build the normative instrument on decent work of ethnic communities",
+      "scope": "national",
+      "boundary": "within twelve months"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits. Path could also be ethnic_differential."
+   }
+  ]
+ },
+ {
+  "provision_id": 13348,
+  "excerpts": [
+   {
+    "text": "Créase el contrato laboral de todo trabajador de las artes y la cultura, todas las prácticas artísticas, culturales, sectores, subsectores artísticos y toda la cadena de creación en la industria cultural y creativa.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "contrato laboral de trabajadores de las artes y la cultura",
+     "meaning": "A written employment contract for every arts and culture worker, with the same labour guarantees, covering research, pre-production, production, rehearsals, performance, set-up and post-production; without written stipulation it is open-ended."
+    }
+   },
+   {
+    "text": "El salario del artista será el indicado en el contrato, nunca inferior a los mínimos legales, convencionales o arbitrales.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "salario del artista",
+     "meaning": "The artist's wage is that set in the contract and never below legal, collective or arbitral minimums."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13349,
+  "excerpts": [
+   {
+    "text": "La jornada de trabajo de los periodistas, comunicadores sociales, personal de producción, audiovisual, radial y prensa escrita, comprenderá todo el tiempo que estén bajo las órdenes del empleador a efectos de ensayo, preparación o grabación de emisiones.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "jornada de trabajo de periodistas y comunicadores",
+     "meaning": "All the time journalists, communicators and production staff are under the employer's orders for rehearsal, preparation or recording of broadcasts."
+    }
+   },
+   {
+    "text": "el empleador deberá concederle el correspondiente día de descanso compensatorio.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13353,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Trabajo o quien haga sus veces, en coordinación con el Ministerio de Comercio, Industria y Turismo creará e implementará un programa de acceso y permanencia para los joven es recién graduados de Instituciones de Educación Media, Superior (Instituciones Técnicas Profesionales, Instituciones Universitarias o Escuelas Tecnológicas y Universidades) mediante la generación de incentivos a las empresas en correspondencia con el Presupuesto General de la Nación, dentro de los seis (6) meses posteriores a la entrada en vigencia de la presente Ley.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Recent graduates of secondary and higher education access and stay in employment through incentives to companies",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "recent graduates of secondary and higher education",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Incentives to companies hiring recent graduates, according to the General Budget of the Nation",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Create and implement a first-employment programme for recent graduates with incentives to companies",
+      "scope": "national",
+      "boundary": "within six months"
+     },
+     {
+      "entity": "Ministerio de Comercio, Industria y Turismo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate the first-employment programme with the Labour Ministry",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Comercio, Industria y Turismo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Ministerio de Trabajo",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "creará e implementará un programa de acceso y permanencia para mujeres mayores de 50 años y hombres mayores de 55 años",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Women over 50 and men over 55 access and stay in employment through incentives to companies",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "women over 50",
+       "definition_term": null,
+       "gender": "women"
+      },
+      {
+       "group": "men over 55",
+       "definition_term": null,
+       "gender": "men"
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Incentives to companies hiring women over 50 and men over 55, according to the General Budget of the Nation",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Create and implement a last-employment programme for women over 50 and men over 55",
+      "scope": "national",
+      "boundary": "within six months"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13355,
+  "excerpts": [
+   {
+    "text": "Las empresas usuarias no podrán celebrar contratos comerciales con las empresas de servicios temporales para desarrollar situaciones diferentes a las establecidas en el presente artículo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "límites al uso de empresas de servicios temporales",
+     "meaning": "User companies may contract temporary-service companies only for the cases the article allows, and may not extend or re-contract a service whose cause persists."
+    }
+   },
+   {
+    "text": "se tendrá a la empresa usuaria como verdadera empleadora de los trabajadores en misión y a la empresa de servicios temporales como una simple intermediaria, previa declaración de autoridad judicial.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridad judicial",
+      "kind": "court",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Declare the user company the true employer of workers on assignment when the limits are breached",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "podrá ser sancionada con la revocatoria de la licencia de funcionamiento",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "note": "Sanction of licence revocation on temporary-service companies; the sanctioning authority is not named in the clause."
+   }
+  ]
+ },
+ {
+  "provision_id": 13359,
+  "excerpts": [
+   {
+    "text": "Las partes podrán acordar horarios o jornadas flexibles de trabajo o modalidades de trabajo apoyadas por las tecnologías de la información y las comunicaciones sin desmedro del cumplimiento de sus funciones, enfocadas en armonizar la vida familiar del trabajador o trabajadora que tenga responsabilidades de cuidado sobre personas mayores, hijos e hijas menores de edad, personas con discapacidad, con enfermedades catastróficas, crónicas graves y/o terminales, dentro del segundo grado de consanguinidad, primero de afinidad o primero y segundo civil, o que la persona dependa exclusivamente del cuidador por no tener más familiares, previa certificación de su calidad de cuidador.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "jornada flexible para trabajadores con responsabilidades de cuidado",
+     "meaning": "Flexible hours or ICT-supported work the parties may agree to harmonise family life of workers caring for older persons, minor children, persons with disabilities or serious illness within set degrees of kinship, once certified as carers."
+    }
+   },
+   {
+    "text": "Esta solicitud deberá ser evaluada por el empleador y este estará obligado a otorgar una respuesta en un término máximo de quince (15) días hábiles",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row."
+   },
+   {
+    "text": "El Ministerio de Trabajo adelantará una estrategia de cambio cultural en las empresas para promover que la jornada flexible contemplada en este artículo no recaiga principalmente en las mujeres.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Flexible working hours for care duties do not fall mainly on women",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "workers with care responsibilities",
+       "definition_term": null,
+       "gender": "women"
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out a cultural-change strategy in companies so flexible hours for carers do not fall mainly on women",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13361,
+  "excerpts": [
+   {
+    "text": "Cuando el cuidador de un familiar dentro del primer o segundo grado de consanguinidad y civil, o primero de afinidad también sea trabajador y deba cumplir con un horario laboral, tendrá derecho, previo acuerdo con el empleador y certificación de su condición, a acceder a flexibilidad horaria o la prestación del servicio, ya sea mediante trabajo en casa o remoto, siempre que el tipo de trabajo lo permita, sin afectar el cumplimiento de sus funciones.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "flexibilidad en el horario laboral de cuidadores",
+     "meaning": "A worker who cares for a relative within set degrees of kinship has the right, by agreement with the employer and certification, to flexible hours or home/remote work when the job allows."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13363,
+  "excerpts": [
+   {
+    "text": "se prohíbe al empleador el uso fraudulento de las prerrogativas diferenciadas otorgadas a determinados sectores productivos o a las microempresas y pequeñas empresas, con el propósito de desconocer o menoscabar los derechos laborales reconocidos al trabajador en la presente ley.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "maniobras de elusión",
+     "meaning": "Fraudulent use by an employer of differentiated prerogatives granted to certain sectors or to micro and small enterprises in order to deny or reduce workers' labour rights."
+    }
+   },
+   {
+    "text": "el trabajador tendrá derecho a una indemnización equivalente al valor de un (1) día de salario por cada día de ejecución de la conducta, contado desde el inicio de la misma hasta la fecha de pago de la indemnización, sin que en ningún caso exceda el término de veinticuatro (24) meses.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "note": "Compensation owed by the employer to the worker; no state controller named in the clause."
+   }
+  ]
+ },
+ {
+  "provision_id": 13364,
+  "excerpts": [
+   {
+    "text": "El Gobierno nacional en cabeza del Ministerio del Trabajo y Ministerio del Interior o quién haga sus veces en articulación con la Unidad para la Atención y Reparación Integral a las Víctimas (UARIV), creará, reglamentará e implementará el programa de convenios laborales con enfoque diferencial, de género, étnico y de Derechos Humanos para las víctimas del conflicto armado con las diferentes unidades contratantes del Estado dentro de los doce (12) meses posteriores a la entrada en vigencia de la presente Ley.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Create, regulate and implement a programme of labour agreements with state contracting units for victims of the armed conflict",
+      "scope": "national",
+      "boundary": "within twelve months, in articulation with the UARIV"
+     },
+     {
+      "entity": "Ministerio del Interior",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Create, regulate and implement the labour-agreement programme for conflict victims",
+      "scope": "national",
+      "boundary": "within twelve months"
+     },
+     {
+      "entity": "Unidad para la Atención y Reparación Integral a las Víctimas (UARIV)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Articulate with the ministries on the labour-agreement programme for conflict victims",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio del Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Unidad para la Atención y Reparación Integral a las Víctimas (UARIV)",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "El programa será destinado para promover y fomentar el empleo formal de las víctimas del conflicto armado, y contribuir con la erradicación de la pobreza y el trabajo decente de esta población.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Victims of the armed conflict obtain formal employment, contributing to eradicating their poverty",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "victims of the armed conflict",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "Las entidades públicas y contratistas de proyectos financiados con recursos públicos procurarán, contar con un mínimo del 10% de sus puestos de trabajo que se requieran cubiertos por personal de la región donde se ejecuten, priorizando víctimas del conflicto armado, municipios (PDET) y (ZOMAC).",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "At least 10% of jobs in publicly funded projects go to people from the region, prioritising conflict victims and PDET and ZOMAC municipalities",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "victims of the armed conflict",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "residents of PDET and ZOMAC municipalities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13366,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Trabajo, en articulación con el Ministerio de Comercio, Industria y Turismo y el Ministerio de Ambiente y Desarrollo Sostenible, fijará, de acuerdo con la Política de Crecimiento Verde y la Política Pública Nacional de Trabajo Digno y Decente, en el término de doce (12) meses contados a partir de la entrada en vigencia de la presente Ley, los lineamientos con enfoque territorial, étnico, campesino y de género, destinada al fomento de empleos que contribuyan a prácticas sostenibles ambientalmente.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Jobs that contribute to environmentally sustainable practices are fostered through guidelines with territorial, ethnic, peasant and gender focus",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set guidelines for labour competences for green growth",
+      "scope": "national",
+      "boundary": "within twelve months"
+     },
+     {
+      "entity": "Ministerio de Comercio, Industria y Turismo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Articulate with the Labour Ministry on green-growth guidelines",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Ambiente y Desarrollo Sostenible",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Articulate with the Labour Ministry on green-growth guidelines",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Ministerio de Comercio, Industria y Turismo",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "coordinates"
+     },
+     {
+      "from_entity": "Ministerio de Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Ministerio de Ambiente y Desarrollo Sostenible",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "el Ministerio de Trabajo realizará mesas de trabajo para la socialización de los lineamientos con empresas y sectores involucrados.",
+    "forces": [
+     "discussion_space"
+    ],
+    "note": "Working tables to socialise the guidelines with companies; no result assigned to them."
+   }
+  ]
+ },
+ {
+  "provision_id": 13367,
+  "excerpts": [
+   {
+    "text": "El Ministerio del Trabajo a través del SENA formará y capacitará a los trabajadores y trabajadoras en torno a procesos productivos y capacidades en nuevos empleos verdes y azules, o empleos alrededor de la ecologización y la automatización de procesos.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Workers are trained for new green and blue jobs, especially in sectors in transition, and women, young people and older adults increase their participation",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "workers in sectors in transition",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "women",
+       "definition_term": null,
+       "gender": "women"
+      },
+      {
+       "group": "young people",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "older adults",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "unemployed or informal vulnerable groups",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Train workers, through SENA, for green and blue jobs",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "SENA",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Train workers for green and blue jobs",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio del Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "SENA",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "delegates_to"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13368,
+  "excerpts": [
+   {
+    "text": "Es una modalidad laboral, que se efectúa en el marco de un contrato de trabajo o de una relación laboral dependiente, que consiste en el desempeño de actividades remuneradas utilizando como soporte las Tecnologías de la Información y la Comunicación (TIC) para el contacto entre el trabajador y empleador, sin requerirse la presencia física del trabajador o trabajadora en un sitio específico de trabajo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "teletrabajo",
+     "meaning": "A work modality within an employment contract or dependent relation in which paid activities are performed using ICT for contact between worker and employer, without the worker's physical presence at a specific workplace; it may be autonomous, mobile, hybrid, transnational or temporary."
+    }
+   },
+   {
+    "text": "responsabilidad del empleador contar con un seguro que cubra al menos las prestaciones asistenciales en salud en caso de accidente o enfermedad.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row."
+   }
+  ]
+ }
+]

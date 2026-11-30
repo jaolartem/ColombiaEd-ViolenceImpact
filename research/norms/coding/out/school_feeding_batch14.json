@@ -1,0 +1,1209 @@
+[
+ {
+  "provision_id": 15095,
+  "excerpts": [
+   {
+    "text": "Las muertes ocurren frecuentemente en niños que no han recibido",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Wayuu children die frequently after not receiving adequate food, through omission of their communities or of state entities committed to deliver food, such as the territorial entities that operate the PAE and the ICBF",
+     "explanation": "Multiple, interdependent rights violations: health omissions, lack of water access worsened by drought and missing water provision, and food programme failures",
+     "consequences": "Child deaths from malnutrition in La Guajira",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "entidades territoriales que operan el Programa de Alimentación Escolar",
+     "responsible_kind": "mayoralty",
+     "responsible_level": "municipal"
+    }
+   },
+   {
+    "text": "desconocimiento de las costumbres, las tradiciones y las instituciones",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Government programmes are imposed on the Wayuu people disregarding their customs, traditions and economic institutions",
+     "explanation": "Lack of self-determination and participation of Wayuu communities",
+     "consequences": "Cultural harm and ineffectiveness of government actions to guarantee children's rights",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "citizen_participation"
+    }
+   },
+   {
+    "text": "ausencia de infraestructura básica y la baja penetración del Estado colombiano",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Absence of basic infrastructure and low state presence in the Alta Guajira hinder actions to guarantee children's rights",
+     "explanation": "Weak state presence in the territory",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "coordination"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15104,
+  "excerpts": [
+   {
+    "text": "no están siendo cumplidas por el gobierno Colombiano, particularmente en lo",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "According to the Defensoría del Pueblo, the precautionary measures of the Inter-American Commission on Human Rights are not being met by the Colombian government, particularly in nutrition policy, early childhood care and the PAE",
+     "explanation": "Reported by the Defensoría del Pueblo in its intervention",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "technical_processes"
+    },
+    "note": "Problem stated by an intervening party (Defensoría del Pueblo), not by the Court."
+   }
+  ]
+ },
+ {
+  "provision_id": 15133,
+  "excerpts": [
+   {
+    "text": "La grave situación de los niños y niñas indígenas en La Guajira es multicausal.",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "The severe situation of indigenous children in La Guajira is multicausal: vicious circles in which each violation of children's and communities' rights deepens the others",
+     "explanation": "No single cause; rights to health, water and food are interdependent",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Concurrence of several administrative sectors and all levels of government, replacing vicious circles with virtuous ones",
+     "stage": "implementation",
+     "implementation_type": "coordination"
+    }
+   },
+   {
+    "text": "ocurren frecuentemente en niños que no han recibido una alimentación adecuada,",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Child deaths occur frequently among children without adequate food, through omission of communities or of state entities that deliver food, such as territorial entities operating the PAE and the ICBF",
+     "explanation": "Food programme omissions combined with lack of water and health care",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "entidades territoriales que operan el Programa de Alimentación Escolar",
+     "responsible_kind": "mayoralty",
+     "responsible_level": "municipal"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15167,
+  "excerpts": [
+   {
+    "text": "para la selección de contratistas o para la focalización de beneficiarios, lo",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "There are no objective and transparent criteria for selecting contractors or targeting beneficiaries of ICBF food programmes, and no instruments to assess their impact",
+     "explanation": "Broad discretion of the ICBF to choose contractors added to the contractor's discretion to choose beneficiaries",
+     "consequences": "Room for arbitrariness, favouritism and discrimination against specific communities",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "Instituto Colombiano de Bienestar Familiar",
+     "responsible_kind": "agency",
+     "responsible_level": "national"
+    }
+   },
+   {
+    "text": "programa diseñado y dirigido por el Ministerio de Educación Nacional y",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Programa de Alimentación Escolar (PAE), as described by the Court",
+     "meaning": "A programme designed and directed by the Ministerio de Educación Nacional and executed by the territorial entities, with resources of the SGP, the SGR, own resources, national budget resources distributed by the Ministry and other sources."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15168,
+  "excerpts": [
+   {
+    "text": "Guajira es intermitente. A la pregunta de la Corte sobre si el PAE había",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "PAE operation in La Guajira is intermittent; in 2016 the programme did not cover the whole year in one municipality because not all funding sources were available, and it had not started in visited schools",
+     "explanation": "Institutional weaknesses of the territorial entities",
+     "consequences": "Children receive no food supplement during the school day although the PAE is a fundamental part of Wayuu children's food",
+     "expected_impacts": null,
+     "proposed_solution": "The Ministerio de Educación Nacional temporarily assumed the competence to provide school feeding in the fifteen municipalities of La Guajira through a temporary administrator (Decreto 028 de 2008)",
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "entidades territoriales",
+     "responsible_kind": "mayoralty",
+     "responsible_level": "municipal"
+    }
+   },
+   {
+    "text": "no se contó con todas las fuentes de financiación.",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "The PAE did not cover the whole 2016 school year in a La Guajira municipality because not all funding sources were available",
+     "explanation": "Missing funding sources",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "financial_resources",
+     "responsible_entity": "entidades territoriales",
+     "responsible_kind": "mayoralty",
+     "responsible_level": "municipal"
+    }
+   },
+   {
+    "text": "de manera evidente la ejecución del PAE en los municipios de La Guajira”.",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Conpes 3883 de 2017 found evidence of situations that clearly endanger PAE execution in the municipalities of La Guajira",
+     "explanation": "Risks in territorial execution of the PAE",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Temporary assumption of the school feeding competence by the Ministerio de Educación Nacional through a temporary administrator",
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "entidades territoriales",
+     "responsible_kind": "mayoralty",
+     "responsible_level": "municipal"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15185,
+  "excerpts": [
+   {
+    "text": "parte de las entidades territoriales el programa de alimentación escolar (PAE).",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "At the time of the Court's visit in late February the territorial entities had not yet contracted the PAE, as also happened at the end of 2016",
+     "explanation": "Lack of sustainability of actions financed with the SGP; interruptions in contracting",
+     "consequences": "Puts in question the constitutional requirement of sustainable progress of public policies",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "entidades territoriales",
+     "responsible_kind": "mayoralty",
+     "responsible_level": "municipal"
+    }
+   },
+   {
+    "text": "falta de transparencia en los criterios de selección de comunidades",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Lack of transparency in the criteria for selecting communities benefiting from interventions",
+     "explanation": "Neither national nor territorial entities state how beneficiaries are selected",
+     "consequences": "Perception of injustice among non-beneficiary communities and possible discretionary granting and withdrawal of benefits",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "information"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15212,
+  "excerpts": [
+   {
+    "text": "efectividad debe mejorar con el fin de alcanzar los niveles mínimos en los cuatro",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Food programmes for Wayuu children (ICBF initiatives and the PAE financed by the national government and run by territorial entities) exist but are not effective enough to reach minimum levels in the four basic child-feeding indicators",
+     "explanation": "Insufficient coverage, budget execution, guidelines and cultural adaptation",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Increase coverage, improve budget execution, reformulate guidelines, design culturally compatible programmes, and improve objectivity and transparency in selecting contractors and communities",
+     "stage": "implementation",
+     "implementation_type": "technical_processes"
+    }
+   },
+   {
+    "text": "cobertura de los programas de atención alimentaria para las comunidades wayúu",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "non-regression rule for food programmes for Wayuu communities",
+     "meaning": "Coverage of food programmes for Wayuu communities must be maintained and cannot be reduced unless authorities show the community has reached, or can immediately reach, food self-sufficiency; the annual investment budgets of the ICBF, the Ministerio de Educación Nacional and other national entities must apply this rule."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15213,
+  "excerpts": [
+   {
+    "text": "pie para obtener atención alimentaria es una barrera irrazonable y",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "unreasonable physical barrier to food assistance",
+     "meaning": "Unless entities and Wayuu communities decide otherwise, a walk of more than two hours to obtain food assistance, for instance to a school enabled for the PAE, is an unreasonable and disproportionate barrier."
+    }
+   },
+   {
+    "text": "porcentaje de comunidades beneficiadas.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "coverage indicators for food programmes",
+     "meaning": "Coverage should be measured as the share of Wayuu children benefiting from a programme, of corregimientos covered and of communities benefiting, plus satisfaction and physical and economic accessibility indicators; the ideal target for recovery of malnourished children is 100%."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14222,
+  "excerpts": [
+   {
+    "text": "El Programa de Alimentación Escolar (PAE) es una estrategia estatal que promueve el acceso con permanencia de los niños, niñas, adolescentes y jóvenes en el sistema educativo oficial",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Programa de Alimentación Escolar (PAE)",
+     "meaning": "State strategy that promotes access with permanence of children and youth in the official education system through a food supplement during the school day."
+    }
+   },
+   {
+    "text": "El PAE atiende población de niños, adolescentes y jóvenes focalizados en especiales condiciones de vulnerabilidad",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "PAE target population",
+     "meaning": "Children, adolescents and youth targeted for being in special conditions of vulnerability; hence food and drinks supplied must meet all sanitary and nutritional requirements."
+    },
+    "objective": {
+     "statement": "Food and drinks supplied to PAE beneficiaries meet all sanitary and nutritional requirements",
+     "type": "definitions",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "children, adolescents and youth in special conditions of vulnerability",
+       "definition_term": "PAE target population",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "los cuales son de obligatorio cumplimiento por parte de los contratistas y operadores del Programa de Alimentación Escolar en todo el país.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "sanitary requirements for PAE suppliers",
+     "meaning": "The sanitary requirements of Invima Circular Externa DAB 400-0201-17 for manufacturers, processors, storage, transport and distributors supplying social programmes are binding on PAE contractors and operators nationwide."
+    }
+   },
+   {
+    "text": "En tal sentido, las entidades territoriales tienen la obligación de vigilar la ejecución del Programa de Alimentación Escolar.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitor the execution of the PAE as part of their public health competences",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "A los departamentos les corresponde monitorear y evaluar la ejecución de los planes y acciones de salud pública de los municipios de su jurisdicción",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitor and evaluate municipal public health plans and actions and direct the public health surveillance system",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "Los Municipios deben vigilar y controlar en su territorio, la calidad, producción, comercialización y distribución de alimentos para consumo humano",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitor and control food quality, production, sale and distribution, and exercise sanitary control over health risk factors in schools",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14223,
+  "excerpts": [
+   {
+    "text": "las acciones de inspección, vigilancia y control del Programa de Alimentación Escolar -PAE- en materia de sanidad y salud pública, son competencia de las entidades territoriales",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Carry out sanitary and public health inspection, surveillance and control of the PAE",
+      "scope": null,
+      "boundary": "Strictly following the Invima manual and inspection records (Resolución 2015048290 de 2015) and sanitary rules"
+     }
+    ],
+    "objective": {
+     "statement": "Sanitary inspection, surveillance and control of the PAE is carried out by territorial entities to technical specifications",
+     "type": "processes",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "El no cumplimiento de estas obligaciones de inspección, vigilancia y control por parte de las entidades territoriales pone en riesgo la seguridad alimentaria",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Procuraduría General de la Nación",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Holds territorial entities disciplinarily responsible for failing their PAE inspection, surveillance and control duties",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Procuraduría General de la Nación",
+      "from_kind": "control_body",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "supervises"
+     }
+    ],
+    "problem": {
+     "fact": "Failure of territorial entities to carry out sanitary inspection, surveillance and control of the PAE",
+     "explanation": "Non-compliance with sanitary inspection obligations",
+     "consequences": "Risk to food security and to the right to health of the population covered; disciplinary liability",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "entidades territoriales",
+     "responsible_kind": "governorship",
+     "responsible_level": "departmental"
+    }
+   },
+   {
+    "text": "Por tanto, la Procuraduría General de la Nación exhorta a las entidades territoriales del orden departamental, distrital y municipal",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Territorial entities take all actions needed, especially in sanitation and public health, to guarantee proper PAE operation",
+     "type": "responsibles",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Exhortation without resource or new responsible."
+   },
+   {
+    "text": "Las Secretarías Departamentales de Salud, previa consolidación de los informes que les deberán remitir los municipios que integran el respectivo departamento, y las Secretarías Distritales de Salud, presentarán bimestralmente un informe consolidado a la Procuraduría General de la Nación",
+    "forces": [
+     "assigns_responsible",
+     "sets_route",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Secretarías Departamentales de Salud",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Consolidate municipal reports and present every two months to the Procuraduría a report on verification of sanitary and nutritional conditions of PAE food supplements, results and corrective measures",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Secretarías Distritales de Salud",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Present every two months to the Procuraduría a consolidated report on verification of sanitary and nutritional conditions of PAE food supplements",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Send their reports to the departmental health secretariat for consolidation",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Secretarías Departamentales de Salud",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Procuraduría General de la Nación",
+      "to_kind": "control_body",
+      "to_level": "national",
+      "relation": "reports_to"
+     },
+     {
+      "from_entity": "Secretarías Distritales de Salud",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Procuraduría General de la Nación",
+      "to_kind": "control_body",
+      "to_level": "national",
+      "relation": "reports_to"
+     },
+     {
+      "from_entity": "municipios",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Secretarías Departamentales de Salud",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "reports_to"
+     }
+    ],
+    "objective": {
+     "statement": "The Procuraduría receives bimonthly reports on sanitary and nutritional verification of PAE food supplements, the first on 15 March 2018",
+     "type": "times_and_deadlines",
+     "path": "food_safety",
+     "horizon_year": 2018,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14224,
+  "excerpts": [
+   {
+    "text": "En cualquier tiempo, resulta obligatorio que los secretarios de salud del orden departamental, distrital o municipal, informen de manera inmediata a la Procuraduría General de la Nación",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "secretarios de salud del orden departamental, distrital o municipal",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Inform the Procuraduría immediately of any breach of obligations by PAE actors and responsibles",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "secretarios de salud del orden departamental, distrital o municipal",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Procuraduría General de la Nación",
+      "to_kind": "control_body",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "se trasladara al Ministerio de Educación Nacional (MEN).",
+    "forces": [
+     "removes_or_reassigns"
+    ],
+    "entity_events": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ],
+    "note": "Footnote reporting that Ley 1450 de 2011 moved the PAE from the Instituto Colombiano de Bienestar Familiar to the Ministerio de Educación Nacional."
+   }
+  ]
+ },
+ {
+  "provision_id": 14202,
+  "excerpts": [
+   {
+    "text": "El Programa de Alimentación Escolar (PAE) es una estrategia estatal que promueve el acceso con permanencia de los niños, niñas, adolescentes y jóvenes en el sistema educativo oficial",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Programa de Alimentación Escolar (PAE)",
+     "meaning": "State strategy that promotes access with permanence of children and youth in the official education system through a food supplement during the school day."
+    }
+   },
+   {
+    "text": "El PAE atiende población de niños, adolescentes y jóvenes focalizados en especiales condiciones de vulnerabilidad",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "PAE target population",
+     "meaning": "Children, adolescents and youth targeted for being in special conditions of vulnerability; hence food and drinks supplied must meet all sanitary and nutritional requirements."
+    },
+    "objective": {
+     "statement": "Food and drinks supplied to PAE beneficiaries meet all sanitary and nutritional requirements",
+     "type": "definitions",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "children, adolescents and youth in special conditions of vulnerability",
+       "definition_term": "PAE target population",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "los cuales son de obligatorio cumplimiento por parte de los contratistas y operadores del Programa de Alimentación Escolar en todo el país.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "sanitary requirements for PAE suppliers",
+     "meaning": "The sanitary requirements of Invima Circular Externa DAB 400-0201-17 for manufacturers, processors, storage, transport and distributors supplying social programmes are binding on PAE contractors and operators nationwide."
+    }
+   },
+   {
+    "text": "En tal sentido, las entidades territoriales tienen la obligación de vigilar la ejecución del Programa de Alimentación Escolar.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitor the execution of the PAE as part of their public health competences",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "A los departamentos les corresponde monitorear y evaluar la ejecución de los planes y acciones de salud pública de los municipios de su jurisdicción",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitor and evaluate municipal public health plans and actions and direct the public health surveillance system",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "Los Municipios deben vigilar y controlar en su territorio, la calidad, producción, comercialización y distribución de alimentos para consumo humano",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitor and control food quality, production, sale and distribution, and exercise sanitary control over health risk factors in schools",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14203,
+  "excerpts": [
+   {
+    "text": "las acciones de inspección, vigilancia y control del Programa de Alimentación Escolar -PAE- en materia de sanidad y salud pública, son competencia de las entidades territoriales",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Carry out sanitary and public health inspection, surveillance and control of the PAE",
+      "scope": null,
+      "boundary": "Strictly following the Invima manual and inspection records (Resolución 2015048290 de 2015) and sanitary rules"
+     }
+    ],
+    "objective": {
+     "statement": "Sanitary inspection, surveillance and control of the PAE is carried out by territorial entities to technical specifications",
+     "type": "processes",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "El no cumplimiento de estas obligaciones de inspección, vigilancia y control por parte de las entidades territoriales pone en riesgo la seguridad alimentaria",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Procuraduría General de la Nación",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Holds territorial entities disciplinarily responsible for failing their PAE inspection, surveillance and control duties",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Procuraduría General de la Nación",
+      "from_kind": "control_body",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "supervises"
+     }
+    ],
+    "problem": {
+     "fact": "Failure of territorial entities to carry out sanitary inspection, surveillance and control of the PAE",
+     "explanation": "Non-compliance with sanitary inspection obligations",
+     "consequences": "Risk to food security and to the right to health of the population covered; disciplinary liability",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "entidades territoriales",
+     "responsible_kind": "governorship",
+     "responsible_level": "departmental"
+    }
+   },
+   {
+    "text": "Por tanto, la Procuraduría General de la Nación exhorta a las entidades territoriales del orden departamental, distrital y municipal",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Territorial entities take all actions needed, especially in sanitation and public health, to guarantee proper PAE operation",
+     "type": "responsibles",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Exhortation without resource or new responsible."
+   },
+   {
+    "text": "Las Secretarías Departamentales de Salud, previa consolidación de los informes que les deberán remitir los municipios que integran el respectivo departamento, y las Secretarías Distritales de Salud, presentarán bimestralmente un informe consolidado a la Procuraduría General de la Nación",
+    "forces": [
+     "assigns_responsible",
+     "sets_route",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Secretarías Departamentales de Salud",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Consolidate municipal reports and present every two months to the Procuraduría a report on verification of sanitary and nutritional conditions of PAE food supplements, results and corrective measures",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Secretarías Distritales de Salud",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Present every two months to the Procuraduría a consolidated report on verification of sanitary and nutritional conditions of PAE food supplements",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Send their reports to the departmental health secretariat for consolidation",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Secretarías Departamentales de Salud",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Procuraduría General de la Nación",
+      "to_kind": "control_body",
+      "to_level": "national",
+      "relation": "reports_to"
+     },
+     {
+      "from_entity": "Secretarías Distritales de Salud",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Procuraduría General de la Nación",
+      "to_kind": "control_body",
+      "to_level": "national",
+      "relation": "reports_to"
+     },
+     {
+      "from_entity": "municipios",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Secretarías Departamentales de Salud",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "reports_to"
+     }
+    ],
+    "objective": {
+     "statement": "The Procuraduría receives bimonthly reports on sanitary and nutritional verification of PAE food supplements, the first on 15 March 2018",
+     "type": "times_and_deadlines",
+     "path": "food_safety",
+     "horizon_year": 2018,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14204,
+  "excerpts": [
+   {
+    "text": "En cualquier tiempo, resulta obligatorio que los secretarios de salud del orden departamental, distrital o municipal, informen de manera inmediata a la Procuraduría General de la Nación",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "secretarios de salud del orden departamental, distrital o municipal",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Inform the Procuraduría immediately of any breach of obligations by PAE actors and responsibles",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "secretarios de salud del orden departamental, distrital o municipal",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Procuraduría General de la Nación",
+      "to_kind": "control_body",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "se trasladara al Ministerio de Educación Nacional (MEN).",
+    "forces": [
+     "removes_or_reassigns"
+    ],
+    "entity_events": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ],
+    "note": "Footnote reporting that Ley 1450 de 2011 moved the PAE from the Instituto Colombiano de Bienestar Familiar to the Ministerio de Educación Nacional."
+   }
+  ]
+ },
+ {
+  "provision_id": 15303,
+  "excerpts": [
+   {
+    "text": "diferentes mecanismos, entre estos, el transporte y la alimentación escolar.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "access and permanence as core of the right to education",
+     "meaning": "Part of the essential core of the right to education is access to and permanence in the education system, secured through mechanisms such as school transport and school feeding."
+    }
+   },
+   {
+    "text": "imponen cargas económicas que ni ellos ni las personas de las que dependan,",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "accessibility of education",
+     "meaning": "Without accessibility education stays abstract: a school place is meaningless if children face discrimination, cannot reach the school or bear economic burdens they or their carers cannot assume; burdens must be proportionate."
+    }
+   },
+   {
+    "text": "exponen los estudiantes no cumplen con criterios mínimos de sanidad, seguridad,",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "economic accessibility to education",
+     "meaning": "When the family cannot cover the costs of education, society and the State must give support; offering attendance is useless if students face conditions below minimum standards of sanitation, safety and food."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15304,
+  "excerpts": [
+   {
+    "text": "alimentación escolar es una garantía de acceso y permanencia de los niños,",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "school feeding as a guarantee of the right to education",
+     "meaning": "School feeding guarantees children's access to and permanence in the education system; it aims at attendance in dignified conditions without hunger and malnutrition, preventing dropout and supporting physical and psychological development."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15305,
+  "excerpts": [
+   {
+    "text": "puede consumir; (iv) entre los sectores priorizados y focalizados para brindar un",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "priority population for free school feeding",
+     "meaning": "Among the sectors prioritised and targeted for free school feeding are the low-income rural population and persons classified in SISBEN levels 1 and 2."
+    },
+    "objective": {
+     "statement": "Low-income rural students and those in SISBEN 1 and 2 receive free school feeding",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "low-income rural population and SISBEN 1 and 2",
+       "definition_term": "priority population for free school feeding",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "la edad de los destinatarios y se deben tener en cuenta los hábitos",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "quality of school food",
+     "meaning": "Food must be nutritious, balanced for the recipients' age and consider eating habits and each student's health conditions."
+    }
+   },
+   {
+    "text": "implementación compromete diferentes recursos públicos; (vi) la Nación y las",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "obligations around school feeding",
+     "meaning": "Its implementation commits public resources; the Nation and territorial entities have follow-up, control and evaluation obligations; any irregularity must be reported so investigations start."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15306,
+  "excerpts": [
+   {
+    "text": "para pagar los cobros exigidos por concepto de transporte y restaurante",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "A low-income family is charged periodic fees for school transport (30% of its cost, charged by the municipality) and for the school restaurant (a so-called voluntary contribution collected by the school's rector)",
+     "explanation": "Municipal and school practice of charging families for transport and school meals",
+     "consequences": "Access of the children to the right to education is endangered",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "financial_resources",
+     "responsible_entity": "Alcaldía de Ventaquemada",
+     "responsible_kind": "mayoralty",
+     "responsible_level": "municipal"
+    }
+   },
+   {
+    "text": "que los menores no reciban “agua panela y pan” para la siguiente",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Parents were told that not paying the restaurant fee would mean their children would not receive food the following year, and school clearance certificates required being up to date with the fee",
+     "explanation": "School feeding conditioned on payment of a fee",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "rector del establecimiento educativo",
+     "responsible_kind": "school",
+     "responsible_level": "school"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15307,
+  "excerpts": [
+   {
+    "text": "de estos recursos provenientes de los padres de familia. Sostiene que esta",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Money collected from parents at the school (reportedly over 130 million pesos a year) has no known destination, although public servants are barred from handling periodic parent contributions",
+     "explanation": "Collection of parent money by the rector",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "information",
+     "responsible_entity": "rector del establecimiento educativo",
+     "responsible_kind": "school",
+     "responsible_level": "school"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15308,
+  "excerpts": [
+   {
+    "text": "Escolar en el cual se estableció como política de colaboración la bonificación",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "The municipal school restaurant committee set a voluntary daily contribution of 300 pesos per student, which the rector then presented as a condition for keeping the service the following year",
+     "explanation": "Informal fee for school meals",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "financial_resources",
+     "responsible_entity": "Comité Municipal del Restaurante Escolar",
+     "responsible_kind": "committee",
+     "responsible_level": "municipal"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15309,
+  "excerpts": [
+   {
+    "text": "cobro. Así mismo, en ningún caso los actores del PAE podrán condicionar",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "parent donations to the PAE (Circular 013 de 2017, Boyacá)",
+     "meaning": "Parent donations to the PAE cannot be fixed amounts nor charged; PAE actors can never condition rations or enrolment on donations; donations must be used only for the programme and rectors, teachers or public servants cannot handle them."
+    }
+   },
+   {
+    "text": "del cual presenta una queja contra el Rector de la Institución por el indebido",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "The parents' association complained to the municipal ombudsman (personero) that the rector improperly collected money, including for the school restaurant, without the association's consent",
+     "explanation": "Improper collection of resources at the school",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "citizen_participation",
+     "responsible_entity": "rector del establecimiento educativo",
+     "responsible_kind": "school",
+     "responsible_level": "school"
+    }
+   }
+  ]
+ }
+]

@@ -1,5 +1,6 @@
 """
-Who contracts with the State and who signs for it, from SECOP II contracts (jbjy-vk9h).
+Who contracts with the State and who signs for it, from SECOP II contracts (jbjy-vk9h) and the SECOP I rows of
+SECOP Integrado (rpmr-utcd, contractors only). A party keeps its id from one run to the next.
 
 A party is one identity, a natural or legal person or a group (consortium, temporary union), identified by its
 document; "contractor", "legal representative", "spending officer", "supervisor" and "payment officer" are roles a
@@ -151,15 +152,51 @@ def read_part(path: str) -> dict:
     return out
 
 
+def read_part_one(path: str) -> dict:
+    """SECOP I contractors (SECOP Integrado, rpmr-utcd, rows of origin SECOPI): the contractor role only; SECOP I
+    publishes no spending officer or supervisor."""
+    d = pd.read_parquet(path, columns=["origen", "nit_de_la_entidad", "fecha_de_firma_del_contrato", "valor_contrato",
+                                       "tipo_documento_proveedor", "documento_proveedor", "nom_raz_social_contratista"])
+    d = d[d["origen"].astype(str).str.upper().eq("SECOPI")].copy()
+    d["year"] = pd.to_datetime(d["fecha_de_firma_del_contrato"], errors="coerce").dt.year
+    d = d[d["year"].between(2000, 2030)].copy()
+    d["year"] = d["year"].astype(int)
+    doc = document(d["tipo_documento_proveedor"], d["documento_proveedor"])
+    value = pd.to_numeric(d["valor_contrato"], errors="coerce")
+    value = value.where((value >= 0) & (value <= MAX_VALUE))
+    g = pd.DataFrame({"document": doc, "document_type": d["tipo_documento_proveedor"].astype(str),
+                      "name": d["nom_raz_social_contratista"].astype(str).str.strip(),
+                      "kind": kind_of(d["tipo_documento_proveedor"], doc.fillna(""), pd.Series("No", index=d.index)),
+                      "role": "contractor",
+                      "entity_nit": document(pd.Series("NIT", index=d.index), d["nit_de_la_entidad"]),
+                      "year": d["year"], "value": value})
+    dropped = int(g["document"].isna().sum())
+    g = g.dropna(subset=["document"])
+    g["nkey"] = name_key(g["name"])
+    names = g.groupby(["document", "name"], as_index=False).agg(uses=("year", "size"), first_year=("year", "min"),
+                                                               last_year=("year", "max"))
+    roles = (g.groupby(["document", "role", "entity_nit", "year", "nkey"], as_index=False, dropna=False)
+              .agg(contracts=("year", "size"), value=("value", "sum"), document_type=("document_type", "first"),
+                   kind=("kind", "first")))
+    return {"names": [names], "roles": [roles], "reps": [], "dropped": {"contractor_secop1": dropped}}
+
+
 def build(dataset: str = "jbjy-vk9h"):
-    parts = raw_parts(dataset)
     names, roles, reps, dropped = [], [], [], {}
-    for i, p in enumerate(parts, 1):
-        o = read_part(p)
-        names += o["names"]; roles += o["roles"]; reps += o["reps"]
-        for k, v in o["dropped"].items():
-            dropped[k] = dropped.get(k, 0) + v
-        print(f"  {dataset}: part {i}/{len(parts)}", flush=True)
+    jobs = [(dataset, read_part)]
+    try:
+        raw_parts("rpmr-utcd")
+        jobs.append(("rpmr-utcd", read_part_one))
+    except SystemExit:
+        print("  rpmr-utcd not complete: SECOP I contractors left for the next run")
+    for ds, reader in jobs:
+        parts = raw_parts(ds)
+        for i, p in enumerate(parts, 1):
+            o = reader(p)
+            names += o["names"]; roles += o["roles"]; reps += o["reps"]
+            for k, v in o["dropped"].items():
+                dropped[k] = dropped.get(k, 0) + v
+            print(f"  {ds}: part {i}/{len(parts)}", flush=True)
     names = (pd.concat(names).groupby(["document", "name"], as_index=False)
                .agg(uses=("uses", "sum"), first_year=("first_year", "min"), last_year=("last_year", "max")))
     roles = (pd.concat(roles).groupby(["document", "role", "entity_nit", "year", "nkey"], as_index=False, dropna=False)
@@ -272,7 +309,19 @@ def main():
     p["name"] = p["name"].astype(str).str.slice(0, 255)
     p["document_type"] = p["document_type"].astype(str).str.strip().str.slice(0, 40)
     p = p.sort_values("key").reset_index(drop=True)
-    p["id"] = p.index + 1
+    db = connect()
+    old = pd.read_sql("SELECT id, document, secop_code, document_type, kind, name FROM Territorial_Context.Parties", db)
+    db.close()
+    old["key"] = old["document"].where(old["secop_code"].isna(), "G" + old["secop_code"].astype(str))
+    known = dict(zip(old["key"], old["id"]))
+    p["id"] = p["key"].map(known)
+    start = int(old["id"].max()) if len(old) else 0
+    new = p["id"].isna()
+    p.loc[new, "id"] = range(start + 1, start + 1 + int(new.sum()))
+    p["id"] = p["id"].astype(int)
+    gone = old[~old["key"].isin(set(p["key"]))]
+    p = pd.concat([p, gone[["id", "key", "document", "secop_code", "document_type", "kind", "name"]]], ignore_index=True)
+    print(f"  ids: {int((~new).sum()):,} kept, {int(new.sum()):,} new, {len(gone):,} kept although not found this run")
     ids = dict(zip(p["key"], p["id"]))
     links["group_id"] = links["group_key"].map(ids)
     links["member_id"] = links["member_key"].map(ids)

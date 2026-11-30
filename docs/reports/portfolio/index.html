@@ -106,6 +106,21 @@ footer{border-top:1px solid var(--rule)}
   <div class="evgrid" id="ev"></div>
 </div></section>
 
+<section class="band" style="background:var(--panel)"><div class="wrap grid2">
+  <div class="card"><h2 id="t-mis">Mayoralties filed under another town's number</h2><p id="mis"></p><p class="note">SECOP I often filed a mayoralty under the tax number of its neighbour in alphabetical order. Each case was checked against how the entity registers itself in SECOP II or against the Ministry of Health's payment registry, and the contracts now count in the right municipality.</p></div>
+  <div class="card"><h2 id="t-sch">Finding school contracts, measured</h2><div id="sch"></div><p class="note">Share of school-service contracts the classifier catches (recall) and share of what it marks that is right (precision), on an independent sample read by hand. The earlier fixed-phrase filter is shown for comparison.</p></div>
+</div></section>
+
+<section class="band"><div class="wrap grid2">
+  <div class="card"><h2 id="t-disp">Displacement that two sources agree on</h2><div class="fig" id="disp"></div><p class="note">Municipality-years where at least two of four independent records show forced displacement: the victims registry well above the town's own trend, an OCHA mass-displacement event, a CNMH event, or five or more criminal complaints. The registry alone is not trusted.</p></div>
+  <div class="card"><h2 id="t-imp">Convictions for crimes against the public administration</h2><div id="imp"></div><p class="note">Share of defendants (Attorney General's office) who reached the sentence-execution stage, by government. Recent governments are lower partly because their cases have not had time to reach trial.</p></div>
+</div></section>
+
+<section class="band" style="background:var(--sea)"><div class="wrap grid2">
+  <div class="card"><h2 id="t-inf">Who held contracting power</h2><div id="inf"></div><p class="note">Median, across municipalities with 50 contracts or more, of the share of local contracting money that went to the top five contractors, and of the share that went to contractors who had already contracted there the term before. Structure, not accusations.</p></div>
+  <div class="card"><h2 id="t-ov">Oversight that watches itself</h2><p id="ov"></p><p class="note">Each interventoria contract is linked to the work it oversees. A pair is reciprocal when two parties oversee each other's contracts, directly or through a consortium.</p></div>
+</div></section>
+
 <section class="band"><div class="wrap">
   <h2>What the checks caught</h2>
   <p>Every source is validated on entry and every finding is written down (<b id="nflags"></b> so far). A few that would have changed the results:</p>
@@ -114,7 +129,7 @@ footer{border-top:1px solid var(--rule)}
 
 <section class="band" style="background:var(--sea)"><div class="wrap grid2">
   <div><h2>Every decision on record</h2><p><b id="ndec"></b> research decisions are stored in the model with their reason and who took them, for the article on how this work was done with AI.</p><div id="dec"></div></div>
-  <div><h2>Still coming</h2><p>Saber 11 for 2023 to 2025, all mining titles with their holders, and mobile-phone theft by municipality have been requested from ICFES, the National Mining Agency and the Communications Regulation Commission under Colombia's access-to-information law. A second round will read every public contract of the case municipalities.</p></div>
+  <div><h2>Still coming</h2><p>Saber 11 for 2023 to 2025, all mining titles with their holders, and mobile-phone theft by municipality have been requested from ICFES, the National Mining Agency and the Communications Regulation Commission under Colombia's access-to-information law. A second round will read every public contract of the case municipalities. SECOP II contract documents are behind the platform's firewall and need a formal request to Colombia Compra Eficiente; campaign finance for 2015 and 2023 and the Ombudsman's early warnings are not published as open data.</p></div>
 </div></section>
 
 <footer class="band"><div class="wrap note">Research by Jaime Andrés Olarte Martínez, MA in Latin American Political Studies, Universidad Nacional de Colombia. Built with AI assistance (Claude). Public data only; no person is named on this page.</div></footer>
@@ -195,6 +210,16 @@ Promise.all([fetch('data.json').then(r=>r.json()),fetch('map.json').then(r=>r.js
   const sm=(d.small||[]).sort((a,b)=>b.school_periods-a.school_periods);const smt=sm.reduce((s,r)=>s+r.school_periods,0);
   if(sm.length){rows($('small'),sm.map(r=>({label:kn[r.kind]||r.kind,share:r.school_periods/sm[0].school_periods,text:(r.school_periods/smt*100).toFixed(0)+'%',m:r.kind==='adult_or_weekend'})));
     const a=sm.find(r=>r.kind==='adult_or_weekend');if(a)$('t-small').textContent=`${(a.school_periods/smt*100).toFixed(0)}% of schools with very few test takers are adult or weekend programmes`;}
+  // SECOP in depth, displacement and control
+  if(d.misfiled){$('mis').innerHTML=`<b>${d.misfiled.names.toLocaleString('en')}</b> mayoralty names with <b>${fmt(d.misfiled.contracts)}</b> contracts now count at their true municipality.`;}
+  if(d.school_measure){const m=d.school_measure;rows($('sch'),[{label:'classifier, recall',share:m.recall,text:(m.recall*100).toFixed(0)+'%',m:1},{label:'classifier, precision',share:m.precision,text:(m.precision*100).toFixed(0)+'%'},{label:'fixed phrases, recall',share:m.old_recall,text:(m.old_recall*100).toFixed(0)+'%'},{label:'fixed phrases, precision',share:m.old_precision,text:(m.old_precision*100).toFixed(0)+'%'}]);
+    $('t-sch').textContent=`The classifier finds ${(m.recall*100).toFixed(0)}% of school contracts, the old filter ${(m.old_recall*100).toFixed(0)}%`;}
+  if(d.displacement&&d.displacement.length){const pts=d.displacement.map(r=>[r.year,+r.high]);line($('disp'),[{pts,color:css('--mag'),area:true,name:'high'}],{y0:0});
+    const top=d.displacement.reduce((a,b)=>+b.high>+a.high?b:a);$('t-disp').textContent=`Displacement agreed by two sources peaked in ${top.year}: ${top.high} municipalities`;}
+  if(d.impunity&&d.impunity.length){const ord=['uribe_1','uribe_2','santos_1','santos_2','duque','petro'];const im=d.impunity.filter(r=>ord.includes(r.government)).sort((a,b)=>ord.indexOf(a.government)-ord.indexOf(b.government));const mx=Math.max(...im.map(r=>+r.conviction));
+    rows($('imp'),im.map(r=>({label:r.government.replace('_',' '),share:+r.conviction/mx,text:(+r.conviction*100).toFixed(1)+'% of '+fmt(+r.persons),m:r.government==='petro'})));}
+  if(d.influence&&d.influence.length){rows($('inf'),d.influence.flatMap(r=>[{label:r.term+', top five',share:+r.top5,text:(+r.top5*100).toFixed(0)+'%',m:1},{label:r.term+', persistent',share:+r.persistence,text:(+r.persistence*100).toFixed(0)+'%'}]));}
+  if(d.oversight){const o=d.oversight;$('ov').innerHTML=`<b>${(+o.links).toLocaleString('en')}</b> oversight contracts linked to the work they watch; <b>${o.reciprocal}</b> reciprocal pairs, ${o.via_group} of them through consortia.`;}
   // caught, decisions
   $('caught').innerHTML=d.caught.map(c=>`<li><h3>${esc(c.what)}</h3><span class="note">${esc(c.detail)}</span></li>`).join('');
   const who={researcher:'the researcher',assistant:'the AI assistant, accepted',both:'both together'};const dm=Math.max(...d.decided_by.map(x=>x.n));

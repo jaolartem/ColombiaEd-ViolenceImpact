@@ -1,0 +1,1699 @@
+[
+ {
+  "provision_id": 6079,
+  "excerpts": [
+   {
+    "text": "corresponde a los Municipios, directa o indirectamente, con recursos propios, del Sistema General de Participaciones u otros recursos, promover, financiar o cofinanciar proyectos de interés municipal",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Promote, finance or cofinance projects of municipal interest with own, SGP or other resources",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "76.1. Servicios Públicos Realizar directamente o a través de terceros en materia de servicios públicos además de las competencias establecidas en otras normas vigentes la construcción, ampliación rehabilitación y mejoramiento de la infraestructura de servicios públicos.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Builds, expands, rehabilitates and improves public utility infrastructure",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "76.4.1. Construir y conservar la infraestructura municipal de transporte, las vías urbanas, suburbanas, veredales y aquellas que sean propiedad del municipio, las instalaciones portuarias, fluviales y marítimas, los aeropuertos y los terminales de transporte terrestre, en la medida que sean de su propiedad o cuando éstos le sean transferidos directa o indirectamente.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Builds and maintains municipal transport infrastructure it owns",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "76.9.1. Prevenir y atender los desastres en su jurisdicción.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Prevents and attends disasters in its jurisdiction",
+      "scope": "municipal",
+      "boundary": "with cofinancing of the Nation and departments"
+     }
+    ]
+   },
+   {
+    "text": "Podrán establecer programas de apoyo integral a grupos de población vulnerable, como la población infantil, ancianos, desplazados o madres cabeza de hogar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "May set up comprehensive support programmes for vulnerable groups such as children, elderly, displaced people and female heads of household",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "76.14.4. Cofínanciar cada dos años con la Nación la actualización del instrumento Sisbén o el que haga sus veces.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Cofinances with the Nation the update of the Sisbén every two years",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Corresponde a los distritos y municipios garantizar el servicio de restaurante para los estudiantes de su jurisdicción",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Guarantee the school restaurant service for the students of each district and municipality",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "students in the jurisdiction of districts and municipalities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee the school restaurant service for students in their jurisdiction",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "en desarrollo de esta competencia deberán adelantar programas de alimentación escolar con los recursos descontados para tal fin de conformidad con establecido en artículo 2o., parágrafo 2o. de la presente ley, sin detrimento de los que destina el Instituto Colombiano de Bienestar Familiar* a este tipo de programas u otras agencias públicas o privadas.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Run school feeding programmes with the SGP school feeding allocation, complementary to ICBF and other agencies' resources",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "students in the jurisdiction of districts and municipalities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP special allocation for school feeding (article 2, paragraph 2)",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     },
+     {
+      "type": "money",
+      "description": "ICBF resources for school feeding programmes, not displaced by the SGP allocation",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Instituto Colombiano de Bienestar Familiar",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out school feeding programmes with the resources deducted for that purpose",
+      "scope": "municipal",
+      "boundary": null
+     },
+     {
+      "entity": "Instituto Colombiano de Bienestar Familiar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Keeps allocating its own resources to school feeding programmes",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La ejecución de los recursos para restaurantes escolares se programará con el concurso de los rectores y directores de las instituciones educativas.",
+    "forces": [
+     "sets_route",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Programme the execution of school restaurant resources with the participation of school principals",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Programme the execution of school restaurant resources",
+      "scope": "municipal",
+      "boundary": null
+     },
+     {
+      "entity": "rector o director de las instituciones educativas",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Take part in programming the execution of school restaurant resources",
+      "scope": "school",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Estos recursos se distribuirán conforme a fórmula para la distribución de recursos de la participación de propósito general.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Distribute school restaurant resources with the general-purpose participation formula",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "School restaurant resources distributed by the general-purpose participation formula",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6080,
+  "excerpts": [
+   {
+    "text": "Los recursos de la participación de propósito general serán asignados a los municipios, distritos, el departamento archipiélago de San Andrés y Providencia, conforme al artículo 310 de la Constitución Política.",
+    "forces": [
+     "assigns_money",
+     "defines"
+    ],
+    "definition": {
+     "term": "beneficiarios de la participación de propósito general",
+     "meaning": "Municipalities, districts and the department of San Andrés and Providencia."
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "General-purpose participation",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6081,
+  "excerpts": [
+   {
+    "text": "Los municipios clasificados en las categorías 4ª, 5ª y 6ª, podrán destinar libremente, para inversión u otros gastos inherentes al funcionamiento de la administración municipal, hasta un cuarenta y dos por ciento (42%) de los recursos que perciban por la Participación de Propósito General.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Free-use share of the general-purpose participation for category 4-6 municipalities",
+      "amount": 42,
+      "unit": "% (maximum)",
+      "from_entity": null,
+      "to_entity": "municipios de categorías 4ª, 5ª y 6ª",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "cada distrito y municipio destinará el ocho por ciento (8%) para deporte y recreación, el seis por ciento (6%) para cultura y el diez por ciento (10%) para el Fondo Nacional de Pensiones de las Entidades Territoriales, Fonpet.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "General-purpose participation for sport and recreation",
+      "amount": 8,
+      "unit": "%",
+      "from_entity": "distritos y municipios",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": null
+     },
+     {
+      "type": "money",
+      "description": "General-purpose participation for culture",
+      "amount": 6,
+      "unit": "%",
+      "from_entity": "distritos y municipios",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": null
+     },
+     {
+      "type": "money",
+      "description": "General-purpose participation for Fonpet",
+      "amount": 10,
+      "unit": "%",
+      "from_entity": "distritos y municipios",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Fondo Nacional de Pensiones de las Entidades Territoriales",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   },
+   {
+    "text": "Los recursos restantes deben ser destinados a inversión, en desarrollo de las competencias asignadas por la ley.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Remaining general-purpose participation earmarked for investment in legal competences",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "los distritos y municipios podrán cofinanciar los gastos que se requieran para realizar el acompañamiento directo a las familias en el marco de los programas diseñados por el Gobierno Nacional para la superación de la pobreza extrema.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Free-investment general-purpose resources to cofinance family accompaniment in extreme-poverty programmes",
+      "amount": null,
+      "unit": null,
+      "from_entity": "distritos y municipios",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6084,
+  "excerpts": [
+   {
+    "text": "1. El 17% distribuido entre los municipios menores de 25.000 habitantes, así:",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "General-purpose participation for municipalities under 25,000 inhabitants",
+      "amount": 17,
+      "unit": "% of general-purpose participation",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "municipios menores de 25.000 habitantes",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "2. El 83% distribuido entre los distritos y municipios, incluidos los menores de 25.000 habitantes, así:",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "General-purpose participation for all districts and municipalities",
+      "amount": 83,
+      "unit": "% of general-purpose participation",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "c) El 10% por eficiencia fiscal. Entendida como el crecimiento promedio de los ingresos tributarios per cápita de las tres últimas vigencias fiscales.",
+    "forces": [
+     "assigns_money",
+     "defines"
+    ],
+    "definition": {
+     "term": "eficiencia fiscal",
+     "meaning": "Average growth of per-capita tax revenue over the last three fiscal years."
+    }
+   },
+   {
+    "text": "La Contaduría General de la Nación será la entidad encargada de certificar al DNP, antes del 30 de septiembre de cada año, la diferencia entre el valor certificado a cada municipio y distrito por la Contraloría General de la República y el límite correspondiente establecido por la Ley 617 de 2000.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Contaduría General de la Nación",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certifies to DNP the gap between each municipality's operating expenses and the Law 617 limit",
+      "scope": "national",
+      "boundary": "before 30 September each year"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Contaduría General de la Nación",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Departamento Nacional de Planeación",
+      "to_kind": "administrative_department",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Para el efecto el Conpes* Social definirá la metodología correspondiente e informará previamente a las entidades territoriales beneficiarias, las metas y lineamientos priorizadas a evaluar.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Conpes Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Defines the methodology and informs entities of the targets and guidelines to be evaluated",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6087,
+  "excerpts": [
+   {
+    "text": "A partir del año 2002 y hasta el año 2004, inclusive, un porcentaje creciente de la Participación de Propósito General se distribuirá entre los municipios, de acuerdo con los criterios previstos en la presente ley de la siguiente manera: El 60% en 2002, el 70% en 2003 y el 80% en 2004.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Growing share of the general-purpose participation distributed by the new criteria during transition",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6088,
+  "excerpts": [
+   {
+    "text": "Los distritos y municipios recibirán directamente los recursos de la participación de propósito general.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "General-purpose participation transferred directly",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6089,
+  "excerpts": [
+   {
+    "text": "En tanto no sean constituidas las entidades territoriales indígenas, serán beneficiarios del Sistema General de Participaciones los resguardos indígenas legalmente constituidos y reportados por el Ministerio del Interior al Departamento Nacional de Estadísticas, DANE, y al Departamento Nacional de Planeación en el año inmediatamente anterior a la vigencia para la cual se programan los recursos.",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "definition": {
+     "term": "beneficiarios indígenas del SGP",
+     "meaning": "Legally constituted indigenous reserves reported by the Ministry of the Interior to DANE and DNP, while indigenous territorial entities are not constituted."
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Interior",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Reports legally constituted indigenous reserves to DANE and DNP",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio del Interior",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Departamento Administrativo Nacional de Estadística",
+      "to_kind": "administrative_department",
+      "to_level": "national",
+      "relation": "reports_to"
+     },
+     {
+      "from_entity": "Ministerio del Interior",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Departamento Nacional de Planeación",
+      "to_kind": "administrative_department",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6090,
+  "excerpts": [
+   {
+    "text": "Los recursos para los resguardos indígenas se distribuirán en proporción a la participación de la población de la entidad o resguardo indígena, en el total de población indígena reportada por el Incora al DANE.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Indigenous reserves allocation distributed by population share",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "Los recursos asignados a los resguardos indígenas, serán administrados por el municipio en el que se encuentra el resguardo indígena.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Administers the resources of indigenous reserves located in it",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Sin embargo deberán manejarse en cuentas separadas a las propias de las entidades territoriales y para su ejecución deberá celebrarse un contrato entre la entidad territorial y las autoridades del resguardo, antes del 31 de diciembre de cada año, en la que se determine el uso de los recursos en el año siguiente. Copia de dicho contrato se enviará antes del 20 de enero al Ministerio del Interior.",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Keeps reserve resources in separate accounts and signs a yearly contract with the reserve authorities on their use",
+      "scope": "municipal",
+      "boundary": "before 31 December; copy to the Ministry of the Interior by 20 January"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "municipios",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Ministerio del Interior",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Cuando los resguardos se erijan como Entidades Territoriales Indígenas, sus autoridades recibirán y administrarán directamente la transferencia.",
+    "forces": [
+     "removes_or_reassigns"
+    ]
+   },
+   {
+    "text": "Las secretarías departamentales de planeación, o quien haga sus veces, deberá desarrollar programas de capacitación, asesoría y asistencia técnica a los resguardos indígenas y autoridades municipales, para la adecuada programación y uso de los recursos.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "secretarías departamentales de planeación",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Train and advise indigenous reserves and municipal authorities on programming and using the resources",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Se podrá disponer para financiar gastos de funcionamiento de los resguardos indígenas hasta un diez por ciento (10%) de los recursos de la AESGPRI asignados anualmente al respectivo resguardo, según lo definido de manera autónoma por las estructuras de gobierno propio a través de sus autoridades.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Share of the indigenous reserves allocation usable for operating expenses",
+      "amount": 10,
+      "unit": "% (maximum)",
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6093,
+  "excerpts": [
+   {
+    "text": "Los ingresos y gastos de las entidades territoriales con recursos del Sistema General de Participaciones se apropiarán en los planes y presupuestos de los departamentos, distritos y municipios.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos, distritos y municipios",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Appropriate SGP income and expenditure in their plans and budgets",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los ingresos percibidos por el Sistema General de Participaciones, por ser de destinación específica, no forman parte de los ingresos corrientes de libre destinación de las entidades territoriales beneficiarias de los mismos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "ingresos del SGP",
+     "meaning": "Earmarked income that is not part of the territorial entities' freely disposable current revenue."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 6094,
+  "excerpts": [
+   {
+    "text": "Los recursos del Sistema General de Participaciones (SGP) son rentas de destinación específica, se asignan para inversión y gasto corriente del sector y deben destinarse de forma exclusiva a conceptos de gasto que tengan fundamento legal y constitucional.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "recursos del SGP",
+     "meaning": "Earmarked revenues for sector investment and current expenditure, to be spent only on items with legal and constitutional basis."
+    }
+   },
+   {
+    "text": "Está prohibido financiar con recursos del Sistema General de Participaciones: 1. Gastos de funcionamiento de las entidades territoriales.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP resources barred from financing operating expenses, irregular debts, court rulings and past deficits",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6095,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Hacienda y Crédito Público calculará los montos totales correspondientes a la vigencia siguiente del Sistema General de Participaciones, de que tratan los artículos 356 y 357 de la Constitución Política, y comunicará al Departamento Nacional de Planeación, el monto estimado que se incluirá en el proyecto de ley anual de presupuesto antes de su presentación.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Calculates the SGP totals for the next year and communicates the estimate to DNP",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Con fundamento en el monto proyectado para el presupuesto, el Departamento Nacional de Planeación realizará la distribución inicial del Sistema General de Participaciones de acuerdo con los criterios previstos en esta Ley, la cual deberá ser aprobada por el Conpes para la Política Social*.",
+    "forces": [
+     "sets_route",
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Makes the initial SGP distribution according to the law's criteria",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Conpes para la Política Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Approves the SGP distribution",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Departamento Nacional de Planeación",
+      "from_kind": "administrative_department",
+      "from_level": "national",
+      "to_entity": "Conpes para la Política Social",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6096,
+  "excerpts": [
+   {
+    "text": "Cuando la Nación constate que una entidad territorial recibió más recursos de los que le correspondería de conformidad con la presente ley, debido a deficiencias de la información, su participación deberá reducirse hasta el monto que efectivamente le corresponda. Cuando esta circunstancia se presente, los recursos girados en exceso se deducirán de la asignación del año siguiente.",
+    "forces": [
+     "sanctions_or_controls",
+     "removes_or_reassigns"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Reduces the share of entities that received excess resources due to information deficiencies",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Cuando en una vigencia fiscal el promedio de la variación porcentual de los ingresos corrientes de la Nación durante los cuatro años anteriores sea superior al promedio con el cual se programó el presupuesto, el Gobierno Nacional a través del Ministerio de Hacienda y Crédito Público presentará al Congreso de la República la correspondiente ley para asignar los recursos adicionales, en la vigencia fiscal subsiguiente.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Presents to Congress a law assigning additional SGP resources when current revenue grows above budget",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Hacienda y Crédito Público",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Congreso de la República",
+      "to_kind": "congress",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6098,
+  "excerpts": [
+   {
+    "text": "Si el municipio ha sido segregado del territorio de otro, el valor de la participación del municipio del cual se segregó que se encuentre pendiente de giro para el mes subsiguiente a la fecha en la cual se haya recibido en el Departamento Nacional de Planeación la comunicación del Gobernador del Departamento respectivo sobre su creación, se distribuirá entre los dos municipios en proporción a la población de cada uno de ellos.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Pending SGP transfer split between parent and new municipality by population",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Durante el año en el cual se crea el nuevo municipio, el departa mento donde se encuentra ubicado apropiará los recursos necesarios para cubrir los gastos mínimos de funcionamiento e inversión, hasta tanto este nuevo municipio reciba los recursos provenientes de su participación en el Sistema General de Participaciones.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Appropriates minimum operating and investment resources for a new municipality until it receives its SGP share",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6102,
+  "excerpts": [
+   {
+    "text": "Las entidades territoriales podrán suscribir convenios de asociación con objeto de adelantar acciones de propósito común, para la prestación de servicios, para la realización de proyectos de inversión, en cumplimiento de las funciones asignadas o para la realización de actividades administrativas.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "May sign association agreements for common services, investment projects or administrative activities",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La prestación de los servicios en forma asociada tendrá un término mínimo de cinco años durante los cuales la gestión, administración y prestación de los servicios, estará a cargo de una unidad administrativa sin personería jurídica con jurisdicción interterritorial.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "unidad administrativa sin personería jurídica con jurisdicción interterritorial",
+      "kind": "agency",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Manages and provides jointly provided services for at least five years",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6103,
+  "excerpts": [
+   {
+    "text": "los departamentos, distritos y municipios, al elaborar el Plan Operativo Anual de Inversiones y el Presupuesto, programarán los recursos recibidos del Sistema General de Participaciones, cumpliendo con la destinación específica establecida para ellos y articulándolos con las estrategias, objetivos y metas de su plan de desarrollo.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos, distritos y municipios",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Programme SGP resources in the annual investment plan and budget respecting their earmarking and development plan goals",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "En dichos documentos, incluirán indicadores de resultados que permitan medir el impacto de las inversiones realizadas con estos.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Result indicators measuring the impact of SGP investments",
+      "amount": null,
+      "unit": null,
+      "from_entity": "departamentos, distritos y municipios",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "Los municipios prepararán un informe anual sobre la ejecución de los recursos del Sistema General de Participaciones, así como el Plan de Operativo Anual, del Presupuesto y sus modificaciones. Esta información será enviada, a la Secretaría Departamental de Planeación o quien haga sus veces, para que dicha entidad realice el seguimiento y la evaluación respectivo.",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Prepare an annual report on SGP execution, investment plan and budget",
+      "scope": "municipal",
+      "boundary": null
+     },
+     {
+      "entity": "Secretarías de Planeación Departamental",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follows up and evaluates the municipal SGP reports",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "municipios",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Secretarías de Planeación Departamental",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Las Secretarías de Planeación Departamental o quienes hagan sus veces, cuando detecten una presunta irregularidad en el manejo de los recursos administrados por los municipios, deberán informar a los organismos de control, para que dichas entidades realicen las investigaciones correspondientes. Si dichas irregularidades no son denunciadas, los funcionarios departamentales competentes serán solidariamente responsables con las autoridades municipales. Una vez informados los organismos de control, estos deberán iniciar la indagación preliminar en un plazo máximo de 15 días.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Secretarías de Planeación Departamental",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Report presumed irregularities in municipal management of SGP resources to control bodies",
+      "scope": "departmental",
+      "boundary": "jointly liable if they fail to report"
+     },
+     {
+      "entity": "organismos de control",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Open a preliminary inquiry within 15 days of being informed",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Secretarías de Planeación Departamental",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "organismos de control",
+      "to_kind": "control_body",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "El control, seguimiento y verificación del uso legal de los recursos del Sistema General de Participaciones es responsabilidad de la Contraloría General de la República. Para tal fin establecerá con las contralorías territoriales un sistema de vigilancia especial de estos recursos.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Contraloría General de la República",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Controls and verifies the lawful use of SGP resources and sets a special surveillance system with territorial comptrollers",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Contraloría General de la República",
+      "from_kind": "control_body",
+      "from_level": "national",
+      "to_entity": "contralorías territoriales",
+      "to_kind": "control_body",
+      "to_level": "departmental",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "La responsabilidad de la Nación por el manejo y uso de los recursos del Sistema General de Participaciones solo irá hasta el giro de los recursos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "responsabilidad de la Nación sobre el SGP",
+     "meaning": "The Nation answers for SGP resources only up to their transfer."
+    }
+   },
+   {
+    "text": "Las funciones disciplinarias relacionadas con los servidores públicos cuya actividad se financia con recursos del Sistema General de Participaciones, las ejercerá la Procuraduría General de la Nación o las personerías en los términos establecidos por el régimen disciplinario.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Procuraduría General de la Nación",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercises disciplinary functions over servants funded by the SGP",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "personerías",
+      "kind": "control_body",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercise disciplinary functions over servants funded by the SGP",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6106,
+  "excerpts": [
+   {
+    "text": "Las Secretarías de Planeación Departamental o quien haga sus veces, deberán elaborar un informe semestral de evaluación de la gestión y la eficiencia, con indicadores de resultado y de impacto de la actividad local, cuya copia se remitirá al Departamento Nacional de Planeación y deberá ser informado a la comunidad por medios masivos de comunicación.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Secretarías de Planeación Departamental",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Prepare a half-yearly evaluation report with result and impact indicators of local SGP management",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Secretarías de Planeación Departamental",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Departamento Nacional de Planeación",
+      "to_kind": "administrative_department",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6107,
+  "excerpts": [
+   {
+    "text": "Los recursos del Sistema General de Participaciones no harán Unidad de caja con los demás recursos del presupuesto y su administración deberá realizarse en cuentas separadas de los recursos de la entidad y por sectores.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP resources held in separate accounts by sector",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Los rendimientos financieros de los recursos del sistema general de participaciones que se generen una vez entregados a la entidad territorial, se invertirán en el mismo sector para el cual fueron transferidos. En el caso de la participación para educación se invertirán en mejoramiento de la calidad.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Financial returns of SGP resources reinvested in the same sector; education returns in quality",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6108,
+  "excerpts": [
+   {
+    "text": "con los recursos del Sistema General de Participaciones podrá cubrirse el servicio de la deuda con entidades financieras, adquiridas antes de la promulgación de la presente Ley, originado en el financiamiento de proyectos de inversión en infraestructura, en desarrollo de las competencias de la entidad territorial.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP resources may service pre-existing infrastructure investment debt",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6109,
+  "excerpts": [
+   {
+    "text": "El Departamento Nacional de Planeación coordinará la conformación de un sistema integral de información territorial, con el apoyo del Departamento Administrativo Nacional de Estadística, los Ministerios de Salud, Educación, del Interior, de Hacienda y Crédito Público, de Desarrollo, las entidades territoriales y aquellas otras entidades o instituciones que considere conveniente.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Integral territorial information system",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Departamento Nacional de Planeación",
+      "from_kind": "administrative_department",
+      "from_level": "national",
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinates the integral territorial information system with DANE, ministries and territorial entities",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Las entidades territoriales están obligadas a enviar la información solicitada por las entidades del nivel nacional, en los términos solicitados.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Send the information requested by national entities",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6110,
+  "excerpts": [
+   {
+    "text": "Focalización es el proceso mediante el cual, se garantiza que el gasto social se asigne a los grupos de población más pobre y vulnerable.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "focalización",
+     "meaning": "The process that guarantees social spending is allocated to the poorest and most vulnerable population groups."
+    }
+   },
+   {
+    "text": "El Conpes Social*, definirá cada tres años los criterios e instrumentos para la determinación, identificación y selección de beneficiarios, así como, los criterios para la aplicación del gasto social por parte de las entidades territoriales.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Conpes Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Defines every three years the criteria and instruments to identify and select beneficiaries of social spending",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Gobierno Nacional, a través del Departamento Nacional de Planeación, definirá las condiciones de ingreso, suspensión y exclusión de las personas a las bases de datos que hacen parte de los mencionados instrumentos, los cruces de información necesarios para su depuración y actualización, así como los lineamientos para su implementación y operación, el diseño de las metodologías, la consolidación de la información a nivel nacional, los controles de calidad pertinentes; y coordinará y supervisará su implementación, mantenimiento y actualización.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Defines entry, suspension and exclusion rules of targeting databases and supervises their implementation",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Las entidades territoriales tendrán a cargo su implementación, actualización, administración y operación de la base de datos, conforme a los lineamientos y metodologías que establezca el Gobierno Nacional.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Implement, update, administer and operate the targeting database",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Departamento Nacional de Planeación",
+      "from_kind": "administrative_department",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "En todo caso, las entidades territoriales al realizar inversión social, especialmente mediante la asignación de subsidios, deben aplicar los criterios e instrumentos de focalización, definidos por el Conpes Social*.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Apply Conpes targeting criteria and instruments in social investment and subsidies",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los gobernadores y alcaldes deben tomar las medidas pertinentes para garantizar que los grupos de población pobre y vulnerable tengan acceso a los servicios básicos.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "gobernadores y alcaldes",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Take measures so that poor and vulnerable groups access basic services",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los colombianos que fueron deportados, expulsados, repatriados y retornados de Venezuela como consecuencia de los hechos que dieron lugar a la declaratoria del Estado de Emergencia Económica, Social y Ecológica, incluidos en los registros elaborados por las autoridades competentes y que se encuentren en situación de vulnerabilidad, serán focalizados como población en pobreza extrema y en consecuencia el gasto social se priorizará a la atención a esta población, a través de un modelo de acompañamiento temporal y particular que les permita acceder a la oferta de servicios pública y privada.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "población en pobreza extrema (retornados de Venezuela)",
+     "meaning": "Vulnerable Colombians deported, expelled, repatriated or returned from Venezuela in the emergency, listed in official registers, who are targeted as extreme poor with priority social spending."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 6112,
+  "excerpts": [
+   {
+    "text": "Los departamentos, distritos y municipios que registraron excedentes en el cupo asignado con los recursos de que trata el inciso segundo del artículo 133 de la Ley 633 de 2000, una vez aplicadas las prelaciones definidas en la ley y en los reglamentos, podrán utilizar dichos recursos para el pago de indemnizaciones, pasivo laboral, pasivo prestacional y deudas de servicios públicos de instituciones de educación, salud, energía y generados en otros proyectos de inversión.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Surplus Oil Stabilisation Fund quota usable for compensation, labour and pension liabilities and utility debts",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "departamentos, distritos y municipios",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "Cuando el Gobierno Nacional considere pertinente podrá girar los recursos del Fondo de Estabilización Petrolera anticipadamente.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "May transfer Oil Stabilisation Fund resources in advance",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6113,
+  "excerpts": [
+   {
+    "text": "Incurren en falta disciplinaria gravísima los servidores públicos que desvíen, retarden u obstaculicen el uso de los recursos del Sistema General de Participaciones para los fines establecidos en la presente ley o el pago de los servicios financiados con éstos. Dichos servidores serán objeto de las sanciones disciplinarias correspondientes, sin perjuicio de las demás sanciones previstas por la Ley penal.",
+    "forces": [
+     "sanctions_or_controls"
+    ]
+   },
+   {
+    "text": "Igualmente, sin perjuicio de las acciones penales, será causal de mala conducta que la información remitida por las entidades territoriales para la distribución de los recursos del Sistema General de Participaciones sea sobrestimada o enviada en forma incorrecta, induciendo a error en la asignación de los recursos.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "problem": {
+     "fact": "Territorial entities send overstated or incorrect information for SGP distribution",
+     "explanation": "Wrong information misleads the allocation of resources",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "information"
+    }
+   },
+   {
+    "text": "los documentos remitidos por cada entidad territorial deberán ser firmados por el representante legal garantizando que la información es correcta",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "representante legal de la entidad territorial",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Signs the documents sent for SGP distribution, guaranteeing their accuracy",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6114,
+  "excerpts": [
+   {
+    "text": "En ningún caso podrán establecer tasas, contribuciones o porcentajes de asignación a favor de las contralorías territoriales, para cubrir los costos del control fiscal, sobre el monto de los recursos del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP resources protected from levies in favour of territorial comptrollers",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Los recursos transferidos a las entidades territoriales por concepto del Sistema General de Participaciones y los gastos que realicen las entidades territoriales con ellos, están exentos para dichas entidades del Gravamen a las transacciones financieras.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP transfers and spending exempt from the financial transactions tax",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6115,
+  "excerpts": [
+   {
+    "text": "La población de los corregimientos departamentales existentes a la expedición de la presente ley en los nuevos departamentos creados por la Constitución de 1991, que no estén dentro de la jurisdicción de un municipio o distrito, se tendrá en cuenta en los cálculos correspondientes para la distribución de los recursos del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP calculations include the population of departmental corregimientos",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "Los recursos para estos corregimientos serán administrados por los departamentos, quienes serán los responsables por la prestación de los servicios.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Administer the resources of departmental corregimientos and answer for their services",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6116,
+  "excerpts": [
+   {
+    "text": "La Nación no podrá adoptar decisiones o medidas que afecten los costos de la prestación de los servicios de educación y salud, por encima de la disponibilidad de recursos del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Refrains from decisions that raise education and health costs above SGP availability",
+      "scope": "national",
+      "boundary": "limit to national decisions"
+     }
+    ]
+   }
+  ]
+ }
+]

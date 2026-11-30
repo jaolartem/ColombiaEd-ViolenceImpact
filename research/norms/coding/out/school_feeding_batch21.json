@@ -1,0 +1,976 @@
+[
+ {
+  "provision_id": 8220,
+  "excerpts": [
+   {
+    "text": "Cabildo Indígena: Es una entidad pública especial, cuyos integrantes son miembros de una comunidad indígena, elegidos y reconocidos por esta, con una organización sociopolítica tradicional, cuya función es representar legalmente a la comunidad, ejercer la autoridad y realizar las actividades que le atribuyen las leyes, sus usos, costumbres y el reglamento interno de cada comunidad.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Cabildo Indígena",
+     "meaning": "A special public entity whose members belong to an indigenous community and are elected and recognised by it, with a traditional socio-political organisation; it legally represents the community and exercises authority."
+    }
+   },
+   {
+    "text": "Consejo comunitario de las comunidades negras: Es la persona jurídica que ejerce la máxima autoridad de administración interna dentro de las Tierras de las Comunidades Negras",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Consejo comunitario de las comunidades negras",
+     "meaning": "The legal person that exercises the highest internal administrative authority within the lands of Black communities."
+    }
+   },
+   {
+    "text": "Formas o expresiones organizativas. Son manifestaciones que, en ejercicio del derecho constitucional de participación, asociación y de la autonomía de conjuntos de familias de ascendencia negra, afrocolombiana, raizal o palenquera que reivindican y promueven su cultura propia, su historia, sus prácticas tradicionales y costumbres, para preservar y proteger la identidad cultural y que estén asentados en un territorio que por su naturaleza no es susceptible de ser titulada de manera colectiva.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Formas o expresiones organizativas",
+     "meaning": "Expressions of groups of families of Black, Afro-Colombian, Raizal or Palenquero descent that promote their culture and identity, settled in territory that cannot be collectively titled."
+    }
+   },
+   {
+    "text": "Organizaciones de Base de Comunidades Negras, Afrocolombianas, Raizales y Palenqueras. Son asociaciones comunitarias integradas por personas de las Comunidades Negras, Afrocolombianas, Raizales o Palenqueras, que reivindican y promueven los derechos étnicos y humanos de estas comunidades.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Organizaciones de Base de Comunidades Negras, Afrocolombianas, Raizales y Palenqueras",
+     "meaning": "Community associations of people of these communities that claim and promote their ethnic and human rights."
+    }
+   },
+   {
+    "text": "Consorcio: Cuando dos o más personas en forma conjunta presentan una misma propuesta para la adjudicación, celebración y ejecución de un contrato, respondiendo solidariamente de todas y cada una de las obligaciones derivadas de la propuesta y del contrato. En consecuencia, las actuaciones, hechos y omisiones que se presenten en desarrollo de la propuesta y del contrato, afectarán a todos los miembros que lo conforman.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Consorcio",
+     "meaning": "Two or more persons jointly submit one bid and answer jointly and severally for all obligations of the bid and contract."
+    }
+   },
+   {
+    "text": "Unión Temporal: Cuando dos o más personas en forma conjunta presentan una misma propuesta para la adjudicación, celebración y ejecución de un contrato, respondiendo solidariamente por el cumplimiento total de la propuesta y del objeto contratado, pero las sanciones por el incumplimiento de las obligaciones derivadas de la propuesta y del contrato se impondrán de acuerdo con la participación en la ejecución de cada uno de los miembros de la unión temporal.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Unión Temporal",
+     "meaning": "Two or more persons jointly submit one bid and answer jointly for its full performance, but sanctions follow each member's share of execution."
+    }
+   },
+   {
+    "text": "Asociaciones de autoridades tradicionales indígenas. Entidad de derecho público, encargada de fomentar y coordinar con las autoridades locales, regionales y nacionales, la ejecución de proyectos en salud, educación y vivienda.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Asociaciones de autoridades tradicionales indígenas",
+     "meaning": "Public-law entity that promotes and coordinates with local, regional and national authorities the execution of health, education and housing projects."
+    }
+   },
+   {
+    "text": "Los miembros que hagan parte de los consorcios o uniones temporales no podrán contratar acorde con lo previsto en la presente ley cuando hayan sido sancionados disciplinaria, fiscal o penalmente.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "objective": {
+     "statement": "Members of consortia or temporary unions sanctioned disciplinarily, fiscally or criminally cannot contract.",
+     "type": "processes",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 8225,
+  "excerpts": [
+   {
+    "text": "La intervención de las autoridades de control fiscal se ejercerá una vez agotados los trámites administrativos de legalización de los contratos.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridades de control fiscal",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercise fiscal control once the administrative steps to legalise contracts are completed, with later control of payments.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El control previo administrativo de los contratos les corresponde a las oficinas de control interno.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "oficinas de control interno",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercise prior administrative control of contracts.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "control preventivo y concomitante ejercido por parte de la Contraloría General de la República, el cual se realizará en tiempo real a través del seguimiento permanente de los ciclos, uso, ejecución, contratación e impacto de los recursos públicos, mediante el uso de tecnologías de la información, con la participación activa del control social y con la articulación del control interno.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_other_resource"
+    ],
+    "objective": {
+     "statement": "Real-time preventive and concurrent control of the use, execution, contracting and impact of public resources.",
+     "type": "processes",
+     "path": "control",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Contraloría General de la República",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercises preventive and concurrent control in real time through permanent monitoring of public resources, using IT and social control.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Information technologies for real-time monitoring of public resources",
+      "amount": null,
+      "unit": null,
+      "to_entity": "Contraloría General de la República",
+      "to_kind": "control_body",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 10892,
+  "excerpts": [
+   {
+    "text": "Programas institucionales de servicios de alimentación. Son aquellos que se realizan con cargo a los recursos propios o cofinanciados por fuentes de recursos provenientes de cualquier sistema presupuestal de las entidades públicas descentralizadas del orden nacional o territorial, y que se dirigen a atender la demanda de alimentos, bien sea por su misionalidad y/o la necesidad funcional de las entidades.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Programas institucionales de servicios de alimentación",
+     "meaning": "Programmes financed with own or co-financed resources of national or territorial decentralised public entities that meet a demand for food, by mission or functional need."
+    }
+   },
+   {
+    "text": "Esquemas Asociativos de pequeños productores. Son aquellas personas jurídicas u organizaciones de derecho privado, en las que los pequeños productores vinculados pretenden la mutua colaboración para el desarrollo de las actividades agropecuarias, agroindustriales, piscícolas y pesqueras que conforman su objeto, y pueden adoptar la forma de asociaciones agropecuarias y campesinas, y formas asociativas solidarias.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Esquemas Asociativos de pequeños productores",
+     "meaning": "Private legal persons or organisations in which linked small producers collaborate in agricultural, agro-industrial, fish-farming and fishing activities."
+    }
+   },
+   {
+    "text": "Productor agropecuario nacional. Es la persona cuyo sistema de producción se encuentra ubicado en el territorio nacional.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Productor agropecuario nacional",
+     "meaning": "A person whose production system is located in the national territory."
+    }
+   },
+   {
+    "text": "Se consideran organizaciones de agricultura campesina, familiar y comunitaria aquellas que cumplan con los dos criterios que: por lo menos el 70% de los integrantes de la organización son productores de la Agricultura Campesina Familiar y Comunitaria, y la mayoría (por lo menos la mitad más uno) de los integrantes de los órganos directivos de la organización son productores de la Agricultura Campesina Familiar y Comunitaria.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Organizaciones de Agricultura Campesina Familiar Comunitaria",
+     "meaning": "Organisations where at least 70% of members and the majority of the governing bodies are peasant, family and community farmers."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 10893,
+  "excerpts": [
+   {
+    "text": "Las secretarías departamentales de agricultura o quien haga sus veces, deberán crear un registro general de pequeños productores y productores de la Agricultura Campesina, Familiar y Comunitaria individuales y/o de organizaciones de productores legalmente constituidas presentes en el departamento, con el fin de identificar a los oferentes de productos agropecuarios, y dirigir organizadamente programas de acompañamiento a proveedores, que permitan una mayor participación de los productores locales en los esquemas de compras públicas.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "objective": {
+     "statement": "Identify local suppliers of agricultural products and run supplier support programmes so local producers participate more in public purchases.",
+     "type": "intervention_instruments",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "local small agricultural producers and family, peasant and community farmers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "secretarías departamentales de agricultura",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Create a general registry of small producers and family farmers and their organisations present in the department.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "General registry of small producers and family, peasant and community farmers",
+      "amount": null,
+      "unit": null,
+      "to_entity": "secretarías departamentales de agricultura",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "PARÁGRAFO 1. Las secretarías departamentales de agricultura o quien haga sus veces, deberán reportar trimestralmente la información a la secretaria técnica de la Mesa Técnica Nacional de Compras Públicas Locales, dando cumplimiento a la normatividad de protección de datos personales vigente.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "secretarías departamentales de agricultura",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report the registry information quarterly to the technical secretariat of the Mesa.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "secretarías departamentales de agricultura",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Agencia de Desarrollo Rural",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "note": "The technical secretariat of the Mesa is in charge of the Agencia de Desarrollo Rural (art. 2.20.1.3.2)."
+   },
+   {
+    "text": "PARÁGRAFO 3. El Comité Interinstitucional para la Implementación, Seguimiento y Evaluación de los lineamientos estratégicos de política pública para la Agricultura Campesina, Familiar y Comunitaria creado en el marco de la Resolución 464 de 2017 o el que haga sus veces, definirá los elementos que debe contener el registro relacionado con los productores de la Agricultura, Campesina, Familiar y Comunitaria.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comité Interinstitucional para la Implementación, Seguimiento y Evaluación de los lineamientos estratégicos de política pública para la Agricultura Campesina, Familiar y Comunitaria",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Defines the elements the registry must contain about family farmers.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 10898,
+  "excerpts": [
+   {
+    "text": "están en la obligación de adquirir localmente alimentos comprados a pequeños productores agropecuarios locales y/o a productores de la Agricultura Campesina, Familiar o Comunitaria locales y sus organizaciones, en un porcentaje mínimo del treinta por ciento (30%) del valor total de los recursos del presupuesto de cada entidad destinados a la compra de alimentos.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "At least 30% of each entity's food purchase budget is spent on local small producers and family farmers.",
+     "type": "financing_criteria",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "local small agricultural producers and family, peasant and community farmers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades que contraten con recursos públicos la adquisición, suministro y entrega de alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Buy locally from small producers and family farmers at least 30% of the food purchase budget.",
+      "scope": "all levels; includes mixed companies and private entities managing public resources",
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Minimum share of each entity's food purchase budget reserved for local small producers and family farmers",
+      "amount": 30,
+      "unit": "percent of food purchase budget"
+     }
+    ],
+    "note": "Generic purchasers coded as agency/national; the article covers national, departmental, district and municipal entities."
+   },
+   {
+    "text": "las entidades deberán informar ·· de dicha situación a la Secretaría Técnica de la Mesa Técnica Nacional de Compras Públicas Locales en el término máximo en los Cinco. (5) días hábiles siguientes una vez advertida la situación. Recibida la comunicación de parte de la entidad contratante, la Secretaria Técnica de la mencionada Mesa tendrá cinco (5) días hábiles para realizar las gestiones necesarias para otorgar un listado de pequeños productores y/o productores de la Agricultura Campesina, Familiar o Comunitaria no locales a quienes puede acudir para suplir el porcentaje restante.",
+    "forces": [
+     "sets_route",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades que contraten con recursos públicos la adquisición, suministro y entrega de alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Inform the technical secretariat within five working days when local supply is below the minimum.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Agencia de Desarrollo Rural",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "As technical secretariat of the Mesa, provide within five working days a list of non-local producers.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades que contraten con recursos públicos la adquisición, suministro y entrega de alimentos",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Agencia de Desarrollo Rural",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 10900,
+  "excerpts": [
+   {
+    "text": "solicitarán a los proponentes en el pliego de condiciones, una promesa de contrato de proveeduría con los pequeños productores agropecuarios locales y/o productores de la Agricultura Campesina, Familiar y Comunitaria locales y sus organizaciones, que se encuentren en el registro de productores individuales y/u organizaciones de productores consolidado por las secretarías departamentales de agricultura",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "Bidders for public food contracts commit to buy from registered local small producers and family farmers.",
+     "type": "processes",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "local small agricultural producers and family, peasant and community farmers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades que contraten con recursos públicos la adquisición, suministro y entrega de alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Require bidders to submit a supply-contract promise with registered local small producers in the tender documents.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "la entidad contratante deberá verificar como requisito de ejecución que el contratista haya celebrado el contrato de proveeduría con los pequeños productores y/o productores de la Agricultura Campesina, Familiar o Comunitaria locales y sus organizaciones.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidad contratante",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Verify as an execution requirement that the contractor signed the supply contract with local producers.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 10902,
+  "excerpts": [
+   {
+    "text": "asignarán los siguientes puntajes adicionales, en las modalidades de selección previstas en el artículo 2° de la Ley 1150 de 2007, en las que se otorguen puntajes a los oferentes dentro de sus procedimientos, cuando los oferentes presenten uno o más contratos de proveeduría suscritos con productores agropecuarios nacionales",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Bids backed by supply contracts with national producers receive mandatory additional points.",
+     "type": "processes",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades públicas descentralizadas del orden nacional y las entidades territoriales",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Assign mandatory additional points (6% parafiscal levy, 6% direct supplier) when they buy agricultural products for institutional food programmes.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Se asignará un seis por ciento (6%) adicional al oferente que también tenga la calidad de pequeño productor y/o productor de la Agricultura Campesina, Familiar Comunitaria y/o sus organizaciones.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Proveedor Directo (puntaje)",
+     "meaning": "An additional 6% of points goes to a bidder who is itself a small producer or family farmer or their organisation."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 10905,
+  "excerpts": [
+   {
+    "text": "podrán asignar los siguientes puntajes adicionales, en las modalidades de selección previstas en el artículo 2° de la Ley 1150 de 2007, en las que se otorguen puntajes a los oferentes dentro de sus procedimientos, cuando los oferentes presenten uno o más contratos de proveeduría suscritos con productores agropecuarios nacionales",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "puntajes adicionales facultativos",
+     "meaning": "Optional extra points (6% productive-aptitude zoning per UPRA maps; 6% users of agricultural extension) for bids with supply contracts with national producers."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 10907,
+  "excerpts": [
+   {
+    "text": "asignarán un puntaje mínimo del 10% del total de los puntos, en las modalidades de selección previstas en el artículo 2° de la Ley 1150 de 2007, en las que se otorguen puntajes a los oferentes dentro de sus procedimientos, adicional a los puntajes de los artículos 2.20.1.2.1 y 2.20.1.2.2 del presente Título, los cuales serán asignados proporcionalmente a los oferentes que presenten promesas de contrato de proveeduría comprometiéndose con la entidad a adquirir productos provenientes de pequeños productores locales o productores locales de la Agricultura Campesina, Familiar o Comunitaria y/o sus organizaciones, en una proporción mayor al mínimo exigido por la entidad contratante.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Bids that commit to buy above the minimum from local small producers and family farmers receive at least 10% of the points.",
+     "type": "processes",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "local small agricultural producers and family, peasant and community farmers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades que contraten con recursos públicos la adquisición, suministro y entrega de alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Assign at least 10% of points, proportionally, to bids with supply promises above the minimum local share.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Productor agropecuario local es la persona cuyo sistema de producción se encuentra ubicado en la vereda, o el municipio, o el departamento o la región en donde la entidad contratante requiere la entrega de los alimentos, esto es donde se van a consumir.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Productor agropecuario local",
+     "meaning": "A person whose production system is in the rural district, municipality, department or region where the contracting entity requires delivery of the food."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 10912,
+  "excerpts": [
+   {
+    "text": "b. El Ministro de Agricultura y Desarrollo Rural o su delegado; quien presidirá la mesa;",
+    "forces": [
+     "committee_with_responsibilities",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Agricultura y Desarrollo Rural",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Presides the Mesa Técnica Nacional de Compras Públicas Locales de Alimentos.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Agricultura y Desarrollo Rural",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "l. El Director de la Unidad Administrativa Especial para la Alimentación Escolar o su delegado;",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Sits on the Mesa Técnica Nacional de Compras Públicas Locales de Alimentos.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Membership of the school-feeding agency in the Mesa; no membership relation in the catalogue."
+   },
+   {
+    "text": "el Ministerio de Agricultura y Desarrollo Rural, definirá el proceso de elección para el efecto. El período de estos representantes será de dos (2) años, sin posibilidad de reelección inmediata.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Agricultura y Desarrollo Rural",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Defines the election process of the producers' representatives to the Mesa (two-year term, no immediate re-election).",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 10916,
+  "excerpts": [
+   {
+    "text": "La Secretaría Técnica de la Mesa estará a cargo de la Agencia de Desarrollo Rural.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Agencia de Desarrollo Rural",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Acts as technical secretariat of the Mesa.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Agencia de Desarrollo Rural",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 10917,
+  "excerpts": [
+   {
+    "text": "a. Articular la política de las compras públicas \"\"focales de alimentos, con el propósito de incrementar la adquisición de los productos agropecuarios provenientes de pequeños productores agropecuarios y productores de la Agricultura Campesina, Familiar y Comunitaria y sus organizaciones.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "objective": {
+     "statement": "Increase public purchases of agricultural products from small producers and family farmers.",
+     "type": "intervention_instruments",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "local small agricultural producers and family, peasant and community farmers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Articulates the policy of local public food purchases.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "g. Rendir anualmente al Congreso de la República dentro de los quince (15) primeros días del mes de octubre de cada año, un informe detallado sobre la implementación de la estrategia de compras públicas locales y el apoyo para la inserción al mercado de compras institucionales de los pequeños productores y productores de la Agricultura Campesina, Familiar y Comunitaria, y sus organizaciones.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Submits a detailed annual report to Congress in the first fifteen days of October on the local purchases strategy.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "from_kind": "committee",
+      "from_level": "national",
+      "to_entity": "Congreso de la República",
+      "to_kind": "congress",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "h. Definir los lineamientos mediante los cuales la Mesa Técnica Nacional de Compras Públicas Locales de Alimentos, a través de su Secretaría Técnica, certificará cuando a nivel regional, departamental, veredal o municipal, la oferta de alimentos producidos por pequeños productores y/o productores de la Agricultura Campesina, Familiar o Comunitaria local, y sus organizaciones, sea inferior al porcentaje mínimo del treinta por ciento (30%) del valor total de los recursos del presupuesto de cada entidad destinados a la compra de alimentos, y realizará las gestiones necesarias para otorgar un listado de los productores referenciados no locales a quienes puede acudir para suplir el porcentaje restante. Este procedimiento se establecerá en el reglamento de la Mesa.",
+    "forces": [
+     "committee_with_responsibilities",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Defines the guidelines to certify when local supply falls below the 30% minimum.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Agencia de Desarrollo Rural",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "As technical secretariat, certifies insufficient local supply and provides a list of non-local producers.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "from_kind": "committee",
+      "from_level": "national",
+      "to_entity": "Agencia de Desarrollo Rural",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "j. Establecer, con el apoyo del Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA, un conjunto unificado y normalizado de fichas técnicas que contengan las especificaciones que deben cumplir los alimentos procesados y no procesados de origen agropecuario, de forma tal que estén sujetos a la normatividad sanitaria vigente y no se establezcan características excluyentes a la producción proveniente de pequeños productores locales y productores de la Agricultura Campesina, Familiar y Comunitaria y sus organizaciones. Esto debe realizarse en los seis (6) meses siguientes a la conformación de la Mesa Técnica Nacional de Compras Públicas Locales de Alimentos.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "objective": {
+     "statement": "A unified set of technical sheets for processed and unprocessed food that does not exclude small and family farmers' production.",
+     "type": "processes",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "local small agricultural producers and family, peasant and community farmers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Establishes unified technical sheets for food within six months of its formation.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Supports the Mesa in establishing the technical sheets.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "l. Diseñar el Sistema Público de Información Alimentaria de pequeños productores locales agropecuarios y productores pertenecientes a la Agricultura Campesina, Familiar y Comunitaria y sus organizaciones, de conformidad con el artículo 11 de la Ley 2046 de 2020.",
+    "forces": [
+     "committee_with_responsibilities",
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Designs the Sistema Público de Información Alimentaria of small and family farmers.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Sistema Público de Información Alimentaria",
+      "amount": null,
+      "unit": null,
+      "to_entity": "Mesa Técnica Nacional de Compras Públicas Locales de Alimentos",
+      "to_kind": "committee",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 10919,
+  "excerpts": [
+   {
+    "text": "deberán informar a la secretaría técnica de la Mesa Técnica Nacional de Compras Públicas Locales de Alimentos lo relacionado con el cumplimiento de obligación de adquirir localmente alimentos comprados a pequeños productores agropecuarios locales y/o a productores de la Agricultura Campesina, Familiar o Comunitaria locales y sus organizaciones en un porcentaje mínimo del 30% del valor total de los recursos del presupuesto de cada entidad destinados a la compra de alimentos",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades que contraten con recursos públicos la adquisición, suministro y entrega de alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report to the technical secretariat their compliance with the 30% minimum local food purchase obligation.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades que contraten con recursos públicos la adquisición, suministro y entrega de alimentos",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Agencia de Desarrollo Rural",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7439,
+  "excerpts": [
+   {
+    "text": "la entidad pública directamente perjudicada o el Ministerio Público, podrán solicitar el llamamiento en garantía del agente identificado como aquel que desplegó la acción u omisión causa del daño respecto del cual se reclama la responsabilidad del Estado, para que en el mismo proceso se decida la responsabilidad de la administración y la del funcionario.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio Público",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "May request the impleader of the agent whose action or omission caused the damage, so the official's liability is decided in the same process.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7442,
+  "excerpts": [
+   {
+    "text": "En los procesos de acción repetición son procedentes las medidas de embargo y secuestro de los bienes del demandado",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "objective": {
+     "statement": "Seizure and attachment of the defendant's assets are available in recovery actions.",
+     "type": "processes",
+     "path": "control",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 7444,
+  "excerpts": [
+   {
+    "text": "La autoridad judicial que conozca de la acción de repetición o del llamamiento en garantía, antes de la notificación del auto admisorio de la demanda o del llamamiento en garantía, decretará las medidas cautelares que se hubieren solicitado conforme el artículo anterior.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridad judicial",
+      "kind": "court",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Decrees the requested precautionary measures before notice of the admission of the claim.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ }
+]

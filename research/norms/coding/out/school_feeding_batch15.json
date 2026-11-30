@@ -1,0 +1,371 @@
+[
+ {
+  "provision_id": 15316,
+  "excerpts": [
+   {
+    "text": "problemática evidenciada en el bajo nivel de nutrición de los niños, niñas y\nadolescentes en las instituciones educativas oficiales de preescolar, básica\nprimaria, básica secundaria y media en el Departamento de Boyacá",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Low nutrition levels among children and adolescents in official preschool, primary, secondary and upper-secondary schools of Boyacá.",
+     "explanation": "Cited in the departmental-municipal PAE agreements as the situation of socially and economically vulnerable families.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "School feeding through the PAE agreements between the department and the municipality.",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": "Departamento de Boyacá",
+     "responsible_kind": "governorship",
+     "responsible_level": "departmental"
+    },
+    "note": "Reasoning part (facts) quoting the PAE interadministrative agreements."
+   },
+   {
+    "text": "concurrencia de la gobernación en la financiación del servicio de transporte\nescolar para alcanzar el 100% del cubrimiento en el costo”. No obstante,\nactualmente no existe concurrencia financiera con el Departamento.",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Free school transport is not achieved because the department does not co-finance the service.",
+     "explanation": "The municipality says reaching 100% cost coverage would need the governorship's financial concurrence, which does not exist.",
+     "consequences": "Families pay part of the school transport cost.",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "financial_resources",
+     "responsible_entity": "Departamento de Boyacá",
+     "responsible_kind": "governorship",
+     "responsible_level": "departmental"
+    },
+    "note": "Municipality's statement in the facts; school transport path."
+   }
+  ]
+ },
+ {
+  "provision_id": 15322,
+  "excerpts": [
+   {
+    "text": "por exigir el pago de una cuota\nperiódica por concepto de transporte y alimentación, a pesar de que su núcleo\nfamiliar carece de la capacidad económica para realizar dichos pagos, situación\nque los expone a la deserción escolar.",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "A school and a municipality require a periodic fee for school transport and school feeding from families that cannot pay it.",
+     "explanation": "The legal problem the Court frames: the charges are imposed despite the family's lack of economic capacity.",
+     "consequences": "Exposes the students to school dropout.",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "Institución Educativa San Antonio de Padua",
+     "responsible_kind": "school",
+     "responsible_level": "school"
+    },
+    "note": "Legal problem of the ruling; the children's names are left out."
+   }
+  ]
+ },
+ {
+  "provision_id": 15323,
+  "excerpts": [
+   {
+    "text": "se entiende por interés superior del niño, niña y\nadolescente, el imperativo que obliga a todas las personas a garantizar la\nsatisfacción integral y simultánea de todos sus Derechos Humanos, que son\nuniversales, prevalentes e interdependientes",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "interés superior del niño, niña y adolescente",
+     "meaning": "The imperative that obliges everyone to guarantee the integral and simultaneous satisfaction of all the child's human rights, which are universal, prevailing and interdependent (Law 1098 of 2006, art. 8, as quoted by the Court)."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15324,
+  "excerpts": [
+   {
+    "text": "Parte del núcleo esencial\ndel derecho a la educación se compone por el acceso y la permanencia en\nel sistema educativo, para lo cual se han implementado diferentes mecanismos,\nentre estos, el transporte y la alimentación escolar.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "núcleo esencial del derecho a la educación",
+     "meaning": "Access to and permanence in the education system are part of the essential core of the right to education; school transport and school feeding are among the mechanisms implemented to secure them."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15332,
+  "excerpts": [
+   {
+    "text": "la alimentación además de ser\nequilibrada debe ser nutritiva, y se reconoce como una condición para la\ncalidad de vida esencial para el desarrollo integral de los niños, las niñas y\nlos adolescentes;",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "alimentación de niños, niñas y adolescentes",
+     "meaning": "Food for children must be balanced and nutritious and is a condition of quality of life essential for their integral development (Law 1098 of 2006, arts. 17 and 24, as quoted by the Court)."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15333,
+  "excerpts": [
+   {
+    "text": "estrategia estatal que promueve el acceso con permanencia\nde los niños, niñas, adolescentes y jóvenes en el sistema educativo oficial, a\ntravés del suministro de un complemento alimentario durante la jornada escolar,\npara mantener los niveles de atención, impactar de forma positiva los procesos\nde aprendizaje, el desarrollo cognitivo, disminuir el ausentismo y la deserción\ny fomentar estilos de vida saludables.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Programa de Alimentación Escolar (PAE)",
+     "meaning": "A state strategy that promotes access with permanence of children, adolescents and young people in the official education system by supplying a food complement during the school day, to sustain attention, improve learning and cognitive development, reduce absenteeism and dropout and foster healthy lifestyles."
+    }
+   },
+   {
+    "text": "El propósito del PAE\nconsiste en suministrar complemento alimentario que contribuya al acceso y\npermanencia y al fomento de hábitos alimentarios saludables de los niños,\nadolescentes y jóvenes, registrados en la matrícula oficial, quienes son\nfocalizados y deben estar registrados en el Sistema de Matrícula SIMAT.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "beneficiarios del PAE",
+     "meaning": "Children, adolescents and young people registered in official enrolment, who are targeted and must be registered in the SIMAT enrolment system; attention covers the whole school calendar (Resolution 29452 of 2017, as summarised by the Court)."
+    }
+   },
+   {
+    "text": "La financiación\ncompromete diferentes recursos públicos, entre estos los provenientes del\nSistema General de Participaciones (SGP), regalías, recursos propios, recursos\ndel Presupuesto General de la Nación, fuentes de financiación del sector\nprivado, cooperativo o no gubernamental del nivel nacional e internacional y de\nlas cajas de compensación",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "fuentes de financiación del PAE",
+     "meaning": "General System of Transfers (SGP), royalties, own resources, the General Budget of the Nation, private, cooperative or non-governmental sources (national and international) and family compensation funds."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15334,
+  "excerpts": [
+   {
+    "text": "en el área rural y urbana cubrir el 100% de los\nescolares matriculados que hacen parte de Jornada Única independientemente del\ngrado en el que se encuentren matriculados”",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "criterios de focalización del PAE",
+     "meaning": "First targeting criterion quoted by the Court: in rural and urban areas, cover 100% of the enrolled students in the full-day school schedule (Jornada Única), whatever their grade."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15335,
+  "excerpts": [
+   {
+    "text": "guía de obligatorio cumplimiento para la\nimplementación del PAE que establece la distribución por tiempo de consumo, los\ngrupos de alimentos, las cantidades en crudo (peso bruto y peso neto), porción\nen servido, la frecuencia de oferta semanal, el aporte y adecuación\nnutricional de energía y nutrientes establecidos para cada grupo de edad",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "minuta patrón",
+     "meaning": "A mandatory guide for implementing the PAE that sets the distribution by consumption time, food groups, raw quantities (gross and net weight), served portion, weekly frequency and the energy and nutrient contribution set for each age group."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15336,
+  "excerpts": [
+   {
+    "text": "los problemas de nutrición, deserción escolar y educación en\ncondiciones dignas que afectan a muchos niños y niñas del país exigen no sólo\nel cumplimiento de las competencias específicas asignadas por la Constitución y\nla ley a las entidades de orden nacional y territorial en ese sentido, sino un esfuerzo\nde planeación y coordinación mancomunado y constante dirigido a exterminar el\nhambre y la desnutrición de los niños y las niñas.",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Nutrition problems, school dropout and lack of education in dignified conditions affect many children in the country.",
+     "explanation": "Quoted from ruling T-273 of 2014: meeting them requires the competences of national and territorial entities plus joint, constant planning and coordination.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Joint planning and coordination by national and territorial entities to eradicate child hunger and malnutrition.",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": null,
+     "responsible_kind": null,
+     "responsible_level": null
+    }
+   },
+   {
+    "text": "alimentación escolar es una garantía de acceso y permanencia de los niños,\nniñas y adolescentes en el sistema educativo, reconocida en el marco jurídico\ncolombiano",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "alimentación escolar",
+     "meaning": "A guarantee of access to and permanence of children and adolescents in the education system, recognised in Colombian law."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15337,
+  "excerpts": [
+   {
+    "text": "entre los sectores priorizados y focalizados para brindar un servicio gratuito\nse encuentra la población del sector rural de escasos recursos económicos y las\npersonas calificadas en el SISBEN 1 y 2",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "población priorizada para la alimentación escolar gratuita",
+     "meaning": "Among the prioritised and targeted groups for a free school feeding service are the low-income rural population and people classified in SISBEN levels 1 and 2."
+    }
+   },
+   {
+    "text": "se adquieren obligaciones para suministrar los alimentos correspondientes, ni a\nlos estudiantes ni a sus acudientes se les puede imponer el pago de una suma periódica\nde dinero, directa ni indirectamente",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "gratuidad de la alimentación escolar",
+     "meaning": "Once obligations to supply school food are acquired, neither students nor their guardians may be charged a periodic sum of money, directly or indirectly."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15338,
+  "excerpts": [
+   {
+    "text": "el pago de la cuota de\nalimentación no tiene un carácter solamente voluntario, pues se trata de una\nsuma fija y periódica",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "The school feeding 'voluntary' contribution charged in the school is in fact a fixed, periodic sum.",
+     "explanation": "The Court finds the fee is not merely voluntary: it is fixed and periodic and a bank account was opened to collect it.",
+     "consequences": "Families without means cannot pay and the students' access and permanence are put at risk.",
+     "expected_impacts": null,
+     "proposed_solution": "The school must stop charging; copies are sent to control bodies.",
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "Institución Educativa San Antonio de Padua",
+     "responsible_kind": "school",
+     "responsible_level": "school"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15339,
+  "excerpts": [
+   {
+    "text": "el 87% de la población\nestudiantil boyacense es vulnerable por pertenecer al sector rural y estar\ncalificada en los niveles 1 y 2 del SISBEN; igualmente, destacaron que se trata\nde población vulnerable y los estudiantes se encuentran en continuo riesgo de\ndeserción",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "87% of Boyacá's student population is vulnerable: rural and classified in SISBEN levels 1 and 2, at continuous risk of dropout.",
+     "explanation": "Stated by the department and the municipality in the PAE agreements, as summarised by the Court.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Access-with-permanence strategy of school feeding through the PAE.",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": "Departamento de Boyacá",
+     "responsible_kind": "governorship",
+     "responsible_level": "departmental"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15340,
+  "excerpts": [
+   {
+    "text": "la Sala constatar la vulneración del derecho fundamental a la educación de los\nmenores de edad en favor de quienes se presentó la tutela debido al cobro\nindebido del servicio de alimentación escolar, puesto que este es un servicio\nque se debe prestar sin costo a estos estudiantes",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "servicio de alimentación escolar sin costo",
+     "meaning": "School feeding is a service that must be provided free of charge to these students; charging it unduly violates the right to education."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15341,
+  "excerpts": [
+   {
+    "text": "Ante las posibles irregularidades\nen la ejecución del PAE deben activarse los mecanismos de control\ncorrespondientes, iniciarse las investigaciones pertinentes y, en caso de\nproceder, imponer las sanciones a que haya lugar.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "problem": {
+     "fact": "Possible irregularities in the execution of the PAE in the school.",
+     "explanation": "Parents pay a constant school feeding fee although the department, municipality and school say the service is free.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Activate control mechanisms, open investigations and impose sanctions.",
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": null,
+     "responsible_kind": null,
+     "responsible_level": null
+    },
+    "note": "Who controls is named in the Sexto order (provision 15352)."
+   }
+  ]
+ },
+ {
+  "provision_id": 15342,
+  "excerpts": [
+   {
+    "text": "ración\nde alimentos que se va a suministrar a los titulares de derecho, que cubre un porcentaje\ndel valor calórico total de las recomendaciones diarias de energía y nutrientes\npor grupo de edad y tipo de complemento; como su nombre lo indica\ncomplementa la alimentación que los beneficiarios reciben en su hogar",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "complemento alimentario",
+     "meaning": "The ration of food supplied to rights holders that covers a percentage of the total caloric value of the daily energy and nutrient recommendations by age group and type of complement; it complements the food beneficiaries receive at home (Resolution 29452 of 2017)."
+    }
+   },
+   {
+    "text": "existen estudiantes quienes se encuentran en circunstancias especiales\nque exigen un menú diferente.",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "A general school menu does not fit students in special circumstances, such as health conditions, who need a different menu.",
+     "explanation": "The Court adds health conditions to the socioeconomic, ethnic and disability context the PAE guidelines already order to consider.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Adapt the menu cycle to the student's medical concept.",
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": null,
+     "responsible_kind": null,
+     "responsible_level": null
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 15348,
+  "excerpts": [
+   {
+    "text": "en sus componentes de\ntransporte y alimentación escolar, que garantizan su accesibilidad y\npermanencia en el sistema educativo",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "transporte y alimentación escolar",
+     "meaning": "Components of the fundamental right to education that guarantee the students' accessibility and permanence in the education system."
+    },
+    "note": "Order Primero grants the tutela; names of the children left out."
+   }
+  ]
+ }
+]

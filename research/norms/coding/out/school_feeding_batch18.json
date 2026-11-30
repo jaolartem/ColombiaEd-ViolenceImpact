@@ -1,0 +1,175 @@
+[
+ {
+  "provision_id": 14862,
+  "excerpts": [
+   {
+    "text": "focalización y cobertura del Programa de Alimentación Escolar a los establecimientos\neducativos, lo cual impide que los niños, niñas, adolescentes y jóvenes del\npaís, que con ocasión de la pandemia del Coronavirus COVID-19 se encuentran en\nsus casas, puedan consumir la alimentación escolar en sus hogares durante el\nreceso estudiantil originado por la pandemia del Coronavirus COVID-19.",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "The law limits PAE targeting and coverage to schools, so students confined at home by the COVID-19 pandemic cannot consume school meals at home.",
+     "explanation": "Article 19 of Law 1176 of 2007 ties the programme to the educational establishments (considerations of Decree 533 of 2020, quoted by the Court).",
+     "consequences": "Students lose the food component of their right to education during the school recess.",
+     "expected_impacts": null,
+     "proposed_solution": "Modify the legal framework of the PAE so it can be delivered for home consumption.",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": "Gobierno Nacional",
+     "responsible_kind": "presidency",
+     "responsible_level": "national"
+    },
+    "note": "Reasoning part quoting the considerations of Legislative Decree 533 of 2020."
+   }
+  ]
+ },
+ {
+  "provision_id": 14863,
+  "excerpts": [
+   {
+    "text": "Que los departamentos, como entidades\nterritoriales certificadas en educación, son responsables de la contratación y\noperación del Programa de Alimentación Escolar con cobertura para los\nmunicipios no certificados de su jurisdicción, y por lo tanto, se hace necesario\ndistribuir y girar también a los departamentos, recursos del criterio de\nEquidad y Calidad que corresponden a los municipios no certificados de su\njurisdicción, durante la Emergencia Económica, Social y Ecológica, con el fin\nde garantizar el derecho fundamental a la educación de los niños, niñas,\nadolescentes y jóvenes del país, en su componente de alimentación.",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Departments contract and operate the PAE for the non-certified municipalities of their jurisdiction but do not receive the SGP equity and quality resources that belong to those municipalities.",
+     "explanation": "Law 715 of 2001 (arts. 16.3 and 17) allows those resources to be transferred only to districts and municipalities.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Distribute and transfer equity and quality resources of non-certified municipalities also to departments during the emergency.",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": "Gobierno Nacional",
+     "responsible_kind": "presidency",
+     "responsible_level": "national"
+    },
+    "note": "Reasoning part quoting the considerations of Legislative Decree 533 of 2020."
+   }
+  ]
+ },
+ {
+  "provision_id": 14876,
+  "excerpts": [
+   {
+    "text": "En circunstancias\nordinarias, el complemento nutricional del PAE se brinda en los\nestablecimientos educativos oficiales y durante las semanas de actividad\nacadémica.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "prestación ordinaria del PAE",
+     "meaning": "In ordinary circumstances the PAE nutritional complement is provided in official schools and during the weeks of academic activity."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14878,
+  "excerpts": [
+   {
+    "text": "estrategia estatal que promueve el acceso con permanencia de los\nniños, niñas, adolescentes y jóvenes en el sistema educativo oficial, a través [sic]\ndel suministro de un complemento alimentario durante la jornada escolar, para\nmantener los niveles de atención, impactar de forma positiva los procesos de\naprendizaje, el desarrollo cognitivo, disminuir el ausentismo y la deserción y\nfomentar estilos de vida saludables",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Programa de Alimentación Escolar (PAE)",
+     "meaning": "A state strategy that promotes access with permanence of children, adolescents and young people in the official education system by supplying a food complement during the school day (Decree 1852 of 2015, art. 2.3.10.2.1, num. 1, quoted by the Court)."
+    }
+   },
+   {
+    "text": "ejecución unificada de recursos mediante el cual la Nación y las\nentidades territoriales invierten de manera coordinada sus recursos de\nconformidad con lo establecido en la ley, en este Título y en los lineamientos\ntécnicos-administrativos del PAE, con el fin de alcanzar los objetivos comunes\ndel programa, mediante una ejecución articulada y eficiente de los recursos",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "bolsa común",
+     "meaning": "Unified execution of resources through which the Nation and territorial entities invest their resources in a coordinated way, under the law and the PAE guidelines, to reach the programme's common objectives."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14888,
+  "excerpts": [
+   {
+    "text": "era previsible que los padres de familia o\ncuidadores encargados de la alimentación de aquellos tuvieran dificultades para\nsuplir las raciones alimentarias de forma adecuada durante el periodo de aislamiento.",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Parents and caregivers could not adequately supply children's food rations during the COVID-19 isolation.",
+     "explanation": "The school recess was brought forward unexpectedly and adults confined at home lost income-generating activities.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Complement children's nutrition through the PAE at home, even during school recess.",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": "Gobierno Nacional",
+     "responsible_kind": "presidency",
+     "responsible_level": "national"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14889,
+  "excerpts": [
+   {
+    "text": "no existía herramienta alguna que permitiera que las\nentidades territoriales entregaran el complemento nutricional a los estudiantes\nen sus viviendas. Lo anterior, porque de acuerdo con lo previsto en el artículo\n19 de la Ley 1176 de 2007[96]\nel PAE se suministraba exclusivamente en los establecimientos educativos\noficiales",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "No legal tool allowed territorial entities to deliver the nutritional complement to students at home.",
+     "explanation": "Under article 19 of Law 1176 of 2007 the PAE was supplied exclusively in official schools.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Legislative Decree 533 of 2020 allows the PAE for home consumption.",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": "Gobierno Nacional",
+     "responsible_kind": "presidency",
+     "responsible_level": "national"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14890,
+  "excerpts": [
+   {
+    "text": "para que pudieran acceder a estos debían celebrar cientos de convenios\ninteradministrativos con los MnoC, a fin de que dichos recursos llegaran a la bolsa\ncomún del PAE, lo cual resultaba inviable en medio de la crisis generada por el\nnuevo coronavirus.",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "To reach the equity resources, departments had to sign hundreds of interadministrative agreements with non-certified municipalities so the money reached the PAE common pool.",
+     "explanation": "Departments are certified entities but did not receive the SGP equity criterion resources, as the director of the school feeding unit explained.",
+     "consequences": "The procedure was unviable during the COVID-19 crisis.",
+     "expected_impacts": null,
+     "proposed_solution": "Transfer the equity criterion quality resources directly to departments (arts. 2 and 3 of the decree).",
+     "stage": "implementation",
+     "implementation_type": "coordination",
+     "responsible_entity": "Gobierno Nacional",
+     "responsible_kind": "presidency",
+     "responsible_level": "national"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14892,
+  "excerpts": [
+   {
+    "text": "el programa es una estrategia para\nincentivar la permanencia en el sistema educativo oficial, razón por la cual la\npertenencia a este es una condición necesaria para ser beneficiario del\nprograma.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "beneficiario del PAE",
+     "meaning": "Being in the official education system is a necessary condition to benefit from the PAE, since the programme is a strategy to encourage permanence in that system."
+    },
+    "note": "The citizen intervener's name in this part is left out."
+   }
+  ]
+ }
+]

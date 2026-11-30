@@ -26,12 +26,20 @@ OCHA = "cache/ocha/ocha_current.xlsx"
 
 
 def registry(token) -> pd.DataFrame:
-    cuts = query("krnc-8azs", "fecha_corte, count(*) as n", group="fecha_corte", token=token)
-    latest = cuts.sort_values("fecha_corte")["fecha_corte"].iloc[-1]
-    r = query("krnc-8azs", "cod_ciudad_muni, vigencia, ciclo_vital, sum(per_ocu) as expelled, "
-                           "sum(per_llegada) as arrived, sum(eventos) as events",
-              where=f"fecha_corte = '{latest}' AND upper(hecho) like '%DESPLAZAMIENTO%'",
-              group="cod_ciudad_muni, vigencia, ciclo_vital", token=token)
+    # the latest cut, from the much smaller national report; the cut is text, day first ("31/10/2026"), so it is
+    # ordered as a date, not as text
+    cuts = query("e29y-pi4y", "fecha_corte, count(*) as n", group="fecha_corte", token=token)
+    latest = cuts.assign(d=pd.to_datetime(cuts["fecha_corte"], dayfirst=True, format="mixed", errors="coerce")).sort_values("d")["fecha_corte"].iloc[-1]
+    # the municipal report has 24.7 million rows: aggregated one department at a time, or the server times out
+    depts = query("krnc-8azs", "cod_estado_depto, count(*) as n", where=f"fecha_corte = '{latest}'",
+                  group="cod_estado_depto", token=token)["cod_estado_depto"].dropna().tolist()
+    frames = []
+    for dep in depts:
+        frames.append(query("krnc-8azs", "cod_ciudad_muni, vigencia, ciclo_vital, sum(per_ocu::number) as expelled, "
+                                         "sum(per_llegada::number) as arrived, sum(eventos::number) as events",
+                            where=f"fecha_corte = '{latest}' AND cod_estado_depto = '{dep}' AND upper(hecho) like '%DESPLAZAMIENTO%'",
+                            group="cod_ciudad_muni, vigencia, ciclo_vital", token=token))
+    r = pd.concat(frames, ignore_index=True)
     r["municipality_id"] = pd.to_numeric(r["cod_ciudad_muni"], errors="coerce")
     r["year"] = pd.to_numeric(r["vigencia"], errors="coerce")
     for c in ("expelled", "arrived", "events"):
@@ -41,7 +49,7 @@ def registry(token) -> pd.DataFrame:
     r = r[(r["year"] >= 1985) & (r["year"] <= 2026)]
     r["municipality_id"] = r["municipality_id"].astype(int)
     r["year"] = r["year"].astype(int)
-    r["cut"] = pd.to_datetime(latest).date()
+    r["cut"] = pd.to_datetime(latest, dayfirst=True, format="mixed").date()
     print(f"  RUV cut {str(latest)[:10]}: {len(r):,} rows; expelled {r['expelled'].sum():,}, arrived {r['arrived'].sum():,}")
     return r[["municipality_id", "year", "life_stage", "expelled", "arrived", "events", "cut"]]
 

@@ -1,0 +1,2671 @@
+[
+ {
+  "provision_id": 4177,
+  "excerpts": [
+   {
+    "text": "La adecuada y oportuna prestación de los servicios del PAE es corresponsabilidad de actores estatales: el Ministerio de Educación Nacional, los municipios, los distritos, los departamentos, los establecimientos y sedes educativas oficiales.",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "definition": {
+     "term": "actores del programa",
+     "meaning": "State co-responsible actors are the Ministerio de Educación Nacional, municipalities, districts, departments and official schools; other actors are rectors, teachers, parents, beneficiary students, operators and food handlers, international cooperation, NGOs and the private sector."
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Co-responsible for the adequate and timely provision of PAE services",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Co-responsible for the adequate and timely provision of PAE services",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Co-responsible for the adequate and timely provision of PAE services",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "establecimientos y sedes educativas oficiales",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Co-responsible for the adequate and timely provision of PAE services",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4178,
+  "excerpts": [
+   {
+    "text": "Definir, proferir y actualizar los Lineamientos Técnicos-Administrativos del PAE, los estándares y las condiciones mínimas para la ejecución del Programa y la prestación del servicio",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Defines, issues and updates the PAE technical-administrative guidelines, standards and minimum conditions",
+      "scope": null,
+      "boundary": "Binding on territorial entities, operators and all actors whatever the funding source"
+     }
+    ]
+   },
+   {
+    "text": "Prestar asistencia técnica a las entidades territoriales para la implementación y la ejecución del PAE en sus respectivas jurisdicciones.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Provides technical assistance to territorial entities for implementing and executing the PAE",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Distribuir y transferir a las entidades territoriales los recursos de cofinanciación del Presupuesto General de la Nación al PAE",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National budget PAE co-financing distributed and transferred to territorial entities",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distributes and transfers national PAE co-financing and verifies that all funding sources are executed jointly under the common pool",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "Definir e implementar un sistema de información, así como los instrumentos de planeación, seguimiento, monitoreo y control del Programa.",
+    "forces": [
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "PAE information system and planning, follow-up, monitoring and control instruments",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Defines and implements the PAE information system and planning, monitoring and control instruments",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Promover la participación ciudadana y el control social",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Promotes citizen participation and social control of the PAE",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Celebrar contratos para la ejecución del programa, cuando sean procedentes de acuerdo con este Título.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Signs contracts to execute the programme when the title allows it",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Promover modelos de cofinanciación y esquemas de bolsas comunes con diferentes recursos para la financiación del PAE.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Promotes co-financing models and common-pool schemes for PAE funding",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Realizar visitas selectivas a las entidades territoriales, a los establecimientos educativos y a los operadores del programa, directamente o a través de la supervisión e interventoría",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Makes selective visits to territorial entities, schools and operators, directly or through supervision and audit, to verify PAE execution and compliance with guidelines",
+      "scope": null,
+      "boundary": "Visits may include control bodies or competent authorities"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4179,
+  "excerpts": [
+   {
+    "text": "Apropiar y reservar los recursos necesarios y suficientes para la financiación o cofinanciación del PAE en su jurisdicción",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Territorial budget appropriations and reserves for financing or co-financing the PAE, including future-year commitments",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Appropriate and reserve sufficient resources for the PAE and process future-year commitments when needed",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Garantizar que en una institución educativa no existan dos operadores del servicio que realicen sus actividades de manera simultánea en el mismo lugar de preparación o de entrega de los alimentos, y que un mismo beneficiario no sea receptor de dos raciones en el mismo tiempo de consumo.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Guarantee that no school has two simultaneous operators in the same place and no beneficiary receives two rations at the same meal time",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Asegurar la dotación de equipos, utensilios y menaje necesarios para la operación del programa en las instituciones educativas priorizadas",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "infrastructure",
+      "description": "Equipment, utensils and kitchenware for PAE operation in prioritised schools",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Ensure equipment, utensils and kitchenware for PAE operation in prioritised schools",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Remitir oportunamente al Ministerio de Educación Nacional la información y los documentos que establezca de manera general o que solicite específicamente para el seguimiento y consolidación de las cifras del programa",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Send the Ministry the information it requires to follow up and consolidate PAE figures, and report resources in CHIP",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Establecer y remitir al Ministerio de Educación Nacional antes del 31 de octubre de cada año la priorización de instituciones educativas del calendario escolar siguiente.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set and send the Ministry, before 31 October each year, the prioritisation of schools for the next school calendar",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "objective": {
+     "statement": "Schools are prioritised for the PAE before 31 October of the previous year",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Registrar en el Sistema Integrado de Matrícula (SIMAT) y/o en el sistema de información que para tal efecto determine el Ministerio de Educación Nacional, la estrategia de Alimentación Escolar",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Sistema Integrado de Matrícula (SIMAT) as the PAE registry of places and prioritised schools",
+      "amount": null,
+      "unit": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Register in SIMAT the school feeding strategy with the number of places and prioritised schools, following the Ministry's targeting",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "remitir el respectivo reporte al Consejo de Política Social del respectivo municipio dentro de las dos semanas siguientes a la inscripción",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Consolidate through SIMAT the report of children enrolled in the PAE and send it to the municipal social policy council within two weeks of enrolment, for delivery to operators",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Consejo de Política Social",
+      "to_kind": "committee",
+      "to_level": "municipal",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Implementar y promover la participación ciudadana y el control social",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Implement and promote citizen participation and social control of the PAE",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Ejecutar directa o indirectamente el PAE con sujeción a los lineamientos, estándares y condiciones mínimas señaladas por el Ministerio de Educación Nacional.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Execute the PAE directly or indirectly subject to the Ministry's guidelines, standards and minimum conditions",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Territorial entities execute the PAE under national guidelines and standards",
+     "type": "responsibles",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Administrar y coordinar la ejecución de los recursos de las diferentes fuentes de financiación para el PAE, cuando haya cofinanciación, bajo el esquema de bolsa común",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Administer and coordinate the execution of all PAE funding sources under the common pool when there is co-financing",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Adelantar los procesos de contratación a que haya lugar para ejecutar en forma oportuna el PAE, ordenar el gasto y el pago de los mismos",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out PAE contracting processes, order the expenditure and the payments",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Garantizar la prestación del servicio de alimentación desde el primer día del calendario escolar y durante la respectiva vigencia",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee the feeding service from the first day of the school calendar and throughout the year",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "The school feeding service runs from the first day of the school calendar and through the whole year",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Designar la supervisión, y en caso necesario la interventoría técnica, en los contratos que suscriba",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Appoint supervision and, if needed, technical audit of its PAE contracts and adopt the measures the law gives it as contracting party",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Gestionar esquemas que permitan aunar esfuerzos financieros, técnicos y humanos, con el fin de ampliar la cobertura local del programa o mejorar la calidad de las minutas.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Manage schemes pooling financial, technical and human efforts to expand local coverage or improve menu quality",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Local PAE coverage expands and menu quality improves through pooled efforts",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Realizar acompañamiento técnico a los establecimientos educativos de su jurisdicción",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Provide technical support to schools in their jurisdiction for an efficient and effective programme",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Concurrir a la financiación del PAE en su territorio",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Concur in financing the PAE in their territory",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Garantizar que los establecimientos educativos de su jurisdicción cuenten con la infraestructura adecuada para el almacenamiento, preparación, distribución y consumo de los complementos alimentarios",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "infrastructure",
+      "description": "Adequate storage, preparation, distribution and dining infrastructure in schools",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee adequate PAE infrastructure in schools and sign, follow and support improvement plans with schools that fall short",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Apoyar el seguimiento y control sobre la adecuada ejecución del programa en el municipio.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Support follow-up and control of programme execution in the municipality",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4180,
+  "excerpts": [
+   {
+    "text": "Designar y gestionar espacios adecuados para la operación del programa en cada etapa",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rectores de las Instituciones Educativas priorizadas del PAE",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Designate and manage adequate spaces for programme operation at each stage",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Realizar la etapa a su cargo del proceso de focalización",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rectores de las Instituciones Educativas priorizadas del PAE",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out the stage of the targeting process assigned to the school under the guidelines",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Verificar y suscribir el documento correspondiente que acredite el suministro de cada uno de los complementos alimentarios",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rectores de las Instituciones Educativas priorizadas del PAE",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Verify and sign the record of each food supplement delivered by the operator and issue a monthly certificate of supplements delivered",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Registrar en el Sistema Integrado de Matrícula (SIMAT) y/o en el sistema de información que para tal efecto determine el Ministerio de Educación Nacional, los niños, niñas, adolescentes y jóvenes focalizados",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rectores de las Instituciones Educativas priorizadas del PAE",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Register targeted students in SIMAT and keep enrolment changes up to date",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Dar a conocer a la comunidad educativa el Programa de Alimentación Escolar y las condiciones en que se prestará en la institución educativa.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rectores de las Instituciones Educativas priorizadas del PAE",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Inform the school community about the PAE and how it will be provided in the school",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4181,
+  "excerpts": [
+   {
+    "text": "Las entidades territoriales liderarán con los rectores, coordinadores del programa, directivos docentes, docentes, personal administrativo, veedurías ciudadanas y sociedad, las siguientes acciones:",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Lead, with rectors, teachers, staff, citizen oversight groups and society, the follow-up, control and evaluation of PAE execution in each school, verification of food quality and menus, and immediate reporting of irregularities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "rector del establecimiento educativo",
+      "to_kind": "school",
+      "to_level": "school",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "Reporte inmediato al ordenador del gasto, al supervisor o al interventor de los contratos, así como a las autoridades competentes, de cualquier irregularidad en los alimentos o en la ejecución del contrato",
+    "forces": [
+     "sets_route"
+    ],
+    "note": "Joint obligation led by territorial entities: irregularities are reported to the spending officer, supervisor, auditor and competent authorities."
+   }
+  ]
+ },
+ {
+  "provision_id": 4182,
+  "excerpts": [
+   {
+    "text": "Los operadores que sean contratados para la ejecución del PAE, cumplirán las siguientes funciones, además de las obligaciones contractuales:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "functions of PAE operators",
+     "meaning": "Contracted operators must follow the Ministry's guidelines and standards, guarantee quantity, quality, safety and timeliness of food delivered, plan and run the daily supply with qualified staff, and train and equip food handlers."
+    },
+    "note": "Operators are private contractors; no state kind fits, so no responsibility row."
+   },
+   {
+    "text": "Corresponde a la entidad territorial verificar que las obligaciones anteriores sean debidamente incorporadas al contrato.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Verify that the operators' functions are incorporated into the PAE contract",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4184,
+  "excerpts": [
+   {
+    "text": "Ministerio de Educación Nacional: implementará un conjunto de acciones articuladas para el seguimiento y monitoreo del programa",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Implements articulated follow-up and monitoring of administrative, technical, financial and operational aspects of the PAE and adapts SIMAT to PAE requirements",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Entidades contratantes: realizarán el seguimiento y control de la ejecución del programa en su respectiva jurisdicción",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades contratantes",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follow up and control PAE execution and contracts in their jurisdiction, appoint supervision and hire a suitable audit",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "deben además generar espacios de control social, donde estén presentes la comunidad, las veedurías ciudadanas y demás agentes que intervengan en el marco de la operación del PAE.",
+    "forces": [
+     "discussion_space",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades contratantes",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Create social control spaces with the community and citizen oversight groups, and train and sensitise mayors, rectors, teachers, students and parents about the programme",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "informar o denunciar ante la entidad territorial certificada respectiva y a los órganos de control correspondientes las irregularidades o anomalías que se detecten.",
+    "forces": [
+     "sets_route"
+    ],
+    "note": "Programme actors and community exercise social control and report irregularities to the certified territorial entity and control bodies."
+   },
+   {
+    "text": "Operadores: deberán publicar en las instituciones educativas, en lugares de acceso al público y en sus páginas web las condiciones del contrato, sus obligaciones y los menús diarios",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "publicity duty of PAE operators",
+     "meaning": "Operators must post in schools, public places and their websites the contract conditions, their obligations and the daily menus, and support the territorial entity's PAE dissemination."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 12735,
+  "excerpts": [
+   {
+    "text": "El presente Título tiene como objeto reglamentar el parágrafo 4° del artículo 136 de la Ley 1450 de 2011, el numeral 20 del artículo 6° de la Ley 1551 de 2012, que modificó el artículo 3° de la Ley 136 de 1994, el parágrafo 2° del artículo 2° de la Ley 715 de 2001 y los artículos16, 17, 18 y 19 de la Ley 1176 de 2007, en lo referente al Programa de Alimentación Escolar PAE.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "object of the PAE title",
+     "meaning": "The title regulates the Programa de Alimentación Escolar under Ley 1450 de 2011 art. 136 par. 4, Ley 1551 de 2012 art. 6 num. 20, Ley 715 de 2001 art. 2 par. 2 and Ley 1176 de 2007 arts. 16-19."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 12736,
+  "excerpts": [
+   {
+    "text": "Este Título aplica al sector educativo en los niveles y órdenes de la Administración Pública Nacional y Territorial, así como a todos los actores del Programa de Alimentación Escolar PAE.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "scope of application of the PAE title",
+     "meaning": "The title applies to the education sector at all national and territorial levels of public administration and to all actors of the PAE."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 12737,
+  "excerpts": [
+   {
+    "text": "Programa de Alimentación Escolar - PAE: estrategia estatal que promueve el acceso con permanencia de los niños, niñas, adolescentes y jóvenes en el sistema educativo oficial, a través del suministro de un complemento alimentario durante la jornada escolar, para mantener los niveles de atención, impactar de forma positiva los procesos de aprendizaje, el desarrollo cognitivo, disminuir el ausentismo y la deserción y fomentar estilos de vida saludables.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Programa de Alimentación Escolar - PAE",
+     "meaning": "State strategy that promotes access with permanence of children, adolescents and youth in the official education system by supplying a food supplement during the school day, to sustain attention, improve learning and cognitive development, reduce absenteeism and dropout and foster healthy lifestyles."
+    },
+    "objective": {
+     "statement": "Children, adolescents and youth in the official education system access and stay in school with a food supplement during the school day",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "children, adolescents and youth in the official education system",
+       "definition_term": "Programa de Alimentación Escolar - PAE",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Corresponsabilidad: concurrencia de actores y acciones conducentes a garantizar la adecuada y oportuna ejecución y prestación del Programa de Alimentación Escolar - PAE.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Corresponsabilidad",
+     "meaning": "Concurrence of actors and actions to guarantee the adequate and timely execution of the PAE; the State requires the support of other social actors, and the family is guarantor of its members' rights with the solidarity of society."
+    }
+   },
+   {
+    "text": "Fuentes de financiamiento: son todos aquellos recursos públicos o privados destinados a financiar el PAE, cuya ejecución será coordinada por las entidades territoriales, bajo el esquema de bolsa común con los recursos de las diferentes fuentes que concurran en el financiamiento del Programa.",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "definition": {
+     "term": "Fuentes de financiamiento",
+     "meaning": "All public or private resources earmarked to finance the PAE, whose execution is coordinated by the territorial entities under the common-pool scheme."
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate the execution of all public and private PAE funding sources under the common-pool scheme",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Bolsa común: esquema de ejecución unificada de recursos mediante el cual la Nación y las entidades territoriales invierten de manera coordinada sus recursos",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Bolsa común",
+     "meaning": "Unified execution scheme in which the Nation and the territorial entities invest their resources in a coordinated way, under the law, the title and the PAE technical-administrative guidelines, to reach the programme's common objectives."
+    }
+   },
+   {
+    "text": "Lineamientos Técnicos-Administrativos: documento emitido por el Ministerio de Educación Nacional en el que se definen las condiciones, los elementos técnicos y administrativos mínimos que deben tener o cumplir todos los actores y operadores del programa para la prestación de un servicio de alimentación escolar con calidad, y poder ejecutar acciones dentro del mismo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Lineamientos Técnicos-Administrativos",
+     "meaning": "Document issued by the Ministerio de Educación Nacional defining the minimum technical and administrative conditions that all actors and operators must meet to provide a quality school feeding service."
+    }
+   },
+   {
+    "text": "Las instituciones educativas ubicadas en comunidades, resguardos o territorios indígenas y grupos étnicos tendrán unos Lineamientos Técnicos Administrativos Diferenciales acorde con sus usos, costumbres e identidad cultural, debidamente concertados en los espacios conformados por la ley",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Lineamientos Técnicos Administrativos Diferenciales",
+     "meaning": "Differential guidelines for schools in indigenous communities, reserves or territories and ethnic groups, consistent with their customs and cultural identity, agreed in the spaces set by law, provided those customs do not contradict the Constitution and laws."
+    },
+    "objective": {
+     "statement": "Schools in indigenous and ethnic territories have school feeding guidelines adapted to their customs and identity",
+     "type": "intervention_instruments",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "schools in indigenous communities, reserves or territories and ethnic groups",
+       "definition_term": "Lineamientos Técnicos Administrativos Diferenciales",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Operador del PAE: persona contratada para realizar la prestación del servicio del Programa de Alimentación Escolar en las instituciones educativas",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Operador del PAE",
+     "meaning": "Person contracted to provide the PAE service in schools, delivering the food supplement to beneficiary students under the Ministerio de Educación Nacional's guidelines, standards and minimum conditions and the contract."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 12738,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional expedirá dentro de los lineamientos técnicos-administrativos, los estándares y las condiciones mínimas para la prestación del servicio y la ejecución del PAE, los cuales serán de obligatorio cumplimiento y aplicación para las entidades territoriales, los actores y los operadores de este programa.",
+    "forces": [
+     "assigns_responsible",
+     "defines"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Issues, within the technical-administrative guidelines, the standards and minimum conditions for providing and executing the PAE",
+      "scope": null,
+      "boundary": "Binding on territorial entities, actors and operators"
+     }
+    ],
+    "objective": {
+     "statement": "The PAE is provided under binding national standards and minimum conditions",
+     "type": "definitions",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 12739,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional determinará los criterios para distribuir los recursos de la Nación y realizará las actividades institucionales necesarias para transferirlos a las entidades territoriales",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National budget resources for PAE co-financing, distributed by criteria set by the Ministry and transferred to territorial entities",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Sets the criteria to distribute national PAE resources and transfers them to territorial entities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "finances"
+     }
+    ],
+    "objective": {
+     "statement": "National resources co-finance the PAE in territorial entities",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "como responsables del servicio educativo en su jurisdicción y de la ejecución del PAE, realicen la implementación, financiación y ejecución del programa",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Implement, finance and execute the PAE in their jurisdiction as responsible for the education service",
+      "scope": null,
+      "boundary": "According to the Ministry's guidelines and local needs"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12740,
+  "excerpts": [
+   {
+    "text": "De manera excepcional el Ministerio de Educación Nacional podrá ejecutar directamente los recursos del Presupuesto General de la Nación para el PAE, en los siguientes casos:",
+    "forces": [
+     "removes_or_reassigns",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Executes national PAE resources directly in exceptional cases",
+      "scope": null,
+      "boundary": "Only when public calamity, disaster, emergency, force majeure or serious public-order disturbance temporarily prevents territorial entities from contracting or executing PAE contracts, and for as long as it lasts"
+     }
+    ],
+    "note": "Execution moves temporarily from territorial entities to the Ministry."
+   },
+   {
+    "text": "En estos casos los recursos podrán ser ejecutados por el Ministerio de Educación Nacional a través de contratos de aporte",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Executes the resources through contribution contracts (contratos de aporte) under Decreto 1084 de 2015 art. 2.4.3.2.9",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12741,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional coordinará las actividades con los actores del PAE para el cumplimiento de los lineamientos y objetivos del programa y brindará asesoría a las entidades territoriales",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinates activities with PAE actors and advises territorial entities on PAE actions, activities and projects",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "el Ministerio de Educación Nacional podrá ordenar acciones o medidas administrativas, técnicas y operativas que deben adoptar las entidades territoriales, los operadores, los rectores y en general los actores del sistema educativo.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "May order administrative, technical and operational measures that territorial entities, operators and rectors must adopt to guarantee timely and continuous PAE execution",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12742,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional hará la articulación, ejecución y orientación por medio de la expedición de los Lineamientos Técnicos-Administrativos y cofinanciará el Programa.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Articulates and orients the PAE by issuing the technical-administrative guidelines",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Co-finances the PAE",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los municipios, distritos y departamentos deben concurrir con recursos económicos y el cumplimiento de las obligaciones y funciones señaladas en la ley",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Concurrent economic resources of municipalities, districts and departments for the PAE",
+      "amount": null,
+      "unit": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Concur with economic resources to the PAE and meet the obligations of the law, the title and the Ministry's standards",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Concur with economic resources to the PAE and meet the obligations of the law, the title and the Ministry's standards",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los comedores escolares son responsabilidad de las entidades territoriales; en el evento en que no cumplan con las condiciones adecuadas, las administraciones deberán realizar la adecuación y/o mejoramiento para garantizar las condiciones establecidas en los Lineamientos Técnicos-Administrativos del Programa.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "infrastructure",
+      "description": "School dining halls, adapted or improved by territorial entities to meet the guidelines",
+      "amount": null,
+      "unit": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Are responsible for school dining halls and adapt or improve them when they do not meet the guidelines' conditions",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "School dining halls meet the conditions of the PAE technical-administrative guidelines",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "la entidad territorial en coordinación con el Ministerio evaluará el tipo de complemento alimentario a suministrar en cada caso.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Assesses, with the Ministry, which type of food supplement to provide while dining halls are being adapted",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12743,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional determinará los criterios y la metodología para la distribución de recursos diferenciados, con el fin de realizar la priorización de entidades territoriales.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Sets the criteria and methodology for differentiated distribution of resources to prioritise territorial entities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "PAE resources are distributed with differentiated criteria that prioritise territorial entities",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "el Ministerio indicará en los Lineamientos Técnicos-Administrativos los criterios que deben tener en cuenta los departamentos, distritos y municipios para la priorización de las Instituciones Educativas y focalización de los niños, niñas, adolescentes y jóvenes que se beneficiarán con el Programa",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Sets in the guidelines the criteria for prioritising schools and targeting beneficiary children, using SIMAT information among others",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Prioritise schools and target beneficiary children applying the Ministry's criteria, in line with the functions the law gives municipalities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "PAE beneficiaries are targeted through school prioritisation and student focalisation criteria",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "children, adolescents and youth targeted by the PAE",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 12744,
+  "excerpts": [
+   {
+    "text": "Los recursos de cofinanciación que transfiera el Ministerio de Educación Nacional para el Programa de Alimentación Escolar PAE a las entidades territoriales, deberán destinarse para:",
+    "forces": [
+     "assigns_money",
+     "defines"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National PAE co-financing transferred to territorial entities, earmarked for food purchase, food handlers, food transport, kitchen equipment, cleaning supplies, fuel, service contracting, storage and dining infrastructure, and supervision and audit",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "definition": {
+     "term": "eligible uses of PAE co-financing",
+     "meaning": "Food purchase; hiring food handlers; food transport; kitchenware and equipment and their replacement; cleaning supplies; cooking fuel; contracting the feeding service; building and improving storage, preparation, distribution, dining and sanitary infrastructure; supervision, audit, monitoring and control."
+    },
+    "objective": {
+     "statement": "National PAE co-financing is spent only on the listed eligible uses",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Los recursos del PAE no podrán destinarse para los fines de los numerales 4 y 8 de este artículo, si ello implica la disminución de las coberturas actuales o el detrimento en la calidad de la prestación del servicio.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Spending on equipment and infrastructure never reduces current PAE coverage or service quality",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Los recursos asignados por el Ministerio de Educación Nacional que queden sin ejecución al cierre de la vigencia, podrán ser utilizados con la destinación que establezca el Ministerio para la ejecución del PAE.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Sets the use of PAE resources left unexecuted at the close of the fiscal year",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12746,
+  "excerpts": [
+   {
+    "text": "La adecuada y oportuna prestación de los servicios del PAE es corresponsabilidad de actores estatales: el Ministerio de Educación Nacional, los municipios, los distritos, los departamentos, los establecimientos y sedes educativas oficiales.",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "definition": {
+     "term": "actores del programa",
+     "meaning": "State co-responsible actors are the Ministerio de Educación Nacional, municipalities, districts, departments and official schools; other actors are rectors, teachers, parents, beneficiary students, operators and food handlers, international cooperation, NGOs and the private sector."
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Co-responsible for the adequate and timely provision of PAE services",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Co-responsible for the adequate and timely provision of PAE services",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Co-responsible for the adequate and timely provision of PAE services",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "establecimientos y sedes educativas oficiales",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Co-responsible for the adequate and timely provision of PAE services",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12747,
+  "excerpts": [
+   {
+    "text": "Definir, proferir y actualizar los Lineamientos Técnicos-Administrativos del PAE, los estándares y las condiciones mínimas para la ejecución del Programa y la prestación del servicio",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Defines, issues and updates the PAE technical-administrative guidelines, standards and minimum conditions",
+      "scope": null,
+      "boundary": "Binding on territorial entities, operators and all actors whatever the funding source"
+     }
+    ]
+   },
+   {
+    "text": "Prestar asistencia técnica a las entidades territoriales para la implementación y la ejecución del PAE en sus respectivas jurisdicciones.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Provides technical assistance to territorial entities for implementing and executing the PAE",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Distribuir y transferir a las entidades territoriales los recursos de cofinanciación del Presupuesto General de la Nación al PAE",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National budget PAE co-financing distributed and transferred to territorial entities",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distributes and transfers national PAE co-financing and verifies that all funding sources are executed jointly under the common pool",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "Definir e implementar un sistema de información, así como los instrumentos de planeación, seguimiento, monitoreo y control del Programa.",
+    "forces": [
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "PAE information system and planning, follow-up, monitoring and control instruments",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Defines and implements the PAE information system and planning, monitoring and control instruments",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Promover la participación ciudadana y el control social",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Promotes citizen participation and social control of the PAE",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Celebrar contratos para la ejecución del programa, cuando sean procedentes de acuerdo con este Título.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Signs contracts to execute the programme when the title allows it",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Promover modelos de cofinanciación y esquemas de bolsas comunes con diferentes recursos para la financiación del PAE.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Promotes co-financing models and common-pool schemes for PAE funding",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Realizar visitas selectivas a las entidades territoriales, a los establecimientos educativos y a los operadores del programa, directamente o a través de la supervisión e interventoría",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Makes selective visits to territorial entities, schools and operators, directly or through supervision and audit, to verify PAE execution and compliance with guidelines",
+      "scope": null,
+      "boundary": "Visits may include control bodies or competent authorities"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12748,
+  "excerpts": [
+   {
+    "text": "Apropiar y reservar los recursos necesarios y suficientes para la financiación o cofinanciación del PAE en su jurisdicción",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Territorial budget appropriations and reserves for financing or co-financing the PAE, including future-year commitments",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Appropriate and reserve sufficient resources for the PAE and process future-year commitments when needed",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Garantizar que en una institución educativa no existan dos operadores del servicio que realicen sus actividades de manera simultánea en el mismo lugar de preparación o de entrega de los alimentos, y que un mismo beneficiario no sea receptor de dos raciones en el mismo tiempo de consumo.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Guarantee that no school has two simultaneous operators in the same place and no beneficiary receives two rations at the same meal time",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Asegurar la dotación de equipos, utensilios y menaje necesarios para la operación del programa en las instituciones educativas priorizadas",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "infrastructure",
+      "description": "Equipment, utensils and kitchenware for PAE operation in prioritised schools",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Ensure equipment, utensils and kitchenware for PAE operation in prioritised schools",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Remitir oportunamente al Ministerio de Educación Nacional la información y los documentos que establezca de manera general o que solicite específicamente para el seguimiento y consolidación de las cifras del programa",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Send the Ministry the information it requires to follow up and consolidate PAE figures, and report resources in CHIP",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Establecer y remitir al Ministerio de Educación Nacional antes del 31 de octubre de cada año la priorización de instituciones educativas del calendario escolar siguiente.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set and send the Ministry, before 31 October each year, the prioritisation of schools for the next school calendar",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "objective": {
+     "statement": "Schools are prioritised for the PAE before 31 October of the previous year",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Registrar en el Sistema Integrado de Matrícula (SIMAT) y/o en el sistema de información que para tal efecto determine el Ministerio de Educación Nacional, la estrategia de Alimentación Escolar",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Sistema Integrado de Matrícula (SIMAT) as the PAE registry of places and prioritised schools",
+      "amount": null,
+      "unit": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Register in SIMAT the school feeding strategy with the number of places and prioritised schools, following the Ministry's targeting",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "remitir el respectivo reporte al Consejo de Política Social del respectivo municipio dentro de las dos semanas siguientes a la inscripción",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Consolidate through SIMAT the report of children enrolled in the PAE and send it to the municipal social policy council within two weeks of enrolment, for delivery to operators",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Consejo de Política Social",
+      "to_kind": "committee",
+      "to_level": "municipal",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Implementar y promover la participación ciudadana y el control social",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Implement and promote citizen participation and social control of the PAE",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Ejecutar directa o indirectamente el PAE con sujeción a los lineamientos, estándares y condiciones mínimas señaladas por el Ministerio de Educación Nacional.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Execute the PAE directly or indirectly subject to the Ministry's guidelines, standards and minimum conditions",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Territorial entities execute the PAE under national guidelines and standards",
+     "type": "responsibles",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Administrar y coordinar la ejecución de los recursos de las diferentes fuentes de financiación para el PAE, cuando haya cofinanciación, bajo el esquema de bolsa común",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Administer and coordinate the execution of all PAE funding sources under the common pool when there is co-financing",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Adelantar los procesos de contratación a que haya lugar para ejecutar en forma oportuna el PAE, ordenar el gasto y el pago de los mismos",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out PAE contracting processes, order the expenditure and the payments",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Garantizar la prestación del servicio de alimentación desde el primer día del calendario escolar y durante la respectiva vigencia",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee the feeding service from the first day of the school calendar and throughout the year",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "The school feeding service runs from the first day of the school calendar and through the whole year",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Designar la supervisión, y en caso necesario la interventoría técnica, en los contratos que suscriba",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Appoint supervision and, if needed, technical audit of its PAE contracts and adopt the measures the law gives it as contracting party",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Gestionar esquemas que permitan aunar esfuerzos financieros, técnicos y humanos, con el fin de ampliar la cobertura local del programa o mejorar la calidad de las minutas.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Manage schemes pooling financial, technical and human efforts to expand local coverage or improve menu quality",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Local PAE coverage expands and menu quality improves through pooled efforts",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Realizar acompañamiento técnico a los establecimientos educativos de su jurisdicción",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Provide technical support to schools in their jurisdiction for an efficient and effective programme",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Concurrir a la financiación del PAE en su territorio",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Concur in financing the PAE in their territory",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Garantizar que los establecimientos educativos de su jurisdicción cuenten con la infraestructura adecuada para el almacenamiento, preparación, distribución y consumo de los complementos alimentarios",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "infrastructure",
+      "description": "Adequate storage, preparation, distribution and dining infrastructure in schools",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee adequate PAE infrastructure in schools and sign, follow and support improvement plans with schools that fall short",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Apoyar el seguimiento y control sobre la adecuada ejecución del programa en el municipio.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Support follow-up and control of programme execution in the municipality",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12749,
+  "excerpts": [
+   {
+    "text": "Designar y gestionar espacios adecuados para la operación del programa en cada etapa",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rectores de las Instituciones Educativas priorizadas del PAE",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Designate and manage adequate spaces for programme operation at each stage",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Realizar la etapa a su cargo del proceso de focalización",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rectores de las Instituciones Educativas priorizadas del PAE",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out the stage of the targeting process assigned to the school under the guidelines",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Verificar y suscribir el documento correspondiente que acredite el suministro de cada uno de los complementos alimentarios",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rectores de las Instituciones Educativas priorizadas del PAE",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Verify and sign the record of each food supplement delivered by the operator and issue a monthly certificate of supplements delivered",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Registrar en el Sistema Integrado de Matrícula (SIMAT) y/o en el sistema de información que para tal efecto determine el Ministerio de Educación Nacional, los niños, niñas, adolescentes y jóvenes focalizados",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rectores de las Instituciones Educativas priorizadas del PAE",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Register targeted students in SIMAT and keep enrolment changes up to date",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Dar a conocer a la comunidad educativa el Programa de Alimentación Escolar y las condiciones en que se prestará en la institución educativa.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "rectores de las Instituciones Educativas priorizadas del PAE",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Inform the school community about the PAE and how it will be provided in the school",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12750,
+  "excerpts": [
+   {
+    "text": "Las entidades territoriales liderarán con los rectores, coordinadores del programa, directivos docentes, docentes, personal administrativo, veedurías ciudadanas y sociedad, las siguientes acciones:",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Lead, with rectors, teachers, staff, citizen oversight groups and society, the follow-up, control and evaluation of PAE execution in each school, verification of food quality and menus, and immediate reporting of irregularities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "rector del establecimiento educativo",
+      "to_kind": "school",
+      "to_level": "school",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "Reporte inmediato al ordenador del gasto, al supervisor o al interventor de los contratos, así como a las autoridades competentes, de cualquier irregularidad en los alimentos o en la ejecución del contrato",
+    "forces": [
+     "sets_route"
+    ],
+    "note": "Joint obligation led by territorial entities: irregularities are reported to the spending officer, supervisor, auditor and competent authorities."
+   }
+  ]
+ },
+ {
+  "provision_id": 12751,
+  "excerpts": [
+   {
+    "text": "Los operadores que sean contratados para la ejecución del PAE, cumplirán las siguientes funciones, además de las obligaciones contractuales:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "functions of PAE operators",
+     "meaning": "Contracted operators must follow the Ministry's guidelines and standards, guarantee quantity, quality, safety and timeliness of food delivered, plan and run the daily supply with qualified staff, and train and equip food handlers."
+    },
+    "note": "Operators are private contractors; no state kind fits, so no responsibility row."
+   },
+   {
+    "text": "Corresponde a la entidad territorial verificar que las obligaciones anteriores sean debidamente incorporadas al contrato.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Verify that the operators' functions are incorporated into the PAE contract",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 12753,
+  "excerpts": [
+   {
+    "text": "Ministerio de Educación Nacional: implementará un conjunto de acciones articuladas para el seguimiento y monitoreo del programa",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Implements articulated follow-up and monitoring of administrative, technical, financial and operational aspects of the PAE and adapts SIMAT to PAE requirements",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Entidades contratantes: realizarán el seguimiento y control de la ejecución del programa en su respectiva jurisdicción",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades contratantes",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follow up and control PAE execution and contracts in their jurisdiction, appoint supervision and hire a suitable audit",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "deben además generar espacios de control social, donde estén presentes la comunidad, las veedurías ciudadanas y demás agentes que intervengan en el marco de la operación del PAE.",
+    "forces": [
+     "discussion_space",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades contratantes",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Create social control spaces with the community and citizen oversight groups, and train and sensitise mayors, rectors, teachers, students and parents about the programme",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "informar o denunciar ante la entidad territorial certificada respectiva y a los órganos de control correspondientes las irregularidades o anomalías que se detecten.",
+    "forces": [
+     "sets_route"
+    ],
+    "note": "Programme actors and community exercise social control and report irregularities to the certified territorial entity and control bodies."
+   },
+   {
+    "text": "Operadores: deberán publicar en las instituciones educativas, en lugares de acceso al público y en sus páginas web las condiciones del contrato, sus obligaciones y los menús diarios",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "publicity duty of PAE operators",
+     "meaning": "Operators must post in schools, public places and their websites the contract conditions, their obligations and the daily menus, and support the territorial entity's PAE dissemination."
+    }
+   }
+  ]
+ }
+]

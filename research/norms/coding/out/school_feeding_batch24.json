@@ -1,0 +1,1393 @@
+[
+ {
+  "provision_id": 13248,
+  "excerpts": [
+   {
+    "text": "La finalidad primordial de este Código es la de lograr un entorno laboral justo, equitativo y sostenible en las relaciones de trabajo, asegurando el equilibrio dinámico y armónico entre los derechos y deberes de empleadores y trabajadores, fomentando el diálogo social, la responsabilidad empresarial, la igualdad de género, y la erradicación de toda forma de discriminación o violencia en el lugar de trabajo, con el objetivo de promover la paz laboral y el bienestar integral de todos los actores involucrados.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "A fair, equitable and sustainable labour environment with balanced rights and duties of employers and workers, gender equality and no discrimination or violence at work",
+     "type": "definitions",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "workers in Colombia",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "Constituyen principios del derecho laboral y por tanto serán aplicados a cualquier trabajador y trabajadora en Colombia de conformidad con lo establecido en el artículo 53 de la Constitución Política, los siguientes: Igualdad de oportunidades; Remuneración mínima vital y móvil, proporcional a la cantidad y calidad de trabajo; Estabilidad en el empleo; Irrenunciabilidad a los beneficios mínimos establecidos en normas laborales; Facultades para transigir y conciliar sobre derechos inciertos y discutibles; Aplicación de la norma más favorable al trabajador y trabaja- dora en caso de conflicto o duda en la aplicación de las normas vigentes de trabajo. La norma que se adopte debe aplicarse en su integridad; Primacía de la realidad sobre formalidades establecidas por los sujetos de las relaciones laborales; Garantía a la seguridad social, la capacitación y el descanso necesario y; Protección especial a campesinos, la mujer, a la maternidad y al trabajador menor de edad.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "principios del derecho laboral",
+     "meaning": "Principles applied to every worker in Colombia: equal opportunity, minimum vital wage, job stability, non-waivable minimum benefits, power to settle uncertain rights, most favourable rule, primacy of reality, social security and rest, special protection of peasants, women, maternity and minors."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13249,
+  "excerpts": [
+   {
+    "text": "Los trabajadores y las trabajadoras serán vinculados mediante contrato de trabajo a término indefinido.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "contrato laboral a término indefinido",
+     "meaning": "The default form of hiring: workers are engaged under an open-ended employment contract, which lasts while its causes and the subject matter of the work subsist."
+    }
+   },
+   {
+    "text": "El trabajador o trabajadora podrá darlo por terminado mediante preaviso de treinta (30) días calendario para que el empleador provea su reemplazo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "preaviso",
+     "meaning": "Thirty calendar days of notice the worker gives to end an open-ended contract, so the employer can find a replacement."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13251,
+  "excerpts": [
+   {
+    "text": "Podrán celebrarse contratos de trabajo a término fijo por un término no mayor a cuatro (4) años.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "contrato de trabajo a término fijo",
+     "meaning": "An employment contract for a fixed term of no more than four years, concluded in writing."
+    }
+   },
+   {
+    "text": "Cuando el contrato de trabajo a término fijo no cumpla las condiciones y requisitos previamente mencionados, se entenderá celebrado a término indefinido desde el inicio de la relación laboral.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "contrato a término fijo sin requisitos",
+     "meaning": "A fixed-term contract that does not meet the conditions is deemed open-ended from the start of the relation."
+    }
+   },
+   {
+    "text": "El contrato de trabajo por la duración de obra o labor determinada deberá celebrarse por escrito y en él deberá indicarse, de forma precisa y detallada, la obra o labor contratada que se requiere atender.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "contrato de trabajo por duración de obra o labor determinada",
+     "meaning": "A written employment contract for the duration of a specific work or task, stating that work or task precisely and in detail."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13253,
+  "excerpts": [
+   {
+    "text": "En todas las actuaciones para aplicar sanciones disciplinarias, se deberán aplicar las garantías del debido proceso, esto es, como mínimo los siguientes principios: dignidad, presunción de inocencia, in dubio pro disciplinado, proporcionalidad, derecho a la defensa, contradicción y controversia de las pruebas, intimidad, lealtad y buena fe, imparcialidad, respeto al buen nombre y a la honra, y non bis in idem.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "debido proceso disciplinario laboral",
+     "meaning": "The minimum due-process guarantees in every disciplinary action at work: dignity, presumption of innocence, in dubio pro disciplinado, proportionality, defence, contradiction of evidence, privacy, good faith, impartiality, good name and non bis in idem."
+    }
+   },
+   {
+    "text": "El empleador deberá actualizar el Reglamento Interno de Trabajo, acorde con los parámetros descritos dentro de los doce (12) meses siguientes a la entrada en vigencia de la presente Ley.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Employers update their internal work regulations to the due-process parameters within twelve months",
+     "type": "times_and_deadlines",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row. Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "el Ministerio del Trabajo impulsará un programa de acompañamiento y fortalecimiento a micro y pequeñas empresas para garantizar la aplicación del debido proceso.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Micro and small enterprises apply disciplinary due process",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "micro and small enterprises with fewer than ten workers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Promote a programme of support and strengthening for micro and small enterprises to apply disciplinary due process",
+      "scope": "national",
+      "boundary": "within twelve months of the law entering into force"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13260,
+  "excerpts": [
+   {
+    "text": "el empleador debe publicar el reglamento de trabajo, mediante la fijación de dos (2) copias en carácter legible, en dos (2) sitios distintos y a través de medio virtual, al cual los trabajadores deberán poder acceder en cualquier momento.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13261,
+  "excerpts": [
+   {
+    "text": "Los empleadores podrán tener en cuenta, entre otros, factores de evaluación de cada empleo, los cuales deberán estar directamente relacionadas a las funciones del cargo, que les permitan establecer de forma objetiva el salario y demás beneficios",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "factores de evaluación objetiva del trabajo",
+     "meaning": "Factors tied to the functions of each job that employers may use to set wages and benefits objectively: required capabilities and qualifications, physical/mental effort, responsibilities, and working conditions and tools."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13262,
+  "excerpts": [
+   {
+    "text": "Trabajo diurno es el que se realiza en el período comprendido entre las seis horas (6:00 a. m.) y las diecinueve horas (7:00 p. m.). Trabajo nocturno es el que se realiza en el período comprendido entre las diecinueve horas (7:00 p. m.) y las seis horas del día siguiente (6:00 a. m.).",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "trabajo diurno y nocturno",
+     "meaning": "Day work runs from 6:00 a.m. to 7:00 p.m.; night work from 7:00 p.m. to 6:00 a.m. of the next day."
+    }
+   },
+   {
+    "text": "El Gobierno nacional implementará programas dirigidos a la generación y protección de empleos",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Jobs are generated and protected",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Implement programmes for the generation and protection of jobs",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13265,
+  "excerpts": [
+   {
+    "text": "La duración máxima de la jornada ordinaria de trabajo es de ocho (8) horas al día, sin perjuicio de lo establecido en el artículo 3° de la Ley 2101 de 2021 sobre la aplicación gradual, y una jornada máxima de cuarenta y dos (42) horas a la semana.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "jornada máxima legal",
+     "meaning": "The ordinary working day lasts at most eight hours a day and forty-two hours a week."
+    }
+   },
+   {
+    "text": "En las labores que sean especialmente insalubres o peligrosas, el Gobierno puede ordenar la reducción de la jornada de trabajo de acuerdo con dictámenes al respecto.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "authority",
+      "description": "Power to order a shorter working day in especially unhealthy or dangerous work",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "Gobierno nacional",
+      "to_kind": "presidency",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "May order a reduction of the working day in especially unhealthy or dangerous work, based on expert opinions",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los menores de edad entre los 15 y los 17 años, solo podrán trabajar en jornada diurna máxima de seis (6) horas diarias y treinta (30) horas a la semana.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "jornada de menores de edad de 15 a 17 años",
+     "meaning": "Minors aged 15 to 17 authorised to work may only work day shifts of at most six hours a day and thirty hours a week."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13268,
+  "excerpts": [
+   {
+    "text": "El empleador deberá llevar un registro del trabajo suplementario de cada trabajador en el que se especifique el nombre, actividad desarrollada y número de horas laboradas con la precisión de si son diurnas o nocturnas.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row."
+   },
+   {
+    "text": "de no hacerlo la autoridad administrativa del trabajo podrá imponer las sanciones a las que haya lugar",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridad administrativa del trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Impose sanctions on employers who do not produce the overtime register when required",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "cuando se demuestre que el empleador no remunera a sus trabajadores el tiempo suplementario, el Ministerio podrá imponer como sanción que a dicho empleador se le suspenda la facultad de autorizar que se trabaje tiempo suplementario por el término de seis (6) meses",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Suspend for six months the power of an employer who does not pay overtime to authorise overtime work",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13270,
+  "excerpts": [
+   {
+    "text": "En ningún caso las horas extras de trabajo, diurnas o nocturnas, podrán exceder de dos (2) horas diarias y doce (12) semanales.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "límite al trabajo suplementario",
+     "meaning": "Overtime, day or night, may never exceed two hours a day and twelve a week."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13272,
+  "excerpts": [
+   {
+    "text": "El trabajo en día de descanso obligatorio, o días de fiesta se remunera con un recargo del ciento por ciento (100%) sobre el salario ordinario en proporción a las horas laboradas",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "remuneración en días de descanso obligatorio",
+     "meaning": "Work on a mandatory rest day or holiday is paid with a 100% surcharge on the ordinary wage in proportion to the hours worked."
+    }
+   },
+   {
+    "text": "A partir del primero de julio de 2027, se dará plena aplicación al recargo por laborar día de descanso obligatorio en los términos de este artículo.",
+    "forces": [
+     "defines"
+    ],
+    "objective": {
+     "statement": "The 100% surcharge for work on mandatory rest days applies in full from 1 July 2027, after 80% in 2025 and 90% in 2026",
+     "type": "times_and_deadlines",
+     "path": "labor",
+     "horizon_year": 2027,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13277,
+  "excerpts": [
+   {
+    "text": "f) Para asistir a las obligaciones escolares como acudiente, en los que resulte obligatoria la asistencia del trabajador por requerimiento del centro educativo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "licencia remunerada por obligaciones escolares",
+     "meaning": "Paid leave the employer must grant a worker to attend school obligations as guardian when the school makes attendance mandatory."
+    }
+   },
+   {
+    "text": "Implementar acciones guiadas por la Unidad del Servicio Público de Empleo, en un término de doce (12) meses, para eliminar cualquier tipo de barrera de acceso o permanencia, y propiciar la colocación sin ningún tipo de discriminación",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Barriers to access to and permanence in employment are removed and placement happens without discrimination, especially of women, youth, migrants, conflict victims and people from PDET and ZOMAC municipalities",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "women",
+       "definition_term": null,
+       "gender": "women"
+      },
+      {
+       "group": "young people",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "migrants",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "victims of the armed conflict",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "people from PDET and ZOMAC municipalities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad del Servicio Público de Empleo",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Guide the actions employers implement to remove barriers to access and permanence in employment",
+      "scope": "national",
+      "boundary": "employers implement within twelve months"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "Las empresas que cuenten con hasta 500 trabajadores deberán contratar o mantener contratados, según corresponda, al menos dos (2) trabajadores con discapacidad por cada 100 trabajadores.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Companies employ at least two workers with disabilities per 100 workers (and one more per additional 100 above 500)",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "persons with disabilities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row. Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "El empleador deberá reportar los contratos de trabajo celebrados con personas con discapacidad, dentro de los quince días siguientes a su celebración a través del sitio electrónico del Ministerio del Trabajo, quien llevará un registro actualizado de lo anterior, debiendo mantener reserva de dicha información.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Updated, confidential register of employment contracts with persons with disabilities, fed through the ministry website",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "Ministerio del Trabajo",
+      "to_kind": "ministry",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Keep an updated, confidential register of employment contracts with persons with disabilities reported by employers",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La fiscalización del cumplimiento de lo dispuesto en este artículo corresponderá al Ministerio del Trabajo.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Oversee compliance with the special obligations of employers set in this article",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El incumplimiento de esta obligación dará origen a las sanciones que corresponda en cabeza de las autoridades de inspección, vigilancia y control laboral",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridades de inspección, vigilancia y control laboral",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Sanction employers who do not meet the disability hiring quota",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13281,
+  "excerpts": [
+   {
+    "text": "Aquellas facultades no pueden constituirse en un factor de discriminación basado en el sexo, la identidad de género, la orientación sexual, la raza, el color, etnia, el origen nacional, la discapacidad, la condición familiar, edad, condiciones económicas, condiciones sobrevinientes de salud, preferencias políticas o religiosas, como tampoco por el ejercicio de la sindicalización.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "límites a la subordinación",
+     "meaning": "The employer's powers of subordination cannot become a ground of discrimination by sex, gender identity, sexual orientation, race, ethnicity, origin, disability, family, age, economic or health condition, political or religious preference or union membership."
+    }
+   },
+   {
+    "text": "El Ministerio del Trabajo adelantará las actuaciones administrativas correspondientes y sancionará",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Carry out administrative proceedings and sanction discriminatory use of the powers of subordination",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13282,
+  "excerpts": [
+   {
+    "text": "Se prohíbe así mismo el racismo y la xenofobia, también cualquier forma de discriminación en razón de la ideología política, étnica, credo religioso, en el ámbito del trabajo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "discriminación prohibida en el trabajo",
+     "meaning": "Racism, xenophobia and any discrimination by political ideology, ethnicity or religious creed are prohibited at work."
+    }
+   },
+   {
+    "text": "La negativa de la trabajadora a llevar a cabo estas labores no puede ser razón para disminuir su salario, ni desmejorar sus condiciones de trabajo, por lo tanto, es obligación de los empleadores garantizar la permanencia y la reubicación en un puesto de trabajo acorde con su estado.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Pregnant workers keep their job, wage and conditions and are relocated to a post fit for their condition",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "pregnant workers",
+       "definition_term": null,
+       "gender": "women"
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row. Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13283,
+  "excerpts": [
+   {
+    "text": "Se entiende que será acoso o violencia en el mundo del trabajo el conjunto de comportamientos y prácticas inaceptables, o de amenazas de tales comportamientos y prácticas, ya sea que se manifiesten una sola vez o de manera repetida, que tengan por objeto, que causen o sean susceptibles de causar, un daño físico, psicológico, sexual o económico incluyendo el acoso y la violencia por razón de género.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "acoso o violencia en el mundo del trabajo",
+     "meaning": "The set of unacceptable behaviours and practices, or threats of them, once or repeatedly, that aim at, cause or may cause physical, psychological, sexual or economic harm, including gender-based harassment and violence."
+    }
+   },
+   {
+    "text": "El Ministerio del Trabajo vigilará y sancionará su incumplimiento",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitor and sanction non-compliance with the measures against violence and harassment at work",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Gobierno nacional dará cumplimiento a las medidas contempladas en el artículo 12 de la Ley 1257 de 2008.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out the measures of article 12 of Law 1257 of 2008",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio de Trabajo, en el término de doce (12) meses desde la entrada en vigencia de la presente Ley, en articulación con la Subcomisión de Género de la Comisión de Concertación de Políticas Salariales y Laborales, formulará una política pública que contemple unos protocolos, planes, programas y estrategias que contribuyan a la eliminación de conductas de violencia, acoso y discriminación en el mundo del trabajo, lo anterior",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "A public policy with protocols, plans, programmes and strategies eliminates violence, harassment and discrimination at work",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Formulate a public policy against violence, harassment and discrimination at work",
+      "scope": "national",
+      "boundary": "within twelve months, in articulation with the Gender Subcommission"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Trabajo",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Subcomisión de Género de la Comisión de Concertación de Políticas Salariales y Laborales",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13285,
+  "excerpts": [
+   {
+    "text": "Las actividades productivas y ocupacionales desarrolladas por la población privada de la libertad serán reconocidas como experiencia laboral previa certificación de las entidades correspondientes con la finalidad de posibilitar su ingreso al mercado laboral, mitigar la discriminación laboral y disminuir la probabilidad de reincidencia.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "experiencia laboral de personas privadas de la libertad",
+     "meaning": "Productive and occupational activities of persons deprived of liberty count as work experience once certified by the competent entities."
+    },
+    "objective": {
+     "statement": "Persons deprived of liberty enter the labour market, with less labour discrimination and lower recidivism",
+     "type": "definitions",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "persons deprived of liberty",
+       "definition_term": "experiencia laboral de personas privadas de la libertad",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "Se concederá la redención de pena por trabajo a las personas privadas de la libertad y se les abonará dos días de reclusión por tres días de trabajo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "redención de pena por trabajo",
+     "meaning": "Persons deprived of liberty have two days of imprisonment credited for every three days of work."
+    }
+   },
+   {
+    "text": "El Ministerio de Trabajo en un término de 6 meses expedirá la reglamentación necesaria para el reconocimiento de las actividades productivas y ocupacionales en los centros penitenciarios como experiencia profesional.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Issue the regulation recognising productive and occupational activities in prisons as professional experience",
+      "scope": "national",
+      "boundary": "within six months"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13287,
+  "excerpts": [
+   {
+    "text": "En toda relación laboral, pública o privada, se deberá garantizarla igualdad de condiciones laborales sin discriminación alguna, para las personas reintegradas y reincorporadas o en proceso de reincorporación y reintegración en el marco del conflicto armado conforme a los derechos y deberes establecidos en esta ley.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Reintegrated and reincorporated persons of the armed conflict have equal working conditions without discrimination",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "reintegrated and reincorporated persons of the armed conflict",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "El Ministerio de Trabajo conjunto con la Unidad de Implementación del Acuerdo de Paz, la Agencia para la Reincorporación y Normalización y demás entidades competentes, desarrollarán, promoverán y adoptarán estrategias y medidas orientadas a fomentar la inserción laboral formal de esta población para resarcir las brechas existentes en materia de acceso, estabilidad y reintegración económica.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Formal labour insertion of reintegrated and reincorporated persons closes gaps in access, stability and economic reintegration",
+     "type": "intervention_instruments",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "reintegrated and reincorporated persons of the armed conflict",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Develop, promote and adopt strategies for the formal labour insertion of reintegrated and reincorporated persons",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Unidad de Implementación del Acuerdo de Paz",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Develop, promote and adopt, with the ministry, strategies for the formal labour insertion of reincorporated persons",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Agencia para la Reincorporación y Normalización",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Develop, promote and adopt, with the ministry, strategies for the formal labour insertion of reincorporated persons",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "problem": {
+     "fact": "Gaps in access to, stability in and economic reintegration through employment for reintegrated and reincorporated persons",
+     "explanation": "",
+     "consequences": null,
+     "expected_impacts": "Formal labour insertion of this population",
+     "proposed_solution": "Strategies and measures for formal labour insertion",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": "Ministerio de Trabajo",
+     "responsible_kind": "ministry",
+     "responsible_level": "national"
+    },
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13289,
+  "excerpts": [
+   {
+    "text": "El contrato de aprendizaje es un contrato laboral especial y a término fijo, que se rige por las normas sustantivas del Código Sustantivo del Trabajo, mediante la cual una persona natural desarrolla formación teórica práctica en una entidad autorizada a cambio de que una empresa patrocinadora proporcione los medios para adquirir formación profesional metódica y completa requerida en el oficio, actividad, ocupación o profesión y esto le implique desempeñarse dentro del manejo administrativo, operativo, comercial o financiero propios del giro ordinario de las actividades de la empresa, por cualquier tiempo determinado no superior a tres (3) años, y por esto reciba un apoyo de sostenimiento mensual.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "contrato de aprendizaje",
+     "meaning": "A special fixed-term employment contract, up to three years, in which a person receives theoretical and practical training in an authorised entity while a sponsoring company provides the means for complete vocational training and pays a monthly support."
+    }
+   },
+   {
+    "text": "Si es una formación dual, el aprendiz recibirá como mínimo durante el primer año el equivalente al setenta y cinco por ciento (75%) de un (1) salario mínimo legal mensual vigente y durante el segundo año el equivalente al cien por ciento (100%) de un (1) salario mínimo legal mensual vigente.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Monthly support the sponsoring company pays a dual-training apprentice: at least 75% of a minimum wage in the first year and 100% in the second",
+      "amount": 75,
+      "unit": "% of monthly minimum wage, first year",
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "note": "Paid by the sponsoring company (private)."
+   },
+   {
+    "text": "Para los departamentos de Amazonas, Guainía, Vichada, Vaupés, Chocó y Guaviare, como también para los departamentos fronterizos de La Guajira, Norte de Santander y Arauca, el Gobierno incluirá una partida adicional en el Presupuesto General de la Nación que transferirá con destino al reconocimiento del pago de los contratos de aprendizaje.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Additional line in the General Budget of the Nation to pay apprenticeship contracts in Amazonas, Guainía, Vichada, Vaupés, Chocó, Guaviare, La Guajira, Norte de Santander and Arauca",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Gobierno nacional",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Include an additional budget line and transfer it to pay apprenticeship contracts in nine departments",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "se entiende como formación dual, el proceso de formación profesional integral planeado, ejecutado y evaluado de manera conjunta entre el sector privado y el SENA o la institución de educación a partir de un programa de formación acordado según las necesidades de la respectiva empresa.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "formación dual",
+     "meaning": "Integral vocational training planned, executed and evaluated jointly by the private sector and SENA or the educational institution, on a programme agreed according to the company's needs."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13294,
+  "excerpts": [
+   {
+    "text": "Los estudiantes de medicina que cumplan con los requisitos de admisión para realizar el internado médico obligatorio conforme a lo establecido en la Ley 14 de 1962 o la norma que la modifique o la sustituya recibirán remuneración mensual que no podrá ser inferior a un salario mínimo durante el tiempo que dura el Internado Obligatorio Rotatorio el cual será pagado por la Administradora de los Recursos del Sistema General de Seguridad Social en Salud (ADRES).",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Monthly pay of at least one minimum wage to medical interns during the compulsory rotating internship",
+      "amount": 1,
+      "unit": "monthly minimum wage",
+      "from_entity": "Administradora de los Recursos del Sistema General de Seguridad Social en Salud (ADRES)",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Administradora de los Recursos del Sistema General de Seguridad Social en Salud (ADRES)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Pay medical interns a monthly remuneration of at least one minimum wage",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13295,
+  "excerpts": [
+   {
+    "text": "Las empresas obligadas a cumplir la cuota de aprendizaje de acuerdo con los artículos anteriores tendrán que cancelar al SENA un valor mensual que corresponderá a uno punto cinco (1,5) salario mínimo legal mensual vigente (SMLMV) SMLMV por cada aprendiz que no contraten.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Monthly payment to SENA for each apprentice a company obliged by the quota does not hire",
+      "amount": 1.5,
+      "unit": "monthly minimum wages per apprentice",
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "Servicio Nacional de Aprendizaje (SENA)",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   },
+   {
+    "text": "Los recursos de la monetización se destinarán en un veinticinco por ciento (25%) específicamente a apoyos destinados a las y los aprendices del Servicio Nacional de Aprendizaje (SENA), como un estímulo para favorecer su permanencia en los procesos formativos.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "SENA apprentices stay in their training",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "SENA apprentices",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Share of the apprenticeship-quota monetisation for support to SENA apprentices",
+      "amount": 25,
+      "unit": "% of monetisation resources",
+      "from_entity": "Servicio Nacional de Aprendizaje (SENA)",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "El Servicio Nacional de Aprendizaje (SENA), establecerá los programas de apoyos que se requieran, dando prioridad a las y los aprendices que se encuentren en situación de pobreza extrema, pobreza moderada y vulnerabilidad",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Servicio Nacional de Aprendizaje (SENA)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set up the apprentice support programmes, giving priority to apprentices in extreme or moderate poverty and vulnerability",
+      "scope": "national",
+      "boundary": "supports of up to one minimum wage per month"
+     }
+    ]
+   },
+   {
+    "text": "El veinticinco por ciento (25%) será destinado para ampliar la cobertura de la educación técnica, tecnológica y de formación para el trabajo dirigida a los jóvenes rurales, a través del fortalecimiento de la presencia territorial del SENA en los municipios",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Wider coverage of technical, technological and work training for rural youth",
+     "type": "coverage",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "rural youth",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Share of the monetisation resources to expand technical and technological training for rural youth through SENA's territorial presence",
+      "amount": 25,
+      "unit": "% of monetisation resources",
+      "from_entity": "Servicio Nacional de Aprendizaje (SENA)",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "note": "Labour reform (Law 2466 of 2025): employment relations; none of the listed paths fits."
+   },
+   {
+    "text": "El cincuenta por ciento (50%) restante de los recursos se destinará para los propósitos legales y reglamentarios del Fondo Emprender a cargo del Servicio Nacional de Aprendizaje (SENA).",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Remaining share of monetisation resources for the Fondo Emprender",
+      "amount": 50,
+      "unit": "% of monetisation resources",
+      "from_entity": "Servicio Nacional de Aprendizaje (SENA)",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ]
+   },
+   {
+    "text": "el SENA deberá rendir un informe anual a las comisiones séptimas del Congreso sobre los beneficiarios y la asignación de estos recursos, remitiendo copia a la Contraloría General de la República.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Servicio Nacional de Aprendizaje (SENA)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report yearly on beneficiaries and allocation of the monetisation resources",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Servicio Nacional de Aprendizaje (SENA)",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "comisiones séptimas del Congreso",
+      "to_kind": "congress",
+      "to_level": "national",
+      "relation": "reports_to"
+     },
+     {
+      "from_entity": "Servicio Nacional de Aprendizaje (SENA)",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Contraloría General de la República",
+      "to_kind": "control_body",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13298,
+  "excerpts": [
+   {
+    "text": "Trabajadores digitales en servicios de reparto: Son personas que, mediante el uso de plataformas digitales de reparto, prestan servicios solicitados por un usuario.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "trabajadores digitales en servicios de reparto",
+     "meaning": "People who provide delivery services requested by a user through digital delivery platforms; they may be dependent or independent."
+    }
+   },
+   {
+    "text": "Plataforma digital de reparto: es un aplicativo o software ejecutable en aplicaciones de dispositivos móviles o fijos, administrada por una empresa de plataforma digital de reparto.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "plataforma digital de reparto",
+     "meaning": "An application or software run on mobile or fixed devices and administered by a digital delivery platform company."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13299,
+  "excerpts": [
+   {
+    "text": "Las relaciones entre las empresas de plataformas digitales de reparto y los trabajadores digitales en servicios de reparto podrán ser de carácter dependiente y subordinado, conforme a las reglas generales del presente Código, o de carácter independiente y autónomo, evento en el cual deberán aplicarse las disposiciones y protecciones especiales enunciadas en este Título.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "modalidades de trabajo en plataformas digitales de reparto",
+     "meaning": "Relations between platform companies and delivery workers may be dependent and subordinate under the general rules, or independent and autonomous with the special protections of this Title."
+    }
+   },
+   {
+    "text": "Las empresas de plataformas digitales de reparto deberán informar de manera clara y en un lenguaje sencillo a los trabajadores digitales en servicios de reparto el alcance de la modalidad de trabajo",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13301,
+  "excerpts": [
+   {
+    "text": "Las empresas de plataformas digitales de reparto deberán crear un mecanismo de reconocimiento de identidad plena que permita individualizar al trabajador digital en servicios de reparto",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "note": "Obligation falls on private employers/companies; no kind in the catalogue, so no responsibility row."
+   },
+   {
+    "text": "El Ministerio de Tecnologías de la Información y las Telecomunicaciones apoyará y creará las herramientas técnicas especializadas que requiera el Ministerio del Trabajo para el desarrollo de su función de inspección laboral.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Specialised technical tools for labour inspection of digital delivery platforms",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Tecnologías de la Información y las Telecomunicaciones",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Ministerio del Trabajo",
+      "to_kind": "ministry",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Tecnologías de la Información y las Telecomunicaciones",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Support and create the specialised technical tools the Labour Ministry needs for labour inspection",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13303,
+  "excerpts": [
+   {
+    "text": "En relación con los trabajadores y trabajadoras independientes y autónomos, y sin que ello desnaturalice tal condición, la empresa de plataforma digital de reparto concurrirá en el pago de aportes a salud y pensión en 60%, frente a un 40% a cargo de la persona trabajadora.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Platform company share of health and pension contributions of independent delivery workers (the worker pays 40%)",
+      "amount": 60,
+      "unit": "% of contributions",
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "note": "Paid by the platform company (private)."
+   },
+   {
+    "text": "El Ministerio del Trabajo y el Ministerio de Salud y Protección Social reglamentará la forma de cotización al sistema integral de seguridad social de los trabajadores independientes y autónomos en servicios de reparto que mensualmente generen ingresos inferiores al salario mínimo diario.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Trabajo",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate, with the Health Ministry, how independent delivery workers earning less than the daily minimum wage contribute to social security",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Regulate, with the Labour Ministry, how low-income independent delivery workers contribute to social security",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El control y seguimiento de la afiliación o vinculación y pagos al Sistema General de Seguridad Social de los trabajadores digitales en servicios de reparto estará a cargo de la Unidad de Gestión Pensional y Parafiscales (UGPP), para lo cual deberá adecuar su operación.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad de Gestión Pensional y Parafiscales (UGPP)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Control and follow up the social security affiliation and payments of digital delivery workers",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13306,
+  "excerpts": [
+   {
+    "text": "Toda empresa de plataformas digitales de reparto tendrá que realizar su inscripción ante el Ministerio del Trabajo, con el objeto de informar trimestralmente el número de trabajadores y trabajadoras activos en la plataforma digital de reparto respectiva en la modalidad dependiente y subordinada o independiente y autónoma.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Registration system of digital delivery platform companies reporting quarterly their active workers by modality",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "Ministerio del Trabajo",
+      "to_kind": "ministry",
+      "to_level": "national"
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio de Tecnologías de la Información y las Telecomunicaciones apoyará y creará las herramientas técnicas y especializadas que requiera el Ministerio del Trabajo para el desarrollo del sistema de registro de inscripción.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Technical tools for the registration system of delivery platform companies",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Tecnologías de la Información y las Telecomunicaciones",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Ministerio del Trabajo",
+      "to_kind": "ministry",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Tecnologías de la Información y las Telecomunicaciones",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Support and create the technical tools the Labour Ministry needs for the platform registration system",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ }
+]

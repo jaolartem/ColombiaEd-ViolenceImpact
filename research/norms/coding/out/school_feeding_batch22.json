@@ -1,0 +1,750 @@
+[
+ {
+  "provision_id": 7446,
+  "excerpts": [
+   {
+    "text": "A solicitud de la entidad que interponga la acción de repetición o que solicite el llamamiento en garantía, la autoridad judicial decretara el embargo de bienes y salarios y podrá decretar el secuestro de bienes sujetos a registro",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridad judicial",
+      "kind": "court",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Decrees seizure of assets and wages, and may decree attachment of registered assets, at the request of the entity bringing the recovery action.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7448,
+  "excerpts": [
+   {
+    "text": "Para la aplicación de estos criterios, el Comité de Conciliación de la entidad que ejerce la acción de repetición o el representante legal, en aquellas entidades que no tienen la obligación de constituir Comité, adoptará la decisión luego de un análisis en torno a la gravedad de la conducta y al cumplimiento de los requisitos económicos aquí expuestos.",
+    "forces": [
+     "sets_route",
+     "committee_with_responsibilities"
+    ],
+    "objective": {
+     "statement": "Recovery-action conciliations reduce the claimed capital by income and assets brackets without harming the State's interests.",
+     "type": "processes",
+     "path": "control",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Comité de Conciliación de la entidad que ejerce la acción de repetición",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Decides on the conciliation formula after analysing the gravity of the conduct and the economic requirements.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El juez o magistrado deberá aprobar el acuerdo, si encuentra demostrados los criterios.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "juez o magistrado",
+      "kind": "court",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Approves the conciliation agreement if the criteria are proven.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7450,
+  "excerpts": [
+   {
+    "text": "se podrán realizar acuerdos de pago en los cuales se podrá condonar parte del capital",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "objective": {
+     "statement": "Payment agreements in recovery convictions may forgive part of the capital by income and assets brackets.",
+     "type": "processes",
+     "path": "control",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 7452,
+  "excerpts": [
+   {
+    "text": "los contratistas deberán registrar en su contabilidad, bien sea, por centro de costo o de manera individualizada cada contrato, de forma que permita al Estado verificar la ejecución y aplicación de los recursos públicos de cada uno de ellos",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "objective": {
+     "statement": "Contractors executing public resources record each contract separately in their accounts so the State can verify execution.",
+     "type": "processes",
+     "path": "control",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 7454,
+  "excerpts": [
+   {
+    "text": "d) Haber sido objeto de incumplimiento contractual o de imposición de dos (2) o más multas, con una o varias entidades, cuando se trate de contratos cuyo objeto esté relacionado con el Programa de Alimentación Escolar.",
+    "forces": [
+     "sanctions_or_controls",
+     "defines"
+    ],
+    "definition": {
+     "term": "inhabilidad por incumplimiento reiterado en contratos de alimentación escolar",
+     "meaning": "Contractors with a contractual breach or two or more fines, with one or several entities, in contracts related to the PAE are disqualified from contracting."
+    },
+    "objective": {
+     "statement": "Contractors who repeatedly breach PAE contracts are kept out of public contracting.",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Esta inhabilidad se extenderá por un término de diez (10) años, contados a partir de la publicación del acto administrativo que impone la inscripción de la última multa o incumplimiento en el Registro Único de Proponentes, de acuerdo con la información remitida por las entidades públicas.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "The PAE disqualification lasts ten years from publication of the act registering the last fine or breach in the RUP.",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades públicas",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Send the information on fines and contractual breaches that is registered in the Registro Único de Proponentes.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7455,
+  "excerpts": [
+   {
+    "text": "Pactaran las cláusulas excepcionales al derecho común de terminación, interpretación y modificación unilaterales, de sometimiento a las leyes nacionales y de caducidad en los contratos que tengan por objeto el ejercicio de una actividad que constituya monopolio estatal, la prestación de servicios públicos, los contratos relacionados con el programa de alimentación escolar",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "objective": {
+     "statement": "PAE contracts include the exceptional clauses of unilateral termination, interpretation and modification, submission to national law and forfeiture.",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades estatales",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Include exceptional clauses (unilateral termination, interpretation, modification, forfeiture) in PAE contracts.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "las cláusulas excepcionales se entienden pactadas aun cuando no se consignen expresamente.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "cláusulas excepcionales (contratos PAE)",
+     "meaning": "Exceptional clauses are deemed agreed even when not written into the contract."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 7457,
+  "excerpts": [
+   {
+    "text": "deberán publicar los documentos relacionados con su actividad contractual en el Sistema Electrónico para la Contratación Pública (SECOP II)",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Entities with an exceptional contracting regime publish their contracting documents in SECOP II within six months.",
+     "type": "processes",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades estatales que por disposición legal cuenten con un régimen contractual excepcional",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Publish documents on their contracting activity in SECOP II; six-month transition.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "se entiende por actividad contractual los documentos, contratos, actos e información generada por oferentes, contratista, contratante, supervisor o interventor, tanto en la etapa precontractual, como en la contractual y la poscontractual.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "actividad contractual",
+     "meaning": "Documents, contracts, acts and information generated by bidders, contractor, contracting party, supervisor or auditor in the pre-contractual, contractual and post-contractual stages."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 7458,
+  "excerpts": [
+   {
+    "text": "la Agencia Nacional de Contratación Pública - Colombia Compra Eficiente - podrá celebrar acuerdos marco de precios y demás instrumentos de agregación de demanda.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "May sign framework price agreements and other demand-aggregation instruments for non-uniform goods and services of common use.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "authority",
+      "description": "Authority to sign framework price agreements for non-uniform goods and services",
+      "amount": null,
+      "unit": null,
+      "to_entity": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7459,
+  "excerpts": [
+   {
+    "text": "Los sujetos obligados a implementar políticas de transparencia y ética empresarial adoptarán un modelo de autoevaluación periódico destinado a la prevención y mitigación de riesgos de corrupción a nivel empresarial.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Companies obliged to have transparency and business-ethics policies adopt a periodic self-assessment model to prevent corruption risks.",
+     "type": "processes",
+     "path": "control",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 7460,
+  "excerpts": [
+   {
+    "text": "deberán aplicar los documentos tipo adoptados por la Agencia Nacional de Contratación Pública -Colombia Compra Eficiente- o quien haga sus veces",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Standard bidding documents apply also when entities contract through special-regime counterparts.",
+     "type": "processes",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades estatales sometidas al Estatuto General de Contratación de la Administración Pública",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Apply the standard documents adopted by Colombia Compra Eficiente in agreements with special-regime counterparts.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Adopts the standard bidding documents.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7462,
+  "excerpts": [
+   {
+    "text": "Las autoridades de inspección, vigilancia o control de las personas jurídicas que tengan revisoría fiscal podrán imponer las sanciones que correspondan, conforme a sus facultades, a los revisores fiscales por la omisión de la obligación de denuncia establecida en el numeral 5 del presente artículo.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridades de inspección, vigilancia o control de las personas jurídicas",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "May sanction statutory auditors who fail to report acts of corruption.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7464,
+  "excerpts": [
+   {
+    "text": "deberán reducir durante la evaluación de las ofertas en la etapa precontractual el dos por ciento (2%) del total de los puntos establecidos en el proceso a los proponentes que se les haya impuesto una o más multas o cláusulas penales durante el último año",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "objective": {
+     "statement": "Bidders fined in the last year lose 2% of the total points in public tenders.",
+     "type": "processes",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades estatales sometidas al Estatuto General de Contratación de la Administración Pública",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Reduce by 2% the points of bidders fined or penalised in the last year.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7467,
+  "excerpts": [
+   {
+    "text": "La entidad pública lesionada deberá interponer el medio de control de reparación directa, dentro del término legal previsto, sin necesidad de agotar el requisito de procedibilidad de la conciliación prejudicial y solicitar las medidas cautelares pertinentes para garantizar la reparación del daño causado.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidad pública lesionada",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Bring a direct reparation action and request precautionary measures for damage to public assets caused by corruption.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Entiéndase por acto de corrupción las conductas penales enlistadas en los capítulos de delitos contra la administración pública, el medio ambiente, el orden económico y social, financiación del terrorismo y de grupos de delincuencia organizada, administración de recursos relacionados con actividades terroristas y de la delincuencia organizada, los consagrados en la Ley 1474 de 2011, los delitos electorales o cualquier conducta punible relacionada con el patrimonio público, que hubieren sido realizados.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "acto de corrupción",
+     "meaning": "Criminal conduct against public administration, the environment, the economic and social order, terrorism financing, organised crime, electoral crimes, those of Law 1474 of 2011, or any punishable conduct related to public assets."
+    }
+   },
+   {
+    "text": "La Agencia Nacional de Defensa Jurídica del Estado también será titular de la acción de reparación directa.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Agencia Nacional de Defensa Jurídica del Estado",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Holds standing to bring the direct reparation action.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7473,
+  "excerpts": [
+   {
+    "text": "deberá imponer, adicional al daño probado en el proceso, una multa al responsable de hasta mil (1.000) salarios mínimos mensuales legales vigentes, la cual atenderá a la gravedad de la conducta, el grado de participación del demandado y su capacidad económica. El pago de la multa impuesta deberá dirigirse al Fondo de Reparación de las Víctimas de Actos de Corrupción.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "juez",
+      "kind": "court",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Imposes a fine of up to 1,000 monthly minimum wages on the person responsible when the damage came from corruption.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Fines for corruption, paid to the reparation fund",
+      "amount": 1000,
+      "unit": "monthly minimum wages (maximum)",
+      "to_entity": "Fondo Nacional para la Reparación de las Víctimas de Actos de Corrupción",
+      "to_kind": "control_body",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7474,
+  "excerpts": [
+   {
+    "text": "deberá imponer, adicional al daño probado en el proceso, multa al responsable hasta de mil (1.000) salarios mínimos mensuales legales vigentes, la cual atenderá a la gravedad de la conducta, el grado de participación del demandado y su capacidad económica. El pago de la multa impuesta deberá dirigirse al Fondo de Reparación de las Víctimas de Actos de Corrupción.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "juez",
+      "kind": "court",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Imposes a fine of up to 1,000 monthly minimum wages on the person responsible when the damage came from corruption.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Fines for corruption, paid to the reparation fund",
+      "amount": 1000,
+      "unit": "monthly minimum wages (maximum)",
+      "to_entity": "Fondo Nacional para la Reparación de las Víctimas de Actos de Corrupción",
+      "to_kind": "control_body",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7476,
+  "excerpts": [
+   {
+    "text": "Constitúyase el Fondo Nacional para la Reparación de las Víctimas de Actos de Corrupción, un fondo-cuenta cuyo propósito es promover la lucha contra la corrupción a través del desarrollo de acciones preventivas y de fortalecimiento de la defensa judicial del Estado.",
+    "forces": [
+     "assigns_money",
+     "defines"
+    ],
+    "definition": {
+     "term": "Fondo Nacional para la Reparación de las Víctimas de Actos de Corrupción",
+     "meaning": "A fund-account whose purpose is to promote the fight against corruption through preventive actions and strengthening the State's judicial defence."
+    },
+    "entity_events": [
+     {
+      "entity": "Fondo Nacional para la Reparación de las Víctimas de Actos de Corrupción",
+      "kind": "control_body",
+      "level": "national",
+      "event": "creates"
+     }
+    ],
+    "note": "The fund is a fund-account attached to the Procuraduría; coded as control_body."
+   },
+   {
+    "text": "Adscríbase el fondo de que trata este artículo a la Procuraduría General de la Nación quien se encargará de recaudar, administrar y distribuir los recursos conforme a la siguiente ordenación:",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Procuraduría General de la Nación",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Collects, administers and distributes the fund's resources.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Fondo Nacional para la Reparación de las Víctimas de Actos de Corrupción",
+      "from_kind": "control_body",
+      "from_level": "national",
+      "to_entity": "Procuraduría General de la Nación",
+      "to_kind": "control_body",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "1. El 40% a la Procuraduría General de la Nación para garantizar el restablecimiento de los derechos colectivos indivisibles afectados por los actos de corrupción, y a la reparación integral pecuniaria o no pecuniaria de los afectados individuales y colectivos de los actos de corrupción.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Share of the fund for restoring collective rights and reparation of those affected by corruption",
+      "amount": 40,
+      "unit": "percent of the fund",
+      "from_entity": "Fondo Nacional para la Reparación de las Víctimas de Actos de Corrupción",
+      "from_kind": "control_body",
+      "from_level": "national",
+      "to_entity": "Procuraduría General de la Nación",
+      "to_kind": "control_body",
+      "to_level": "national"
+     }
+    ]
+   },
+   {
+    "text": "2. El 25% a la Agencia Nacional de Defensa Jurídica del Estado para que pueda adelantar las acciones de repetición y defensa de los derechos colectivos que se pretenden amparar con este capítulo.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Share of the fund for recovery actions and defence of collective rights",
+      "amount": 25,
+      "unit": "percent of the fund",
+      "from_entity": "Fondo Nacional para la Reparación de las Víctimas de Actos de Corrupción",
+      "from_kind": "control_body",
+      "from_level": "national",
+      "to_entity": "Agencia Nacional de Defensa Jurídica del Estado",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Procuraduría General de la Nación",
+      "from_kind": "control_body",
+      "from_level": "national",
+      "to_entity": "Agencia Nacional de Defensa Jurídica del Estado",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "3. El 25% al Departamento Administrativo de la Presidencia de la República para que, a través de la Secretaría de Transparencia, se desarrollen planes, programas y políticas encaminados a promover la cultura de la legalidad, la transparencia y la moralidad administrativa.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Share of the fund for plans and policies on legality, transparency and administrative morality",
+      "amount": 25,
+      "unit": "percent of the fund",
+      "from_entity": "Fondo Nacional para la Reparación de las Víctimas de Actos de Corrupción",
+      "from_kind": "control_body",
+      "from_level": "national",
+      "to_entity": "Departamento Administrativo de la Presidencia de la República",
+      "to_kind": "presidency",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Secretaría de Transparencia",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": "Departamento Administrativo de la Presidencia de la República",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Develops plans, programmes and policies promoting legality, transparency and administrative morality.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Procuraduría General de la Nación",
+      "from_kind": "control_body",
+      "from_level": "national",
+      "to_entity": "Departamento Administrativo de la Presidencia de la República",
+      "to_kind": "presidency",
+      "to_level": "national",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "Se reservará un porcentaje de 10% de los recursos del fondo para cubrir los gastos de administración.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Reserve of the fund for administrative expenses",
+      "amount": 10,
+      "unit": "percent of the fund",
+      "from_entity": "Fondo Nacional para la Reparación de las Víctimas de Actos de Corrupción",
+      "from_kind": "control_body",
+      "from_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 7478,
+  "excerpts": [
+   {
+    "text": "no se podrán calificar créditos sino hasta el ordinal anterior al de los créditos fiscales de primera clase",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "objective": {
+     "statement": "Fiscal-responsibility claims against companies in insolvency are protected until the final ruling.",
+     "type": "processes",
+     "path": "control",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 7480,
+  "excerpts": [
+   {
+    "text": "11. De oficio, en los procedimientos de responsabilidad fiscal de competencia de las Contralorías Municipales, Distritales, Departamentales y General de la República, cuando sea imposible la notificación, sin consideración de la cuantía establecida en el presente artículo.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "objective": {
+     "statement": "Legal-clinic students represent, ex officio, persons who cannot be notified in fiscal responsibility proceedings of the comptrollers.",
+     "type": "processes",
+     "path": "control",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ }
+]

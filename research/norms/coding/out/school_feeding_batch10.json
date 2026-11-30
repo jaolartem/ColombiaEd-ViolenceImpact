@@ -1,0 +1,648 @@
+[
+ {
+  "provision_id": 13646,
+  "excerpts": [
+   {
+    "text": "Los equipos y utensilios utilizados deben cumplir con las siguientes condiciones específicas:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "condiciones específicas de equipos y utensilios",
+     "meaning": "Requirements on materials, contact surfaces, finishes, accessibility, lubrication, containers and pipes of food equipment and utensils"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "Podrán emplearse otras superficies cuando exista una justificación tecnológica y sanitaria específica, cumpliendo con la reglamentación expedida por el Ministerio de Salud y Protección Social.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "superficies alternativas de contacto con alimentos",
+     "meaning": "Other contact surfaces may be used only with a specific technological and sanitary justification and under the Ministry of Health regulation"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13647,
+  "excerpts": [
+   {
+    "text": "Los equipos y utensilios requerirán de las siguientes condiciones de instalación y funcionamiento:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "condiciones de instalación y funcionamiento de equipos",
+     "meaning": "Equipment placed in the logical sequence of the process, with access for cleaning, measurement and sampling devices in critical operations, and permitted lubricants"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13648,
+  "excerpts": [
+   {
+    "text": "El personal manipulador de alimentos debe cumplir con los siguientes requisitos: 1. Contar con una certificación médica en la cual conste la aptitud o no para la manipulación de alimentos. La empresa debe tomar las medidas correspondientes para que al personal manipulador de alimentos se le practique un reconocimiento médico, por lo menos una vez al año.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "estado de salud del manipulador de alimentos",
+     "meaning": "Food handlers must hold a medical certificate of fitness to handle food, with a medical examination at least once a year arranged by the company"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "La empresa es responsable de tomar las medidas necesarias para que no se permita contaminar los alimentos directa o indirectamente por una persona que se sepa o sospeche que padezca de una enfermedad susceptible de transmitirse por los alimentos, o que sea portadora de una enfermedad semejante, o que presente heridas infectadas, irritaciones cutáneas infectadas o diarrea.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "riesgo sanitario del manipulador",
+     "meaning": "A person known or suspected to carry a foodborne disease, or with infected wounds, skin infections or diarrhoea, must not contaminate food; the company must prevent it"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13649,
+  "excerpts": [
+   {
+    "text": "Todas las personas que realizan actividades de manipulación de alimentos deben tener formación en educación sanitaria, principios básicos de Buenas Prácticas de Manufactura y prácticas higiénicas en manipulación de alimentos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "formación del manipulador de alimentos",
+     "meaning": "Training in sanitary education, basic Good Manufacturing Practices and hygienic food handling"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "Dicho plan debe ser de por lo menos 10 horas anuales, sobre asuntos específicos de que trata la presente resolución.",
+    "forces": [
+     "defines",
+     "assigns_other_resource"
+    ],
+    "definition": {
+     "term": "plan de capacitación (duración mínima)",
+     "meaning": "Continuous training plan for food handlers of at least 10 hours a year"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row.",
+    "resources": [
+     {
+      "type": "time",
+      "description": "At least 10 hours a year of training for food handlers",
+      "amount": 10,
+      "unit": "hours per year",
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "Esta capacitación estará bajo la responsabilidad de la empresa y podrá ser efectuada por esta, por personas naturales o jurídicas contratadas y por las autoridades sanitarias.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridades sanitarias",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "May deliver the training of food handlers",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Responsibility for the training lies with the private company; sanitary authorities are one of the possible trainers."
+   }
+  ]
+ },
+ {
+  "provision_id": 13650,
+  "excerpts": [
+   {
+    "text": "El plan de capacitación debe contener, al menos, los siguientes aspectos: Metodología, duración, docentes, cronograma y temas específicos a impartir.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "plan de capacitación",
+     "meaning": "Plan containing at least methodology, duration, teachers, schedule and specific topics"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "El manipulador de alimentos debe ser entrenado para comprender y manejar el control de los puntos del proceso que están bajo su responsabilidad y la importancia de su vigilancia o monitoreo; además, debe conocer los límites del punto del proceso y las acciones correctivas a tomar cuando existan desviaciones en dichos límites.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "entrenamiento del manipulador en puntos de control",
+     "meaning": "The food handler must understand and manage the control points under their responsibility, their limits and corrective actions"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13653,
+  "excerpts": [
+   {
+    "text": "Todo manipulador de alimentos debe adoptar las prácticas higiénicas y medidas de protección que a continuación se establecen:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "prácticas higiénicas y medidas de protección",
+     "meaning": "Personal hygiene, light-coloured work clothing supplied by the company, handwashing and other protective practices every food handler must follow"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "La empresa será responsable de una dotación de vestimenta de trabajo en número suficiente para el personal manipulador, con el propósito de facilitar el cambio de indumentaria el cual será consistente con el tipo de trabajo que desarrolla.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "dotación de vestimenta de trabajo",
+     "meaning": "Work clothing the company must supply in sufficient number to food handlers"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13654,
+  "excerpts": [
+   {
+    "text": "Todas las materias primas e insumos para la fabricación, así como las actividades de fabricación, preparación, procesamiento, envasado y almacenamiento deben cumplir con los requisitos descritos en este capítulo para garantizar la inocuidad del alimento.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "requisitos higiénicos de fabricación",
+     "meaning": "Requirements that raw materials, inputs and manufacturing, preparation, processing, packaging and storage must meet to guarantee food safety"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13655,
+  "excerpts": [
+   {
+    "text": "2. Toda materia prima debe poseer una ficha técnica la cual debe estar a disposición de la autoridad sanitaria competente cuando esta lo requiera.",
+    "forces": [
+     "defines",
+     "sanctions_or_controls"
+    ],
+    "definition": {
+     "term": "ficha técnica de materia prima",
+     "meaning": "Technical sheet every raw material must have, available to the competent sanitary authority"
+    },
+    "responsibilities": [
+     {
+      "entity": "autoridades sanitarias",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Require the technical sheet of raw materials",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Es responsabilidad de la persona natural o jurídica propietaria del establecimiento, garantizar la calidad e inocuidad de las materias primas e insumos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "responsable de la calidad de materias primas",
+     "meaning": "The owner of the establishment guarantees the quality and safety of raw materials and inputs"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13656,
+  "excerpts": [
+   {
+    "text": "Los envases y embalajes deben estar fabricados con materiales tales que garanticen la inocuidad del alimento, de acuerdo a lo establecido en la reglamentación expedida por el Ministerio de Salud y Protección Social especialmente las resoluciones 683, 4142 y 4143 de 2012; 834 y 835 de 2013 o las normas que las modifiquen, adicionen o sustituyan al respecto.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "envases y embalajes",
+     "meaning": "Packaging made of materials that guarantee food safety under the Ministry of Health regulations (resolutions 683, 4142 and 4143 of 2012; 834 and 835 of 2013)"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13657,
+  "excerpts": [
+   {
+    "text": "Todo el proceso de fabricación del alimento, incluyendo las operaciones de envasado y almacenamiento, deben realizarse en óptimas condiciones sanitarias, de limpieza y conservación y con los controles necesarios para reducir el crecimiento de microorganismos y evitar la contaminación del alimento.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "condiciones sanitarias de fabricación",
+     "meaning": "The whole manufacturing process, including packaging and storage, in optimal sanitary, cleaning and preservation conditions with controls that reduce microbial growth and avoid contamination"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "Se deben establecer y registrar todos los procedimientos de control físicos, químicos, microbiológicos y organolépticos en los puntos críticos del proceso de fabricación, con el fin de prevenir o detectar cualquier contaminación, falla de saneamiento, incumplimiento de especificaciones o cualquier otro defecto de calidad e inocuidad en las materias primas o el alimento, materiales de envase y/o producto terminado.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "procedimientos de control en puntos críticos",
+     "meaning": "Recorded physical, chemical, microbiological and sensory control procedures at the critical points of manufacturing"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13658,
+  "excerpts": [
+   {
+    "text": "Cada envase y embalaje debe llevar marcado o grabado la identificación de la fábrica productora y el lote de fabricación, la cual se debe hacer en clave o en lenguaje claro, de forma visible, legible e indeleble",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "identificación de lotes",
+     "meaning": "Each package marked with the producing factory and manufacturing lot, visibly, legibly and indelibly"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "A partir del lote, fecha de vencimiento o fabricación se debe garantizar la trazabilidad hacia adelante y hacia atrás de los productos elaborados así como de las materias primas utilizadas en su fabricación.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "trazabilidad",
+     "meaning": "Forward and backward tracing of products and the raw materials used, from the lot, expiry or manufacturing date"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13659,
+  "excerpts": [
+   {
+    "text": "Con el propósito de prevenir la contaminación cruzada, se deben cumplir los siguientes requisitos:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "prevención de la contaminación cruzada",
+     "meaning": "Measures to avoid contact contamination with raw materials, change of clothing, handwashing between operations, sequential flows, cleaning of equipment and sanitary filters"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13660,
+  "excerpts": [
+   {
+    "text": "Todas las operaciones de fabricación, procesamiento, envase, embalado, almacenamiento, distribución, comercialización y expendio de los alimentos deben estar sujetas a los controles de calidad e inocuidad apropiados.",
+    "forces": [
+     "defines",
+     "sanctions_or_controls"
+    ],
+    "definition": {
+     "term": "control de la calidad e inocuidad",
+     "meaning": "Quality and safety controls over every food operation, preventing avoidable defects and rejecting any food that poses a health risk"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13661,
+  "excerpts": [
+   {
+    "text": "Todas las fábricas de alimentos deben contar con un sistema de control y aseguramiento de calidad, el cual debe ser esencialmente preventivo y cubrir todas las etapas de procesamiento del alimento, desde la obtención de materias primas e insumos, hasta la distribución de productos terminados,",
+    "forces": [
+     "defines",
+     "sanctions_or_controls"
+    ],
+    "definition": {
+     "term": "sistema de control y aseguramiento de calidad",
+     "meaning": "Essentially preventive quality control and assurance system covering all stages from raw materials to distribution of finished products"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "de otro sistema que garantice resultados similares, el cual debe ser sustentado y estar disponible para su verificación por la autoridad sanitaria competente.",
+    "forces": [
+     "defines",
+     "sanctions_or_controls"
+    ],
+    "definition": {
+     "term": "sistema equivalente de aseguramiento",
+     "meaning": "Alternative system guaranteeing similar results, supported and available for verification by the competent sanitary authority"
+    },
+    "responsibilities": [
+     {
+      "entity": "autoridades sanitarias",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Verify the quality assurance system of food factories",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13664,
+  "excerpts": [
+   {
+    "text": "Todas las fábricas de alimentos que procesen, elaboren o envasen alimentos deben tener acceso a un laboratorio de pruebas y ensayos, propio o externo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "acceso a laboratorio",
+     "meaning": "Every food factory must have access to an own or external testing laboratory"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13665,
+  "excerpts": [
+   {
+    "text": "Los establecimientos que fabriquen, procesen, elaboren o envasen alimentos de alto riesgo en salud pública, deben contar con los servicios de tiempo completo de personal técnico idóneo en las áreas de producción y control de calidad de alimentos, quien debe tener a cargo el programa de capacitación del personal manipulador de alimentos.",
+    "forces": [
+     "defines",
+     "assigns_other_resource"
+    ],
+    "definition": {
+     "term": "personal técnico idóneo",
+     "meaning": "Qualified full-time technical staff in production and quality control, in charge of food handler training, required in high-risk food establishments"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row.",
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Full-time qualified technical staff in production and quality control in high-risk food establishments",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13667,
+  "excerpts": [
+   {
+    "text": "Toda persona natural o jurídica propietaria del establecimiento de que trata esta resolución deben garantizar la confiabilidad de las mediciones que se realizan para el control de puntos o variables críticas del proceso, para lo cual deben tener implementado un programa de calibración de los equipos e instrumentos de medición, que se encuentren relacionados con la inocuidad del producto procesado.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "confiabilidad de las mediciones",
+     "meaning": "Calibration programme for measuring equipment related to product safety, guaranteeing reliable measurements at critical points"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13668,
+  "excerpts": []
+ },
+ {
+  "provision_id": 13669,
+  "excerpts": [
+   {
+    "text": "Las operaciones y condiciones de almacenamiento, distribución, transporte y comercialización deben evitar: a) La contaminación y alteración; b) La proliferación de microorganismos indeseables; c) El deterioro o daño del envase o embalaje.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "condiciones generales de almacenamiento, distribución y transporte",
+     "meaning": "Operations that avoid contamination and alteration, proliferation of undesirable microorganisms and damage to packaging"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13670,
+  "excerpts": [
+   {
+    "text": "Debe llevarse un control de primeras entradas y primeras salidas con el fin de garantizar la rotación de los productos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "control de primeras entradas y primeras salidas",
+     "meaning": "First-in first-out control that guarantees product rotation in storage"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "La temperatura de congelación debe ser de -18oC o menor.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "temperatura de congelación",
+     "meaning": "Freezing temperature of -18 degrees Celsius or lower"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13671,
+  "excerpts": [
+   {
+    "text": "Los alimentos y materias primas que por su naturaleza requieran mantenerse refrigerados o congelados deben ser transportados y distribuidos bajo condiciones que aseguren y garanticen el mantenimiento de las condiciones de refrigeración o congelación hasta su destino final,",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "cadena de frío en el transporte",
+     "meaning": "Refrigerated or frozen food must be transported and distributed keeping refrigeration or freezing until its final destination"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "para lo cual las autoridades sanitarias realizarán las actividades de inspección, vigilancia y control necesarias para velar por su cumplimiento.",
+    "forces": [
+     "defines",
+     "sanctions_or_controls"
+    ],
+    "definition": {
+     "term": "inspección del transporte de alimentos",
+     "meaning": "Inspection, surveillance and control of food transport by sanitary authorities"
+    },
+    "responsibilities": [
+     {
+      "entity": "autoridades sanitarias",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Inspect, survey and control the sanitary conditions of food transport",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Las autoridades sanitarias practicarán la inspección en el vehículo y/o medio de transporte y, por acta harán constar las condiciones sanitarias del mismo.",
+    "forces": [
+     "sanctions_or_controls",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridades sanitarias",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Inspect vehicles and record their sanitary conditions in a report",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13673,
+  "excerpts": [
+   {
+    "text": "Toda persona natural o jurídica que se dedique a la distribución o comercialización de alimentos y materias primas será responsable del mantenimiento de las condiciones sanitarias de los mismos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "responsable de las condiciones sanitarias en la distribución",
+     "meaning": "Whoever distributes or sells food and raw materials is responsible for keeping their sanitary conditions"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13676,
+  "excerpts": [
+   {
+    "text": "La persona natural o jurídica propietaria del establecimiento será el responsable solidario con el fabricante y distribuidor del mantenimiento de las condiciones sanitarias de los productos alimenticios que se expendan en ese lugar.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "responsabilidad solidaria del expendio",
+     "meaning": "The owner of a food outlet is jointly responsible with the manufacturer and distributor for the sanitary condition of the food sold there"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "Se prohíbe la exhibición y venta de alimentos o materias primas que se encuentren alterados, adulterados, contaminados, fraudulentos o con fecha de vencimiento caducada.",
+    "forces": [
+     "defines",
+     "sanctions_or_controls"
+    ],
+    "definition": {
+     "term": "prohibición de venta de alimentos no aptos",
+     "meaning": "Display and sale of altered, adulterated, contaminated, fraudulent or expired food or raw materials is prohibited"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13679,
+  "excerpts": [
+   {
+    "text": "Los restaurantes y establecimientos destinados a la preparación y consumo de alimentos cumplirán con las siguientes condiciones sanitarias generales:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "condiciones sanitarias generales de restaurantes",
+     "meaning": "Restaurants and establishments for preparing and consuming food must not risk community health, be separate from housing, well located, pest-proof, with potable water and sanitary facilities"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "8. Deben disponer de suficiente abastecimiento de agua potable.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "abastecimiento de agua potable en restaurantes",
+     "meaning": "Restaurants and food establishments must have a sufficient supply of potable water"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13680,
+  "excerpts": [
+   {
+    "text": "El área de preparación de los alimentos, cumplirá con las siguientes condiciones sanitarias específicas:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "condiciones sanitarias del área de preparación de alimentos",
+     "meaning": "Floors, drains, walls, ceilings and other conditions of food preparation areas; no animals or non-handlers and no hazardous substances in the kitchen"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "8. Se prohíbe el acceso de animales y la presencia de personas diferentes a los manipuladores de alimentos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "acceso restringido al área de preparación",
+     "meaning": "Only food handlers may be present in the food preparation area; animals are prohibited"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ }
+]

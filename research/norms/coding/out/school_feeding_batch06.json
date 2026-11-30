@@ -1,0 +1,1945 @@
+[
+ {
+  "provision_id": 6141,
+  "excerpts": [
+   {
+    "text": "Los distritos y municipios que se encuentren descertificados con anterioridad a la fecha de entrada en vigencia de la presente ley, reasumirán las competencias previstas en el artículo 5o de la Ley 142 de 1994 y la de administrar los recursos del Sistema General de Participaciones para Agua Potable y Saneamiento Básico.",
+    "forces": [
+     "removes_or_reassigns",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios descertificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Reassume the water and sanitation competences of Law 142 of 1994 and the administration of SGP water and sanitation resources",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "distritos y municipios descertificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "En un plazo máximo de 6 meses contados a partir de la fecha de expedición de la presente ley, cada municipio que reasuma su competencia definirá su plan de gestión de agua potable y saneamiento básico, de acuerdo con parámetros generales definidos por el Ministerio de Vivienda Ciudad y Territorio.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "Each municipality that reassumes the competence has its water and sanitation management plan within six months",
+     "type": "times_and_deadlines",
+     "path": "water_sanitation",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "municipio que reasuma su competencia",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Define its water and sanitation management plan",
+      "scope": null,
+      "boundary": "Within six months"
+     },
+     {
+      "entity": "Ministerio de Vivienda Ciudad y Territorio",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Define the general parameters for the management plans",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Water supply and sanitation share of the Sistema General de Participaciones (Law 1176 of 2007, Title II)."
+   },
+   {
+    "text": "Los departamentos revisarán los avances de dichos planes y propondrán correctivos cuando haya lugar, en el marco de la estrategia de monitoreo, seguimiento y control.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Review the progress of the municipal management plans and propose corrective measures",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio de Vivienda, Ciudad y Territorio comunicará al Ministerio de Hacienda y Crédito Público, el incumplimiento del Plan de Gestión de Agua Potable y Saneamiento Básico, con base en los informes recibidos de las respectivas gobernaciones y del propio Ministerio,",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Vivienda, Ciudad y Territorio",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Report non-compliance with the water and sanitation management plan to the Ministerio de Hacienda y Crédito Público",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Vivienda, Ciudad y Territorio",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Ministerio de Hacienda y Crédito Público",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6145,
+  "excerpts": [
+   {
+    "text": "1. 85% para distritos y municipios de acuerdo con los criterios de distribución establecidos en el artículo 7o de la presente ley. 2. 15% para los departamentos y el Distrito Capital, de acuerdo con los criterios de distribución establecidos en el artículo 8o de la presente ley.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "85% of the SGP water and sanitation share for districts and municipalities",
+      "amount": 85,
+      "unit": "percent",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     },
+     {
+      "type": "money",
+      "description": "15% of the SGP water and sanitation share for departments and the Capital District",
+      "amount": 15,
+      "unit": "percent",
+      "from_entity": null,
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "Los recursos que por concepto de la distribución departamental que reciba el Distrito Capital se destinarán exclusivamente para el Programa de Saneamiento Ambiental del río Bogotá.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Departmental distribution received by the Capital District, exclusively for the Bogotá river sanitation programme",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "Distrito Capital",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6147,
+  "excerpts": [
+   {
+    "text": "Los recursos de la participación para agua potable y saneamiento básico de los distritos y municipios, serán distribuidos conforme a los siguientes criterios:",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP water and sanitation share for districts and municipalities distributed by coverage deficit, population served, effort, poverty and efficiency",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "1. Déficit de coberturas: se calculará de acuerdo con el número de personas carentes del servicio de acueducto y alcantarillado de la respectiva entidad territorial, en relación con el número total de personas carentes del servicio en el país,",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Déficit de coberturas",
+     "meaning": "Number of people lacking water supply and sewerage in the territorial entity relative to the total number of people lacking the service in the country"
+    }
+   },
+   {
+    "text": "El Gobierno Nacional definirá la metodología aplicable y reglamentará la materia.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Define the distribution methodology and regulate the matter",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6149,
+  "excerpts": [
+   {
+    "text": "La distribución de los recursos de la participación de agua potable y saneamiento básico entre los departamentos, se realizará teniendo en cuenta la participación de los distritos y municipios de su jurisdicción, en los indicadores que desarrollen los criterios de déficit de coberturas, población atendida y balance de esquema solidario y el esfuerzo de la entidad territorial en el aumento de coberturas, establecidos en el artículo 7o de la presente ley.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP water and sanitation share distributed among departments according to their municipalities' share in the deficit, population and effort indicators",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6150,
+  "excerpts": [
+   {
+    "text": "Durante el período comprendido entre los años 2008 a 2010, un porcentaje creciente de la participación para agua potable y saneamiento básico se distribuirá entre los distritos y municipios de acuerdo con los criterios previstos en la presente ley, de la siguiente manera: El 30% en 2008, el 50% en 2009 y el 70% en 2010.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "By 2011 the water and sanitation share is fully distributed under the criteria of article 7",
+     "type": "financing_criteria",
+     "path": "water_sanitation",
+     "horizon_year": 2011,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Growing share of the water and sanitation participation distributed under the new criteria during the 2008-2010 transition",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "note": "Water supply and sanitation share of the Sistema General de Participaciones (Law 1176 of 2007, Title II)."
+   },
+   {
+    "text": "el distrito o municipio deberá informar, dentro de los seis (6) meses siguientes a la expedición de la presente ley, acerca de la existencia de tales compromisos al Ministerio de Ambiente, Vivienda y Desarrollo Territorial.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report to the Ministerio de Ambiente, Vivienda y Desarrollo Territorial the commitments charged to the water and sanitation share",
+      "scope": null,
+      "boundary": "Within six months of the law"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "distritos y municipios",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Ministerio de Ambiente, Vivienda y Desarrollo Territorial",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Con base en la información reportada por las entidades territoriales el Gobierno Nacional determinará el tiempo de transición para la distribución de los recursos que garantice el cumplimiento de estos compromisos.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Determine the transition period that guarantees the commitments of territorial entities",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6152,
+  "excerpts": [
+   {
+    "text": "se conformará una bolsa para cofinanciar las inversiones que se realicen en los distritos y municipios para desarrollar proyectos en el marco del Plan Departamental de Agua y Saneamiento del respectivo departamento.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Departmental SGP water and sanitation resources pooled to co-finance municipal projects within the Departmental Water and Sanitation Plan",
+      "amount": null,
+      "unit": null,
+      "from_entity": "departamentos",
+      "to_entity": "distritos y municipios",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Dichos recursos serán focalizados en la atención de las necesidades más urgentes de la población vulnerable en materia de prestación eficiente de los servicios de agua potable y saneamiento básico de acuerdo con los resultados de los diagnósticos adelantados,",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Departmental water and sanitation resources address the most urgent needs of the vulnerable population",
+     "type": "financing_criteria",
+     "path": "water_sanitation",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "vulnerable population",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Water supply and sanitation share of the Sistema General de Participaciones (Law 1176 of 2007, Title II)."
+   },
+   {
+    "text": "será posible, previa autorización expedida por el Ministerio de Ambiente, Vivienda y Desarrollo Territorial, cofinanciar con cargo a los recursos de la participación para agua potable y saneamiento básico del Sistema General de Participaciones, por una sola vez para cada caso, el pago de pasivos laborales de las personas prestadoras de los servicios públicos mencionadas en los numerales 1 y 3 del artículo 15 de la Ley 142 de 1994, causados con anterioridad a la entrada en vigencia de la presente ley.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Ambiente, Vivienda y Desarrollo Territorial",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Authorise the one-time co-financing of labour liabilities of service providers",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6156,
+  "excerpts": [
+   {
+    "text": "Los recursos del Sistema General de Participaciones para agua potable y saneamiento básico que se asignen a los distritos y municipios, se destinarán a financiar la prestación de los servicios públicos domiciliarios de agua potable y saneamiento básico, en las siguientes actividades:",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP water and sanitation resources of districts and municipalities earmarked for subsidies, debt service, pre-investment, construction and other sector activities",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "se deberán garantizar presupuestalmente la atención del pago de subsidios que se otorguen a los estratos subsidiables, tal como se señala en el literal a) del presente artículo.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipio clasificado en categorías 2ª, 3ª, 4ª, 5ª y 6ª",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Guarantee in the budget the payment of subsidies to subsidisable strata before other uses",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Las entidades territoriales deberán promover la participación ciudadana en la planificación y seguimiento de los proyectos financiados con los recursos liberados, garantizando la publicidad.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Promote citizen participation in planning and monitoring projects financed with released resources",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6161,
+  "excerpts": [
+   {
+    "text": "Los departamentos, distritos y municipios podrán, con cargo a los recursos del Sistema General de Participaciones con destinación al Sector de Agua Potable y Saneamiento Básico, constituir patrimonios autónomos con el fin de garantizar proyectos de inversión de mediano y largo plazo dirigidos a asegurar la prestación eficiente de los servicios públicos de acueducto, alcantarillado y/o aseo a sus habitantes, en los eventos en los que les corresponda asegurar su prestación.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP water and sanitation resources may be placed in autonomous trusts to guarantee medium and long-term investment projects",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6162,
+  "excerpts": [
+   {
+    "text": "Los recursos de la participación para agua potable y saneamiento básico serán transferidos directamente a los departamentos, distritos y municipios.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Water and sanitation share transferred directly to departments, districts and municipalities",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Los giros deben efectuarse en los diez (10) primeros días del mes siguiente al que corresponde la transferencia,",
+    "forces": [
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "Monthly transfers of the water and sanitation share are made within the first ten days of the following month",
+     "type": "times_and_deadlines",
+     "path": "water_sanitation",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Water supply and sanitation share of the Sistema General de Participaciones (Law 1176 of 2007, Title II)."
+   },
+   {
+    "text": "Los recursos del Sistema General de Participaciones con destinación para el sector de agua potable y saneamiento básico se girarán directamente al prestador o prestadores de los servicios de acueducto, alcantarillado y aseo, a los patrimonios autónomos o a los esquemas fiduciarios que se constituyan o se prevean para el manejo de estos recursos, siempre y cuando la entidad territorial competente así lo solicite y en los montos que esta señale.",
+    "forces": [
+     "assigns_money",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidad territorial competente",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Request direct transfer of SGP water resources to providers or trusts and set the amounts",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "se ejecutarán en obras y proyectos establecidos en el plan de inversiones que defina, para la prestación del servicio, el designado por la Superintendencia de Servicios Públicos Domiciliarios.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP infrastructure resources executed in the investment plan defined by the manager designated by the Superintendencia when a provider is taken over",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": null
+     }
+    ],
+    "note": "The designated manager is not a public entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 6164,
+  "excerpts": [
+   {
+    "text": "se destinarán a la financiación de las acciones en primera infancia, definidas como prioritarias por el Consejo Nacional de Política Social, en desarrollo del artículo 206 de la Ley 1098 de 2006 siempre que dichas acciones no generen gastos recurrentes.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Finance priority non-recurrent actions for integral early-childhood care",
+     "type": "financing_criteria",
+     "path": "early_childhood",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "children aged 0 to 6",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Resources of transitional paragraph 2 of article 4 of Legislative Act 04 of 2007 for early-childhood actions",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Consejo Nacional de Política Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Define the priority early-childhood actions",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Early childhood integral care allocation of the SGP (Law 1176 of 2007, Title III)."
+   },
+   {
+    "text": "el Conpes Social realizará, con base en la población de 0 a 6 años ponderada por el Indice de Necesidades Básicas Insatisfechas, o el indicador que lo sustituya determinado por el DANE, la distribución de los recursos entre municipios, distritos y áreas no municipalizadas de los departamentos de Amazonas, Guainía y Vaupés y definirá las actividades financiables con ellos, atendiendo la priorización definida por el Consejo Nacional de Política Social.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Conpes Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distribute early-childhood resources among municipalities, districts and non-municipalised areas by population aged 0-6 weighted by NBI and define the fundable activities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Consejo Nacional de Política Social",
+      "from_kind": "committee",
+      "from_level": "national",
+      "to_entity": "Conpes Social",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "A partir de la distribución realizada por el Conpes Social, se realizará un giro anual a los distritos y/o municipios, a más tardar el 30 de junio del año en el que se incorporen al Presupuesto General de la Nación.",
+    "forces": [
+     "assigns_money",
+     "sets_route"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Annual transfer of early-childhood resources to districts and municipalities by 30 June",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6165,
+  "excerpts": [
+   {
+    "text": "Las liquidaciones del mayor valor de SGP por crecimiento real de la economía superior al 4% correspondientes a las vigencias 2006 y 2007, de que trata el parágrafo transitorio 2o del artículo 3o del Acto Legislativo 01 de 2001, se destinarán a educación y a la atención integral de la primera infancia. El Conpes Social definirá la distribución de estos recursos.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Higher SGP value from real growth above 4% in 2006 and 2007 earmarked for education and integral early-childhood care",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Conpes Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Define the distribution of the 2006-2007 growth surplus for education and early childhood",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6166,
+  "excerpts": [
+   {
+    "text": "EL PROGRAMA DE ALIMENTACIÓN ESCOLAR SE FINANCIARÁ CON RECURSOS DE DIFERENTES FUENTES.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "The school feeding programme is financed from several sources",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding programme financed with resources from different sources",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "las entidades territoriales seguirán y aplicarán, en primer término los lineamientos técnico-administrativos básicos respecto de la complementación alimentaria, los estándares de alimentación, de planta física, de equipo y menaje y de recurso humano, y las condiciones para la prestación del servicio, que establezca el Instituto Colombiano de Bienestar Familiar (ICBF)* para el desarrollo del programa.",
+    "forces": [
+     "assigns_responsible",
+     "defines"
+    ],
+    "definition": {
+     "term": "lineamientos técnico-administrativos del programa de alimentación escolar",
+     "meaning": "The ICBF rules on food complementation, food standards, physical plant, equipment and tableware, human resources and service conditions that territorial entities must apply"
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Follow and apply the ICBF technical-administrative guidelines for the school feeding programme",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Instituto Colombiano de Bienestar Familiar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Set the technical-administrative guidelines, standards and service conditions of the school feeding programme",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Instituto Colombiano de Bienestar Familiar",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "El Instituto Colombiano de Bienestar Familiar articulará las acciones que desarrollen los diferentes agentes para la ejecución de este programa.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Colombiano de Bienestar Familiar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Articulate the actions of the different agents executing the school feeding programme",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Con el fin de alcanzar las coberturas universales básicas en el programa de alimentación escolar, en los términos del artículo 19 de la presente ley las entidades territoriales deberán garantizar la continuidad de la cobertura alcanzada en la vigencia fiscal de 2007 financiada con recursos propios, recursos de libre inversión y de libre destinación de la participación de propósito general y recursos de calidad educativa de la participación de educación del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Reach universal basic coverage of the school feeding programme, keeping at least the coverage reached in 2007",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Own resources, free-investment and free-destination general-purpose resources and education-quality resources of the SGP to keep 2007 school feeding coverage",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Guarantee the continuity of the school feeding coverage reached in fiscal year 2007",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Gobierno Nacional reglamentará a partir de la vigencia fiscal del año 2009, la distribución de los recursos del Presupuesto General de la Nación destinados a los programas de alimentación escolar, priorizando para la ampliación de la cobertura el logro de coberturas universales en los municipios con mayor índice de pobreza, medida con el Indice de Necesidades Básicas Insatisfechas o el indicador que lo sustituya determinado por el DANE.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "National budget school feeding resources prioritise universal coverage in the municipalities with the highest poverty (NBI)",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2009,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "municipalities with the highest poverty index",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Regulate from 2009 the distribution of national budget resources for school feeding",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El ICBF implementará a partir del año de 2009 un sistema de seguimiento y monitoreo a los recursos destinados a alimentación escolar en los establecimientos educativos oficiales en el país, que contemple las diferentes fuentes, con el fin de monitorear las coberturas alcanzadas y la eficiencia en el uso de los recursos de programa.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource",
+     "sanctions_or_controls"
+    ],
+    "objective": {
+     "statement": "A monitoring system tracks school feeding resources from all sources, coverage reached and efficiency",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": 2009,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "information",
+      "description": "Monitoring and follow-up system for school feeding resources in official schools",
+      "amount": null,
+      "unit": null,
+      "from_entity": "ICBF",
+      "to_entity": null,
+      "from_kind": "agency",
+      "from_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "ICBF",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Implement from 2009 a monitoring system of school feeding resources, coverage and efficiency",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los entes territoriales y demás agentes deberán reportar la información que para el efecto se defina en los plazos y formatos que establezcan según reglamentación que expida el Gobierno Nacional.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entes territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report school feeding information in the deadlines and formats set by regulation",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entes territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "ICBF",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6168,
+  "excerpts": [
+   {
+    "text": "Los recursos para alimentación escolar serán distribuidos entre los distritos y municipios, con base en los siguientes criterios:",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special SGP allocation for school feeding distributed among districts and municipalities",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "1. El 95% por equidad, definida como el peso relativo que se asigna a cada entidad territorial de acuerdo con la matrícula de la vigencia anterior para la cual se realiza la distribución, certificada por el Ministerio de Educación Nacional, expandida por la dispersión poblacional y ponderada por el Indice de Necesidades Básicas Insatisfechas, o el indicador que lo sustituya determinado por el DANE.",
+    "forces": [
+     "defines",
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "definition": {
+     "term": "equidad",
+     "meaning": "Relative weight of each territorial entity according to the previous year's enrolment certified by the MEN, expanded by population dispersion and weighted by NBI"
+    },
+    "objective": {
+     "statement": "95% of school feeding resources are distributed by equity (enrolment, dispersion, NBI)",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "95% of the school feeding allocation by equity",
+      "amount": 95,
+      "unit": "percent",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify the previous year's enrolment used for the distribution",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "2. El 5% por eficiencia, entendida como el incentivo a cada entidad territorial que reduzca la deserción escolar de un año a otro.",
+    "forces": [
+     "defines",
+     "assigns_money"
+    ],
+    "definition": {
+     "term": "eficiencia",
+     "meaning": "Incentive to each territorial entity that reduces school dropout from one year to the next"
+    },
+    "objective": {
+     "statement": "5% of school feeding resources reward territorial entities that reduce school dropout",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "5% of the school feeding allocation by efficiency",
+      "amount": 5,
+      "unit": "percent",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Para el efecto el Ministerio de Educación Nacional adoptará los mecanismos para obtener y certificar la información correspondiente.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Adopt mechanisms to obtain and certify dropout information",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Conpes Social definirá la metodología respectiva.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Conpes Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Define the dispersion expansion methodology",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Para los años 2008 y 2009 la eficiencia se entenderá como el incentivo a la entidad territorial que conserve o aumente de una vigencia a otra la inversión en alimentación escolar con todas las fuentes de inversión, excepto la asignación especial del SGP con destino a alimentación escolar,",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "eficiencia (2008-2009)",
+     "meaning": "Incentive to the territorial entity that keeps or increases its school feeding investment from all sources except the SGP special allocation"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 6171,
+  "excerpts": [
+   {
+    "text": "Los recursos de la asignación especial del Sistema General de Participaciones para alimentación escolar serán destinados a financiar las siguientes actividades, de acuerdo con los lineamientos técnicoadministrativos establecidos por el Instituto Colombiano de Bienestar Familiar*:",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special SGP school feeding allocation earmarked for food purchase, cooking staff, transport, tableware, cleaning and fuel, and contracting third parties",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Cuando la prestación del servicio de alimentación escolar sea realizada directamente por las entidades territoriales beneficiarias, como mínimo el 80% de los recursos de la asignación especial para Alimentación Escolar del SGP serán destinados a la compra de alimentos.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "When territorial entities provide the service directly, at least 80% of the allocation buys food",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "At least 80% of the special school feeding allocation for food purchase when the service is provided directly",
+      "amount": 80,
+      "unit": "percent",
+      "from_entity": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6172,
+  "excerpts": [
+   {
+    "text": "La focalización es responsabilidad de distritos y municipios, y se llevará a cabo por las respectivas autoridades territoriales quienes, de acuerdo con las recomendaciones del Consejo Distrital y/o Municipal de Política Social, seleccionarán los establecimientos educativos oficiales, dando prelación a aquellos que atiendan población desplazada, comunidades rurales e indígenas y a los establecimientos educativos con la mayor proporción de la población clasificada en los niveles 1 y 2 del Sisbén.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "School feeding targets official schools serving displaced, rural and indigenous populations and the largest share of Sisbén 1 and 2",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "displaced population",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "rural communities",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "indigenous communities",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "population in Sisbén levels 1 and 2",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "autoridades territoriales de distritos y municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Target the service by selecting the official schools that receive school feeding",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Consejo Distrital y/o Municipal de Política Social",
+      "kind": "committee",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Recommend the selection of schools for school feeding",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Consejo Distrital y/o Municipal de Política Social",
+      "from_kind": "committee",
+      "from_level": "municipal",
+      "to_entity": "autoridades territoriales de distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "En cada establecimiento educativo seleccionado se cubrirá progresivamente el 100% de los alumnos matriculados por grado, conforme a la disponibilidad de recursos, iniciando por el preescolar y grados inferiores de primaria.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Progressively cover 100% of enrolled pupils per grade in each selected school, starting with preschool and lower primary",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "enrolled pupils in selected official schools",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Una vez asegurado el cubrimiento del total de la población de preescolar y primaria, se podrá continuar el programa con escolares del grado sexto en adelante, dando prioridad a los grados educativos inferiores.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Once preschool and primary are fully covered, extend school feeding to grade six onward, prioritising lower grades",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "pupils from grade six onward",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Los departamentos suministrarán, antes del 30 de octubre del año anterior en que se realizará la programación y ejecución de los recursos del programa de alimentación escolar, la información sobre matrícula a los municipios no certificados en educación.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Enrolment information for non-certified municipalities",
+      "amount": null,
+      "unit": null,
+      "from_entity": "departamentos",
+      "to_entity": "municipios no certificados en educación",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Supply enrolment information to non-certified municipalities",
+      "scope": null,
+      "boundary": "Before 30 October of the previous year"
+     }
+    ]
+   },
+   {
+    "text": "En ningún caso podrá haber ampliación de coberturas mientras no se garantice la continuidad de los recursos destinados a financiar dicha ampliación.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "School feeding coverage expansions with other resources are permanent and only made when their financing is guaranteed",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "serán beneficiarios del Programa de Alimentación Escolar (PAE) fuera de la jornada escolar y del espacio físico de la institución, en el evento en que se suspenda el calendario académico o se ordenen jornadas de trabajo académico en casa, hasta el momento en que se normalicen las condiciones de prestación del servicio educativo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "beneficiarios del PAE fuera de la jornada escolar",
+     "meaning": "Children and adolescents in the official system enrolled in SIMAT whose schools are in the municipalities of the eight departments under the 2026 emergency, while classes are suspended or held at home"
+    },
+    "objective": {
+     "statement": "Keep school feeding outside school hours and premises during the 2026 emergency in the eight affected departments",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "children and adolescents enrolled in SIMAT in the emergency departments",
+       "definition_term": "beneficiarios del PAE fuera de la jornada escolar",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 6175,
+  "excerpts": [
+   {
+    "text": "Los recursos de la asignación especial del Sistema General de Participaciones para municipios ribereños del río Magdalena serán destinados a financiar, promover y ejecutar proyectos relacionados con la reforestación que incluye la revegetalización, reforestación protectora y el control de erosión; el tratamiento de aguas residuales;",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special SGP allocation for Magdalena riverside municipalities earmarked for reforestation, erosion control, wastewater treatment and related projects",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "municipios ribereños del río Magdalena",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6176,
+  "excerpts": [
+   {
+    "text": "Los municipios clasificados en las categorías 4ª, 5ª y 6ª, podrán destinar libremente, para inversión u otros gastos inherentes al funcionamiento de la administración municipal, hasta un cuarenta y dos por ciento (42%) de los recursos que perciban por la Participación de Propósito General.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Up to 42% of the general-purpose participation of category 4-6 municipalities freely usable",
+      "amount": 42,
+      "unit": "percent",
+      "from_entity": null,
+      "to_entity": "municipios clasificados en las categorías 4ª, 5ª y 6ª",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "cada distrito y municipio destinará el cuatro por ciento (4%) para deporte y recreación, el tres por ciento (3%) para cultura y el diez por ciento (10%) para el Fondo Nacional de Pensiones de las Entidades Territoriales, Fonpet.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "4% of the general-purpose participation for sport and recreation",
+      "amount": 4,
+      "unit": "percent",
+      "from_entity": "distritos y municipios",
+      "to_entity": null,
+      "from_kind": "mayoralty",
+      "from_level": "municipal"
+     },
+     {
+      "type": "money",
+      "description": "3% of the general-purpose participation for culture",
+      "amount": 3,
+      "unit": "percent",
+      "from_entity": "distritos y municipios",
+      "to_entity": null,
+      "from_kind": "mayoralty",
+      "from_level": "municipal"
+     },
+     {
+      "type": "money",
+      "description": "10% of the general-purpose participation for the Fonpet",
+      "amount": 10,
+      "unit": "percent",
+      "from_entity": "distritos y municipios",
+      "to_entity": "Fondo Nacional de Pensiones de las Entidades Territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6179,
+  "excerpts": [
+   {
+    "text": "el Ministerio del Interior y Justicia deberá enviar al Departamento Nacional de Planeación la certificación respectiva sobre las categorías adoptadas por los distritos y municipios para la vigencia siguiente a más tardar el 20 de diciembre de cada año.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio del Interior y Justicia",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Send DNP the certification of the categories adopted by districts and municipalities",
+      "scope": null,
+      "boundary": "By 20 December each year"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio del Interior y Justicia",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Departamento Nacional de Planeación",
+      "to_kind": "administrative_department",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "el Departamento Nacional de Planeación, al realizar la distribución de los recursos de la participación de propósito general, distribuirá el monto establecido para el Fonpet en el artículo anterior.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distribute the amount set for the Fonpet when distributing the general-purpose participation",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "estos recursos serán girados directamente al Fondo Nacional de Pensiones de las Entidades Territoriales, con la misma periodicidad y oportunidad prevista para los recursos de la participación de propósito general.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Fonpet allocation transferred directly to the fund",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "Fondo Nacional de Pensiones de las Entidades Territoriales",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6180,
+  "excerpts": [
+   {
+    "text": "1. El 17% distribuido entre los municipios menores de 25.000 habitantes, así: a) El 60% según la pobreza relativa. Para ello se tomará el grado de pobreza de cada municipio medido con el Indice de Necesidades Básicas Insatisfechas, NBI, o el indicador que lo sustituya determinado por el DANE, en relación con el nivel de pobreza relativa nacional;",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "17% of the general-purpose participation among municipalities under 25,000 inhabitants (60% by relative poverty)",
+      "amount": 17,
+      "unit": "percent",
+      "from_entity": null,
+      "to_entity": "municipios menores de 25.000 habitantes",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "2. El 83% distribuido entre los distritos y municipios, incluidos los menores de 25.000 habitantes, así:",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "83% of the general-purpose participation among all districts and municipalities by poverty, population and efficiency",
+      "amount": 83,
+      "unit": "percent",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "La información sobre la ejecución de ingresos tributarios será la informada por las entidades territoriales y refrendada por la Contaduría General de la Nación antes del 30 de junio de cada año.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Contaduría General de la Nación",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Endorse the tax revenue information reported by territorial entities",
+      "scope": null,
+      "boundary": "Before 30 June each year"
+     }
+    ]
+   },
+   {
+    "text": "La Contaduría General de la Nación será la entidad encargada de certificar al DNP, antes del 30 de septiembre de cada año, la diferencia entre el valor certificado a cada municipio y distrito por la Contraloría General de la República y el límite correspondiente establecido por la Ley 617 de 2000.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Contaduría General de la Nación",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Certify to DNP the difference between operating expenses certified by the Contraloría and the Law 617 limit",
+      "scope": null,
+      "boundary": "Before 30 September each year"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Contaduría General de la Nación",
+      "from_kind": "control_body",
+      "from_level": "national",
+      "to_entity": "Departamento Nacional de Planeación",
+      "to_kind": "administrative_department",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Para el efecto el Conpes Social definirá la metodología correspondiente e informará previamente a las entidades territoriales beneficiarias, las metas y lineamientos priorizadas a evaluar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Conpes Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Define the methodology and inform territorial entities of the prioritised goals to be assessed",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6183,
+  "excerpts": [
+   {
+    "text": "Focalización es el proceso mediante el cual, se garantiza que el gasto social se asigne a los grupos de población más pobre y vulnerable.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Focalización",
+     "meaning": "The process that guarantees that social spending is allocated to the poorest and most vulnerable population groups"
+    },
+    "objective": {
+     "statement": "Social spending reaches the poorest and most vulnerable population groups",
+     "type": "definitions",
+     "path": "social_targeting",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "poorest and most vulnerable population",
+       "definition_term": "Focalización",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Targeting of social spending (Sisbén), a general rule that governs selection of school feeding beneficiaries."
+   },
+   {
+    "text": "El Conpes Social, definirá cada tres años los criterios e instrumentos para la determinación, identificación y selección de beneficiarios, así como, los criterios para la aplicación del gasto social por parte de las entidades territoriales.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Conpes Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Define every three years the criteria and instruments to identify and select beneficiaries of social spending",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Gobierno Nacional, a través del Departamento Nacional de Planeación, definirá las condiciones de ingreso, suspensión y exclusión de las personas a las bases de datos que hacen parte de los mencionados instrumentos, los cruces de información necesarios para su depuración y actualización, así como los lineamientos para su implementación y operación, el diseño de las metodologías, la consolidación de la información a nivel nacional, los controles de calidad pertinentes; y coordinará y supervisará su implementación, mantenimiento y actualización.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Define entry, suspension and exclusion conditions of targeting databases, methodologies and quality controls, and coordinate and supervise their implementation",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Departamento Nacional de Planeación",
+      "from_kind": "administrative_department",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "Las entidades territoriales tendrán a cargo su implementación, actualización, administración y operación de la base de datos, conforme a los lineamientos y metodologías que establezca el Gobierno Nacional.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Implement, update, administer and operate the targeting database",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "las entidades territoriales al realizar inversión social, especialmente mediante la asignación de subsidios, deben aplicar los criterios e instrumentos de focalización, definidos por el Conpes Social.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Apply the Conpes Social targeting criteria and instruments in social investment",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los gobernadores y alcaldes deben tomar las medidas pertinentes para garantizar que los grupos de población pobre y vulnerable tengan acceso a los servicios básicos",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Poor and vulnerable population groups have access to basic services",
+     "type": "coverage",
+     "path": "social_targeting",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "poor and vulnerable population",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "gobernadores y alcaldes",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Take the measures that guarantee access of poor and vulnerable groups to basic services",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Targeting of social spending (Sisbén), a general rule that governs selection of school feeding beneficiaries."
+   }
+  ]
+ },
+ {
+  "provision_id": 6184,
+  "excerpts": [
+   {
+    "text": "Los distritos y municipios que no hayan asumido la prestación de los servicios de salud, podrán hacerlo si cumplen con la reglamentación que para el efecto expida el Gobierno, y tendrán el plazo definido por este",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Issue the regulation and set the deadline for districts and municipalities to assume health service provision",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6185,
+  "excerpts": [
+   {
+    "text": "los Ministerios podrán establecer, de acuerdo con las políticas y las particularidades de cada servicio, los estándares técnicos y administrativos para que cada entidad territorial pueda asumir con eficiencia las competencias que le asigne la ley, de manera diferenciada según sus capacidades.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Each territorial entity assumes its legal competences efficiently, differentiated by its capacities",
+     "type": "responsibles",
+     "path": "decision_bodies",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerios",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Set differentiated technical and administrative standards for territorial entities to assume their competences",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "las entidades territoriales podrán acordar con el Ministerio la prestación en forma conjunta o asociada de aquellas funciones de los servicios a su cargo para las cuales no tengan la capacidad requerida.",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Agree with the ministry joint or associated provision of functions they lack capacity for",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los Ministerios podrán establecer estímulos fiscales para los municipios, distritos y departamentos que se asocien y/o establezcan alianzas estratégicas para la prestación de un servicio determinado que sea de su competencia,",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Fiscal incentives for territorial entities that associate to provide a service",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerios",
+      "to_entity": "distritos y municipios",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6187,
+  "excerpts": [
+   {
+    "text": "el Ministerio de Hacienda y Crédito Público, calculará el ajuste positivo o negativo correspondiente a las modificaciones de la tasa de inflación y lo aplicará en la programación del siguiente proyecto de Ley Anual de Presupuesto General de la Nación, que el Gobierno Nacional presente a consideración del Congreso de la República.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Calculate the SGP inflation adjustment and apply it in the next budget bill",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6188,
+  "excerpts": [
+   {
+    "text": "el Departamento Administrativo Nacional de Estadísticas, DANE, certificará al Ministerio de Hacienda y Crédito Público, en el mes de mayo del año siguiente, el crecimiento real de la economía de la respectiva vigencia.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Administrativo Nacional de Estadística",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify the real growth of the economy to the Ministerio de Hacienda y Crédito Público",
+      "scope": null,
+      "boundary": "In May of the following year"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Departamento Administrativo Nacional de Estadística",
+      "from_kind": "administrative_department",
+      "from_level": "national",
+      "to_entity": "Ministerio de Hacienda y Crédito Público",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "si el crecimiento certificado es superior al 4%, el Ministerio de Hacienda y Crédito Público incluirá la respectiva partida en el siguiente Proyecto de Ley Anual de Presupuesto General de la Nación, que el Gobierno Nacional presente a consideración del Congreso de la República.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Include the growth surplus in the next national budget bill when certified growth exceeds 4%",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ }
+]

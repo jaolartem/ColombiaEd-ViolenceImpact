@@ -1,0 +1,1476 @@
+[
+ {
+  "provision_id": 6040,
+  "excerpts": [
+   {
+    "text": "Las entidades que administran los recursos del Régimen Subsidiado de Salud contratarán y ejecutarán con las instituciones prestadoras de servicios de salud públicas del orden municipal o distrital de la entidad territorial sede del contrato no menos del 40% del valor de la Unidad de Pago por Capitación subsidiada efectivamente contratadas por la respectiva entidad administradora del régimen subsidiado.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Minimum share of the subsidised UPC contracted with public municipal or district providers",
+      "amount": 40,
+      "unit": "% of subsidised UPC",
+      "from_entity": null,
+      "to_entity": null
+     }
+    ],
+    "note": "Subsidised-regime administrators are not state entities in the kind catalogue; no responsibility row. 50% where mid or high complexity public hospitals exist."
+   }
+  ]
+ },
+ {
+  "provision_id": 6041,
+  "excerpts": [
+   {
+    "text": "Los departamentos recibirán el 45% de los recursos destinados a este subcomponente para financiar las acciones de salud pública de su competencia, la operación y mantenimiento de los laboratorios de salud pública y el 100% de los asignados a las áreas no municipalizadas.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Departmental share of the public health actions subcomponent",
+      "amount": 45,
+      "unit": "% of subcomponent",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "Los municipios y distritos recibirán el 55% de los recursos asignados a este componente, con excepción del Distrito Capital que recibirá el 100%.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Municipal and district share of the public health actions subcomponent",
+      "amount": 55,
+      "unit": "% of subcomponent",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Se entenderá como eficiencia administrativa el mayor o menor cumplimiento en metas prioritarias de salud pública, medidas por indicadores trazadores.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "eficiencia administrativa",
+     "meaning": "Degree of compliance with priority public health targets measured by tracer indicators."
+    }
+   },
+   {
+    "text": "El Ministerio de Salud y Protección Social deberá diseñar e implementar los sistemas de monitoreo que den cuenta del uso eficiente de los recursos y los resultados en salud, acorde con las acciones de salud pública priorizadas. Para lo cual los departamentos, distritos y municipios deberán reportar la información que corresponda.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Designs and implements monitoring systems on efficient use of resources and health results",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos, distritos y municipios",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Ministerio de Salud y Protección Social",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "52.2 El subcomponente de Subsidio a la Oferta se define como una asignación de recursos para concurrir en la financiación de la operación de la prestación de servicios y tecnologías efectuadas por instituciones públicas o infraestructura pública administrada por terceros, ubicadas en zonas alejadas o de difícil acceso que sean monopolio en servicios trazadores y no sostenibles por venta de servicios.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "subsidio a la oferta",
+     "meaning": "An allocation to cofinance the operation of services by public institutions or third-party-run public infrastructure in remote areas that are monopolies in tracer services and not sustainable by sales."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 6042,
+  "excerpts": [
+   {
+    "text": "Los giros se deberán efectuar en los diez (10) primeros días del mes siguiente al que corresponde la transferencia, a los fondos que para el efecto deben crear y organizar las entidades territoriales.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Monthly transfers of the SGP health share to territorial health funds",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Create and organise the funds that receive SGP health transfers",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6043,
+  "excerpts": [
+   {
+    "text": "El servicio de salud a nivel territorial deberá prestarse mediante la integración de redes que permitan la articulación de las unidades prestadoras de servicios de salud, la utilización adecuada de la oferta en salud y la racionalización del costo de las atenciones en beneficio de la población, así como la optimización de la infraestructura que la soporta.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Provide territorial health services through integrated networks that rationalise costs and optimise infrastructure",
+     "type": "processes",
+     "path": "health_services",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Health sector provisions of Law 715 (SGP health share), outside the listed paths."
+   },
+   {
+    "text": "Para el conjunto de servicios e instalaciones que el Ministerio de Salud defina como de control especial de oferta, las Instituciones Prestadoras de Salud, sean públicas o privadas, requerirán de la aprobación de sus proyectos de inversión por el Ministerio de Salud.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Approves investment projects of providers for services under special supply control",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Defínase un plazo de cuatro (4) años después de la vigencia de la presente Ley para la evaluación de la vulnerabilidad sísmica de las instituciones prestadoras de servicios de salud. Una vez culminada la evaluación cada entidad contará con cuatro (4) años para ejecutar las acciones de intervención o reforzamiento estructural que se requieran de acuerdo a las normas que regulan la materia.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "objective": {
+     "statement": "Evaluate the seismic vulnerability of health providers within four years and reinforce them within four more",
+     "type": "times_and_deadlines",
+     "path": "health_services",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "time",
+      "description": "Four years to evaluate and four years to reinforce health facilities",
+      "amount": 4,
+      "unit": "years",
+      "from_entity": null,
+      "to_entity": null
+     }
+    ],
+    "problem": {
+     "fact": "Health care facilities may be seismically vulnerable",
+     "explanation": "The norm orders evaluation and structural reinforcement of health providers",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Evaluate seismic vulnerability and execute structural reinforcement",
+     "stage": "design",
+     "implementation_type": null
+    },
+    "note": "Health sector provisions of Law 715 (SGP health share), outside the listed paths."
+   },
+   {
+    "text": "El Gobierno Nacional podrá otorgar préstamos condonables a las entidades territoriales con el fin de adelantar el programa de organización y modernización de redes, los cuales serán considerados como gastos de inversión del sector.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "May grant forgivable loans to territorial entities to organise and modernise health networks",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6047,
+  "excerpts": [
+   {
+    "text": "55.1. Adecuar y orientar su estructura administrativa, técnica y de gestión, para el ejercicio de las competencias asignadas, que de berán cumplirse con recursos del Sistema General de Participaciones destinados a salud y con recursos propios, y",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos, distritos y municipios",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Adapt their administrative, technical and management structure to exercise health competences",
+      "scope": "departmental",
+      "boundary": "with SGP health and own resources"
+     }
+    ]
+   },
+   {
+    "text": "55.2. Disponer de un sistema que genere información periódica sobre el manejo presupuestal y contable de los recursos destinados a salud.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "System generating periodic budget and accounting information on health resources",
+      "amount": null,
+      "unit": null,
+      "from_entity": "departamentos, distritos y municipios",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6048,
+  "excerpts": [
+   {
+    "text": "Todos los prestadores de servicios de salud, cualquiera que sea su naturaleza jurídica o nivel, de complejidad deberán demostrar ante el Ministerio de Salud o ante quien éste delegue, la capacidad tecnológica y científica, la suficiencia patrimonial y la capacidad técnico– administrativa, para la prestación del servicio a su cargo.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Receives proof of technological, financial and administrative capacity of all health providers",
+      "scope": "national",
+      "boundary": "or whoever it delegates"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6049,
+  "excerpts": [
+   {
+    "text": "Las entidades territoriales, para la administración y manejo de los recursos del Sistema General de Participaciones y de todos los demás recursos destinados al sector salud, deberán organizar un fondo departamental, distrital o municipal de salud, según el caso, que se manejará como una cuenta especial de su presupuesto, separada de las demás rentas de la entidad territorial y con unidad de caja al interior del mismo, conservando un manejo contable y presupuestal independiente y exclusivo, que permita identificar con precisión el origen y destinación de los recursos de cada fuente.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Organise a departmental, district or municipal health fund as a separate budget account",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El manejo contable de los fondos de salud debe regirse por las disposiciones que en tal sentido expida la Contaduría General de la Nación.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Contaduría General de la Nación",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Issues the accounting rules for health funds",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Para vigilar y controlar el recaudo y adecuada destinación de los ingresos del Fondo de Salud, la Contraloría General de la República deberá exigir la información necesaria a las entidades territoriales y demás entes, organismos y dependencias que generen, recauden o capten recursos destinados a la salud.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Contraloría General de la República",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Demands information to oversee collection and use of health fund income",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El control y vigilancia de la generación, flujo y aplicación de los recursos destinados a la salud está a cargo de la Superintendencia Nacional de Salud",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Superintendencia Nacional de Salud",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Controls the generation, flow and use of health resources",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Sólo se podrán realizar giros del Sistema General de Participaciones a los fondos de salud.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP health transfers only to health funds",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6052,
+  "excerpts": [
+   {
+    "text": "Las sumas correspondientes a los recursos que las entidades territoriales y sus entes descentralizados, deben destinar como aportes patronales de los empleados del sector salud, que se venían financiando con los recursos del situado fiscal, deberán ser pagadas con cargo a los recursos del Sistema General de Participaciones de salud y deben ser giradas directamente por la Nación a los Fondos de Pensiones y Cesantías, Administradoras de Riesgos Profesionales y a las Entidades Promotoras de Salud a las cuales se encuentren afiliados los trabajadores.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Employer contributions of health sector employees paid from the SGP health share",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Transfers employer contributions directly to pension, severance, risk and health administrators",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Article repealed by Law 1955 of 2019; coded as written."
+   },
+   {
+    "text": "En todo caso el representante legal de la entidad beneficiaria del giro de los aportes patronales y los funcionarios responsables del manejo y preparación de la información y disposición y giro de los recursos a la respectiva cuenta maestra en dicha entidad, incurrirán en falta gravísima como lo señala el numeral 28 del artículo 48 del Código Unico Disciplinario.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "note": "Article repealed by Law 1955 of 2019; coded as written."
+   }
+  ]
+ },
+ {
+  "provision_id": 6055,
+  "excerpts": [
+   {
+    "text": "los departamentos de Amazonas, Arauca, Caquetá, Casanare, Guainía, Guaviare, Putumayo, Vaupés y Vichada, podrán destinar hasta un cuarenta por ciento (40%) para cubrir los gastos de funcionamiento de las secretarías o direcciones seccionales de salud",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Share of ceded revenues for operating costs of health secretariats in nine new departments",
+      "amount": 40,
+      "unit": "% (maximum)",
+      "from_entity": null,
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6056,
+  "excerpts": [
+   {
+    "text": "Los gastos de funcionamiento de las dependencias y organismos de dirección de los departamentos, distritos y municipios podrán financiarse con sus ingresos corrientes de libre destinación y podrán destinar hasta un 25% de las rentas cedidas para tal fin.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Ceded revenues for operating costs of territorial health directorates",
+      "amount": 25,
+      "unit": "% of ceded revenues (maximum)",
+      "from_entity": null,
+      "to_entity": "departamentos, distritos y municipios",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "En caso de no acreditar la capacidad técnica establecida o que sus resultados no sean satisfactorios, según evaluación y supervisión realizada por la Superintendencia Nacional de Salud, el Departamento contratará dichos procesos con entidades externas.",
+    "forces": [
+     "sanctions_or_controls",
+     "removes_or_reassigns"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Superintendencia Nacional de Salud",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Evaluates and supervises technical capacity for subsidised-regime and public health oversight",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Contracts those processes with external entities when capacity is not proven",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La Nación podrá cofinanciar el pago de los servicios mencionados frente a la población migrante, siempre y cuando la entidad territorial certifique la auditoría de las cuentas y la insuficiencia de recursos para financiar dichas atenciones",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National cofinancing of emergency care for migrants",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6058,
+  "excerpts": [
+   {
+    "text": "Suprímase el Fondo del Pasivo Prestacional para el Sector Salud creado por el artículo 33 de la Ley 60 de 1993.",
+    "forces": [
+     "removes_or_reassigns"
+    ],
+    "entity_events": [
+     {
+      "entity": "Fondo del Pasivo Prestacional para el Sector Salud",
+      "kind": "agency",
+      "level": "national",
+      "event": "abolishes"
+     }
+    ]
+   },
+   {
+    "text": "la Nación a través del Ministerio de Hacienda y Crédito Público, se hará cargo del giro de los recursos",
+    "forces": [
+     "assigns_responsible",
+     "removes_or_reassigns"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Transfers resources to pay severance and pensions of beneficiaries of the abolished fund",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6059,
+  "excerpts": [
+   {
+    "text": "Para efectos de los convenios de concurrencia, los cuales deberán ser suscritos a partir de la vigencia de la presente ley por el Ministerio de Hacienda y Crédito Público",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Signs concurrence agreements on health sector pension liabilities",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio de Hacienda y Crédito Público podrá establecer, en concertación con el ente territorial, las condiciones para celebrar los convenios de concurrencia y el desarrollo de los mismos y de los que se encuentren en ejecución, para lo cual podrá verificar el contenido de los convenios suscritos y ordenará el ajuste a las normas sobre el particular.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Verifies concurrence agreements and orders their adjustment",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio de Hacienda y Crédito Público deberá revisar y actualizar en forma periódica el valor de la deuda prestacional, definiendo la responsabilidad de cada uno de los entes que suscribe el convenio de concurrencia.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Periodically updates the pension debt and each party's responsibility",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6061,
+  "excerpts": [
+   {
+    "text": "Los recursos existentes en el Fondo del Pasivo Prestacional para el Sector Salud serán trasladados al Ministerio de Hacienda y Crédito Público, de manera que con cargo a dichos recursos, se efectúen los pagos correspondientes.",
+    "forces": [
+     "removes_or_reassigns",
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Resources of the abolished health pension fund moved to the Ministry of Finance",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Fondo del Pasivo Prestacional para el Sector Salud",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Ministerio de Hacienda y Crédito Público",
+      "to_kind": "ministry",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6062,
+  "excerpts": [
+   {
+    "text": "La Nación podrá girar los recursos del Sistema General de Participaciones y del Sistema General de Seguridad Social en Salud directamente a las entidades de aseguramiento o las instituciones prestadoras de servicios de salud, cuando las entidades territoriales no cumplan con las obligaciones propias del ejercicio de las competencias establecidas en la presente ley de acuerdo a la reglamentación que el Gobierno Nacional expida sobre la materia.",
+    "forces": [
+     "sanctions_or_controls",
+     "removes_or_reassigns"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "May transfer health resources directly to insurers or providers when territorial entities fail their obligations",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6063,
+  "excerpts": [
+   {
+    "text": "Cada diez (10) años, en sincronía con el período del Plan Decenal de Salud, el Gobierno Nacional preparará y formulará el Plan Maestro de Inversiones en Infraestructura y Dotación en Salud (PMIDS) con la participación de las secretarías de salud departamentales y distritales, o quien haga sus veces, proponiendo dentro de los doce ( 12) meses iniciales de gobierno",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Prepares the ten-year Master Plan of Health Infrastructure and Equipment Investments",
+      "scope": "national",
+      "boundary": "with participation of departmental and district health secretariats"
+     }
+    ]
+   },
+   {
+    "text": "Las secretarías de salud departamentales y distritales, o quien haga sus veces, deberán presentar cada cuatro (4) años los Planes de Inversión dentro de los seis (6) primeros meses, en concordancia con el periodo de gobierno",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "secretarías de salud departamentales y distritales",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Present investment plans every four years within the first six months",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio de Salud y Protección Social y las entidades territoriales harán el seguimiento sobre los mismos",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follows up the infrastructure investment plans",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follow up the infrastructure investment plans",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los municipios en el marco de sus competencias en prestación de servicios presentarán sus proyectos a los departamentos, que deberán incluirlos en sus Planes de Inversiones de Infraestructura y dotación de la entidad territorial como capítulo independiente.",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Present health infrastructure projects to the department",
+      "scope": "municipal",
+      "boundary": null
+     },
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Include municipal projects as a separate chapter of its investment plan",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "municipios",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6067,
+  "excerpts": [
+   {
+    "text": "La información utilizada para la distribución de recursos en materia de población urbana y rural, deberá ser suministrada por el Departamento Administrativo Nacional de Estadísticas, DANE.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Administrativo Nacional de Estadística",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Supplies urban and rural population data for resource distribution",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La información sobre la población identificada por el Sistema de Identificación de Beneficiarios de Programas Sociales que determine el Conpes*, será consolidada y suministrada por el Departamento Nacional de Planeación.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Consolidates and supplies data on the population identified by the beneficiary system",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La información sobre la extensión de departamentos, distritos y municipios será proporcionada por el Instituto Geográfico Agustín Codazzi, IGAC.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Geográfico Agustín Codazzi",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Supplies the land area of departments, districts and municipalities",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El factor de ajuste que pondera los servicios no incluidos en el Plan Obligatorio de Salud Subsidiado será definido conjuntamente por el Departamento Nacional de Planeación y el Ministerio de Salud.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Defines jointly the adjustment factor for services outside the subsidised plan",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Salud",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Defines jointly the adjustment factor for services outside the subsidised plan",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6068,
+  "excerpts": [
+   {
+    "text": "La atención inicial de urgencias debe ser prestada en forma obligatoria por todas las entidades públicas y privadas que presten servicios de salud a todas las personas.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Guarantee initial emergency care to all persons",
+     "type": "coverage",
+     "path": "health_services",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "all persons",
+       "definition_term": null,
+       "gender": "all"
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Health sector provisions of Law 715 (SGP health share), outside the listed paths. Obligation falls on public and private providers; private actors get no responsibility row."
+   },
+   {
+    "text": "La atención de urgencias en estas condiciones no constituye hecho cumplido para efectos presupuestales y deberá cancelarse máximo en los tres (3) meses siguientes a la radicación de la factura de cobro.",
+    "forces": [
+     "assigns_money",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "time",
+      "description": "Emergency care invoices paid within three months",
+      "amount": 3,
+      "unit": "months",
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6069,
+  "excerpts": [
+   {
+    "text": "La Superintendencia Nacional de Salud tendrá como competencia realizar la inspección, vigilancia y control del cumplimiento de las normas constitucionales y legales del sector salud y de los recursos del mismo.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Superintendencia Nacional de Salud",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Inspects, oversees and controls compliance with health sector norms and resources",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los procesos de liquidación de las instituciones prestadoras de servicios de salud, IPS, privadas serán de competencia de la Superintendencia de Sociedades",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Superintendencia de Sociedades",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Handles liquidation of private health providers",
+      "scope": "national",
+      "boundary": "except non-profit entities that did not manage public resources"
+     }
+    ]
+   },
+   {
+    "text": "La Superintendencia Nacional de Salud ejercerá la intervención forzosa administrativa para administrar o liquidar las entidades vigiladas que cumplan funciones de explotación u operación de monopolios rentísticos, cedidos al sector salud, Empresas Promotoras de Salud e Instituciones Prestadoras de Salud de cualquier naturaleza, así como para intervenir técnica y administrativamente las direcciones territoriales de salud, en los términos de la ley y los reglamentos.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Superintendencia Nacional de Salud",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercises forced administrative intervention over supervised entities and territorial health directorates",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Superintendencia Nacional de Salud",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "direcciones territoriales de salud",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "Sin perjuicio de la responsabilidad fiscal, disciplinaria y penal, la Superintendencia Nacional de Salud, en ejercicio de sus atribuciones y competencias, y previa solicitud de explicaciones, impondrá a los representantes legales de los departamentos, distritos y municipios, directores de salud, jefes de presupuesto, tesoreros y demás funcionarios responsables de la administración y manejo de los recursos sector salud en las entidades territoriales, multas hasta de 2.000 salarios mínimos legales mensuales vigentes a la fecha de la expedición del acto administrativo, a favor del Fondo de Solidaridad y Garantía, por incumplimiento de las instrucciones y órdenes impartidas por la Superintendencia, así como por la violación de la normatividad vigente sobre la prestación del servicio público de salud y el Sistema General de Seguridad Social en Salud.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Superintendencia Nacional de Salud",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Fines territorial officials up to 2,000 minimum wages for breaching its orders or health norms",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6070,
+  "excerpts": [
+   {
+    "text": "Durante este período, los departamentos, distritos y municipios deberán preparar, consolidar y enviar al Ministerio de Salud, la información relacionada con todas las modalidades de prestación del servicio de salud en su jurisdicción y la información adicional que se requiera.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos, distritos y municipios",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Prepare and send information on all health service modalities",
+      "scope": "departmental",
+      "boundary": "during the transition period"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos, distritos y municipios",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Ministerio de Salud",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6071,
+  "excerpts": [
+   {
+    "text": "Para el año 2002, los recursos producto del crecimiento adicional a la inflación, del Sistema General de Participaciones en Salud, serán destinados a financiar la nueva afiliación de la población pobre mediante subsidios a la demanda, aplicando el criterio de equidad, entendido como un indicador que pondera el déficit de cobertura del Régimen Subsidiado de la entidad territorial y su proporción de población por atender a nivel nacional, siempre que los recursos destinados a la prestación de los servicios de salud a la población pobre en lo no cubierto con subsidios a la demanda, mantengan el mismo monto de la vigencia anterior, incrementado en la inflación causada.",
+    "forces": [
+     "assigns_money",
+     "defines"
+    ],
+    "definition": {
+     "term": "criterio de equidad",
+     "meaning": "An indicator weighting the entity's subsidised-regime coverage deficit and its share of the national population to be served."
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "2002 real growth of SGP health for new subsidised enrolment of the poor",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Después del período de transición, el Sistema General de Seguridad Social en Salud deberá recuperar la meta de lograr aseguramiento universal de la población. El Consejo Nacional de Seguridad Social en Salud deberá definir, antes de diciembre del año 2003, el plan de generación y reasignación de recursos para lograrlo.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "objective": {
+     "statement": "Achieve universal health insurance of the population after the transition",
+     "type": "coverage",
+     "path": "health_services",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "whole population",
+       "definition_term": null,
+       "gender": "all"
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Consejo Nacional de Seguridad Social en Salud",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Defines before December 2003 the plan to generate and reallocate resources for universal coverage",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Health sector provisions of Law 715 (SGP health share), outside the listed paths."
+   }
+  ]
+ },
+ {
+  "provision_id": 6074,
+  "excerpts": [
+   {
+    "text": "Durante el período de transición se entiende como población por atender urbana y rural la población total menos la población asegurada en los regímenes contributivo, subsidiado o excepcionales.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "población por atender urbana y rural (transición)",
+     "meaning": "Total population minus the population insured in the contributory, subsidised or exceptional regimes."
+    }
+   },
+   {
+    "text": "Se entiende por dispersión poblacional el resultado de dividir la extensión en kilómetros cuadrados de cada distrito o municipio entre la población urbana y rural del mismo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "dispersión poblacional",
+     "meaning": "Square kilometres of the district or municipality divided by its urban and rural population."
+    }
+   },
+   {
+    "text": "Durante el período de transición los municipios deberán identificar la población pobre y vulnerable afiliada y no afiliada al Sistema General de Seguridad Social en Salud, a través de la metodología definida por el Conpes*, financiada con recursos de la Nación.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National financing of the identification of the poor and vulnerable population",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Identify the poor and vulnerable population, affiliated or not, using the Conpes methodology",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6076,
+  "excerpts": [
+   {
+    "text": "73.2. Asesorar y prestar asistencia técnica a las entidades territoriales.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Advises and gives technical assistance to territorial entities",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "73.3. Distribuir los recursos del Sistema General de Participaciones y ejercer las labores de seguimiento y evaluación del mismo.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distributes SGP resources and monitors and evaluates them",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "73.4. Ejercer el seguimiento y la evaluación de los planes, programas y proyectos desarrollados por las entidades territoriales con los recursos del Sistema General de Participaciones y publicar los resultados obtenidos para facilitar el control social.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitors and evaluates SGP-funded territorial plans and publishes results for social control",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "73.5. Intervenir en los términos señalados en la ley a las entidades territoriales.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Intervenes territorial entities as the law provides",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "73.8. Dictar las normas científicas, técnicas y administrativas para la organización y prestación de los servicios que son responsabilidad del Estado.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Issues scientific, technical and administrative norms for state services",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6077,
+  "excerpts": [
+   {
+    "text": "Los Departamentos son promotores del desarrollo económico y social dentro de su territorio y ejercen funciones administrativas, de coordinación, de complementariedad de la acción municipal, de intermediación entre la Nación y los Municipios y de prestación de los servicios.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "departamento (función)",
+     "meaning": "Promoter of economic and social development in its territory, with administrative, coordination, complementarity, Nation-municipality intermediation and service functions."
+    }
+   },
+   {
+    "text": "74.2. Promover, financiar o cofinanciar proyectos nacionales, departamentales o municipales de interés departamental.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Promotes, finances or cofinances projects of departmental interest",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "74.5. Asesorar y prestar asistencia técnica, administrativa y financiera a los Municipios y a las instituciones de prestación de servicios para el ejercicio de las competencias asignadas por la ley, cuando a ello haya lugar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Gives technical, administrative and financial assistance to municipalities and service institutions",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "74.6. Realizar el seguimiento y la evaluación de la acción de los municipios y de la prestación de los servicios a cargo de estos e informar los resultados de la evaluación y seguimiento a la Nación, autoridades locales y a la comunidad.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitors and evaluates municipal action and services and reports the results",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     },
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Nación",
+      "to_kind": "presidency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "74.11. Organizar sistemas de coordinación de las entidades prestadoras de servicios públicos y promover, cuando razones técnicas y económicas lo aconsejen, la organización de asociaciones de municipios para la prestación de servicios públicos, o la celebración de convenios para el mismo efecto.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Organises coordination of public service providers and promotes associations of municipalities",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6078,
+  "excerpts": [
+   {
+    "text": "Los distritos tendrán las mismas competencias que los municipios y departamentos, excepto aquellas que correspondan a la función de intermediación con los municipios y la Nación.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Hold municipal and departmental competences in other sectors except intermediation",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ }
+]

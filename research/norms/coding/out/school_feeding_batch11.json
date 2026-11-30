@@ -1,0 +1,808 @@
+[
+ {
+  "provision_id": 13681,
+  "excerpts": [
+   {
+    "text": "Los equipos y utensilios empleados en los restaurantes y establecimientos gastronómicos, deben cumplir con las condiciones establecidas en el Capítulo II de la presente resolución.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "equipment and utensils of restaurants",
+     "meaning": "Equipment and utensils used in restaurants and food establishments must meet the conditions of Chapter II of the resolution."
+    },
+    "objective": {
+     "statement": "Equipment and utensils in restaurants and food establishments meet the sanitary conditions of Chapter II",
+     "type": "definitions",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13682,
+  "excerpts": [
+   {
+    "text": "Las operaciones de preparación y servido de los alimentos cumplirán con los siguientes requisitos:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "requirements for preparing and serving food",
+     "meaning": "Food preparation and serving operations must meet ten listed hygiene requirements: clean reception and storage, washing with potable water, disinfection of produce, separate refrigerated storage of perishables, no money handling by food staff, protected display, serving with utensils, washing and disinfection of utensils, and disposable utensils where water or equipment is insufficient."
+    },
+    "objective": {
+     "statement": "Food preparation and serving operations comply with hygiene requirements",
+     "type": "definitions",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Las hortalizas y frutas que se consuman deben someterse a lavado y desinfección con sustancias autorizadas por el Ministerio de Salud y Protección Social.",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Authorises the substances used to wash and disinfect fruits and vegetables",
+      "scope": "fruits and vegetables consumed in restaurants and food establishments",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13683,
+  "excerpts": [
+   {
+    "text": "El propietario, la administración del establecimiento y el personal que labore como manipulador de alimentos, serán responsables de la inocuidad y la protección de los alimentos preparados y expendidos al consumidor.",
+    "forces": [
+     "assigns_responsible",
+     "defines"
+    ],
+    "definition": {
+     "term": "responsibility for food safety in establishments",
+     "meaning": "The owner, the management and the food-handling staff of the establishment are responsible for the safety and protection of food prepared and sold to the consumer."
+    },
+    "note": "Responsibles are private actors (owner, management, food handlers); no state kind fits, so no responsibility row."
+   },
+   {
+    "text": "Los manipuladores de alimentos de los restaurantes y establecimientos gastronómicos deben recibir capacitación sobre manipulación higiénica de alimentos, a través de cursos a cargo de la autoridad local de salud, de la misma empresa o por personas naturales o jurídicas.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridad local de salud",
+      "kind": "agency",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Delivers courses on hygienic food handling for food handlers of restaurants and food establishments",
+      "scope": null,
+      "boundary": "Shared option: courses may also be given by the company itself or by natural or legal persons"
+     }
+    ],
+    "objective": {
+     "statement": "Food handlers in restaurants and food establishments are trained in hygienic food handling",
+     "type": "processes",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "food handlers in restaurants and food establishments",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "La autoridad sanitaria competente en cumplimiento de sus actividades de inspección, vigilancia y control verificará el cumplimiento de la capacitación para los manipuladores de alimentos a que se refiere este artículo.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridad sanitaria competente",
+      "kind": "agency",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Verifies, in its inspection, surveillance and control activities, that food handlers received the required training",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13686,
+  "excerpts": [
+   {
+    "text": "Todo alimento que se expenda directamente al consumidor deberá obtener, de acuerdo con el riesgo en salud pública y a los requisitos establecidos en la presente resolución, la correspondiente Notificación Sanitaria (NSA), Permiso Sanitario (PSA) o Registro Sanitario (RSA), expedido por el Instituto Nacional de Vigilancia de Medicamentos y Alimentos (Invima) quien asignará la nomenclatura de identificación del producto: NSA, PSA o RSA, para su vigilancia y control sanitario.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls",
+     "defines"
+    ],
+    "definition": {
+     "term": "sanitary notification, permit or registration (NSA, PSA, RSA)",
+     "meaning": "Every food sold directly to the consumer must obtain, according to its public-health risk, a sanitary notification, permit or registration issued by Invima, which assigns the product identification code for sanitary surveillance and control."
+    },
+    "responsibilities": [
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Issues the NSA, PSA or RSA and assigns the product identification nomenclature for sanitary surveillance and control",
+      "scope": "every food sold directly to the consumer",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los siguientes productos alimenticios no requerirán NSA, PSA o RSA:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "foods exempt from NSA, PSA or RSA",
+     "meaning": "Unprocessed natural foods, unprocessed raw refrigerated or frozen animal foods, foods and raw materials for exclusive use of industry and the gastronomic sector, and foods produced or imported to the San Andrés free port for local consumption (governed by Ley 915 de 2004)."
+    }
+   },
+   {
+    "text": "Para dichos trámites, el Invima definirá los procedimientos correspondientes.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Defines the procedures for issuing, renewing and modifying NSA, PSA and RSA, which are processed automatically with later document review",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13687,
+  "excerpts": [
+   {
+    "text": "Los requisitos para expedir el Registro o Permiso Sanitario son:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "requirements for a sanitary registration or permit",
+     "meaning": "For national foods: an Invima application form signed by the legal representative, owner or attorney, and a technical data sheet in the Invima format; for imported foods additionally a free-sale certificate from the country of origin and the manufacturer's authorisation to the importer."
+    }
+   },
+   {
+    "text": "Formato de solicitud que establezca el Invima",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Establishes the application form and the technical data sheet format for sanitary registrations and permits",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13688,
+  "excerpts": [
+   {
+    "text": "El Registro Sanitario tendrá una vigencia de cinco (5) años y podrá ser renovado sucesivamente por períodos iguales.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "validity of the sanitary registration",
+     "meaning": "Five years, renewable for equal periods; renewal must be requested by the holder three months before expiry."
+    },
+    "objective": {
+     "statement": "Sanitary registrations are valid five years and renewed on time",
+     "type": "times_and_deadlines",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "El Permiso Sanitario tendrá una vigencia de siete (7) años y podrá ser renovado sucesivamente por períodos iguales.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "validity of the sanitary permit",
+     "meaning": "Seven years, renewable for equal periods; renewal must be requested by the holder three months before expiry."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13689,
+  "excerpts": [
+   {
+    "text": "Los requisitos para la expedición de la Notificación Sanitaria son:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "requirements for a sanitary notification",
+     "meaning": "For national foods: an Invima notification form signed by the legal representative, owner or attorney, and a technical data sheet; for imported foods additionally a free-sale certificate, the manufacturer's authorisation to the importer and, where the manufacturer is a third party, the owner's authorisation and proof of the commercial relation."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13690,
+  "excerpts": [
+   {
+    "text": "La Notificación Sanitaria tendrá una vigencia de diez (10) años y podrá ser renovada sucesivamente por períodos iguales.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "validity of the sanitary notification",
+     "meaning": "Ten years, renewable for equal periods; renewal must be requested by the holder three months before expiry."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13691,
+  "excerpts": [
+   {
+    "text": "Se podrán amparar alimentos bajo un mismo Registro, Permiso o Notificación Sanitaria, en los siguientes casos:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "one sanitary registration for several products",
+     "meaning": "Several foods may be covered by one registration, permit or notification when they are the same food by different manufacturers under one brand, the same food under different brands of one holder-manufacturer, foods differing only in secondary ingredients, the same product in different presentations, or plant foods of the same name in different varieties."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13692,
+  "excerpts": [
+   {
+    "text": "Cualquier cambio en el Registro, Permiso o Notificación Sanitaria deberá reportarse ante el Invima, quien lo tramitará, conforme al procedimiento que para tal fin tenga implementado.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Processes any change to a sanitary registration, permit or notification under its own procedure",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13693,
+  "excerpts": [
+   {
+    "text": "El Instituto Nacional de Vigilancia de Medicamentos y Alimentos – Invima, expedirá los registros, permisos y notificaciones sanitarias para los alimentos, así como la renovación y/o modificación a los mismos.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Issues, renews and modifies sanitary registrations, permits and notifications for foods",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "El Invima podrá delegar las competencias a que refiere este artículo en las entidades territoriales, previa verificación de su idoneidad técnica, científica y administrativa, sin perjuicio de que pueda reasumir estas funciones.",
+    "forces": [
+     "removes_or_reassigns"
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "delegates_to"
+     }
+    ],
+    "note": "Delegation is optional and conditioned on verifying technical, scientific and administrative capacity; Invima may take the functions back."
+   }
+  ]
+ },
+ {
+  "provision_id": 13695,
+  "excerpts": [
+   {
+    "text": "Los registros, permisos y notificaciones sanitarias de alimentos se concederán para:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "modalities of sanitary registrations, permits and notifications",
+     "meaning": "They are granted to manufacture and sell; manufacture, package and sell; package and sell; import and sell; or import, package and sell."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13696,
+  "excerpts": [
+   {
+    "text": "Los alimentos importados deberán cumplir con las normas y reglamentos sanitarios expedidos por el Ministerio de Salud y Protección Social.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "sanitary rules for imported foods",
+     "meaning": "Imported foods must comply with the sanitary rules issued by the Ministerio de Salud y Protección Social."
+    }
+   },
+   {
+    "text": "El Instituto Nacional de Vigilancia de Medicamentos y Alimentos (Invima), podrá aplicar las normas del Codex Alimentarius, en el evento en que no exista una normativa nacional específica para un producto importado.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "May apply Codex Alimentarius standards to an imported product lacking a specific national rule",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13697,
+  "excerpts": [
+   {
+    "text": "El titular del registro, notificación o permiso sanitario, deberá cumplir en todo momento con la reglamentación sanitaria vigente, las condiciones de producción y el aseguramiento de control de calidad exigida, presupuestos bajo los cuales se concede el registro, permiso o notificación sanitaria.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "obligations of the holder of a sanitary registration",
+     "meaning": "The holder must comply at all times with sanitary rules, production conditions and quality-control assurance; liability for any breach extends to the manufacturer, distributor and importer when they are not holders."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13698,
+  "excerpts": [
+   {
+    "text": "El Invima podrá ordenar en cualquier momento la revisión de un alimento amparado con registro, permiso o notificación sanitaria, con el fin de:",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Orders at any time the review of a food covered by a registration, permit or notification, to check compliance, update specifications and adopt sanitary measures when an ingredient endangers consumers' health",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13699,
+  "excerpts": [
+   {
+    "text": "Mediante acto motivado y previo concepto de la Sala Especializada de Alimentos de la Comisión Revisora, se ordenará la revisión de oficio del registro, permiso o notificación sanitaria del alimento.",
+    "forces": [
+     "sets_route",
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Sala Especializada de Alimentos de la Comisión Revisora",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Issues the prior opinion required before an ex officio review of a food's sanitary registration is ordered",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Sala Especializada de Alimentos de la Comisión Revisora",
+      "from_kind": "committee",
+      "from_level": "national",
+      "to_entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "Relation from the committee to Invima: its prior opinion conditions Invima's review order; the text does not name the parent entity."
+   },
+   {
+    "text": "el Invima adoptará la decisión pertinente mediante resolución motivada",
+    "forces": [
+     "sets_route",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Decides the review by reasoned resolution after the studies, analyses and expert opinions; only reposición appeal is allowed",
+      "scope": null,
+      "boundary": "Interested parties have ten working days to present studies and adjustments"
+     }
+    ]
+   },
+   {
+    "text": "Si de la revisión se desprende que pudieran existir conductas violatorias de las normas sanitarias, el Invima procederá a adoptar las medidas y a iniciar los procesos sancionatorios que correspondan",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Adopts measures and opens sanctioning proceedings when the review reveals breaches of sanitary rules, and notifies other authorities",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13700,
+  "excerpts": [
+   {
+    "text": "las personas naturales y/o jurídicas propietarias de establecimientos en funcionamiento y dedicados a las actividades dispuestas en el presente reglamento, deberán inscribirse ante la autoridad sanitaria competente, conforme al procedimiento que establezcan dichas entidades.",
+    "forces": [
+     "sets_route",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridad sanitaria competente",
+      "kind": "agency",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Establishes the procedure for and receives the registration of establishments covered by the resolution, and is informed of changes of ownership, location or closure",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "All operating food establishments are registered with the competent sanitary authority from the sixth month after publication",
+     "type": "times_and_deadlines",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13701,
+  "excerpts": [
+   {
+    "text": "se realizarán de acuerdo con el Modelo de Inspección, Vigilancia y Control que establezca el Ministerio de Salud y Protección Social.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Establishes the Inspection, Surveillance and Control Model for establishments that handle food for human consumption and raw materials",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Las acciones de inspección, vigilancia y control de alimentos que ejerzan las autoridades sanitarias competentes",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridades sanitarias competentes",
+      "kind": "agency",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Carry out inspection, surveillance and control of food, without prejudice to specific regulations for particular foods",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13703,
+  "excerpts": [
+   {
+    "text": "Las autoridades sanitarias podrán adoptar medidas de seguridad e imponer las sanciones correspondientes, de conformidad con lo establecido en la Ley 09 de 1979, siguiendo el procedimiento contemplado en la Ley 1437 de 2011",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridades sanitarias",
+      "kind": "agency",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Adopt security measures and impose sanctions under Ley 09 de 1979 following the procedure of Ley 1437 de 2011",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13704,
+  "excerpts": [
+   {
+    "text": "Hasta por un plazo de doce (12) meses contados a partir de la fecha de publicación de la presente resolución, los alimentos que se comercialicen en el territorio nacional, seguirán cumpliendo los requisitos sanitarios establecidos en el Decreto 3075 de 1997.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "transitional sanitary regime",
+     "meaning": "For up to twelve months after publication, foods sold in the country keep complying with Decreto 3075 de 1997; registrations already issued keep their validity and must meet the new requirements at renewal."
+    },
+    "objective": {
+     "statement": "Food marketed nationally transitions to the new sanitary requirements within twelve months",
+     "type": "times_and_deadlines",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14442,
+  "excerpts": [
+   {
+    "text": "asignaciones especiales para Alimentación Escolar, municipios ribereños del río Magdalena y",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Eleven twelfths of the 2014 Sistema General de Participaciones special allocation for school feeding, distributed for approval by Conpes Social",
+      "amount": null,
+      "unit": null
+     }
+    ]
+   },
+   {
+    "text": "El monto total distribuido en este documento a sciende a $10.177.959 millones. En consecuencia,",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Total SGP resources distributed in the document (eleven twelfths of 2014 for health, water and sanitation, general purpose and special allocations)",
+      "amount": 10177959,
+      "unit": "millions COP"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14443,
+  "excerpts": [
+   {
+    "text": "Saneamiento Básico, $2.917.634 millones a para Propósito General, y $288.200 millones de",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP special allocations distributed (school feeding, Magdalena riverside municipalities and indigenous reserves), eleven twelfths of 2014",
+      "amount": 288200,
+      "unit": "millions COP"
+     }
+    ]
+   },
+   {
+    "text": "planes serán viabilizados por los Ministerios de Hacienda y Crédito Público , y de Salud y",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Approves (viabiliza), with the health ministry, the territorial health financial plans in the first half of the year",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Approves (viabiliza), with the finance ministry, the territorial health financial plans in the first half of the year",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14444,
+  "excerpts": [
+   {
+    "text": "Con base en ello, el Ministerio de Hacienda y Crédito Público es la entidad encargada",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Calculates the SGP amount each year and incorporates it in the Presupuesto General de la Nación",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "2.2. Alimentación Escolar (0,5%) 131.000 11.909 142.909",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP 2014 special allocation for school feeding (0.5% of SGP): eleven twelfths 131,000; projected last twelfth 11,909; twelve twelfths 142,909",
+      "amount": 131000,
+      "unit": "millions COP"
+     }
+    ],
+    "objective": {
+     "statement": "Finance school feeding with 0.5% of the SGP in 2014",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2014,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ }
+]

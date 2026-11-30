@@ -1,0 +1,1723 @@
+[
+ {
+  "provision_id": 6190,
+  "excerpts": [
+   {
+    "text": "El giro de las transferencias establecido en el último inciso del artículo 17 de la Ley 715 del 21 de diciembre de 2001, deberá efectuarse en los diez (10) últimos días del mes al que corresponde la transferencia, y las entidades territoriales pagarán dentro de los dos (2) días siguientes a la transferencia de la Nación.",
+    "forces": [
+     "sets_route",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "SGP education transfers are paid in the last ten days of the month and territorial entities pay within two days",
+     "type": "times_and_deadlines",
+     "path": "education_financing",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Pay within two days of the Nation's transfer",
+      "scope": null,
+      "boundary": "Two days after the transfer"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6192,
+  "excerpts": [
+   {
+    "text": "Los Departamentos, Distritos y Municipios certificados, prestarán el servicio público de la educación a través del Sistema Educativo Oficial.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamentos, Distritos y Municipios certificados",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Provide public education through the official education system",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Solamente en donde se demuestre insuficiencia o limitaciones en las instituciones educativas del Sistema Educativo Oficial podrá contratarse la prestación del servicio educativo con entidades sin ánimo de lucro, estatales o entidades educativas particulares cuando no sean suficientes las anteriores, que cuenten con una reconocida trayectoria e idoneidad,",
+    "forces": [
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "Education service is contracted with non-state providers only where the official system is insufficient",
+     "type": "processes",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "El valor de la prestación del servicio financiado con recursos del sistema general de participaciones no puede ser superior a la asignación por estudiante, definido por la Nación. Cuando el valor sea superior, el excedente se pagará con recursos propios de la entidad territorial, con las restricciones señaladas en la presente ley.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Contracted education financed by the SGP does not exceed the per-student allocation; any excess is paid with own resources",
+     "type": "financing_criteria",
+     "path": "education_financing",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP per-student allocation as the ceiling for contracted education; excess paid with own resources of the territorial entity",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6193,
+  "excerpts": [
+   {
+    "text": "El Gobierno Nacional determinará el porcentaje de las transferencias para prestación del servicio que se podrá destinar a financiar el personal administrativo de la educación. Dicho porcentaje debe garantizar el costo de la planta administrativa aprobada a la entidad territorial a 30 de noviembre de 2007; lo que supere el porcentaje señalado deberá ser asumido por la entidad territorial con sus recursos propios.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "A set share of SGP education transfers finances administrative staff, guaranteeing the plant approved at 30 November 2007",
+     "type": "financing_criteria",
+     "path": "education_financing",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Share of SGP education transfers for administrative staff of education",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Determine the share of education transfers for administrative staff",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Assume with own resources any cost above the set share",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6196,
+  "excerpts": [
+   {
+    "text": "se entenderá que la Nación los gira una vez los distribuya y deposite en las cuentas maestras abiertas para este propósito, por cuenta de las entidades del nivel territorial,",
+    "forces": [
+     "assigns_money",
+     "sets_route"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Employer social security contributions deposited in master accounts on behalf of territorial entities",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "to_entity": "entidades territoriales",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "En todo caso el representante legal de la entidad beneficiaria del giro de los aportes patronales y los funcionarios responsables del manejo y preparación de la información y disposición y giro de los recursos a la respectiva cuenta maestra en dicha entidad, incurrirán en falta gravísima como lo señala el numeral 28 del artículo 48 del Código Unico Disciplinario.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "note": "The sanctioning authority is not named; the sanction is a disciplinary offence."
+   },
+   {
+    "text": "La forma, el plazo y la oportunidad en que deban cumplirse las obligaciones previstas en el presente parágrafo por parte de las diferentes entidades intervinientes, será determinado por reglamento del Gobierno Nacional.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Regulate the form, term and timing of the employer contribution obligations",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6198,
+  "excerpts": [
+   {
+    "text": "Los recursos del Sistema General de Participaciones girados a los departamentos del Vichada, Guainía, Vaupés y Guaviare, con sus respectivos municipios, destinados a prestar servicios de salud de primer nivel y prevención en salud, serán contratados por ellos exclusivamente con la red hospitalaria pública existente en el lugar,",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos del Vichada, Guainía, Vaupés y Guaviare y sus municipios",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Contract first-level health services financed by the SGP exclusively with the local public hospital network",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio de la Protección Social podrá diseñar planes de seguimiento para el cumplimiento de esta norma.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de la Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Design monitoring plans for compliance with the contracting rule",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14230,
+  "excerpts": [
+   {
+    "text": "2.3. Alimentación Escolar 0,50% 87.732 80.421 76.223 4.198 7.311",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special SGP allocation for school feeding 2007 (0.5% of the SGP; COP 87,732 million for twelve twelfths)",
+      "amount": 87732,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14252,
+  "excerpts": [
+   {
+    "text": "6. SGP 2008 más $ adicionales educación (3+5) 19.265.942",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Total SGP 2008 including additional education resources",
+      "amount": 19265942,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "Adicionalmente, el Ministerio de Hacienda y Crédito Público mediante oficio radicado",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify to DNP the incorporation in the 2008 budget of the GDP growth surplus",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Hacienda y Crédito Público",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Departamento Nacional de Planeación",
+      "to_kind": "administrative_department",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14253,
+  "excerpts": [
+   {
+    "text": "conformidad con el artículo 15 transitorio de la Ley 1176 de 2007, se distribuirán conforme a la",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "COP 270,240 million from 2006 GDP growth above 4% for education and integral early-childhood care",
+      "amount": 270240,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "2001, corresponde al Departamento Nacional de Pl aneación realizar la distribución del Sistema\nGeneral de Participaciones, la cual deberá ser aprobada por el Conpes para la Política Social.",
+    "forces": [
+     "assigns_responsible",
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distribute the SGP",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Conpes para la Política Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Approve the SGP distribution",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Conpes para la Política Social",
+      "from_kind": "committee",
+      "from_level": "national",
+      "to_entity": "Departamento Nacional de Planeación",
+      "to_kind": "administrative_department",
+      "to_level": "national",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "río Magdalena, 0,5% para programas de alimentación escolar y 2,9% para el Fondo de Pensiones",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "0.5% of the SGP for school feeding programmes",
+      "amount": 0.5,
+      "unit": "percent of SGP",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "artículo 2 de la Ley 1176 de 2007, así: 58,5% para educación, 24,5% para salud, 5,4% para agua",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "58.5% of the sectoral SGP for education",
+      "amount": 58.5,
+      "unit": "percent",
+      "from_entity": null,
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14254,
+  "excerpts": [
+   {
+    "text": "7. Alimentación Escolar 95.189 87.257 87.257 - 7.932",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special SGP school feeding allocation 2008 (twelve twelfths)",
+      "amount": 95189,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "educación se distribuyen de acuerdo con los crit erios de i) población atendida; ii) población por",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP education share distributed by population served, population to be served in efficient conditions and equity",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "asegura que la educación pública esté realmente al se rvicio de los niños y jóvenes, bajo criterios",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Public education serves children and young people under criteria of equity, efficiency and fiscal sustainability",
+     "type": "financing_criteria",
+     "path": "education_financing",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "children and young people",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14287,
+  "excerpts": [
+   {
+    "text": "* Para los años 2008 y 2009 la eficiencia se entenderá como el incentivo a la entidad territorial que conserve o aumente de una vigencia a otra la inversión en alimentación escolar con todas las fuentes de inversión",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "eficiencia (2008-2009)",
+     "meaning": "Incentive to the territorial entity that keeps or increases school feeding investment from all sources except the SGP special allocation"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14288,
+  "excerpts": [
+   {
+    "text": "escolar en el año 2008 ascienden a $95.189 millones, de los cuales $87.257 millones",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding resources for districts and municipalities in 2008",
+      "amount": 95189,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "9 95% por el criterio de equidad ($82.894 mill ones), distribuidos así: 80% de acuerdo con",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "95% of the 2008 school feeding allocation is distributed by equity: 80% by enrolment weighted by NBI and 20% by enrolment expanded by dispersion",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2008,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "95% of the 2008 school feeding allocation by equity",
+      "amount": 82894,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Ministerio de Educación Nacional, ponderada por el Índice de Necesidades Básicas",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify the previous year's enrolment used to distribute school feeding resources",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Finalmente, este Conpes realiza un ajuste a la distribución de doce doceavas 2007 y los",
+    "forces": [
+     "assigns_money",
+     "removes_or_reassigns"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Adjustment of the 2007 twelve-twelfths and growth resources of the school feeding allocation",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "ribera de cada municipio, según la certificació n del Instituto Geográfico Agustín Codazzi -",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Geográfico Agustín Codazzi",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify to DNP the riverbank length of each Magdalena riverside municipality",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14289,
+  "excerpts": [
+   {
+    "text": "redistribución anteriormente señalada será gi rado a cada entidad territorial con cargo a los",
+    "forces": [
+     "assigns_money",
+     "removes_or_reassigns"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding 2007 differential paid from resources allocated in 2007 to Belén de Bajirá and not transferred after its creation was annulled",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "1. Aprobar la distribución territorial y sectorial del Sistema General de Participaciones de",
+    "forces": [
+     "committee_with_responsibilities",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Conpes para la Política Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Approve the territorial and sectoral distribution of the 2008 SGP",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "2. Solicitar a la Dirección de Desarrollo Territo rial Sostenible del Departamento Nacional",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección de Desarrollo Territorial Sostenible",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": "Departamento Nacional de Planeación",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Communicate to departments, districts, municipalities and indigenous reserves the amounts of their SGP participations",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Dirección de Desarrollo Territorial Sostenible",
+      "from_kind": "administrative_department",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "3. Solicitar al Ministerio de H acienda y Crédito Público realizar los gi ros correspondientes",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Make the SGP transfers approved in the document",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "a) Expedir las certificaciones de giro de acuerdo con las as ignaciones previstas en este",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Issue the transfer certifications for the allocations in the document",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14302,
+  "excerpts": [
+   {
+    "text": "acceso al financiamiento para los pequeños productores sigue siendo restringido por la poca",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Small agricultural producers have restricted access to financing",
+     "explanation": "Few bank guarantees, high dispersion and small size of rural plots, and limited management of climate, sanitary and price risks",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": null,
+     "responsible_kind": null,
+     "responsible_level": null
+    },
+    "note": "Food and nutrition security policy (CONPES 113 of 2008), read as the food_safety path."
+   },
+   {
+    "text": "El país en general tiene un rezago importa nte en el nivel de rendimientos de la",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Colombia lags in yields of basic food-basket production (maize, milk, potato)",
+     "explanation": "Production systems have not been adjusted and technological innovation is inefficient",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": null,
+     "responsible_kind": null,
+     "responsible_level": null
+    }
+   },
+   {
+    "text": "La vulnerabilidad en la oferta del sector ag ropecuario frente a eventos de variabilidad",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "Agricultural food supply is vulnerable to climate variability",
+     "explanation": "Low crop technification, environmental degradation, uncontrolled expansion of the agricultural frontier and lack of a land-use policy",
+     "consequences": "Greater likelihood of disasters and risk to food security",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": null,
+     "responsible_kind": null,
+     "responsible_level": null
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14318,
+  "excerpts": [
+   {
+    "text": "Así mismo, las entidades territoriales fome ntarán la creación de redes de seguridad",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Territorial food security networks influence access to and prices of food",
+     "type": "intervention_instruments",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Foster the creation of food and nutrition security networks",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Food and nutrition security policy (CONPES 113 of 2008), read as the food_safety path."
+   },
+   {
+    "text": "demanda. De igual manera, las redes deberán tene r en cuenta los programas de alimentación y",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Food security networks take into account the State's food and nutrition programmes",
+     "type": "processes",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Food and nutrition security policy (CONPES 113 of 2008), read as the food_safety path."
+   },
+   {
+    "text": "Busca facilitar a la población con mayor vulnerabilidad el acceso a los factores",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "The most vulnerable population gains access to productive factors",
+     "type": "coverage",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "most vulnerable population",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "note": "Food and nutrition security policy (CONPES 113 of 2008), read as the food_safety path."
+   },
+   {
+    "text": "Se definen como factores productivos: capital (recursos naturales -tierra, agua- y recursos",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "factores productivos",
+     "meaning": "Capital (natural resources such as land and water, and financial resources), labour and knowledge (training and technical assistance)"
+    }
+   },
+   {
+    "text": "Se encamina a la protección de la canasta bá sica, mediante la creación de las condiciones",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Protect the basic food basket through fair competition, lower indirect taxes on food and consumer information",
+     "type": "intervention_instruments",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Food and nutrition security policy (CONPES 113 of 2008), read as the food_safety path."
+   },
+   {
+    "text": "De otra parte promueve el fortalecimiento y adecuación de los programas de asistencia",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Strengthen food assistance programmes by linking them to local supply chains, territorial food banks and community initiatives",
+     "type": "intervention_instruments",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Food and nutrition security policy (CONPES 113 of 2008), read as the food_safety path."
+   }
+  ]
+ },
+ {
+  "provision_id": 14322,
+  "excerpts": [
+   {
+    "text": "reglamento interno, en el que como mínimo se de berá determinar la presidencia, la secretaría",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Adopt its internal rules setting at least its presidency, technical secretariat and intersectoral technical teams",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La Comisión establecerá los mecanismos e instrumentos de seguimiento, evaluación e",
+    "forces": [
+     "committee_with_responsibilities",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Food and Nutrition Security Observatory to unify measurement criteria and standardise indicators",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "to_entity": null,
+      "from_kind": "committee",
+      "from_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Establish monitoring, evaluation and experience-exchange mechanisms on food security, with an observatory",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El PNSAN deberá establecer, como mínimo las siguientes metas concretas:",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "The national food and nutrition security plan sets concrete nutrition targets",
+     "type": "coverage",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "children aged 6 months to 5 years",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "older adults",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "children under 5",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "pregnant women",
+       "definition_term": null,
+       "gender": null
+      },
+      {
+       "group": "schoolchildren aged 5 to 12",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": [
+      {
+       "indicator": "Children aged 6 months-5 years in the infant breakfast programme (cumulative)",
+       "baseline": 1006640,
+       "baseline_year": 2006,
+       "target": 1306074,
+       "target_year": 2010,
+       "unit": "children"
+      },
+      {
+       "indicator": "Older adults receiving food complement",
+       "baseline": 395925,
+       "baseline_year": 2006,
+       "target": 400000,
+       "target_year": 2010,
+       "unit": "people"
+      },
+      {
+       "indicator": "Global malnutrition in children under 5",
+       "baseline": 7,
+       "baseline_year": 2005,
+       "target": 4.9,
+       "target_year": 2010,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Global malnutrition in children under 5",
+       "baseline": 7,
+       "baseline_year": 2005,
+       "target": 2.1,
+       "target_year": 2015,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Chronic malnutrition in children under 5",
+       "baseline": 12,
+       "baseline_year": 2005,
+       "target": 9.6,
+       "target_year": 2010,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Chronic malnutrition in children under 5",
+       "baseline": 12,
+       "baseline_year": 2005,
+       "target": 6,
+       "target_year": 2015,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Acute malnutrition in children under 5",
+       "baseline": 1.3,
+       "baseline_year": 2005,
+       "target": 1,
+       "target_year": 2010,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Acute malnutrition in children under 5",
+       "baseline": 1.3,
+       "baseline_year": 2005,
+       "target": 0.7,
+       "target_year": 2015,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Deaths from malnutrition in children under 5",
+       "baseline": 251,
+       "baseline_year": null,
+       "target": null,
+       "target_year": null,
+       "unit": "per 100,000 live births (1998-2002)"
+      },
+      {
+       "indicator": "Anaemia in children under 5 and women aged 13-49",
+       "baseline": 33,
+       "baseline_year": 2005,
+       "target": 20,
+       "target_year": 2015,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Mean duration of exclusive breastfeeding (increase by 2 months)",
+       "baseline": 2.2,
+       "baseline_year": 2005,
+       "target": null,
+       "target_year": 2015,
+       "unit": "months"
+      },
+      {
+       "indicator": "Schoolchildren aged 5-12 with nutritional anaemia",
+       "baseline": 37.6,
+       "baseline_year": 2005,
+       "target": 32,
+       "target_year": 2010,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Schoolchildren aged 5-12 with nutritional anaemia",
+       "baseline": 37.6,
+       "baseline_year": 2005,
+       "target": 23.9,
+       "target_year": 2015,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Pregnant women with low weight",
+       "baseline": 20.7,
+       "baseline_year": 2005,
+       "target": 19.2,
+       "target_year": 2010,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Pregnant women with low weight",
+       "baseline": 20.7,
+       "baseline_year": 2005,
+       "target": 16.5,
+       "target_year": 2015,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Pregnant women with obesity",
+       "baseline": 7,
+       "baseline_year": 2005,
+       "target": 6,
+       "target_year": 2010,
+       "unit": "percent"
+      },
+      {
+       "indicator": "Pregnant women with obesity",
+       "baseline": 7,
+       "baseline_year": 2005,
+       "target": 4,
+       "target_year": 2015,
+       "unit": "percent"
+      }
+     ]
+    },
+    "note": "Food and nutrition security policy (CONPES 113 of 2008), read as the food_safety path."
+   },
+   {
+    "text": "b. Lograr que en los establecimientos educativos oficiales que atiendan mayoritariamente a\nla población pobre y vulnerable, según lo defi na el Sisben, se alcance la cobertura\nuniversal con programas de alimentación escolar en 2015.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Universal school feeding coverage by 2015 in official schools serving mostly poor and vulnerable population (Sisbén)",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": 2015,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "pupils of official schools serving mostly poor and vulnerable population",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": [
+      {
+       "indicator": "School feeding coverage in official schools serving mostly poor and vulnerable population",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 100,
+       "target_year": 2015,
+       "unit": "percent"
+      }
+     ]
+    },
+    "note": "Target spans three lines of the source; it cannot be cut shorter without losing the subject."
+   }
+  ]
+ },
+ {
+  "provision_id": 14327,
+  "excerpts": [
+   {
+    "text": "recursos adicionales para educación 250.206",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Additional 1.3% SGP growth for education in 2009",
+      "amount": 250206,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "DNP, este valor adicional para 2009 asciende a $360 .834 millones. Es decir que el total asignado",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Additional 2009 resources from 2007 GDP growth above 4%",
+      "amount": 360834,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "certificación del Ministerio de Ha cienda y Crédito Público, radi cada el 13 de e nero de 2009 en el",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify to DNP the value of the GDP growth surplus",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Hacienda y Crédito Público",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Departamento Nacional de Planeación",
+      "to_kind": "administrative_department",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14328,
+  "excerpts": [
+   {
+    "text": "Departamento Nacional de Planeación realizar la distribución de los recursos correspondientes a las",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distribute the eleven twelfths of the 2009 SGP, subject to approval by the Conpes for Social Policy",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "integral de la primera infancia, serán distribuidos en un próximo Conpes durante el primer semestre",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "2009 economic growth resources for education and integral early-childhood care, to be distributed in a later Conpes",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   },
+   {
+    "text": "Alimentación Escolar 0,50",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding special allocation: 0.50% of the SGP",
+      "amount": 0.5,
+      "unit": "percent of SGP",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14329,
+  "excerpts": [
+   {
+    "text": "2.3 Alimentación Escolar 97.035 8.821 105.857",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special SGP school feeding allocation 2009 (twelve twelfths)",
+      "amount": 105857,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "áreas no municipalizadas de lo s departamentos de Amazonas, Guainía y Vaupés, conforme con los",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP components distributed among all departments, districts, municipalities and the non-municipalised areas of Amazonas, Guainía and Vaupés",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14359,
+  "excerpts": [
+   {
+    "text": "¿CUÁNTO SE TRANSFIERE? 0,52% del SGP 0,5% del SGP 0,08% del SGP 2,9% del SGP",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special allocations: 0.52% resguardos, 0.5% school feeding, 0.08% Magdalena riverside municipalities, 2.9% Fonpet",
+      "amount": 0.5,
+      "unit": "percent of SGP (school feeding)",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "* Para los años 2008 y 2009 la eficiencia se entenderá como el incentivo a la entidad territorial que conserve o aumente de una vigencia a otra la inversió n en alimentación escolar con todas las fuentes de inversión",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "eficiencia (2008-2009)",
+     "meaning": "Incentive to the territorial entity that keeps or increases school feeding investment from all sources except the SGP special allocation"
+    }
+   },
+   {
+    "text": "Estos recursos se distribuyen teniendo en cuenta la proporción de habitantes de cada",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special allocation for indigenous reserves distributed by each reserve's share of the population living in reserves",
+      "amount": 110091,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "resguardos indígenas",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14360,
+  "excerpts": [
+   {
+    "text": "alimentación escolar, de la cual son beneficiarios los municipios y distritos, asciende a $ 105.857",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Special allocation to finance school feeding programmes in 2009",
+      "amount": 105857,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "a. 95% por el criterio de equi dad ($92.183 millones), distribuido s así: 80% de acuerdo con la",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "95% of the 2009 school feeding allocation is distributed by equity (enrolment weighted by NBI and expanded by dispersion)",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2009,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "95% of the 2009 school feeding allocation by equity",
+      "amount": 92183,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "b. 5% por el criterio de eficie ncia ($4.852 millones), entendida co mo el incentivo a cada entidad",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "5% of the 2009 school feeding allocation by efficiency",
+      "amount": 4852,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Estos recursos se asignan en proporción a la ribera de cada municipio, según la certificación",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Magdalena riverside allocation by riverbank length",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "municipios ribereños del río Magdalena",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14361,
+  "excerpts": [
+   {
+    "text": "Esta nueva certificación implica ajustes en la asignación de alimentación escolar, por ser la",
+    "forces": [
+     "removes_or_reassigns"
+    ],
+    "problem": {
+     "fact": "After enrolment audits the MEN changed the 2007 official enrolment certification already used to distribute 2008 school feeding resources",
+     "explanation": "Enrolment is the main distribution criterion, so the new certification required adjustments that could not be completed with the last twelfth",
+     "consequences": "Reductions and increases to municipalities had to be carried into the 2009 allocation",
+     "expected_impacts": null,
+     "proposed_solution": "Finish the adjustment from the eleven twelfths of 2009",
+     "stage": "implementation",
+     "implementation_type": "information",
+     "responsible_entity": "Ministerio de Educación Nacional",
+     "responsible_kind": "ministry",
+     "responsible_level": "national"
+    }
+   },
+   {
+    "text": "cuenta lo dispuesto en el artículo 86 de la Ley 715 se requiere terminar el ajuste a partir de la",
+    "forces": [
+     "assigns_money",
+     "removes_or_reassigns"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Adjustment of the 2008 school feeding allocation charged to the 2009 eleven twelfths",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "2. Solicitar a la Dirección de Desarrollo Territor ial Sostenible del Depar tamento Nacional de",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección de Desarrollo Territorial Sostenible",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": "Departamento Nacional de Planeación",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Communicate to departments, districts, municipalities and indigenous reserves the amounts of their SGP participations",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Dirección de Desarrollo Territorial Sostenible",
+      "from_kind": "administrative_department",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "3. Solicitar al Ministerio de Ha cienda y Crédito Público realiz ar los giros correspondientes",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Make the SGP transfers approved in the document",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "b) Realizar el seguimiento a los recursos distribuidos en este documento.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitor the resources distributed in the document",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14362,
+  "excerpts": [
+   {
+    "text": "c) Continuar con las auditorías de matrícula y realizar las acciones necesarias para aplicar",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Continue enrolment audits and apply article 96 of Law 715 of 2001",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "e) Adoptar los mecanismos necesarios para obt ener y certificar al Departamento Nacional",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "objective": {
+     "statement": "From 2010 the efficiency criterion of the school feeding allocation is applied with certified dropout data",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2010,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Obtain and certify to DNP school dropout information to apply the efficiency criterion of the school feeding allocation",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Departamento Nacional de Planeación",
+      "to_kind": "administrative_department",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "prestación del servicio de alimentación escolar, conforme a las directrices del Conpes Social",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Define new cut-off points to identify potential beneficiaries of free education and guide municipal targeting of school feeding",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "b) Prestar la asistencia técnica requerida a las entidades territoriales para la adecuada",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de la Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Provide technical assistance to territorial entities on the use of health SGP resources",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "c) Evaluar anualmente la ejecución de los recu rsos del sector por parte de las entidades",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de la Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Evaluate annually the execution of health resources by territorial entities and their impact on sector goals",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "e) Avanzar en el mejoramiento de la focaliz ación de los subsidio s en salud, procurando que",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de la Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Improve targeting of health subsidies to the poorest population identified by the new Sisbén",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,1673 @@
+[
+ {
+  "provision_id": 6003,
+  "excerpts": [
+   {
+    "text": "El Gobierno Nacional podrá establecer una bonificación para los docentes y directivos docentes pensionados que se retiren voluntariamente del servicio.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "May establish a bonus for pensioned teachers and directors who retire voluntarily",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6004,
+  "excerpts": [
+   {
+    "text": "Los Departamentos, Distritos y Municipios certificados, prestarán el servicio público de la educación a través del Sistema Educativo Oficial.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamentos, Distritos y Municipios certificados",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Provide the public education service through the official education system",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Solamente en donde se demuestre insuficiencia o limitaciones en las instituciones educativas del Sistema Educativo Oficial podrá contratarse la prestación del servicio educativo con entidades sin ánimo de lucro, estatales o entidades educativas particulares cuando no sean suficientes las anteriores, que cuenten con una reconocida trayectoria e idoneidad, sin detrimento de velar por la cobertura e infraestructura en los servicios educativos estatales.",
+    "forces": [
+     "sets_route",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamentos, Distritos y Municipios certificados",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "May contract the education service with non-profit, state or private entities of recognised record",
+      "scope": "where official schools are insufficient",
+      "boundary": "while safeguarding coverage and infrastructure of state services"
+     }
+    ]
+   },
+   {
+    "text": "El valor de la prestación del servicio financiado con recursos del sistema general de participaciones no puede ser superior a la asignación por estudiante, definido por la Nación. Cuando el valor sea superior, el excedente se pagará con recursos propios de la entidad territorial, con las restricciones señaladas en la presente ley.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP payment for contracted education capped at the per-student allocation; excess paid with own resources",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "Departamentos, Distritos y Municipios certificados",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "Cuando con cargo a recursos propios la prestación del servicio sea contratada con entidades no estatales, la entidad territorial deberá garantizar la atención de al menos el ciclo completo de estudiantes de educación básica.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Ensure that education contracted with own resources serves at least the full basic education cycle",
+     "type": "coverage",
+     "path": "education_service",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "basic education students",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantees attention of at least the full basic cycle when contracting with own resources",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "note": "General provision of the public education service (coverage, quality, staff), outside the listed paths."
+   }
+  ]
+ },
+ {
+  "provision_id": 6005,
+  "excerpts": [
+   {
+    "text": "Los departamentos, distritos y municipios darán prioridad a la inversión que beneficie a los estratos más pobres.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Prioritise education investment that benefits the poorest strata",
+     "type": "financing_criteria",
+     "path": "education_financing",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "poorest strata",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "departamentos, distritos y municipios",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Prioritise investment benefiting the poorest strata",
+      "scope": "departmental",
+      "boundary": "without detriment to the universal right to education"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6006,
+  "excerpts": [
+   {
+    "text": "se prevén las siguientes causales para que la Nación, Ministerio de Educación Nacional, determine que un departamento, municipio o distrito para la administración de uno o varios de los servicios educativos a su cargo, se sujete al sistema de control de la educación que podrá ser ejercido directamente por la Nación o contratado, sin perjuicio de las sanciones penales, disciplinarias o fiscales a que hubiere lugar por parte de las autoridades competentes.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Decides that a territorial entity be subject to the education control system, exercised directly or contracted",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "departamentos, distritos y municipios",
+      "to_kind": "governorship",
+      "to_level": "departmental",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "29.1. Cuando un departamento, distrito o municipio no reporte la información requerida o reporte información inexacta.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "problem": {
+     "fact": "Territorial entities fail to report required information or report inaccurate information",
+     "explanation": "Grounds to place the entity under the education control system",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "information",
+     "responsible_entity": "Ministerio de Educación Nacional",
+     "responsible_kind": "ministry",
+     "responsible_level": "national"
+    }
+   },
+   {
+    "text": "29.5. Cuando la autoridad competente establezca que en un departamento, distrito o municipio se han desviado recursos del sector.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "problem": {
+     "fact": "Education sector resources are diverted in a territorial entity",
+     "explanation": "Grounds to place the entity under the education control system",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "financial_resources",
+     "responsible_entity": "Ministerio de Educación Nacional",
+     "responsible_kind": "ministry",
+     "responsible_level": "national"
+    }
+   },
+   {
+    "text": "El sistema de control de la educación se considera como costo de la prestación del servicio y podrá pagarse con cargo a los recursos del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP resources may pay for the education control system",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6007,
+  "excerpts": [
+   {
+    "text": "el Ministerio de Educación podrá suspender la capacidad legal de las autoridades territoriales para la administración del servicio público de educación y designar de forma temporal un administrador especial, que podrá ser un funcionario nacional o departamental, o a quien designe el Ministerio, para que asuma por el tiempo y en las condiciones que se determine, la administración del servicio educativo en la entidad territorial.",
+    "forces": [
+     "sanctions_or_controls",
+     "removes_or_reassigns"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "May suspend the territorial authorities' capacity to administer education and appoint a special administrator",
+      "scope": "national",
+      "boundary": "when the entity does not correct failures after the control evaluation"
+     },
+     {
+      "entity": "administrador especial",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Takes over administration of the education service in the territorial entity",
+      "scope": "municipal",
+      "boundary": "for the time and conditions set by the Ministry"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "administrador especial",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "delegates_to"
+     }
+    ]
+   },
+   {
+    "text": "La administración especial tendrá como objeto garantizar la prestación del servicio y corregir las fallas que dieron lugar a la evaluación de control de la educación.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Guarantee service provision and correct the failures that led to the control evaluation",
+     "type": "processes",
+     "path": "control",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "La administración especial a que se refiere el presente artículo se considera como costo de la prestación del servicio y se pagará con cargo a los recursos del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP resources pay for the special administration",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "administrador especial",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6008,
+  "excerpts": [
+   {
+    "text": "En el caso de los municipios, cuando la administración especial a que se refiere el artículo anterior no logre corregir las fallas que dieron lugar a ésta, perderán la certificación y serán administrados por el respectivo departamento, sin perjuicio de solicitar y obtener una nueva certificación.",
+    "forces": [
+     "sanctions_or_controls",
+     "removes_or_reassigns"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Administers education in municipalities that lose certification",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "municipios certificados",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "event": "decertifies"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6009,
+  "excerpts": [
+   {
+    "text": "Los departamentos, distritos y municipios deberán contar con un sistema de información del sector educativo y mantenerlo actualizado de acuerdo con las orientaciones que para tal fin determine la Nación.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Education sector information system of each territorial entity",
+      "amount": null,
+      "unit": null,
+      "from_entity": "departamentos, distritos y municipios",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos, distritos y municipios",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Keep an updated education information system",
+      "scope": "departmental",
+      "boundary": "following national guidelines"
+     }
+    ]
+   },
+   {
+    "text": "Los gobernadores y alcaldes deberán informar anualmente al Ministerio de Educación Nacional la nómina de todo el personal con cargo a todas las fuentes de financiación, discriminada por cada una de ellas, con sus modificaciones, refrendada por el contador municipal o departamental.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "gobernadores y alcaldes",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report the full payroll by funding source each year",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "gobernadores y alcaldes",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "El incumplimiento de estas disposiciones se considerará falta grave y acarreará las sanciones respectivas para el secretario de educación departamental, municipal y distrital, y el funcionario o funcionarios encargados de administrar la planta o la nómina, y será causal para ordenar la interventoría especial de la administración por parte del Ministerio de Educación.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "May order special intervention of the administration when information duties are breached",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La implantación del sistema de información se considera como costo de la prestación del servicio y podrá pagarse con cargo a los recursos del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP resources may pay for implementing the information system",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "departamentos, distritos y municipios",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6010,
+  "excerpts": [
+   {
+    "text": "Los secretarios de educación departamental, municipal y distrital informarán anualmente a los consejos directivos de las instituciones educativas oficiales y harán público por los medios masivos de comunicación de su jurisdicción, los recursos, las plazas y la nómina que le asignen a cada una de las instituciones conforme a los parámetros de asignación de personal definidos por la Nación.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Enable social control over the resources, posts and payroll assigned to each school",
+     "type": "processes",
+     "path": "control",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "secretarios de educación departamental, municipal y distrital",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Inform school boards and publish in mass media the resources, posts and payroll assigned to each school",
+      "scope": "departmental",
+      "boundary": "annually"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "secretarios de educación departamental, municipal y distrital",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "consejos directivos de las instituciones educativas oficiales",
+      "to_kind": "committee",
+      "to_level": "school",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "El incumplimiento de esta disposición se considerará falta grave y acarreará las sanciones respectivas para el Secretario de Educación o quien haga sus veces.",
+    "forces": [
+     "sanctions_or_controls"
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6011,
+  "excerpts": [
+   {
+    "text": "Durante el último año de que trata el artículo 37 de esta ley, se establecerán las plantas de cargos docentes, directivos y administrativos de los planteles educativos, de los departamentos, distritos y municipios.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Teaching, directive and administrative staff plans of schools",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "departamentos, distritos y municipios",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6012,
+  "excerpts": [
+   {
+    "text": "El período de transición de la presente Ley será de hasta dos (2) años, contados desde la vigencia de la misma.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "período de transición",
+     "meaning": "Up to two years from the entry into force of Law 715."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 6013,
+  "excerpts": [
+   {
+    "text": "Para determinar el costo de la prestación del servicio, se tomará como base el costo de los docentes y personal administrativo y directivo de los planteles educativos a 1o. de noviembre del año 2000, financiado con los recursos de la participación de los municipios en los ingresos corrientes de la Nación, el situado fiscal, los recursos adicionales del situado fiscal y los recursos propios de departamentos y municipios, sin que la participación para educación exceda el 58.5% del total de los recursos del Sistema General de Participaciones.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Education share based on the cost of school staff at 1 November 2000, capped at 58.5% of the SGP",
+      "amount": 58.5,
+      "unit": "% of SGP (cap)",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6014,
+  "excerpts": [
+   {
+    "text": "Las plantas de cargos docentes y de los administrativos de las instituciones educativas serán organizadas conjuntamente por la Nación, departamentos, distritos y municipios, en un período máximo de dos años, teniendo en cuenta los criterios establecidos en la presente ley.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Teaching and administrative staff plans of schools",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "instituciones educativas estatales",
+      "to_kind": "school",
+      "to_level": "school"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Organises school staff plans jointly with territorial entities",
+      "scope": "national",
+      "boundary": "within two years"
+     },
+     {
+      "entity": "departamentos, distritos y municipios",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Organise school staff plans jointly with the Nation",
+      "scope": "departmental",
+      "boundary": "within two years"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6015,
+  "excerpts": [
+   {
+    "text": "La provisión de cargos en las plantas financiadas con recursos del Sistema General de Participaciones, se realizará por parte de la respectiva entidad territorial, dando prioridad al personal actualmente vinculado y que cumpla los requisitos para el ejercicio del cargo.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Fills SGP-funded posts, giving priority to qualified current staff",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Para los efectos del presente artículo los servidores públicos que realicen funciones de celaduría y aseo se consideran funcionarios administrativos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "funcionarios administrativos",
+     "meaning": "Includes public servants who perform security-guard and cleaning functions in schools."
+    }
+   },
+   {
+    "text": "Para los efectos de la presente ley se entiende por orden de prestación de servicios toda relación contractual directa entre un departamento o municipio y un docente o administrativo para la prestación de servicios de enseñanza o administrativos en una institución educativa oficial, por un término no inferior a cuatro meses, con dedicación de tiempo completo",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "orden de prestación de servicios",
+     "meaning": "Any direct contractual relation between a department or municipality and a teacher or administrative worker to teach or administer in an official school for at least four months, full time."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 6018,
+  "excerpts": [
+   {
+    "text": "El Gobierno Nacional reglamentará los procedimientos para la inspección, supervisión y vigilancia de la educación, y la destinación y provisión de las vacantes de los cargos de supervisores y directores de núcleo educativo existentes y las que se generen a partir de la vigencia de la presente ley.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Gobierno Nacional",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Regulates education inspection and supervision procedures and the posts of supervisors and nucleus directors",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los departamentos, distritos y municipios certificados organizarán para la administración de la educación en su jurisdicción, núcleos educativos u otra modalidad de coordinación en función de las necesidades del servicio.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos, distritos y municipios certificados",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Organise educational nuclei or other coordination modalities to administer education",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6019,
+  "excerpts": [
+   {
+    "text": "40.1. Fijar procedimientos y límites para la elaboración de las plantas de cargos docentes y administrativos por municipio y distrito, en forma tal que todos los distritos y municipios cuenten con una equitativa distribución de plantas de cargos docentes y administrativos de los planteles educativos, atendiendo las distintas tipologías.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "All districts and municipalities have an equitable distribution of teaching and administrative posts",
+     "type": "processes",
+     "path": "education_service",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Sets procedures and limits for drawing up staff plans by municipality and district",
+      "scope": "national",
+      "boundary": "during the transition period"
+     }
+    ],
+    "note": "General provision of the public education service (coverage, quality, staff), outside the listed paths."
+   },
+   {
+    "text": "40.3. Autorizar y trasladar las plazas excedentes a los municipios donde se requieran.",
+    "forces": [
+     "removes_or_reassigns",
+     "assigns_other_resource",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Surplus teaching posts moved to municipalities that need them",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Authorises and transfers surplus posts to municipalities that need them",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La Nación podrá, por una sola vez, establecer incentivos para los docentes, directivos y administrativos vinculados a la fecha de expedición de la presente ley, que voluntariamente acepten traslados interdepartamentales, con cargo al Sistema General de Participaciones.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "May set one-off incentives for staff who voluntarily accept inter-departmental transfers",
+      "scope": "national",
+      "boundary": "charged to the SGP"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6022,
+  "excerpts": [
+   {
+    "text": "A partir del año 2002 quedan certificados en virtud de la presente ley los departamentos y los distritos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "entidades certificadas a partir de 2002",
+     "meaning": "Departments and districts are certified by law from 2002."
+    },
+    "entity_events": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "event": "certifies"
+     },
+     {
+      "entity": "distritos",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "event": "certifies"
+     }
+    ]
+   },
+   {
+    "text": "Los departamentos, distritos y los municipios certificados recibirán durante el año 2002 un monto igual al costo en términos reales de la prestación del servicio educativo en su territorio durante el año 2001",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "2002 transfer equal to the real 2001 cost of education service",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "departamentos, distritos y municipios certificados",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "Los recursos del año 2002 y 2003 se transferirán a la entidad territorial mediante doceavas partes hasta completar el 70% del costo estimado de la prestación del servicio educativo de la vigencia inmediatamente anterior.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Monthly twelfths up to 70% of the previous year's estimated education cost",
+      "amount": 70,
+      "unit": "% of estimated cost",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Si llegare a haber excedentes una vez financiados los costos mencionados anteriormente, los recursos adicionales los distribuirá el Conpes* entre distritos y municipios, para ampliación de cobertura o mejoramiento de calidad, atendiendo los criterios de población atendida y por atender.",
+    "forces": [
+     "committee_with_responsibilities",
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Use surplus resources to expand coverage or improve quality",
+     "type": "coverage",
+     "path": "education_service",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Conpes para la Política Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distributes surplus resources among districts and municipalities for coverage or quality",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "General provision of the public education service (coverage, quality, staff), outside the listed paths."
+   },
+   {
+    "text": "Cualquier falsedad en la información se considerará falsedad en documento público y se sancionará de conformidad con la ley penal.",
+    "forces": [
+     "sanctions_or_controls"
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6023,
+  "excerpts": [
+   {
+    "text": "Corresponde a la Nación la dirección del sector salud y del Sistema General de Seguridad Social en Salud en el territorio nacional",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Directs the health sector and the General Social Security Health System",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "42.6. <Ver Notas el Editor en relación con la participación de las entidades territoriales mencionada en este numeral> Definir, diseñar, reglamentar, implantar y administrar el Sistema Integral de Información en Salud y el Sistema de Vigilancia en Salud Pública, con la participación de las entidades territoriales. Notas del Editor",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Integral Health Information System and Public Health Surveillance System",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Defines, designs, regulates, implements and administers the health information and surveillance systems",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "42.7. Reglamentar, distribuir, vigilar y controlar el manejo y la destinación de los recursos del Sistema General de Participaciones en Salud y del Sistema General de Seguridad Social en Salud, sin perjuicio de las competencias de las entidades territoriales en la materia.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Regulates, distributes, oversees and controls the use of SGP health resources",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "42.13 Adquirir, distribuir y garantizar el suministro oportuno de los biológicos del Plan Ampliado de Inmunizaciones (PAI), los insumos críticos para el control de vectores y los medicamentos para el manejo de los esquemas básicos de las enfermedades transmisibles y de control especial.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Acquires and distributes vaccines, vector-control inputs and medicines for communicable diseases",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La verificación, control y pago de las cuentas que soportan los servicios y tecnologías de salud no financiados con recursos de la UPC de los afiliados al Régimen Subsidiado prestados a partir del 1 de enero de 2020 y siguientes, estará a cargo de la Administradora de los Recursos del Sistema de Seguridad Social en Salud (ADRES), de conformidad con los lineamientos que para el efecto expida el Ministerio de Salud y Protección Social.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Administradora de los Recursos del Sistema de Seguridad Social en Salud",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Verifies, controls and pays services not financed by the UPC for subsidised-regime members",
+      "scope": "national",
+      "boundary": "from 1 January 2020"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6024,
+  "excerpts": [
+   {
+    "text": "corresponde a los departamentos, dirigir, coordinar y vigilar el sector salud y el Sistema General de Seguridad Social en Salud en el territorio de su jurisdicción",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Direct, coordinate and oversee the health sector in its jurisdiction",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "43.1.4. Supervisar y controlar el recaudo y la aplicación de los recursos propios, los cedidos por la Nación y los del Sistema General de Participaciones con destinación específica para salud, y administrar los recursos del Fondo Departamental de Salud.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Supervises collection and use of health resources and administers the departmental health fund",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "43.2.1. Gestionar la prestación de los servicios de salud, de manera oportuna, eficiente y con calidad a la población pobre en lo no cubierto con subsidios a la demanda, que resida en su jurisdicción, mediante instituciones prestadoras de servicios de salud públicas o privadas.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Manages health service provision for the poor population not covered by demand subsidies",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los subsidios a la oferta se financiarán con recursos del Sistema General de Participaciones y con los recursos propios de la entidad territorial.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP and own resources finance supply subsidies in remote areas",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "Cofinanciar la afiliación al Régimen Subsidiado de la población pobre y vulnerable.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Cofinances enrolment of the poor and vulnerable population in the subsidised regime",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6025,
+  "excerpts": [
+   {
+    "text": "Corresponde a los municipios dirigir y coordinar el sector salud y el Sistema General de Seguridad Social en Salud en el ámbito de su jurisdicción",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Direct and coordinate the health sector in its jurisdiction",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "44.2.1. <Ver Notas del Editor> Financiar y cofinanciar la afiliación al Régimen Subsidiado de la población pobre y vulnerable y ejecutar eficientemente los recursos destinados a tal fin.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Finances and cofinances subsidised-regime enrolment of the poor and vulnerable",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "44.2.2. Identificar a la población pobre y vulnerable en su jurisdicción y seleccionar a los beneficiarios del Régimen Subsidiado, atendiendo las disposiciones que regulan la materia.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Identifies the poor and vulnerable population and selects subsidised-regime beneficiaries",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Vigilar y controlar en su jurisdicción, la calidad, producción, comercialización y distribución de alimentos para consumo humano, con prioridad en los de alto riesgo epidemiológico, así como los de materia prima para consumo animal que representen riesgo para la salud humana.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios de categoría especial, 1o., 2o. y 3o.",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Oversee and control quality, production, marketing and distribution of food for human consumption",
+      "scope": "municipal",
+      "boundary": "priority to high epidemiological risk foods"
+     }
+    ]
+   },
+   {
+    "text": "Ejercer vigilancia y control sanitario en su jurisdicción, sobre los factores de riesgo para la salud, en los establecimientos y espacios que puedan generar riesgos para la población, tales como establecimientos educativos, hospitales, cárceles, cuarteles, albergues, guarderías, ancianatos, puertos, aeropuertos y terminales terrestres, transporte público, piscinas, estadios, coliseos, gimnasios, bares, tabernas, supermercados y similares, plazas de mercado, de abasto público y plantas de sacrificio de animales, entre otros.",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercises sanitary surveillance over health risk factors in establishments such as schools, hospitals and markets",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Ningún municipio podrá asumir directamente nuevos servicios de salud ni ampliar los existentes y están obligados a articularse a la red departamental.",
+    "forces": [
+     "removes_or_reassigns"
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6027,
+  "excerpts": [
+   {
+    "text": "Los distritos tendrán las mismas competencias que los municipios y departamentos, excepto aquellas que correspondan a la función de intermediación entre los municipios y la Nación.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Hold the health competences of municipalities and departments except intermediation",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "En los mencionados distritos, el laboratorio departamental de salud pública cumplirá igualmente con las funciones de laboratorio distrital.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "laboratorio departamental de salud pública",
+      "kind": "agency",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Also performs district laboratory functions in Barranquilla, Cartagena and Santa Marta",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6029,
+  "excerpts": [
+   {
+    "text": "Las entidades territoriales tendrán a su cargo la ejecución de las acciones de salud pública en la promoción y prevención dirigidas a la población de su jurisdicción.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Execute public health promotion and prevention actions",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Para tal fin, los recursos que financiaban estas acciones, se descontarán de la Unidad de Pago por Capitación del Régimen Subsidiado, en la proporción que defina el Consejo Nacional de Seguridad Social en Salud, con el fin de financiar estas acciones.",
+    "forces": [
+     "assigns_money",
+     "removes_or_reassigns",
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Consejo Nacional de Seguridad Social en Salud",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Defines the share of the subsidised-regime UPC discounted to finance promotion and prevention",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los municipios y distritos deberán elaborar e incorporar al Plan de Atención Básica* las acciones señaladas en el presente artículo, el cual deberá ser elaborado con la participación de la comunidad y bajo la dirección del Consejo Territorial de Seguridad Social en Salud.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route",
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "distritos y municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Prepare and incorporate public health actions into the Basic Care Plan with community participation",
+      "scope": "municipal",
+      "boundary": null
+     },
+     {
+      "entity": "Consejo Territorial de Seguridad Social en Salud",
+      "kind": "committee",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Directs the preparation of the Basic Care Plan",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Consejo Territorial de Seguridad Social en Salud",
+      "from_kind": "committee",
+      "from_level": "municipal",
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "A partir del año 2003, sin la existencia de este plan estos recursos se girarán directamente al departamento para su administración.",
+    "forces": [
+     "removes_or_reassigns",
+     "sanctions_or_controls"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Public health resources redirected to the department when there is no plan",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio de Salud evaluará la ejecución de las disposiciones de este artículo tres años después de su vigencia y en ese plazo presentará un informe al Congreso y propondrá las modificaciones que se consideren necesarias.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Salud",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Evaluates execution of this article after three years and reports to Congress",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Salud",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Congreso de la República",
+      "to_kind": "congress",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6030,
+  "excerpts": [
+   {
+    "text": "1. El 87% para el componente de aseguramiento en salud de los afiliados al Régimen Subsidiado.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP health share for insurance of subsidised-regime members",
+      "amount": 87,
+      "unit": "% of SGP health",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "2. El 10% para el componente de salud pública y el 3% para el subsidio a la oferta.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP health share for public health",
+      "amount": 10,
+      "unit": "% of SGP health",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     },
+     {
+      "type": "money",
+      "description": "SGP health share for supply subsidies",
+      "amount": 3,
+      "unit": "% of SGP health",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "La información utilizada para determinar la asignación de los recursos será suministrada por el Departamento Administrativo Nacional de Estadística (DANE); el Ministerio de Salud y Protección Social; el Departamento Nacional de Planeación (DNP); el Instituto Geográfico Agustín Codazzi (IGAC), conforme a la que generen en ejercicio de sus competencias y acorde con la reglamentación que se expida para el efecto.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Departamento Administrativo Nacional de Estadística",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Supplies information for allocating SGP health resources",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Salud y Protección Social",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Supplies information for allocating SGP health resources",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Departamento Nacional de Planeación",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Supplies information for allocating SGP health resources",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Instituto Geográfico Agustín Codazzi",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Supplies information for allocating SGP health resources",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6033,
+  "excerpts": [
+   {
+    "text": "Los recursos de este componente se dividirán por el total de la población pobre afiliada al régimen subsidiado en el país en la vigencia anterior, con el fin de estimar un per cápita nacional. El valor per cápita resultante se multiplicará por la población pobre afiliada al régimen subsidiado en cada ente territorial.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Insurance component distributed by a national per-capita times poor subsidised members in each entity",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 6034,
+  "excerpts": [
+   {
+    "text": "A cada departamento le corresponderá el 59% de los montos resultantes de efectuar los cálculos anteriormente descritos de los municipios y corregimientos departamentales de su jurisdicción, los cuales deberán destinarse para garantizar la atención en salud de los servicios diferentes a los de primer nivel de complejidad, con los mismos criterios que la Nación aplica en la distribución para este componente.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Departmental share of the component for the poor not covered by demand subsidies",
+      "amount": 59,
+      "unit": "% of municipal amounts",
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "departamentos",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ],
+    "note": "Article repealed by Law 1955 of 2019; coded as written."
+   },
+   {
+    "text": "se entiende como población pobre por atender, urbana y rural de cada distrito, municipio o corregimiento departamental, la población identificada como pobre por el Sistema de Identificación de Beneficiarios que defina el Conpes*, no afiliada al régimen contributivo o a un régimen excepcional, ni financiada con recursos de subsidios a la demanda.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "población pobre por atender",
+     "meaning": "Population identified as poor by the beneficiary identification system set by Conpes, not in the contributory or an exceptional regime nor financed by demand subsidies."
+    },
+    "note": "Article repealed by Law 1955 of 2019; coded as written."
+   }
+  ]
+ },
+ {
+  "provision_id": 6039,
+  "excerpts": [
+   {
+    "text": "Los recursos de cofinanciación de la Nación destinados a la atención en salud de la población pobre mediante subsidios a la demanda, deberán distribuirse entre los entes territoriales de acuerdo a las necesidades de cofinanciación de la afiliación alcanzada en la vigencia anterior, una vez descontados los recursos del Sistema General de Participaciones en Salud y los recursos propios destinados a financiar la continuidad de cobertura.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National cofinancing of demand subsidies distributed by the previous year's cofinancing needs",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "El monto excedente deberá distribuirse para el financiamiento de la ampliación de cobertura entre los entes territoriales, de acuerdo a los criterios que establezca el Consejo Nacional de Seguridad Social en Salud.",
+    "forces": [
+     "assigns_money",
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Consejo Nacional de Seguridad Social en Salud",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Sets the criteria for distributing surplus cofinancing for coverage expansion",
+      "scope": "national",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Anualmente, la Nación establecerá la meta de ampliación de cobertura nacional para la vigencia siguiente, la cual deberá reflejarse en la apropiación de recursos presentada en el proyecto de Ley de Presupuesto.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Expand national health insurance coverage each year according to a target reflected in the budget",
+     "type": "coverage",
+     "path": "health_services",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "poor population",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Nación",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Sets each year the national coverage expansion target and its budget appropriation",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Health sector provisions of Law 715 (SGP health share), outside the listed paths."
+   }
+  ]
+ }
+]

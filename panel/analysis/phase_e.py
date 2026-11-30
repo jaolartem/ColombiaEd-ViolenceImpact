@@ -122,9 +122,16 @@ def candidates(a: pd.DataFrame) -> pd.DataFrame:
     rises(oil, "oil")
     rises(violence, "violence")
     rises(disp, "displacement", rel=0)
-    sc = schools.copy()
-    sc["v"] = -sc["v"]                                        # closures: fewer schools is a rise of -schools
-    rises(sc, "school_closures", rel=-0.95)
+    # school closures: the fewest schools in the window is 10% or more below the mean of the three years before
+    s = schools.set_index(["municipality_id", "year"])["v"].astype(float)
+    flags = []
+    for r in a.itertuples(index=False):
+        win = [s.get((r.municipality_id, y)) for y in range(r.start_year - 1, r.end_year + 1)]
+        pre = [s.get((r.municipality_id, y)) for y in range(r.start_year - 4, r.start_year - 1)]
+        win = [w for w in win if w is not None and not pd.isna(w)]
+        pre = [w for w in pre if w is not None and not pd.isna(w)]
+        flags.append(int(bool(win) and bool(pre) and min(win) <= 0.9 * np.mean(pre)))
+    a["school_closures"] = flags
     a["candidates"] = a[["coca", "monoculture", "mining", "oil", "violence", "displacement", "school_closures"]].sum(axis=1)
     return a
 

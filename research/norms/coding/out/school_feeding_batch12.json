@@ -1,0 +1,1687 @@
+[
+ {
+  "provision_id": 14473,
+  "excerpts": [
+   {
+    "text": "(0,5%), y al Fondo Nacional de Pensiones de las Entidades Territoriales – Fonpet (2,9%).",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP special allocation for co-financing school feeding programmes: 0.5% of total SGP, deducted before sectoral distribution (Ley 715 de 2001 art. 20 par. 2)",
+      "amount": null,
+      "unit": null
+     }
+    ],
+    "note": "Line closes the list of special allocations (indigenous reserves 0.52%, Magdalena riverside 0.08%, school feeding 0.5%, Fonpet 2.9%)."
+   },
+   {
+    "text": "vigencia 2014 a distribuir en este Conpes para esta asignación, asciende a $131.000 millones.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Eleven twelfths of the 2014 SGP school feeding allocation distributed among municipalities and districts",
+      "amount": 131000,
+      "unit": "millions COP",
+      "to_entity": "municipios y distritos",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "objective": {
+     "statement": "Distribute the 2014 SGP school feeding allocation among municipalities and districts",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2014,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "a. 95% por el criterio de equidad ($124.450 millones), distribuidos así: 80% de",
+    "forces": [
+     "assigns_money",
+     "defines"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Equity criterion: 95% of the school feeding allocation; 80% by 2013 official enrolment weighted by the Unsatisfied Basic Needs index and 20% by 2013 enrolment expanded by population dispersion",
+      "amount": 124450,
+      "unit": "millions COP"
+     }
+    ],
+    "definition": {
+     "term": "equity criterion for the SGP school feeding allocation",
+     "meaning": "95% of the allocation: 80% by official enrolment attended in state schools in 2013 weighted by the NBI index, 20% by 2013 enrolment expanded by population dispersion."
+    },
+    "objective": {
+     "statement": "School feeding SGP resources are distributed by enrolment, poverty and dispersion",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2014,
+     "territorial_scope": "municipal",
+     "populations": [
+      {
+       "group": "official school enrolment",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "b. 5% por el criterio de eficiencia ($6.550 millones), entendida como el incentivo a",
+    "forces": [
+     "assigns_money",
+     "defines",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Efficiency criterion: 5% of the school feeding allocation as incentive to each territorial entity that reduces school dropout year on year",
+      "amount": 6550,
+      "unit": "millions COP"
+     }
+    ],
+    "definition": {
+     "term": "efficiency criterion for the SGP school feeding allocation",
+     "meaning": "5% of the allocation, an incentive to each territorial entity that reduces school dropout from one year to the next, according to information certified by the Ministerio de Educación Nacional."
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certifies the school dropout information used for the efficiency criterion",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Territorial entities reduce school dropout from one year to the next",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2014,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14474,
+  "excerpts": [
+   {
+    "text": "Las once doceavas de esta asignación especial en 201 4 ascienden a $20.960 millones y",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "2014 SGP special allocation for Magdalena riverside municipalities, distributed by each municipality's share of the river bank certified by the Instituto Geográfico Agustín Codazzi",
+      "amount": 20960,
+      "unit": "millions COP"
+     }
+    ]
+   },
+   {
+    "text": "En este Conpes se distribuyen $ 136.240 millones (once doceavas de 2014 ) para las",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "2014 SGP special allocation for legally constituted indigenous reserves, distributed by each reserve's share of the population living in reserves (certified by DANE)",
+      "amount": 136240,
+      "unit": "millions COP"
+     }
+    ]
+   },
+   {
+    "text": "2. Solicitar a la Dirección de Desarrollo Territorial Sostenible del Departamento Nacional",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección de Desarrollo Territorial Sostenible",
+      "kind": "administrative_department",
+      "level": "national",
+      "parent_entity": "Departamento Nacional de Planeación",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Communicates the SGP distribution and adjustments to departments, districts and municipalities",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "3. Solicitar al Ministerio de Educación Nacional definir y divulgar a las entidades",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Defines and disseminates to territorial entities the guidelines to articulate and execute resources for school feeding programmes",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Territorial entities articulate and execute school feeding resources under national guidelines",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14476,
+  "excerpts": [
+   {
+    "text": "6.1. Realizar la presupuestación y ejecución de los recursos del Sistema General de",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Budget and execute SGP resources efficiently and according to budget rules",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Recommendation 6 addressed to territorial entities (addressee stated before this part)."
+   },
+   {
+    "text": "6.8. Destinar los recursos del SGP - Alimentación Escolar, asignados en este Conpes,",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP school feeding allocation used as complement to school feeding programmes executed by certified territorial entities and financed by other sources (MEN transfers, Conpes 151 de 2012, royalties, own resources)",
+      "amount": null,
+      "unit": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Use the SGP school feeding allocation as a complement to school feeding programmes funded by other sources",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Improve academic performance and regular attendance and promote healthy eating habits among students enrolled in official schools, with greater coverage, quality and economies of scale through complementary resources",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "students enrolled in official schools",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14477,
+  "excerpts": [
+   {
+    "text": "6.9.1 Adelantar procesos de planeación que aseguren la eficacia en la",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Carry out planning that ensures effective distribution of rations to beneficiary students, plus follow-up and control of service quality and reporting of population served in information systems",
+      "scope": "co-responsibility with the Programa de Alimentación Escolar",
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "6.9.2 Garantizar la continuidad de la prestación del servicio de alimentación",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee continuity of the feeding service during the whole school calendar",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Secretarías de Educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Lead the programme in the territory as a school-retention strategy",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "The school feeding service is continuous during the whole school calendar",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "6.10. A las entidades territoriales que administran recursos de la asignación especial",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP indigenous reserves allocation, usable for investment projects included in life plans or according to indigenous customs (Ley 1450 de 2011)",
+      "amount": null,
+      "unit": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Communicate to the reserve authorities in their jurisdiction the final amount allocated",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 3194,
+  "excerpts": [
+   {
+    "text": "El ordenador del gasto del Fondo de Servicios Educativos no puede:",
+    "forces": [
+     "assigns_responsible",
+     "defines"
+    ],
+    "responsibilities": [
+     {
+      "entity": "ordenador del gasto del Fondo de Servicios Educativos",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Must not grant donations, pay staff travel, hire cleaning and security, finance ICFES prep courses, staff training or luxury expenses, nor finance school feeding",
+      "scope": null,
+      "boundary": "Except food for extended and complementary school days"
+     }
+    ]
+   },
+   {
+    "text": "Financiar alimentación escolar, a excepción de la alimentación para el desarrollo de las jornadas extendidas y complementarias señalada en el artículo anterior del presente Decreto.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "school feeding excluded from the Fondo de Servicios Educativos",
+     "meaning": "School Services Funds may not finance school feeding, except food for extended and complementary school days."
+    },
+    "objective": {
+     "statement": "School Services Funds do not finance school feeding except during extended and complementary school days",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 3341,
+  "excerpts": [
+   {
+    "text": "Deléguese en el Ministerio de Educación Nacional la función de inspección y vigilancia de la educación, atribuida al Presidente de la República, con excepción del ejercicio de la Inspección y Vigilancia de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar, la cual se delega en el representante legal de la Unidad Administrativa Especial de Alimentación Escolar - Alimentos para Aprender - UAPA.",
+    "forces": [
+     "sanctions_or_controls",
+     "removes_or_reassigns",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercises the delegated inspection and surveillance of education",
+      "scope": null,
+      "boundary": "Except inspection of national resources assigned to the PAE"
+     },
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Its legal representative exercises the delegated inspection and surveillance of national resources assigned to the PAE",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Presidente de la República",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "delegates_to"
+     },
+     {
+      "from_entity": "Presidente de la República",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "delegates_to"
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "Los gobernadores y alcaldes ejercerán, en su respectiva jurisdicción, funciones de inspección y vigilancia",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "gobernadores",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercise inspection and surveillance of education in their jurisdiction under the law and regulations",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "alcaldes",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercise inspection and surveillance of education in their jurisdiction under the law and regulations",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 3735,
+  "excerpts": [
+   {
+    "text": "Analizar las situaciones de la vida escolar del beneficiario, (desenvolvimiento en el entorno y áreas locativas, actividades extraescolares, uso de restaurantes escolares, entre otras), que puedan impactarlo emocionalmente o que puedan ser consideradas como riesgosas y generar estrategias para resolverlas.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "minimum content of the emotional support plan",
+     "meaning": "Each plan for a student returning from illness must, among other aspects, analyse school-life situations, including use of school restaurants, that may affect the student emotionally or be risky, and design strategies to address them."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 3796,
+  "excerpts": [
+   {
+    "text": "Un plan de alimentación escolar en modalidad almuerzo en el marco de la ejecución del Programa de Alimentación Escolar (PAE) adoptado por las entidades territoriales certificadas, para los estudiantes que se encuentren desarrollando la Jornada Única, a fin de disminuir el ausentismo y la deserción y fomentar estilos de vida saludables de niños, niñas, adolescentes y jóvenes.",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "definition": {
+     "term": "school feeding condition for recognising Jornada Única",
+     "meaning": "A lunch-modality school feeding plan within the PAE, adopted by the certified territorial entity for students in Jornada Única, is a prior condition for recognising it."
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Adopt a lunch-modality school feeding plan within the PAE for students in Jornada Única",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Students in Jornada Única receive lunch through the PAE to reduce absenteeism and dropout and foster healthy lifestyles",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "students in Jornada Única",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "las entidades territoriales certificadas en educación otorgarán el reconocimiento de la Jornada Única para cada institución educativa.",
+    "forces": [
+     "sets_route",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Grant recognition of Jornada Única to each school once infrastructure, school feeding, teaching staff and public services conditions are verified",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 3798,
+  "excerpts": [
+   {
+    "text": "el tiempo de duración de la Jornada Única debe permitir el desarrollo de actividades complementarias, entre otras el descanso pedagógico y la alimentación escolar de los estudiantes, definidas en el Proyecto Educativo Institucional, de acuerdo con el horario de la jornada escolar que defina el rector.",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "definition": {
+     "term": "time for school feeding in Jornada Única",
+     "meaning": "Beyond the academic hours, the Jornada Única must allow complementary activities, including the pedagogical break and school feeding, defined in the school's educational project."
+    },
+    "responsibilities": [
+     {
+      "entity": "rector del establecimiento educativo",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Defines the school-day schedule that includes time for school feeding",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 3806,
+  "excerpts": [
+   {
+    "text": "Componente de alimentación escolar, cuando este servicio se preste en los establecimientos educativos",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "components of the Jornada Única",
+     "meaning": "Pedagogical, teaching staff, educational infrastructure and, where the service is provided in schools, school feeding components."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 3817,
+  "excerpts": [
+   {
+    "text": "la ejecución del Programa de Alimentación Escolar (PAE) se regirá por lo establecido en el Título 10, Parte 3, Libro 2 del presente decreto y por la normativa que expida el Ministerio de Educación Nacional en desarrollo de este.",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Issues the regulations developing Title 10 that govern PAE execution in Jornada Única",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Priorizar los establecimientos educativos en Jornada Única como beneficiarios del PAE, de manera que los almuerzos que se entreguen en el marco de dicho programa sean asignados preferiblemente a los establecimientos educativos en Jornada Única, de acuerdo con los criterios de focalización previstos por el Ministerio de Educación Nacional.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Prioritise Jornada Única schools as PAE beneficiaries so that lunches go preferably to them",
+      "scope": null,
+      "boundary": "For PAE co-financed by the Ministerio de Educación Nacional, during gradual implementation of Jornada Única"
+     }
+    ],
+    "objective": {
+     "statement": "PAE lunches go preferably to schools in Jornada Única",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "schools in Jornada Única",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Garantizar que los establecimientos educativos en Jornada Única cuenten con las condiciones de infraestructura e higiénico sanitarias requeridas para el almacenamiento, preparación y distribución de la alimentación",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "infrastructure",
+      "description": "Infrastructure and hygiene conditions for storing, preparing and distributing food in Jornada Única schools",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee infrastructure and hygiene conditions for food storage, preparation and distribution in Jornada Única schools",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El Ministerio de Educación Nacional, directamente y/o a través de la interventoría que contrate para tal efecto, podrá requerir a las entidades territoriales certificadas en educación para que se dé cumplimiento a las normas que reglamentan el PAE.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "May require certified territorial entities, directly or through a contracted audit, to comply with PAE rules",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "el servicio de alimentación se deberá prestar en el restaurante escolar que tengan dispuesto dichos establecimientos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "place of PAE service in targeted schools",
+     "meaning": "In official schools targeted by the PAE, the feeding service must be provided in the school restaurant the school has set up."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 3820,
+  "excerpts": [
+   {
+    "text": "Las transferencias de recursos para el Programa de Alimentación Escolar (PAE) podrán establecerse en los acuerdos para la implementación de la Jornada Única de que trata el artículo siguiente.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "PAE resource transfers set in the agreements for implementing Jornada Única",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "Las entidades territoriales certificadas en educación que, no habiendo suscrito alguno de los mencionados acuerdos, aseguren el cumplimiento de las condiciones establecidas en el artículo anterior mediante la expedición de una certificación expedida por el alcalde o el gobernador respectivo, podrán ser receptoras de las transferencias de los recursos PAE.",
+    "forces": [
+     "assigns_money",
+     "sets_route",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "gobernadores",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Issues the certification that the territorial entity meets the Jornada Única PAE conditions, by 30 October of the distribution year",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "alcaldes",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Issues the certification that the territorial entity meets the Jornada Única PAE conditions, by 30 October of the distribution year",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "Certified territorial entities without Jornada Única agreements can receive PAE transfers once certified by 30 October",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 4033,
+  "excerpts": [
+   {
+    "text": "la de los recursos asignados por el Gobierno Nacional al Programa de Alimentación Escolar, delegada en el representante legal de la Unidad Administrativa Especial de Alimentación Escolar - Alimentos para Aprender - UAPA",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercises inspection and surveillance of national PAE resources according to the law and this title",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "los gobernadores y alcaldes distritales y municipales ejercerán la competencia de inspección y vigilancia del servicio educativo",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "gobernadores",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercise inspection and surveillance of the education service assigned to certified departments by Leyes 715 de 2001 and 115 de 1994",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "alcaldes",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercise inspection and surveillance of the education service assigned to certified districts and municipalities",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4035,
+  "excerpts": [
+   {
+    "text": "a garantizar la calidad y universalidad de la alimentación escolar",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "School feeding is of quality and universal",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Aim of inspection and surveillance of the education service."
+   }
+  ]
+ },
+ {
+  "provision_id": 4037,
+  "excerpts": [
+   {
+    "text": "la Nación a través del Ministerio de Educación Nacional, junto con las entidades territoriales certificadas en educación, elaborarán anualmente sendos planes operativos de inspección y vigilancia que harán parte del Plan Anual de Desarrollo Educativo de la respectiva entidad territorial.",
+    "forces": [
+     "sets_route",
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Prepares each year, with certified territorial entities, operational inspection and surveillance plans",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Prepare each year, with the Ministry, operational inspection and surveillance plans within their annual education development plan",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La Nación deberá participar, adicionalmente, a través de la Unidad Administrativa Especial de Alimentación Escolar Alimentos para Aprender UAPA, en todos aquellos contenidos relacionados con la alimentación escolar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Participates in all school feeding contents of the operational inspection and surveillance plans",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "coordinates"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4039,
+  "excerpts": [
+   {
+    "text": "Establecer lineamientos y directrices generales que orienten el ejercicio de las competencias de las entidades territoriales sobre inspección y vigilancia de la educación.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Sets general guidelines for territorial entities' inspection and surveillance of education",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Solicitar a los departamentos y distritos la información requerida sobre resultados de la inspección y vigilancia",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Requests from departments and districts information on inspection and surveillance results to verify compliance with national policies",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "departamentos",
+      "from_kind": "governorship",
+      "from_level": "departmental",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Ejercer la inspección, vigilancia y control sobre las autoridades educativas del nivel departamental y distrital",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercises inspection, surveillance and control over departmental and district education authorities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "autoridades educativas del nivel departamental y distrital",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "supervises"
+     }
+    ]
+   },
+   {
+    "text": "La inspección y vigilancia de los recursos asignados por el Gobierno Nacional delegada en el representante legal de la Unidad Administrativa Especial de Alimentación Escolar Alimentos para Aprender -UApA tendrá como funciones generales las señaladas en los literales a) al e) y g) del presente artículo",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "For PAE national resources: sets inspection guidelines, gives technical assistance to departments and districts, requests information, coordinates evaluation, disseminates rules and exercises inspection over departmental and district education authorities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "autoridades educativas del nivel departamental y distrital",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "supervises"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4166,
+  "excerpts": [
+   {
+    "text": "El presente Título tiene como objeto reglamentar el parágrafo 4 del artículo 136 de la Ley 1450 de 2011, el numeral 20 del artículo 6 de la Ley 1551 de 2012, que modificó el artículo 3 de la Ley 136 de 1994, el parágrafo 2 del artículo 2 de la Ley 715 de 2001 y los artículos16, 17, 18 y 19 de la Ley 1176 de 2007, en lo referente al Programa de Alimentación Escolar PAE.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "object of the PAE title",
+     "meaning": "The title regulates the Programa de Alimentación Escolar under Ley 1450 de 2011 art. 136 par. 4, Ley 1551 de 2012 art. 6 num. 20, Ley 715 de 2001 art. 2 par. 2 and Ley 1176 de 2007 arts. 16-19."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 4167,
+  "excerpts": [
+   {
+    "text": "Este Título aplica al sector educativo en los niveles y órdenes de la Administración Pública Nacional y Territorial, así como a todos los actores del Programa de Alimentación Escolar PAE.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "scope of application of the PAE title",
+     "meaning": "The title applies to the education sector at all national and territorial levels of public administration and to all actors of the PAE."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 4168,
+  "excerpts": [
+   {
+    "text": "Programa de Alimentación Escolar - PAE: estrategia estatal que promueve el acceso con permanencia de los niños, niñas, adolescentes y jóvenes en el sistema educativo oficial, a través del suministro de un complemento alimentario durante la jornada escolar, para mantener los niveles de atención, impactar de forma positiva los procesos de aprendizaje, el desarrollo cognitivo, disminuir el ausentismo y la deserción y fomentar estilos de vida saludables.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Programa de Alimentación Escolar - PAE",
+     "meaning": "State strategy that promotes access with permanence of children, adolescents and youth in the official education system by supplying a food supplement during the school day, to sustain attention, improve learning and cognitive development, reduce absenteeism and dropout and foster healthy lifestyles."
+    },
+    "objective": {
+     "statement": "Children, adolescents and youth in the official education system access and stay in school with a food supplement during the school day",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "children, adolescents and youth in the official education system",
+       "definition_term": "Programa de Alimentación Escolar - PAE",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Corresponsabilidad: concurrencia de actores y acciones conducentes a garantizar la adecuada y oportuna ejecución y prestación del Programa de Alimentación Escolar - PAE.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Corresponsabilidad",
+     "meaning": "Concurrence of actors and actions to guarantee the adequate and timely execution of the PAE; the State requires the support of other social actors, and the family is guarantor of its members' rights with the solidarity of society."
+    }
+   },
+   {
+    "text": "Fuentes de financiamiento: son todos aquellos recursos públicos o privados destinados a financiar el PAE, cuya ejecución será coordinada por las entidades territoriales, bajo el esquema de bolsa común con los recursos de las diferentes fuentes que concurran en el financiamiento del Programa.",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "definition": {
+     "term": "Fuentes de financiamiento",
+     "meaning": "All public or private resources earmarked to finance the PAE, whose execution is coordinated by the territorial entities under the common-pool scheme."
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate the execution of all public and private PAE funding sources under the common-pool scheme",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Bolsa común: esquema de ejecución unificada de recursos mediante el cual la Nación y las entidades territoriales invierten de manera coordinada sus recursos",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Bolsa común",
+     "meaning": "Unified execution scheme in which the Nation and the territorial entities invest their resources in a coordinated way, under the law, the title and the PAE technical-administrative guidelines, to reach the programme's common objectives."
+    }
+   },
+   {
+    "text": "Lineamientos Técnicos-Administrativos: documento emitido por el Ministerio de Educación Nacional en el que se definen las condiciones, los elementos técnicos y administrativos mínimos que deben tener o cumplir todos los actores y operadores del programa para la prestación de un servicio de alimentación escolar con calidad, y poder ejecutar acciones dentro del mismo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Lineamientos Técnicos-Administrativos",
+     "meaning": "Document issued by the Ministerio de Educación Nacional defining the minimum technical and administrative conditions that all actors and operators must meet to provide a quality school feeding service."
+    }
+   },
+   {
+    "text": "Las instituciones educativas ubicadas en comunidades, resguardos o territorios indígenas y grupos étnicos tendrán unos Lineamientos Técnicos Administrativos Diferenciales acorde con sus usos, costumbres e identidad cultural, debidamente concertados en los espacios conformados por la ley",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Lineamientos Técnicos Administrativos Diferenciales",
+     "meaning": "Differential guidelines for schools in indigenous communities, reserves or territories and ethnic groups, consistent with their customs and cultural identity, agreed in the spaces set by law, provided those customs do not contradict the Constitution and laws."
+    },
+    "objective": {
+     "statement": "Schools in indigenous and ethnic territories have school feeding guidelines adapted to their customs and identity",
+     "type": "intervention_instruments",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "schools in indigenous communities, reserves or territories and ethnic groups",
+       "definition_term": "Lineamientos Técnicos Administrativos Diferenciales",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Operador del PAE: persona contratada para realizar la prestación del servicio del Programa de Alimentación Escolar en las instituciones educativas",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Operador del PAE",
+     "meaning": "Person contracted to provide the PAE service in schools, delivering the food supplement to beneficiary students under the Ministerio de Educación Nacional's guidelines, standards and minimum conditions and the contract."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 4169,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional expedirá dentro de los lineamientos técnicos-administrativos, los estándares y las condiciones mínimas para la prestación del servicio y la ejecución del PAE, los cuales serán de obligatorio cumplimiento y aplicación para las entidades territoriales, los actores y los operadores de este programa.",
+    "forces": [
+     "assigns_responsible",
+     "defines"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Issues, within the technical-administrative guidelines, the standards and minimum conditions for providing and executing the PAE",
+      "scope": null,
+      "boundary": "Binding on territorial entities, actors and operators"
+     }
+    ],
+    "objective": {
+     "statement": "The PAE is provided under binding national standards and minimum conditions",
+     "type": "definitions",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 4170,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional determinará los criterios para distribuir los recursos de la Nación y realizará las actividades institucionales necesarias para transferirlos a las entidades territoriales",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National budget resources for PAE co-financing, distributed by criteria set by the Ministry and transferred to territorial entities",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Sets the criteria to distribute national PAE resources and transfers them to territorial entities",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "finances"
+     }
+    ],
+    "objective": {
+     "statement": "National resources co-finance the PAE in territorial entities",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "como responsables del servicio educativo en su jurisdicción y de la ejecución del PAE, realicen la implementación, financiación y ejecución del programa",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Implement, finance and execute the PAE in their jurisdiction as responsible for the education service",
+      "scope": null,
+      "boundary": "According to the Ministry's guidelines and local needs"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4171,
+  "excerpts": [
+   {
+    "text": "De manera excepcional el Ministerio de Educación Nacional podrá ejecutar directamente los recursos del Presupuesto General de la Nación para el PAE, en los siguientes casos:",
+    "forces": [
+     "removes_or_reassigns",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Executes national PAE resources directly in exceptional cases",
+      "scope": null,
+      "boundary": "Only when public calamity, disaster, emergency, force majeure or serious public-order disturbance temporarily prevents territorial entities from contracting or executing PAE contracts, and for as long as it lasts"
+     }
+    ],
+    "note": "Execution moves temporarily from territorial entities to the Ministry."
+   },
+   {
+    "text": "En estos casos los recursos podrán ser ejecutados por el Ministerio de Educación Nacional a través de contratos de aporte",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Executes the resources through contribution contracts (contratos de aporte) under Decreto 1084 de 2015 art. 2.4.3.2.9",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4172,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional coordinará las actividades con los actores del PAE para el cumplimiento de los lineamientos y objetivos del programa y brindará asesoría a las entidades territoriales",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinates activities with PAE actors and advises territorial entities on PAE actions, activities and projects",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "el Ministerio de Educación Nacional podrá ordenar acciones o medidas administrativas, técnicas y operativas que deben adoptar las entidades territoriales, los operadores, los rectores y en general los actores del sistema educativo.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "May order administrative, technical and operational measures that territorial entities, operators and rectors must adopt to guarantee timely and continuous PAE execution",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4173,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional hará la articulación, ejecución y orientación por medio de la expedición de los Lineamientos Técnicos-Administrativos y cofinanciará el Programa.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Articulates and orients the PAE by issuing the technical-administrative guidelines",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Co-finances the PAE",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los municipios, distritos y departamentos deben concurrir con recursos económicos y el cumplimiento de las obligaciones y funciones señaladas en la ley",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Concurrent economic resources of municipalities, districts and departments for the PAE",
+      "amount": null,
+      "unit": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "municipios",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Concur with economic resources to the PAE and meet the obligations of the law, the title and the Ministry's standards",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "departamentos",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Concur with economic resources to the PAE and meet the obligations of the law, the title and the Ministry's standards",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "Los comedores escolares son responsabilidad de las entidades territoriales; en el evento en que no cumplan con las condiciones adecuadas, las administraciones deberán realizar la adecuación y/o mejoramiento para garantizar las condiciones establecidas en los Lineamientos Técnicos-Administrativos del Programa.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "infrastructure",
+      "description": "School dining halls, adapted or improved by territorial entities to meet the guidelines",
+      "amount": null,
+      "unit": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Are responsible for school dining halls and adapt or improve them when they do not meet the guidelines' conditions",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "objective": {
+     "statement": "School dining halls meet the conditions of the PAE technical-administrative guidelines",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "la entidad territorial en coordinación con el Ministerio evaluará el tipo de complemento alimentario a suministrar en cada caso.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Assesses, with the Ministry, which type of food supplement to provide while dining halls are being adapted",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 4175,
+  "excerpts": [
+   {
+    "text": "Los recursos de cofinanciación que transfiera el Ministerio de Educación Nacional para el Programa de Alimentación Escolar PAE a las entidades territoriales, deberán destinarse para:",
+    "forces": [
+     "assigns_money",
+     "defines"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "National PAE co-financing transferred to territorial entities, earmarked for food purchase, food handlers, food transport, kitchen equipment, cleaning supplies, fuel, service contracting, storage and dining infrastructure, and supervision and audit",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ],
+    "definition": {
+     "term": "eligible uses of PAE co-financing",
+     "meaning": "Food purchase; hiring food handlers; food transport; kitchenware and equipment and their replacement; cleaning supplies; cooking fuel; contracting the feeding service; building and improving storage, preparation, distribution, dining and sanitary infrastructure; supervision, audit, monitoring and control."
+    },
+    "objective": {
+     "statement": "National PAE co-financing is spent only on the listed eligible uses",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Los recursos del PAE no podrán destinarse para los fines de los numerales 4 y 8 de este artículo, si ello implica la disminución de las coberturas actuales o el detrimento en la calidad de la prestación del servicio.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Spending on equipment and infrastructure never reduces current PAE coverage or service quality",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Los recursos asignados por el Ministerio de Educación Nacional que queden sin ejecución al cierre de la vigencia, podrán ser utilizados con la destinación que establezca el Ministerio para la ejecución del PAE.",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Sets the use of PAE resources left unexecuted at the close of the fiscal year",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ }
+]

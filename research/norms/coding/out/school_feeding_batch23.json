@@ -1,0 +1,742 @@
+[
+ {
+  "provision_id": 14225,
+  "excerpts": [
+   {
+    "text": "el Programa de Alimentación Escolar se financia con recursos de diferentes fuentes y es deber de las entidades territoriales definir los lineamientos técnico- administrativos básicos en relación con la complementación alimentaria, al igual que garantizar la continuidad en la prestación del servicio.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "financiación del PAE",
+     "meaning": "PAE is financed from several sources, and territorial entities must define basic technical-administrative guidelines on food complementation and guarantee continuity of the service."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14226,
+  "excerpts": [
+   {
+    "text": "“estrategia estatal que promueve el acceso con permanencia de los niños, niñas, adolescentes y jóvenes en el sistema educativo oficial, a través del suministro de un complemento alimentario durante la jornada escolar; para mantener los niveles de atención e impactar de forma positiva los procesos de aprendizaje, el desarrollo cognitivo, disminuir el ausentismo y la deserción y fomentar estilos de vida saludables",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Programa de Alimentación Escolar",
+     "meaning": "A state strategy that promotes access and permanence of children, adolescents and youth in the official education system by supplying a food complement during the school day, to sustain attention, improve learning and cognitive development, reduce absenteeism and dropout, and foster healthy lifestyles."
+    }
+   },
+   {
+    "text": "se desarrolla bajo un modelo de operación descentralizado a cargo de 96 Entidades Territoriales Certificadas en Educación quienes, de manera articulada con los municipios no certificados, adelantan la selección y contratación de los operadores prestadores del servicio de alimentación escolar.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "modelo de operación descentralizado del PAE",
+     "meaning": "PAE is run by 96 certified territorial entities that, together with non-certified municipalities, select and contract the operators."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14227,
+  "excerpts": [
+   {
+    "text": "1. Aseguren la disponibilidad de recursos por periodos iguales o superiores al calendario académico, y garanticen la prestación del servicio de alimentación escolar de manera oportuna y de calidad.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Resources for the school feeding service cover periods equal to or longer than the school calendar, with timely and quality service.",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": 2023,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "students of official schools in certified territorial entities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "gobernadores de las Entidades Territoriales Certificadas en Educación",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Ensure PAE resources for periods equal to or longer than the school calendar and timely, quality service.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "alcaldes de las Entidades Territoriales Certificadas en Educación",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Ensure PAE resources for periods equal to or longer than the school calendar and timely, quality service.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Exhortation of the Procuraduría for PAE 2023."
+   },
+   {
+    "text": "3. Mantengan los estándares y condiciones mínimas para la prestación del servicio y la ejecución del PAE y, de manera articulada con los municipios no certificados, realizar la contratación del programa, así como apropiar y reservar los recursos necesarios y suficientes para la financiación o cofinanciación del PAE en sus jurisdicciones y adelantar los trámites para comprometer vigencias futuras, cuando haya lugar.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "PAE is contracted under the minimum standards, with sufficient resources appropriated and reserved in each jurisdiction.",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "gobernadores de las Entidades Territoriales Certificadas en Educación",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Keep PAE standards, contract the programme with non-certified municipalities, appropriate and reserve resources, and process future budget commitments.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "alcaldes de las Entidades Territoriales Certificadas en Educación",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Keep PAE standards, contract the programme with non-certified municipalities, appropriate and reserve resources, and process future budget commitments.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Resources appropriated and reserved for financing or co-financing PAE in each jurisdiction",
+      "amount": null,
+      "unit": null,
+      "to_entity": "gobernadores de las Entidades Territoriales Certificadas en Educación",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "4. Prevean, en la planeación de la operación, la conformación de los equipos PAE, la compra de alimentos, los servicios personales, la supervisión y/o la interventoría y las demás actividades que permitan la operación del Programa de Alimentación Escolar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "PAE operation planning includes PAE teams, food purchases, personal services, supervision and audit.",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "gobernadores de las Entidades Territoriales Certificadas en Educación",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Plan PAE teams, food purchases, personal services, supervision or audit and other operating activities.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "alcaldes de las Entidades Territoriales Certificadas en Educación",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Plan PAE teams, food purchases, personal services, supervision or audit and other operating activities.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "5. Garanticen la suscripción de los contratos necesarios para la operación del Programa de Alimentación Escolar antes del 31 de diciembre de cada año, con todos sus componentes.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "PAE contracts with all components are signed before 31 December of each year.",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "gobernadores de las Entidades Territoriales Certificadas en Educación",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Sign the contracts needed for PAE operation before 31 December of each year.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "alcaldes de las Entidades Territoriales Certificadas en Educación",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Sign the contracts needed for PAE operation before 31 December of each year.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "SEGUNDO: ORDENAR a la Procuraduría Delegada Preventiva y de Control de Gestión 1. Primera para la Vigilancia Preventiva de la Función Pública la Vigilancia cumplimiento de lo dispuesto en esta directiva para garantizar que las ETC aseguren los recursos necesarios para prestar el servicio de alimentación escolar durante todo el calendario académico",
+    "forces": [
+     "sanctions_or_controls",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Procuraduría Delegada Preventiva y de Control de Gestión 1. Primera para la Vigilancia Preventiva de la Función Pública",
+      "kind": "control_body",
+      "level": "national",
+      "parent_entity": "Procuraduría General de la Nación",
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitors compliance with the directive so certified territorial entities secure PAE resources for the whole school calendar.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Procuraduría Delegada Preventiva y de Control de Gestión 1. Primera para la Vigilancia Preventiva de la Función Pública",
+      "from_kind": "control_body",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "supervises"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 11443,
+  "excerpts": [
+   {
+    "text": "Créese el Sistema Nacional para la Garantía Progresiva del Derecho a la Alimentación - SNGPDA- como instancia liderada y administrada por el Departamento Administrativo de la Presidencia de la República - DAPRE, en articulación con la Comisión Intersectorial de Seguridad Alimentaria y Nutricional -CISAN- o quien haga sus veces y las instancias territoriales, y garantizará la participación paritaria de las organizaciones de la sociedad civil y de titulares de derechos en las instancias de gobernanza alimentaria.",
+    "forces": [
+     "committee_with_responsibilities",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "A national system leads the progressive guarantee of the right to food with equal participation of civil society and rights holders.",
+     "type": "responsibles",
+     "path": "right_to_food",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Departamento Administrativo de la Presidencia de la República",
+      "kind": "presidency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Leads and administers the SNGPDA.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Sistema Nacional para la Garantía Progresiva del Derecho a la Alimentación",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Articulates the progressive guarantee of the right to food with territorial bodies and civil society.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Sistema Nacional para la Garantía Progresiva del Derecho a la Alimentación",
+      "kind": "committee",
+      "level": "national",
+      "event": "creates"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Departamento Administrativo de la Presidencia de la República",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_entity": "Sistema Nacional para la Garantía Progresiva del Derecho a la Alimentación",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "coordinates"
+     },
+     {
+      "from_entity": "Sistema Nacional para la Garantía Progresiva del Derecho a la Alimentación",
+      "from_kind": "committee",
+      "from_level": "national",
+      "to_entity": "Comisión Intersectorial de Seguridad Alimentaria y Nutricional",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "right_to_food: path not in the list; the system governs the progressive guarantee of the right to food, which includes PAE."
+   },
+   {
+    "text": "y coordinará el Programa Hambre Cero, creado y liderado por el Departamento Administrativo de la Presidencia de la República -DAPRE.",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Sistema Nacional para la Garantía Progresiva del Derecho a la Alimentación",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinates the Hambre Cero programme, created and led by DAPRE.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "El programa Hambre Cero articulará cuanto menos: El sistema nacional de seguimiento y monitoreo para la superación del hambre y la malnutrición; el Plan Decenal de Lactancia Materna y Alimentación Complementaria; el Programa de Alimentación Escolar (PAE)",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "The Hambre Cero programme articulates at least the PAE together with other food and nutrition instruments.",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13237,
+  "excerpts": [
+   {
+    "text": "Este decreto tiene por objeto reglamentar las transferencias a los Fondos de Servicios Educativos de los establecimientos educativos, a efectos de que se ejecute la prestación del servicio de alimentación escolar con las asociaciones de padres de familia o las juntas de acción comunal, y se lleve a cabo la planeación del servicio de alimentación escolar para garantizarlo durante todo el calendario escolar, en los términos establecidos en la Ley 2167 de 2021.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Transfers to school education service funds allow school feeding to be delivered with parents' associations or community action boards, and planning guarantees the service throughout the school calendar.",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13238,
+  "excerpts": [
+   {
+    "text": "Contratar la prestación del servicio de alimentación escolar, de acuerdo con lo establecido en la Ley 2167 de 2021 y de conformidad con el régimen de contratación aplicable, siguiendo los lineamientos, aspectos técnicos y administrativos, los Estándares y las Condiciones Mínimas, los Ejes Estructurales y el control y seguimiento del Programa de Alimentación Escolar - PAE - expedidos para ello por la Unidad Administrativa Especial de Alimentación Escolar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "School education service funds contract school feeding following the UAE guidelines and standards.",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Fondo de Servicios Educativos",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Contracts school feeding under Law 2167 of 2021 following the UAE guidelines, standards and minimum conditions.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Fondo de Servicios Educativos",
+      "to_kind": "school",
+      "to_level": "school",
+      "relation": "coordinates"
+     }
+    ],
+    "entity_events": [
+     {
+      "entity": "Fondo de Servicios Educativos",
+      "kind": "school",
+      "level": "school",
+      "event": "assigns_function"
+     }
+    ]
+   },
+   {
+    "text": "La contratación de las asociaciones de padres de familia o de las juntas de acción comunal podrá realizarse cuando éstas hayan manifestado su interés en la prestación de este servicio en zonas rurales, previa autorización del ordenador del gasto del Fondo de Servicios Educativo",
+    "forces": [
+     "sets_route",
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Parents' associations and community action boards that express interest can provide school feeding in rural areas.",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "ordenador del gasto del Fondo de Servicios Educativo",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Gives prior authorisation to contract parents' associations or community action boards.",
+      "scope": "rural zones",
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13239,
+  "excerpts": [
+   {
+    "text": "Financiar la alimentación escolar, a excepción de la alimentación para el desarrollo de las jornadas extendidas y complementarias señalada en el numeral 16 del artículo 2.3.1.6.3.11. del presente Decreto y de la alimentación escolar para el caso previsto en el artículo 3 de la Ley 2167 de 2021",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding financing by school education service funds, with exceptions for extended and complementary days and the case of art. 3 of Law 2167 of 2021",
+      "amount": null,
+      "unit": null,
+      "to_entity": "Fondo de Servicios Educativos",
+      "to_kind": "school",
+      "to_level": "school"
+     }
+    ],
+    "note": "Numeral 4 of art. 2.3.1.6.3.13 of Decree 1075; the provision text alone does not say whether the numeral permits or prohibits."
+   }
+  ]
+ },
+ {
+  "provision_id": 13240,
+  "excerpts": [
+   {
+    "text": "Las entidades territoriales que ejecuten recursos del Programa de Alimentación Escolar-PAE deben planear la prestación del servicio de alimentación escolar y los procesos de contratación correspondientes, de conformidad con el régimen de contratación aplicable, con la suficiente antelación para contratar durante la respectiva vigencia fiscal y atender desde el primer día y sin interrupciones el servicio durante todo el año del calendario académico, atendiendo las condiciones particulares de ubicación e infraestructura de las diferentes sedes de las instituciones educativas, y las tradiciones y costumbres alimenticias de cada región.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "School feeding is served from the first day and without interruption during the whole school calendar.",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales que ejecuten recursos del Programa de Alimentación Escolar-PAE",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Plan the school feeding service and its contracting early enough to serve from the first school day without interruption.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La Unidad Administrativa Especial de Alimentación Escolar - Alimentos para Aprender definirá un valor de referencia para que las entidades territoriales adelanten el suministro del PAE en la siguiente vigencia, que les permita adelantar la planeación en sus territorios y lograr que el servicio de alimentación escolar se brinde desde el primer día y sin interrupción, durante el calendario escolar.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Defines a reference value for territorial entities to plan PAE supply in the next fiscal year.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales que ejecuten recursos del Programa de Alimentación Escolar-PAE",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "Para definir el valor de referencia se tendrán en cuenta los criterios de asignación aprobados por el Consejo Directivo de la Unidad de Alimentación Escolar y la información reportada por las entidades territoriales sobre la ejecución de los recursos del programa, en el formulario “UAPA-PAE” del Consolidador de Hacienda e Información Pública (CHIP), o el que haga sus veces.",
+    "forces": [
+     "committee_with_responsibilities",
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Consejo Directivo de la Unidad de Alimentación Escolar",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Approves the allocation criteria used to set the reference value.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Information reported by territorial entities on PAE execution in the UAPA-PAE form of CHIP",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales que ejecuten recursos del Programa de Alimentación Escolar-PAE",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales que ejecuten recursos del Programa de Alimentación Escolar-PAE",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13242,
+  "excerpts": [
+   {
+    "text": "Podrá transferir a los Fondos de Servicio Educativos los recursos necesarios para atender el servicio de alimentación escolar, cuando se den las condiciones a las que se refiere el artículo 3 de la Ley 2167 de 2021 y conforme a los lineamientos expedidos para este fin por la Unidad Administrativa Especial de Alimentación Escolar en materia de aspectos técnicos y administrativos, los estándares y las condiciones mínimas, los ejes estructurales y el control y seguimiento del Programa de Alimentación Escolar - PAE",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Certified territorial entities can fund school feeding through school education service funds under Law 2167 of 2021.",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "May transfer to school education service funds the resources needed for school feeding, following UAE guidelines.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Resources for school feeding transferred to school education service funds",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Fondo de Servicios Educativos",
+      "to_kind": "school",
+      "to_level": "school"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Fondo de Servicios Educativos",
+      "to_kind": "school",
+      "to_level": "school",
+      "relation": "finances"
+     }
+    ],
+    "note": "Literal e) of numeral 10 of art. 2.3.10.4.3 of Decree 1075 (obligations of certified territorial entities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 13243,
+  "excerpts": [
+   {
+    "text": "no exime al Fondo de Servicios Educativos de cumplir con las normas presupuestales, contables y de tesorería aplicables a éstos. En consecuencia, las asociaciones de padres de familia y las juntas de acción comunal que presten el servicio deberán estar formalizadas y bancarizadas",
+    "forces": [
+     "assigns_responsible",
+     "defines"
+    ],
+    "definition": {
+     "term": "prestadores comunitarios del PAE en zonas rurales",
+     "meaning": "Parents' associations and community action boards that provide school feeding must be formalised and hold bank accounts."
+    },
+    "objective": {
+     "statement": "Community providers of school feeding in rural areas are formalised and banked, and the funds keep budget, accounting and treasury rules.",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Fondo de Servicios Educativos",
+      "kind": "school",
+      "level": "school",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Complies with budget, accounting and treasury rules when it receives transfers for school feeding.",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13245,
+  "excerpts": [
+   {
+    "text": "La presente Ley tiene por objeto adoptar una reforma laboral mediante la modificación del Código Sustantivo del Trabajo, la Ley 50 de 1990, Ley 789 de 2002 y otras normas laborales, además se dictan disposiciones para el trabajo digno y decente en Colombia, buscando el respeto a la remuneración justa, bienestar integral, la promoción del diálogo social, las garantías para el acceso a la seguridad social y sostenibilidad de los empleos desde el respeto pleno a los derechos de los trabajadores así como el favorecimiento a la creación de empleo formal en Colombia.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Decent and dignified work with fair pay, social dialogue, access to social security and formal job creation.",
+     "type": "definitions",
+     "path": "labor",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "note": "labour_regime: path not in the list; the law reforms labour rules, not school feeding."
+   }
+  ]
+ },
+ {
+  "provision_id": 13246,
+  "excerpts": [
+   {
+    "text": "El presente Código regula las relaciones de derecho individual y colectivo del trabajo de carácter particular.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "ámbito del Código Sustantivo del Trabajo",
+     "meaning": "The Code regulates private individual and collective labour relations and public-sector collective relations, except collective bargaining of public employees."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13247,
+  "excerpts": [
+   {
+    "text": "Las relaciones de derecho individual del trabajo entre la administración pública y los empleados públicos no se rigen por este Código",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "empleados públicos (exclusión del Código)",
+     "meaning": "Individual labour relations between public administration and public employees are governed by special statutes, not the Labour Code."
+    }
+   }
+  ]
+ }
+]

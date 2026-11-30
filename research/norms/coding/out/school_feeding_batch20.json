@@ -1,0 +1,569 @@
+[
+ {
+  "provision_id": 14838,
+  "excerpts": [
+   {
+    "text": "En la financiación del PAE, bajo el\nsistema de bolsa común",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "bolsa común (financiación del PAE)",
+     "meaning": "PAE is financed through a common pool where exogenous resources (SGP education and general-purpose shares, General Royalties System, Ministry of Education), endogenous resources of territorial entities and private donations converge."
+    }
+   },
+   {
+    "text": "no disponían el\ncarácter obligatorio de las mismas",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "non-binding PAE policies",
+     "meaning": "The rules governing the UAE already provided that it would define PAE administration policies but did not make them binding."
+    },
+    "problem": {
+     "fact": "Rules governing the Unidad Administrativa Especial de Alimentación Escolar did not make its PAE administration policies binding.",
+     "explanation": "The UAE's policies were only orientations.",
+     "consequences": null,
+     "expected_impacts": null,
+     "proposed_solution": "Decree 470 of 2020 makes observance of the UAE guidelines mandatory for certified territorial entities.",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": null
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14841,
+  "excerpts": [
+   {
+    "text": "beneficiarios del PAE vieron súbitamente interrumpido el componente",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "interruption of PAE",
+     "meaning": "The 6.9 million PAE beneficiaries suddenly lost the food component of the right to education when classes were suspended."
+    },
+    "problem": {
+     "fact": "With in-person classes suspended, 6.9 million PAE beneficiaries suddenly lost the food component of their right to education.",
+     "explanation": "Health measures against the pandemic closed schools.",
+     "consequences": "Harm to students' nutrition and their physical and mental development.",
+     "expected_impacts": null,
+     "proposed_solution": "Continue PAE for home consumption.",
+     "stage": "design",
+     "implementation_type": null,
+     "responsible_entity": null
+    }
+   },
+   {
+    "text": "el PAE ha sido objeto de actos de corrupción que no únicamente afectan el",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "corruption in PAE",
+     "meaning": "The PAE has been subject to acts of corruption that affect public assets and threaten beneficiaries' right to education."
+    },
+    "problem": {
+     "fact": "The PAE has been subject to acts of corruption, multiplied during the emergency through contracting with cost overruns.",
+     "explanation": "Contracting and execution of social programmes by some territorial entities.",
+     "consequences": "Damage to public assets and serious threat to the right to education of beneficiaries.",
+     "expected_impacts": null,
+     "proposed_solution": "Binding guidelines of a specialised entity for the execution of PAE at home.",
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+     "responsible_kind": "agency",
+     "responsible_level": "national"
+    }
+   },
+   {
+    "text": "diversos riesgos en cuanto a la continuidad, calidad, transparencia y",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "risks of PAE at home",
+     "meaning": "Delivering PAE at home, outside schools where staff, teachers and students act as watchdogs, creates risks for continuity, quality, transparency and economic efficiency."
+    },
+    "problem": {
+     "fact": "PAE delivered for home consumption loses the oversight that administrative staff, teachers and students exercise in schools.",
+     "explanation": "Food is consumed at home rather than in schools.",
+     "consequences": "Risks to continuity, quality, transparency and economic efficiency of the programme.",
+     "expected_impacts": null,
+     "proposed_solution": null,
+     "stage": "implementation",
+     "implementation_type": "citizen_participation",
+     "responsible_entity": null
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14842,
+  "excerpts": [
+   {
+    "text": "Es de los recursos repartidos o atribuidos entre\nlos municipios o los distritos, a título del criterio de equidad, que se\nfinancia una parte del PAE que proviene del SGP",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "SGP financing of PAE",
+     "meaning": "The SGP share of PAE financing comes from resources distributed to municipalities and districts under the equity criterion, calculated by enrolled students and the unmet basic needs index."
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14844,
+  "excerpts": [
+   {
+    "text": "podía constituirse en un obstáculo a la\neficiencia y eficacia en la prestación del PAE",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "agreement requirement as obstacle",
+     "meaning": "Needing an inter-administrative agreement to move quality resources from municipality to department could obstruct efficient PAE delivery."
+    },
+    "problem": {
+     "fact": "Departments needed an inter-administrative agreement with each non-certified municipality to receive quality resources for PAE.",
+     "explanation": "Art. 17 of Law 715 of 2001 sent quality resources directly to municipalities.",
+     "consequences": "Obstacle to efficiency and effectiveness of PAE in non-certified municipalities.",
+     "expected_impacts": null,
+     "proposed_solution": "Direct transfer of quality resources to departments (art. 3 of Decree 470 of 2020).",
+     "stage": "implementation",
+     "implementation_type": "coordination",
+     "responsible_entity": "departamento",
+     "responsible_kind": "governorship",
+     "responsible_level": "departmental"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14852,
+  "excerpts": [
+   {
+    "text": "en el entendido de que en el caso de los\nmunicipios no certificados, los recursos serán administrados por el respectivo\ndepartamento.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "responsibilities": [
+     {
+      "entity": "departamento",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Administers the education resources assigned to non-certified municipalities.",
+      "scope": "non-certified municipalities of the department",
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP education resources (equity criterion) of non-certified municipalities, administered by the department",
+      "amount": null,
+      "unit": null,
+      "to_entity": "departamento",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ],
+    "note": "Conditional exequibility of art. 2 of Decreto Legislativo 470 de 2020."
+   }
+  ]
+ },
+ {
+  "provision_id": 13402,
+  "excerpts": [
+   {
+    "text": "Permitir que el Programa de Alimentación Escolar se brinde a los niños, niñas y adolescentes matriculados en el sector oficial para su consumo en casa, hasta tanto permanezca vigente la Emergencia Sanitaria declarada por el Ministerio de Salud y Protección Social, con ocasión de la pandemia derivada del Coronavirus COVID-19.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Alimentación Escolar para aprendizaje en casa",
+     "meaning": "PAE provided to children and adolescents enrolled in the official sector for consumption at home during the emergency."
+    },
+    "objective": {
+     "statement": "PAE reaches children and adolescents enrolled in the official sector for consumption at home during the emergency.",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "children and adolescents enrolled in the official sector",
+       "definition_term": "Alimentación Escolar para aprendizaje en casa",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Las Entidades Territoriales Certificadas deberán observar los lineamientos que para el efecto expida la Unidad Administrativa Especial de Alimentación Escolar - Alimentos para Aprender.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "objective": {
+     "statement": "Certified territorial entities deliver PAE at home following the UAE guidelines.",
+     "type": "responsibles",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Observe the guidelines issued by the UAE for PAE at home.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Issues the guidelines for PAE at home.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "authority",
+      "description": "Binding guideline-issuing authority over certified territorial entities for PAE at home",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "ETCs include departments, districts and certified municipalities; coded as education_secretariat/departmental."
+   }
+  ]
+ },
+ {
+  "provision_id": 13403,
+  "excerpts": [
+   {
+    "text": "A cada distrito, municipio o departamento, se podrá distribuir una suma residual que se distribuirá de acuerdo con el indicador de pobreza certificado por el DANE.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Departments can receive the residual SGP education equity share during the emergency.",
+     "type": "financing_criteria",
+     "path": "education_financing",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Residual SGP education equity share distributed by the DANE poverty indicator to districts, municipalities or departments",
+      "amount": null,
+      "unit": null,
+      "to_entity": "departamento",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13404,
+  "excerpts": [
+   {
+    "text": "Los recursos de calidad serán girados directamente a los municipios y departamentos y no podrán ser utilizados para gastos de personal de cualquier naturaleza.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "SGP education quality resources are transferred directly to municipalities and departments during the emergency, not for personnel expenses.",
+     "type": "financing_criteria",
+     "path": "education_financing",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP education quality resources transferred directly to municipalities and departments; not usable for personnel expenses",
+      "amount": null,
+      "unit": null,
+      "to_entity": "departamento",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13406,
+  "excerpts": [
+   {
+    "text": "Permitir que el Programa de Alimentación Escolar se brinde a los niños, niñas y adolescentes matriculados en el sector oficial para su consumo en casa, durante la vigencia del estado de Emergencia Económica, Social y Ecológica.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Alimentación Escolar para aprendizaje en casa",
+     "meaning": "PAE provided to children and adolescents enrolled in the official sector for consumption at home during the emergency."
+    },
+    "objective": {
+     "statement": "PAE reaches children and adolescents enrolled in the official sector for consumption at home during the emergency.",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "children and adolescents enrolled in the official sector",
+       "definition_term": "Alimentación Escolar para aprendizaje en casa",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Las Entidades Territoriales Certificadas deberán observar los lineamientos que para el efecto expida la Unidad Administrativa Especial de Alimentación Escolar - Alimentos para Aprender.",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "objective": {
+     "statement": "Certified territorial entities deliver PAE at home following the UAE guidelines.",
+     "type": "responsibles",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Observe the guidelines issued by the UAE for PAE at home.",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Issues the guidelines for PAE at home.",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "authority",
+      "description": "Binding guideline-issuing authority over certified territorial entities for PAE at home",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "ETCs include departments, districts and certified municipalities; coded as education_secretariat/departmental."
+   }
+  ]
+ },
+ {
+  "provision_id": 13407,
+  "excerpts": [
+   {
+    "text": "A cada distrito, municipio o departamento, se podrá distribuir una suma residual que se distribuirá de acuerdo con el indicador de pobreza certificado por el DANE.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Departments can receive the residual SGP education equity share during the emergency.",
+     "type": "financing_criteria",
+     "path": "education_financing",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Residual SGP education equity share distributed by the DANE poverty indicator to districts, municipalities or departments",
+      "amount": null,
+      "unit": null,
+      "to_entity": "departamento",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13408,
+  "excerpts": [
+   {
+    "text": "Los recursos de calidad serán girados directamente a los municipios y departamentos y no podrán ser utilizados para gastos de personal de cualquier naturaleza.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "SGP education quality resources are transferred directly to municipalities and departments during the emergency, not for personnel expenses.",
+     "type": "financing_criteria",
+     "path": "education_financing",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "SGP education quality resources transferred directly to municipalities and departments; not usable for personnel expenses",
+      "amount": null,
+      "unit": null,
+      "to_entity": "departamento",
+      "to_kind": "governorship",
+      "to_level": "departmental"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 8214,
+  "excerpts": [
+   {
+    "text": "También podrán celebrar contratos con las entidades estatales los Cabildos Indígenas, las asociaciones de Autoridades Tradicionales Indígenas, los consejos comunitarios de las comunidades negras regulados por la Ley 70 de 1993.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "capacidad para contratar",
+     "meaning": "Indigenous councils (cabildos), associations of traditional indigenous authorities and community councils of Black communities may contract with state entities."
+    },
+    "objective": {
+     "statement": "Ethnic authorities and organisations can contract with state entities.",
+     "type": "definitions",
+     "path": "contracting_regime",
+     "horizon_year": null,
+     "territorial_scope": null,
+     "populations": [
+      {
+       "group": "ethnic communities",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   },
+   {
+    "text": "deberán contar con diez (10) años o más de haber sido incorporados por el Ministerio del Interior en el correspondiente Registro Público Único Nacional y que hayan cumplido con el deber de actualización de información en el mismo registro",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "requirement for Black community base organisations",
+     "meaning": "Base organisations of Black, Afro-Colombian, Raizal and Palenquero communities need ten or more years in the Ministry of the Interior's single public registry, with updated information, to contract."
+    }
+   },
+   {
+    "text": "Nasa Ki'we podrá celebrar contratos para adelantar y ejecutar planes, programas y proyectos para la atención de las necesidades de los habitantes de las comunidades· étnicas",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Corporación para la Reconstrucción de la Cuenca del Río Páez y Zonas Aledañas Nasa Ki'we",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "May contract to carry out plans, programmes and projects for the needs of ethnic communities.",
+      "scope": "listed municipalities of Cauca and Huila",
+      "boundary": null
+     }
+    ],
+    "resources": [
+     {
+      "type": "authority",
+      "description": "Authority to contract plans, programmes and projects for ethnic communities",
+      "amount": null,
+      "unit": null,
+      "to_entity": "Corporación para la Reconstrucción de la Cuenca del Río Páez y Zonas Aledañas Nasa Ki'we",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ]
+   }
+  ]
+ }
+]

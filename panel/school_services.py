@@ -142,5 +142,28 @@ def sample(per_stratum: int = 120):
     print(s.groupby(["stratum", "service"]).size().to_string())
 
 
+def integrado():
+    """Every SECOP Integrado row (rpmr-utcd, SECOP I and II) the classifier marks as a school service, with the
+    columns panel.secop loads into SchoolServiceContracts; None while the download is not complete. The classifier
+    was measured on SECOP II text (precision 84%, recall 83%); SECOP I objects are written the same way."""
+    try:
+        parts = raw_parts("rpmr-utcd")
+    except SystemExit:
+        return None
+    keep = []
+    for i, f in enumerate(parts, 1):
+        d = pd.read_parquet(f)
+        view = pd.DataFrame({"descripcion_del_proceso": d["objeto_a_contratar"], "objeto_del_contrato": d["objeto_del_proceso"],
+                             "nombre_entidad": d["nombre_de_la_entidad"]})
+        d["service"] = classify(view)
+        keep.append(d[d["service"] != "none"])
+        print(f"  school services in SECOP Integrado: part {i}/{len(parts)}", flush=True)
+    d = pd.concat(keep, ignore_index=True)
+    d["objeto_del_proceso"] = d["objeto_del_proceso"].fillna(d["objeto_a_contratar"])
+    d["year"] = pd.to_datetime(d["fecha_de_firma_del_contrato"], errors="coerce").dt.year.fillna(0).astype(int)
+    print(f"  school-service rows: {len(d):,} {d['service'].value_counts().to_dict()}")
+    return d
+
+
 if __name__ == "__main__":
     {"candidates": candidates, "sample": sample}[sys.argv[1] if len(sys.argv) > 1 else "candidates"]()

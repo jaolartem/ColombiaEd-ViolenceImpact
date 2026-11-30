@@ -1,0 +1,1420 @@
+[
+ {
+  "provision_id": 14212,
+  "excerpts": [
+   {
+    "text": "Elaboración de diagnóstico situacional que incluya:",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Prepare, with the ethnic authority, a situational diagnosis of operating conditions, prioritised schools, infrastructure and food demand for the Afro-Colombian PAE model",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities). Continues the minimum actions of the Black, Afro-Colombian, Raizal and Palenquero model."
+   },
+   {
+    "text": "• Planeación financiera diferencial, sustentada en un estudio de costos que contemple:",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Differential financial planning for the Afro-Colombian PAE model rests on a cost study of attention modalities, unit value of the complement and territorial logistics costs",
+     "type": "financing_criteria",
+     "path": "ethnic_differential",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "Black, Afro-Colombian, Raizal and Palenquero students",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Carry out differential financial planning based on a cost study for the Afro-Colombian PAE model",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "entidad identificar modelos de atención, con pertinencia territorial para lo cual, en concordancia",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Identify PAE attention models with territorial relevance, such as the flexible model for dispersed rural areas",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "las Entidades Territoriales deberán adelantar las acciones para el proceso de\ndiagnóstico y priorización de las sedes educativas",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Rural schools meeting the inclusion criteria are diagnosed and prioritised for the flexible rural PAE model in 2026",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": 2026,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "students in schools in dispersed rural areas",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Diagnose and prioritise schools meeting the inclusion criteria of the rural model and coordinate with the actors for timely execution",
+      "scope": "rural",
+      "boundary": "school year 2026"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "Este modelo de atención tiene como objetivo cerrar las brechas que existen en la operación del",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Gaps in PAE operation in dispersed rural areas close, strengthening territories",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "rural",
+     "populations": [
+      {
+       "group": "students in schools in dispersed rural areas",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "problem": {
+     "fact": "Gaps in the operation of the School Feeding Programme in dispersed rural areas",
+     "explanation": "",
+     "consequences": "Educational and well-being gaps for children and young people",
+     "expected_impacts": "Territorial strengthening; parents' associations and community organisations able to operate the PAE",
+     "proposed_solution": "A more flexible rural PAE attention model",
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+     "responsible_kind": "agency",
+     "responsible_level": "national"
+    },
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "los organismos comunales, puedan operar el PAE, propendiendo por impulsar las Asociaciones",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "operadores comunitarios del PAE rural",
+     "meaning": "Legally constituted parents' associations and community organisations that may operate the PAE in dispersed rural areas, fostering Public-Popular Associations, once they meet suitability and technical requirements."
+    },
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14213,
+  "excerpts": [
+   {
+    "text": "para contratar directamente la prestación del servicio en cumplimiento de los requisitos de ley.",
+    "forces": [
+     "defines",
+     "assigns_other_resource"
+    ],
+    "definition": {
+     "term": "convenio solidario",
+     "meaning": "A mechanism of collaboration between the State and civil organisations, the complementation of institutional, community, economic and social efforts to meet community needs, which territorial entities may use to contract the PAE service directly."
+    },
+    "resources": [
+     {
+      "type": "authority",
+      "description": "Power to contract the PAE service directly through solidarity agreements",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "entidades territoriales",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "Se recuerda que las ETC deben vincular de manera preferente a estas organizaciones en la",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Community-based organisations, indigenous councils and Black community councils operate the PAE preferentially",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "ethnic communities and community-based organisations",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Engage community-based and ethnic organisations preferentially in PAE operation",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "Territoriales Certificadas (ETC) deberán implementar acciones orientadas a priorizar la compra",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "Public food purchases for the PAE prioritise small producers of peasant, family and community agriculture, including Black, Afro-Colombian, Raizal and Palenquero communities",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "small producers of peasant, family and community agriculture",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Implement actions to prioritise public purchase of food from small local ACFC producers",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "• Destinar como mínimo el 30% del valor total de los recursos del presupuesto del",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "At least 30% of the PAE budget buys food from small local producers",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "small local food producers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Minimum share of the total PAE budget for food produced by small local producers",
+      "amount": 30,
+      "unit": "% of PAE budget",
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Allocate at least 30% of the PAE budget to food from small local producers",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14214,
+  "excerpts": [
+   {
+    "text": "• Contratar al menos el 20% del personal manipulador de alimentos entre padres, madres",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "At least 20% of PAE food handlers are parents or guardians of beneficiary students",
+     "type": "intervention_instruments",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "parents and guardians of PAE beneficiary students",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Hire at least 20% of food handlers among parents or guardians of beneficiary students",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "formalización laboral mínima de hasta el cincuenta por ciento (50 %) del total del recurso humano",
+    "forces": [
+     "assigns_responsible",
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Up to 50% of the human resources required by the PAE are formally employed in 2026",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2026,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "PAE food handlers and assistant food promoters",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": [
+      {
+       "indicator": "Share of PAE human resources formally employed",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 50,
+       "target_year": 2026,
+       "unit": "%"
+      }
+     ]
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Projected resources to formalise up to 50% of PAE human resources in 2026",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Include in financial planning the resources needed to formalise up to 50% of PAE human resources in 2026",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "entidad responsable de coordinar, acompañar y supervisar la implementación progresiva del",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Coordinate and accompany the progressive labour formalisation of PAE food handlers",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Supervise the progressive labour formalisation of PAE food handlers",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "la UApA establecerá una ruta gradual de implementación, iniciando con la formalización de al",
+    "forces": [
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "PAE food handlers are formalised gradually: at least 25% in 2025, reaching 100% by 2028",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": 2028,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "PAE food handlers",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": [
+      {
+       "indicator": "Share of PAE food handlers formally employed",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 25,
+       "target_year": 2025,
+       "unit": "%"
+      },
+      {
+       "indicator": "Share of PAE food handlers formally employed",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 100,
+       "target_year": 2028,
+       "unit": "%"
+      }
+     ]
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set a gradual implementation route for the formalisation of PAE food handlers",
+      "scope": "national",
+      "boundary": "from 25% in 2025 to 100% by 2028, or earlier if fiscal conditions allow"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "LEntidades Territoriales deberán establecer en su planeación el número requerido y en la",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Set in planning the number of food handlers required and include it as a variable of the cost study for hiring them",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14215,
+  "excerpts": [
+   {
+    "text": "Las ETC deberán ajustar sus procesos contractuales y sus esquemas de seguimiento y vigilancia",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Adjust contracting processes and monitoring schemes to verify compliance with the labour provisions for PAE staff",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "programará espacios de formación técnica, acompañamiento operativo y asistencia jurídica para",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Technical training, operational accompaniment and legal assistance for territorial PAE teams",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Schedule technical training, operational support and legal assistance so labour obligations enter tender documents and monitoring schemes",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "Instituto Colombiano de Bienestar Familiar para garantizar el tránsi to desde 676 Centros de",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "About 52,115 children aged 3 to 5 from 676 Child Development Centres move to initial education with relevant and permanent school feeding",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "children aged 3 to 5 moving from ICBF centres to initial education",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": [
+      {
+       "indicator": "Children aged 3 to 5 moving from CDI to initial education",
+       "baseline": null,
+       "baseline_year": null,
+       "target": 52115,
+       "target_year": null,
+       "unit": "children"
+      }
+     ]
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Carry out articulated actions with the UApA and the ICBF for the transit of children from CDIs to initial education",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Carry out articulated actions with the ministry and the ICBF so children moving to initial education receive school feeding",
+      "scope": "national",
+      "boundary": null
+     },
+     {
+      "entity": "Instituto Colombiano de Bienestar Familiar (ICBF)",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Carry out articulated actions for the transit of children from CDIs to initial education",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "remitida a las Secretarías de Educación con el fin de identificar dónde se encuentran",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Location of children moving to initial education, to determine PAE coverage",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": "Secretarías de Educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "de energía y nutrientes que se encuentra establecida para el grado/nivel preescolar de",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "componente alimentario para educación inicial",
+     "meaning": "Planned using the energy and nutrient determination set for the preschool grade, according to each PAE attention model."
+    },
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14216,
+  "excerpts": [
+   {
+    "text": "podrán celebrar contratos o convenios interadministrativos para la ejecución de recursos",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "restricción preelectoral a convenios interadministrativos",
+     "meaning": "Territorial entities may not sign inter-administrative contracts or agreements to execute public resources in the four months before congressional elections; the ban starts on 8 November 2025."
+    },
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "celebrar contratos directos, dentro de los cuatro meses anteriores a las elecciones",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "restricción preelectoral a la contratación directa",
+     "meaning": "No public entity may sign direct contracts in the four months before presidential elections until the end of the second round; the ban starts on 31 January 2026 and does not affect extensions or additions to contracts under way."
+    },
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "alimentación escolar, se insta a las entidades territoriales a realizar la planeación oportuna y",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "PAE contracting for 2026 is planned in time, anticipating the electoral guarantees restrictions on direct contracting",
+     "type": "processes",
+     "path": "contracting_regime",
+     "horizon_year": 2026,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Plan PAE contracting for 2026 timely and rigorously, anticipating the electoral restrictions on direct contracting",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities). Path contracting_regime: contracting under the electoral guarantees law."
+   }
+  ]
+ },
+ {
+  "provision_id": 14217,
+  "excerpts": [
+   {
+    "text": "9.1 Apropiar y reservar los recursos necesarios y suficientes para la financiación del",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Sufficient resources for the PAE are appropriated and reserved in each jurisdiction, with future-year commitments when needed",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2026,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Necessary and sufficient resources appropriated and reserved to finance the PAE in each jurisdiction",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Appropriate and reserve the resources to finance the PAE and process future-year commitments when needed",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "progresivamente hacia la universalidad en la cobertura.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "The PAE is provided on time and with quality from the first day to the end of the school calendar, without reducing current coverage and moving towards universal coverage",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": 2026,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "students served by the PAE in official schools",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Guarantee the school feeding service from the first day through the whole calendar without reducing coverage",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "9.3 Considerar en los planes financieros territoriales las diferentes fuentes que",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Territorial financial plans take into account every source that concurs in financing the PAE",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "Investment resources of the General Budget of the Nation (PGN) for the PAE",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     },
+     {
+      "type": "money",
+      "description": "SGP special allocation for school feeding",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     },
+     {
+      "type": "money",
+      "description": "Other SGP shares (quality, service provision, general purpose)",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     },
+     {
+      "type": "money",
+      "description": "General Royalties System, own resources, national or international cooperation, private and cooperative sector, family compensation funds",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "from_kind": null,
+      "from_level": null,
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "9.4 Incluir en la planeación financiera por cada fuente, los valores no ejecutados así",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Unexecuted balances and financial returns of each PAE source, to be included in financial planning and reinvested; departmental ETCs define their use under the Bolsa Común",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": null,
+      "to_kind": null,
+      "to_level": null
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Include unexecuted balances and financial returns of each source in PAE financial planning; departmental ETCs define their use in the Bolsa Común",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "9.5 Las Entidades Territoriales podrán solicitar y adelantar el trámite de vigencias",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Request ordinary future-year commitments before departmental assemblies or municipal councils",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities). Assemblies and councils authorise, after CONFIS approval; no kind in the catalogue for them."
+   }
+  ]
+ },
+ {
+  "provision_id": 14218,
+  "excerpts": [
+   {
+    "text": "que corresponda e incluso publicar pliegos sin contar con Certificado de",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "publicación de pliegos sin disponibilidad presupuestal",
+     "meaning": "Entities may structure the procurement process and publish draft tender documents without a budget availability certificate."
+    },
+    "problem": {
+     "fact": "Untimely start of the School Feeding Programme",
+     "explanation": "",
+     "consequences": null,
+     "expected_impacts": "Mitigate the late start of the PAE",
+     "proposed_solution": "Structure the process and publish draft tender documents without a budget availability certificate",
+     "stage": "implementation",
+     "implementation_type": "technical_processes",
+     "responsible_entity": "entidades territoriales",
+     "responsible_kind": "education_secretariat",
+     "responsible_level": "departmental"
+    },
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "Escolar las Entidades Territoriales Certificadas en Educación deben presentar a la",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "definition": {
+     "term": "Plan Financiero Territorial (PFT)",
+     "meaning": "Planning instrument of the PAE that integrates and consolidates resource needs, concurrent financing sources, coverage, beneficiaries and prioritisation; the basis for financial planning, decisions and resource allocation."
+    },
+    "resources": [
+     {
+      "type": "information",
+      "description": "Territorial Financial Plan of the PAE",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Present the Territorial Financial Plan to the UApA",
+      "scope": "departmental",
+      "boundary": "last working day of August 2025"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales certificadas en educación",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14219,
+  "excerpts": [
+   {
+    "text": "de dialogo en las Jornadas territoriales de asistencia para la planeación 2026",
+    "forces": [
+     "discussion_space"
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities). Dialogue spaces convened by the UApA, with the Territorial Financial Plan as baseline; no result assigned."
+   },
+   {
+    "text": "educación, le corresponde a la ETC departamental correspondiente, acompañar, socializar,",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidad territorial certificada en educación departamental",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Accompany, socialise, articulate and coordinate compliance with the circular's directives where non-certified municipalities run the PAE",
+      "scope": "municipal",
+      "boundary": null
+     },
+     {
+      "entity": "entidad territorial certificada en educación departamental",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follow up compliance with the directives and technical guidelines in every operating stage, within the Bolsa Común",
+      "scope": "municipal",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidad territorial certificada en educación departamental",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados en educación",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     },
+     {
+      "from_entity": "entidad territorial certificada en educación departamental",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "municipios no certificados en educación",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "coordinates"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "Planeación y Seguimiento - CTPS, que el análisis de los costos asociados a la prestación del",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "objective": {
+     "statement": "The cost analysis of the PAE follows national macroeconomic projections and guarantees service from the first school day across the territory",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "students served by the PAE in official schools",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Comité Territorial de Planeación y Seguimiento (CTPS)",
+      "kind": "committee",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Ensure the cost analysis of the service follows national macroeconomic projections when projecting PAE resources and financing sources",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "ciudadana de la referida normativa, las Entidades Territoriales Certificadas deberán convocar las",
+    "forces": [
+     "assigns_responsible",
+     "discussion_space"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Convene the second public tables on school feeding during the third two-month period of the year, guaranteeing citizen influence on decisions",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities). The public table is a dialogue and concertation space; it answers for no result."
+   }
+  ]
+ },
+ {
+  "provision_id": 14220,
+  "excerpts": [
+   {
+    "text": "un lapso mínimo de quince (15) días hábiles de anterioridad al desarrollo de la misma y notificando",
+    "forces": [
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Announce the public table through available media at least fifteen working days ahead and notify schedule and topics by e-mail",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "Escolar de las instituciones educativas. Como mínimo el 10% de los presidentes de los Comités",
+    "forces": [
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "At least 10% of the presidents of school feeding committees attend the second public table",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "school",
+     "populations": [
+      {
+       "group": "members of school feeding committees",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Convene the actors of the participation annex and ensure attendance of at least 10% of school feeding committee presidents",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "Escolar de las instituciones educativas han relacionado en los informes bimensuales que allegan",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "resolve_complaints",
+      "action": "Present at the public table the summary of observations, alerts and recommendations of school feeding committees, with their responses",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Comités de Alimentación Escolar de las instituciones educativas",
+      "from_kind": "committee",
+      "from_level": "school",
+      "to_entity": "entidades territoriales",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental",
+      "relation": "reports_to"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "Alimentación Escolar, un ecosistema de información denominado SiPAE, conformado por cuatro",
+    "forces": [
+     "assigns_other_resource",
+     "defines"
+    ],
+    "definition": {
+     "term": "SiPAE",
+     "meaning": "Information ecosystem of the UApA for managing, controlling and monitoring the PAE, made of four subsystems (MiPAE, SiGEPAE, PAEstar al día, PAE a la mano), with functions for school prioritisation, complement allocation, nutrition planning, operator and contract registration and social control."
+    },
+    "resources": [
+     {
+      "type": "information",
+      "description": "SiPAE information ecosystem for PAE management, control and monitoring",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "En este sentido, es necesario que las ETC utilicen para la realización de la planeación del Programa",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Use the SiPAE functions for 2026 PAE planning and promote its use among their teams and the school community",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 14221,
+  "excerpts": [
+   {
+    "text": "presente Circular, a partir del 1 de septiembre de 2025, la UApA realizará el seguimiento de cada",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "objective": {
+     "statement": "The PAE is delivered from the start and throughout the 2026 school calendar",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": 2026,
+     "territorial_scope": "national",
+     "populations": [
+      {
+       "group": "students served by the PAE in official schools",
+       "definition_term": null,
+       "gender": null
+      }
+     ],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Follow up each aspect of the circular from 1 September 2025",
+      "scope": "national",
+      "boundary": null
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "2026. Las Entidades Territoriales deberán reportar la información que para el seguimiento",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report the information the UApA requires for follow-up through its information systems, on time and with quality",
+      "scope": "departmental",
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales",
+      "from_kind": "education_secretariat",
+      "from_level": "departmental",
+      "to_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "to_kind": "agency",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   },
+   {
+    "text": "pone a disposición de las entidades territoriales, el apoyo técnico y profesional necesario para",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "staff",
+      "description": "Technical and professional support of the UApA to territorial entities for the activities of the circular",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Unidad Administrativa Especial de Alimentación Escolar – Alimentos para Aprender",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "entidades territoriales",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ],
+    "note": "Circular 006 of 2025 (UApA). Entity level departmental stands for certified territorial entities (departments, districts, certified municipalities)."
+   }
+  ]
+ },
+ {
+  "provision_id": 11022,
+  "excerpts": [
+   {
+    "text": "Los niños, niñas, jóvenes y adolescentes - NNJA que hacen parte del sistema educativo oficial y estén incluidos en el Sistema integrado de Matricula - SIMAT, cuyas instituciones educativas se ubiquen en los municipios que hacen parte de los ocho (8) departamentos objeto de la declaratoria del estado de Emergencia Económica, Social y Ecológica declarada mediante el Decreto 0150 del 11 de febrero de 2026, serán beneficiarios del Programa de Alimentación Escolar - PAE fuera de la jornada escolar y del espacio físico de la institución, en el evento en que se suspenda el calendario académico o se ordenen jornadas de trabajo académico en casa, hasta el momento en que se normalicen las condiciones de prestación del servicio educativo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "beneficiarios del PAE fuera de la jornada escolar en emergencia",
+     "meaning": "Children and young people in the official system and enrolled in SIMAT whose schools are in municipalities of the eight departments under the economic, social and ecological emergency of Decree 0150 of 2026 receive the PAE outside school hours and premises while classes are suspended or held at home."
+    },
+    "objective": {
+     "statement": "Enrolled children and young people in the eight departments under the emergency keep receiving the PAE outside school hours and premises until education services normalise",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "enrolled children and adolescents in official schools of the eight departments under the 2026 emergency",
+       "definition_term": "beneficiarios del PAE fuera de la jornada escolar en emergencia",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 11023,
+  "excerpts": [
+   {
+    "text": "Los niños, niñas, jóvenes y adolescentes - NNJA que hacen parte del sistema educativo oficial y estén incluidos en el Sistema integrado de Matricula - SIMAT, cuyas instituciones educativas se ubiquen en los municipios que hacen parte de los ocho (8) departamentos objeto de la declaratoria del estado de Emergencia Económica, Social y Ecológica declarada mediante el Decreto 0150 del 11 de febrero de 2026, serán beneficiarios del Programa de Alimentación Escolar - PAE fuera de la jornada escolar y del espacio físico de la institución, en el evento en que se suspenda el calendario académico o se ordenen jornadas de trabajo académico en casa, hasta el momento en que se normalicen las condiciones de prestación del servicio educativo.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "beneficiarios del PAE fuera de la jornada escolar en emergencia",
+     "meaning": "Children and young people in the official system and enrolled in SIMAT whose schools are in municipalities of the eight departments under the economic, social and ecological emergency of Decree 0150 of 2026 receive the PAE outside school hours and premises while classes are suspended or held at home."
+    },
+    "objective": {
+     "statement": "Enrolled children and young people in the eight departments under the emergency keep receiving the PAE outside school hours and premises until education services normalise",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "departmental",
+     "populations": [
+      {
+       "group": "enrolled children and adolescents in official schools of the eight departments under the 2026 emergency",
+       "definition_term": "beneficiarios del PAE fuera de la jornada escolar en emergencia",
+       "gender": null
+      }
+     ],
+     "indicators": []
+    }
+   }
+  ]
+ }
+]

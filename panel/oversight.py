@@ -1,7 +1,8 @@
 """
 Interventoria (decision 51): which contract each oversight contract watches, and who oversees whom.
 
-1. Oversight contracts in SECOP II (jbjy-vk9h): type "Interventoria", or an object that opens with
+1. Oversight contracts in SECOP II (jbjy-vk9h) and in the SECOP I rows of SECOP Integrado (rpmr-utcd; ids
+   "SECOPI:<contract number>"): type "Interventoria", or an object that opens with
    "INTERVENTORIA" (after "CONTRATAR" / "CONTRATACION DE"). A person hired to work inside an interventoria
    ("COMO AUXILIAR AMBIENTAL DE LA INTERVENTORIA") is not one.
 2. Each is linked to the contract it watches, among the same entity's works and consultancy contracts:
@@ -56,7 +57,30 @@ def contracts() -> pd.DataFrame:
         keep.append(d[["id_contrato", "referencia_del_contrato", "entity_nit", "type", "text", "signed", "value",
                        "party_key", "oversight"]])
         print(f"  part {i}: {d['oversight'].sum():,} oversight, {(~d['oversight']).sum():,} watchable", flush=True)
-    return pd.concat(keep, ignore_index=True)
+    try:
+        one = raw_parts("rpmr-utcd")
+    except SystemExit:
+        one = []
+        print("  rpmr-utcd not complete: SECOP I oversight left for the next run")
+    for i, f in enumerate(one, 1):
+        d = pd.read_parquet(f)
+        d = d[d["origen"].astype(str).str.upper().eq("SECOPI")].copy()
+        d["text"] = (d["objeto_a_contratar"].fillna("") + " " + d["objeto_del_proceso"].fillna("")).map(plain)
+        d["type"] = d["tipo_de_contrato"].map(plain)
+        d["oversight"] = (d["type"].str.contains("INTERVENTORIA") | d["text"].str.contains(OPENS)) & ~d["text"].str.contains(STAFF)
+        d["watchable"] = d["type"].str.contains(WATCHED_TYPES) & ~d["oversight"]
+        d = d[d["oversight"] | d["watchable"]].copy()
+        d["id_contrato"] = ("SECOPI:" + d["numero_del_contrato"].astype(str)).str.slice(0, 40)
+        d["referencia_del_contrato"] = d["numero_de_proceso"].astype(str)
+        d["party_key"] = document(d["tipo_documento_proveedor"], d["documento_proveedor"])
+        d["entity_nit"] = document(pd.Series("NIT", index=d.index), d["nit_de_la_entidad"])
+        d["signed"] = pd.to_datetime(d["fecha_de_firma_del_contrato"], errors="coerce")
+        d["value"] = pd.to_numeric(d["valor_contrato"], errors="coerce")
+        keep.append(d[["id_contrato", "referencia_del_contrato", "entity_nit", "type", "text", "signed", "value",
+                       "party_key", "oversight"]])
+        print(f"  SECOP I part {i}: {d['oversight'].sum():,} oversight", flush=True)
+    c = pd.concat(keep, ignore_index=True)
+    return c.drop_duplicates("id_contrato", keep="last")
 
 
 def cited(text: str) -> set:

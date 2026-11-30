@@ -11,8 +11,8 @@ which slows down and can skip or repeat rows on tables of millions. Every BLOCK 
 part, and a state file records the last `:id` and the parts written, so an interrupted run resumes
 where it stopped.
 
-What is never downloaded: bank names, account types and account numbers (`BANK_WORDS`). They identify
-a person's money, not a public act.
+What is never downloaded: bank names, account types and account numbers (`BANK_WORDS`), which identify
+a person's money, not a public act, and an official's contact details (`CONTACT_WORDS`).
 
 Where it goes: DATA_ROOT/secop_raw/<dataset>/part-NNNNN.parquet. DATA_ROOT is config.json -> data_root,
 by default the researcher's Google Drive (I:), because the full set runs to tens of gigabytes; the
@@ -43,6 +43,8 @@ DEFAULT_ROOT = r"I:\My Drive\ColombiaEd-ViolenceImpact"
 PAGE = 50000
 BLOCK = 4                        # pages per Parquet part (about 200,000 rows; wide rows weigh a lot in memory)
 BANK_WORDS = ("banco", "cuenta")
+# an official's contact details in the Annual Acquisition Plan identify a person, not a public act
+CONTACT_WORDS = ("nombre_del_contacto", "telefono_del_contacto", "correo_del_contacto")
 
 DATASETS = {
     "jbjy-vk9h": "SECOP II contracts",
@@ -74,6 +76,15 @@ DATASETS = {
     "74ni-nmpe": "SECOP I file listing to 2016",
     "8kpz-m6cc": "SECOP I file listing 2020-2022",
     "ps88-5e3v": "SECOP I file listing 2023 onwards",
+    # from the plan to the contract (decision 91): investment projects (BPIN), their years, sources and contracts
+    "cf9k-55fw": "DNP investment projects, basic data",
+    "uwns-mbwd": "DNP investment projects and their contracts",
+    "v4ap-cvae": "DNP investment projects, financial execution by year and source",
+    "iuc2-3r6h": "DNP investment projects, beneficiaries by place",
+    "7mxf-bp6x": "DNP investment projects, physical and financial progress",
+    "epzv-8ck4": "DNP investment projects, executing entity",
+    "mzgh-shtp": "DNP royalty (SGR) projects",
+    "9sue-ezhx": "SECOP II Annual Acquisition Plan, detail",
 }
 
 
@@ -112,7 +123,7 @@ def _get(url: str, params: dict, headers: dict, retries: int = 6):
 def columns(dataset: str) -> tuple:
     meta = _get(f"{DOMAIN}/api/views/{dataset}.json", {}, {})
     names = [c["fieldName"] for c in meta.get("columns", []) if not c["fieldName"].startswith(":")]
-    kept = [c for c in names if not any(w in c for w in BANK_WORDS)]
+    kept = [c for c in names if not any(w in c for w in BANK_WORDS + CONTACT_WORDS)]
     return meta.get("name", dataset), kept, [c for c in names if c not in kept]
 
 

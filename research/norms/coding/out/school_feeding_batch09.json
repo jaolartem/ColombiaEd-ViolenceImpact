@@ -1,0 +1,1446 @@
+[
+ {
+  "provision_id": 14419,
+  "excerpts": [
+   {
+    "text": "municipios en programas de alimentación escolar dur ante la vigencia ascendió a $525.848",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Municipal investment in school feeding in 2010 from all sources (own resources 32.6%, SGP school feeding 21.86%, SGP education 19.50%)",
+      "amount": 525848,
+      "unit": "COP million",
+      "from_entity": "distritos y municipios",
+      "to_entity": null,
+      "from_kind": "mayoralty",
+      "from_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "su parte, las regalías representan un 11.67% de la inversión, es decir, $61.346 millones. En",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Royalties in municipal school feeding investment in 2010 (11.67%)",
+      "amount": 61346,
+      "unit": "COP million",
+      "from_entity": "distritos y municipios",
+      "to_entity": null,
+      "from_kind": "mayoralty",
+      "from_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "alcanzó los $80.528 millones, de los cuales la prin cipal fuente de recursos son las regalías y",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Departmental school feeding investment in 2010, 58.9% from royalties and compensations",
+      "amount": 80528,
+      "unit": "COP million",
+      "from_entity": "departamentos",
+      "to_entity": null,
+      "from_kind": "governorship",
+      "from_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "destinados para alimentación escolar por fuentes de financiación reportados y consolidados por",
+    "forces": [
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "National and territorial school feeding coverage is estimated from resources by funding source reported in the FUT 2011",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "i) Se estiman los cupos ofrecidos para el total nacion al, dividiendo la inversión de",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "cupos ofrecidos (total nacional)",
+     "meaning": "Territorial school feeding investment in 2011 split by each school-day modality's share of enrolment and divided by the annual cost (180 days) of the modality validated by the ICBF"
+    }
+   },
+   {
+    "text": "validado por el ICBF para 2011, para obtener los cu pos por jornada escolar. Sumando los",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Instituto Colombiano de Bienestar Familiar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Estimate and validate the 2011 annual cost per school feeding modality",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "ii) Se estima la cobertura total nacional para 2011, di vidiendo los cupos estimados",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "cobertura total nacional de alimentación escolar",
+     "meaning": "Estimated national school feeding places divided by total official enrolment from transition to upper secondary in 2011 reported in SIMAT"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14420,
+  "excerpts": [
+   {
+    "text": "iii) Se estiman los cupos ofrecidos para cada entidad te rritorial en 2011, dividiendo su",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "cupos ofrecidos por entidad territorial",
+     "meaning": "Each entity's 2011 school feeding investment split by school-day enrolment shares and divided by the ICBF annual cost of the modality"
+    }
+   },
+   {
+    "text": "iv) Se estima la cobertura por entidad territorial, div idiendo los cupos aquí estimados para",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "cobertura territorial de alimentación escolar",
+     "meaning": "Places estimated for the entity divided by its official enrolment from transition to upper secondary in 2011 reported in SIMAT"
+    }
+   },
+   {
+    "text": "i) Identificar las entidades territoriales beneficiari as que se encuentren por debajo de la",
+    "forces": [
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "Beneficiary territorial entities below the national average reach it with national co-financing",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 14421,
+  "excerpts": [
+   {
+    "text": "cobertura media nacional de 2011, más cinco puntos porcentuales (5%). Para esto, se",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Beneficiary territorial entities above the national average keep the 2011 national average plus five percentage points",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Corresponde al Ministerio de Educación Nacional – MEN la aplicación de la metodología",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Apply the methodology to set the annual school feeding co-financing per beneficiary entity",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "por el ICBF para 2011). El costo para el cual se re aliza la cofinanciación se indexa por el Índice",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Co-financing equal to places times the ICBF annual cost per modality, indexed by the food price index certified by DANE",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "to_entity": "entidades territoriales beneficiarias",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Ministerio de Hacienda y Crédito Público, quien apr opiará los recursos en el presupuesto general",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Hacienda y Crédito Público",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Appropriate the school feeding co-financing in the national budget and transfer it to the MEN",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Hacienda y Crédito Público",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Ministerio de Educación Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "programas de alimentación escolar, serán distribuid os por el Ministerio de Educación Nacional,",
+    "forces": [
+     "assigns_money",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distribute the school feeding co-financing and transfer it to each beneficiary territorial entity",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales beneficiarias",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "finances"
+     }
+    ]
+   },
+   {
+    "text": "recursos que la Nación asignó y giró para los fines dispuestos en el Resolución 3585 de 2012 del",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Resources assigned under MEN Resolution 3585 of 2012 counted as part of the 2012 co-financing",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "to_entity": "entidades territoriales beneficiarias",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14423,
+  "excerpts": [
+   {
+    "text": "certificación de matricula realizado por el MEN como consecuencia de los",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Adjust the enrolment certification after the 2012 enrolment audits",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "2. La distribución de las once doceavas de la asignación especial para",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Eleven twelfths of the 2013 special allocation for school feeding",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14424,
+  "excerpts": [
+   {
+    "text": "la distribución de los recursos para calidad, gratuidad y alimentación escolar, fue necesario",
+    "forces": [
+     "defines"
+    ],
+    "problem": {
+     "fact": "The final 2012 enrolment, essential to distribute quality, free-education and school feeding resources, was only available after the MEN enrolment audits",
+     "explanation": "Conpes Social 159 had to distribute education resources with unaudited enrolment to pay teacher payrolls on time",
+     "consequences": "School feeding distribution was delayed until the audit results",
+     "expected_impacts": null,
+     "proposed_solution": "Wait for audited enrolment to avoid later budget adjustments",
+     "stage": "implementation",
+     "implementation_type": "information",
+     "responsible_entity": "Ministerio de Educación Nacional",
+     "responsible_kind": "ministry",
+     "responsible_level": "national"
+    }
+   },
+   {
+    "text": "Una vez el MEN termina el proceso de auditorías y certifica al DNP la respectiva",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify to DNP the final 2012 enrolment after the audits and, in March, the additional data for the distributions",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Departamento Nacional de Planeación",
+      "to_kind": "administrative_department",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Consejo Nacional de Política Social aprobó las líneas en las cuales se deberán invertir estos",
+    "forces": [
+     "committee_with_responsibilities"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Consejo Nacional de Política Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Approve the investment lines of the early-childhood resources",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Conpes Social",
+      "kind": "committee",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Distribute the early-childhood resources",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Consejo Nacional de Política Social",
+      "from_kind": "committee",
+      "from_level": "national",
+      "to_entity": "Conpes Social",
+      "to_kind": "committee",
+      "to_level": "national",
+      "relation": "coordinates"
+     }
+    ]
+   },
+   {
+    "text": "por las Entidades Territoriales Certificadas –ETC- y sus respectivos establecimientos",
+    "forces": [
+     "assigns_responsible",
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "Enrolment registered in SIMAT",
+      "amount": null,
+      "unit": null,
+      "from_entity": "entidades territoriales certificadas en educación",
+      "to_entity": null,
+      "from_kind": "education_secretariat",
+      "from_level": "departmental"
+     }
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales certificadas en educación",
+      "kind": "education_secretariat",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Register enrolment in SIMAT with their schools",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 14432,
+  "excerpts": [
+   {
+    "text": "A. SGP Total Educación 2013 $ 15.758.046.341.475",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Total SGP education participation 2013",
+      "amount": 15758046341475,
+      "unit": "COP",
+      "from_entity": null,
+      "to_entity": "entidades territoriales certificadas en educación",
+      "to_kind": "education_secretariat",
+      "to_level": "departmental"
+     }
+    ]
+   },
+   {
+    "text": "la vigencia 2013 para esta asignación asciende a $ 136.178 millones. Este Conpes Social",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding special allocation 2013 (0.5% of the SGP, twelve twelfths)",
+      "amount": 136178,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "a. 95% por el criterio de equidad ($1 18.589 millones), distribuidos así: 80% de acuerdo",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "95% of the 2013 school feeding allocation is distributed by equity: 80% by official enrolment in state schools weighted by NBI, 20% by enrolment expanded by dispersion",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": 2013,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "money",
+      "description": "95% of the 2013 school feeding allocation by equity",
+      "amount": 118589,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "b. 5% por el criterio de eficiencia ($ 6.241 millones), entendida como el incentivo a cada",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "5% of the 2013 school feeding allocation by efficiency",
+      "amount": 6241,
+      "unit": "COP million",
+      "from_entity": null,
+      "to_entity": "distritos y municipios",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "realizado sobre la matricula reconocida en el componerte de calidad (matricula oficial mas",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "deserción escolar (criterio de eficiencia de alimentación escolar 2013)",
+     "meaning": "Dropout computed on the enrolment recognised in the quality component (official plus official contracted, without adult cycles), not on total system dropout"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13624,
+  "excerpts": [
+   {
+    "text": "El presente decreto tiene por objeto establecer la metodología, criterios y lineamientos para dar cumplimiento a lo previsto en el artículo 145 de la Ley 1530 de 2012.",
+    "forces": [
+     "sets_route"
+    ],
+    "objective": {
+     "statement": "Set the methodology, criteria and guidelines for national co-financing of school feeding coverage under article 145 of Law 1530 of 2012",
+     "type": "processes",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13625,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional determinará la cobertura media nacional y territorial, a través de los recursos destinados para alimentación escolar por fuentes de financiación reportados y consolidados por los municipios, distritos y departamentos en el Formato Único Territorial (FUT) en la vigencia 2011.",
+    "forces": [
+     "assigns_responsible",
+     "defines"
+    ],
+    "definition": {
+     "term": "cobertura media nacional y territorial para alimentación escolar",
+     "meaning": "Coverage determined from school feeding resources by funding source reported and consolidated by municipalities, districts and departments in the FUT for 2011"
+    },
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Determine national and territorial average school feeding coverage",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13626,
+  "excerpts": [
+   {
+    "text": "El Ministerio de Educación Nacional aplicará la siguiente metodología:",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Apply the methodology to estimate coverage and the places to co-finance",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "1. Se estiman los cupos ofrecidos para el total nacional, dividiendo la inversión de municipios, distritos y departamentos en 20111, en programas de alimentación escolar, de manera proporcional a la participación de la matrícula de cada jornada dentro de la matrícula total del país para ese mismo año; luego, los recursos proporcionales se dividen entre el costo anual (180 días) de la modalidad correspondiente a la jornada, estimado y validado por el ICBF para 2011, para obtener los cupos por jornada escolar. Sumando los cupos así obtenidos para cada jornada, se obtienen los cupos nacionales en 2011.",
+    "forces": [
+     "defines",
+     "assigns_responsible"
+    ],
+    "definition": {
+     "term": "cupos nacionales",
+     "meaning": "Sum by school day of territorial school feeding investment in 2011, split by enrolment share of each school day and divided by the annual cost (180 days) of the modality estimated and validated by the ICBF"
+    },
+    "responsibilities": [
+     {
+      "entity": "Instituto Colombiano de Bienestar Familiar",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Estimate and validate the 2011 annual cost per school feeding modality",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "2. Se estima la cobertura total nacional del Programa de Alimentación Escolar para 2011, dividiendo los cupos estimados anteriormente con la matrícula oficial total nacional de transición a media de 2011, reportada en el Sistema Integrado de Matrícula (Simat), así:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Cobertura Nacional en Alimentación Escolar 2011",
+     "meaning": "National places divided by total official enrolment from transition to upper secondary in 2011 reported in SIMAT"
+    }
+   },
+   {
+    "text": "4. Se estima la cobertura por entidad territorial, dividiendo los cupos aquí estimados para 2011 con la matrícula oficial de transición a media de 2011, reportada en el Simat, así:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "Cobertura Territorial en Alimentación Escolar 2011",
+     "meaning": "Places estimated for each territorial entity divided by its official enrolment from transition to upper secondary in 2011 reported in SIMAT"
+    }
+   },
+   {
+    "text": "2. Estimar los cupos de las entidades territoriales beneficiarias que se encuentren por debajo de la media nacional estimada para 2011, necesarios para alcanzarla.",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Beneficiary entities below the national average reach it",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "4. Estimar los cupos de las entidades territoriales beneficiarias que se encuentren por encima del promedio nacional estimado en 2011, necesarios para mantener la cobertura media nacional de 2011, más cinco puntos porcentuales (5%).",
+    "forces": [
+     "programmatic"
+    ],
+    "objective": {
+     "statement": "Beneficiary entities above the national average keep the 2011 national average plus five percentage points",
+     "type": "coverage",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13627,
+  "excerpts": [
+   {
+    "text": "Para determinar el monto de la cofinanciación anual para cada entidad territorial beneficiaria, se multiplican los cupos estimados anteriormente para 2011 por modalidad por el costo anual (180 días) de la modalidad correspondiente a la jornada (reportado por el ICBF para 2011). El costo para el cual se realiza la cofinanciación se indexa por el Índice de Precios de Alimentos de la vigencia anterior, certificado por el DANE.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Annual national co-financing per beneficiary entity: places times the ICBF annual cost per modality, indexed by the food price index certified by DANE",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Nación",
+      "to_entity": "entidades territoriales beneficiarias",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Ninguna entidad territorial podrá recibir recursos de cofinanciación por un monto superior a los recursos de regalías que efectivamente fueron asignados por este concepto en 2011, indexado el valor por el Índice de Precios al Consumidor, a la vigencia anterior para la que se realiza la asignación.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Co-financing never exceeds the royalties actually assigned to school feeding in 2011, indexed by the consumer price index",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "La Dirección de Apoyo Fiscal del Ministerio de Hacienda y Crédito Público informará a la Dirección General de Presupuesto Público Nacional (DGPPN) anualmente, actualizado por el índice de precios al consumidor y al momento de la presentación del anteproyecto del presupuesto nacional, el monto de los recursos comprometidos con fuente regalías por las entidades territoriales a que se refiere el inciso segundo de artículo 361 de la Constitución Política, y destinado a financiar gastos de inversión en alimentación escolar, que haya sido certificado por las Alcaldías y Gobernaciones en la categoría Inversión del Formulario Único Territorial (FUT) para el corte 31 de diciembre de 2011.",
+    "forces": [
+     "assigns_responsible",
+     "sets_route"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección de Apoyo Fiscal",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de Hacienda y Crédito Público",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Inform the DGPPN annually of the royalties committed by producing entities to school feeding investment as certified in the FUT",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Dirección General de Presupuesto Público Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de Hacienda y Crédito Público",
+      "functional_profile": null,
+      "action_type": "finance",
+      "action": "Receive the royalty information when the national budget draft is presented",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Dirección de Apoyo Fiscal",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "Dirección General de Presupuesto Público Nacional",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "En caso de que alguna entidad territorial no haya informado en el formulario de inversión FUT, la Dirección de Apoyo Fiscal reportará a la DGPPN el valor certificado por las respectivas Secretarías de Hacienda como comprometido para los proyectos incluidos en la categoría Regalías 2 -Relación de Inversiones para el corte 31 de diciembre de 2011.",
+    "forces": [
+     "sets_route",
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Dirección de Apoyo Fiscal",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": "Ministerio de Hacienda y Crédito Público",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Report to the DGPPN the value certified by the local finance secretariats when an entity did not report in the FUT",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Secretarías de Hacienda",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify the royalties committed to school feeding projects",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Secretarías de Hacienda",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "Dirección de Apoyo Fiscal",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "Para efectos de la cofinanciación a aplicar en la vigencia 2012, se tendrán en cuenta los recursos que la Nación asignó y giró para los fines dispuestos en la Resolución 3585 de 2012 del Ministerio de Educación Nacional.",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "Resources assigned and transferred under MEN Resolution 3585 of 2012 count toward 2012 co-financing",
+      "amount": null,
+      "unit": null,
+      "from_entity": "Ministerio de Educación Nacional",
+      "to_entity": "entidades territoriales beneficiarias",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13628,
+  "excerpts": [
+   {
+    "text": "La información para identificar las entidades territoriales productoras de recursos naturales no renovables será certificada, por parte del Servicio Geológico Colombiano y la Agencia Nacional de Hidrocarburos, según corresponda.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Servicio Geológico Colombiano",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify the territorial entities producing non-renewable natural resources",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Agencia Nacional de Hidrocarburos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Certify the territorial entities producing hydrocarbons",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   },
+   {
+    "text": "La información que permite identificar los departamentos, distritos y municipios que realizaron inversiones en alimentación escolar con recursos de regalías y compensaciones provendrá del Formulario Único Territorial (FUT) para la vigencia 2011.",
+    "forces": [
+     "assigns_other_resource"
+    ],
+    "resources": [
+     {
+      "type": "information",
+      "description": "FUT 2011 as the source on school feeding investment financed with royalties",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13629,
+  "excerpts": [
+   {
+    "text": "la cofinanciación de la Nación será por un período de diez (10) años y se reconocerá por año completo a partir del año 2012",
+    "forces": [
+     "assigns_money",
+     "assigns_other_resource"
+    ],
+    "objective": {
+     "statement": "National co-financing of school feeding coverage lasts ten years, recognised by full year from 2012",
+     "type": "times_and_deadlines",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    },
+    "resources": [
+     {
+      "type": "time",
+      "description": "Ten years of national co-financing from 2012",
+      "amount": 10,
+      "unit": "years",
+      "from_entity": "Nación",
+      "to_entity": "entidades territoriales beneficiarias",
+      "from_kind": "presidency",
+      "from_level": "national",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13630,
+  "excerpts": [
+   {
+    "text": "Los recursos de la cofinanciación para alimentación escolar de que trata el presente decreto serán destinados a financiar las siguientes actividades, de acuerdo con los lineamientos técnicos definidos por el Instituto Colombiano de Bienestar Familiar:",
+    "forces": [
+     "assigns_money"
+    ],
+    "resources": [
+     {
+      "type": "money",
+      "description": "School feeding co-financing earmarked for food, cooking staff, transport, tableware, cleaning and fuel, third-party contracting, infrastructure and supervision",
+      "amount": null,
+      "unit": null,
+      "from_entity": null,
+      "to_entity": "entidades territoriales beneficiarias",
+      "to_kind": "mayoralty",
+      "to_level": "municipal"
+     }
+    ]
+   },
+   {
+    "text": "Los gastos previstos en los literales g) y h) estarán sujetos al sostenimiento de las coberturas en condiciones de calidad, es decir que solo será posible hacer inversiones en infraestructura, interventoría, supervisión, monitoreo y control cuando la disponibilidad de recursos lo permita, después de garantizar las coberturas.",
+    "forces": [
+     "assigns_money"
+    ],
+    "objective": {
+     "statement": "Infrastructure and supervision spending is made only after guaranteeing coverage in quality conditions",
+     "type": "financing_criteria",
+     "path": "school_feeding",
+     "horizon_year": null,
+     "territorial_scope": "municipal",
+     "populations": [],
+     "indicators": []
+    }
+   },
+   {
+    "text": "Los mencionados usos podrán ser modificados de acuerdo a los lineamientos técnicos que el Ministerio de Educación Nacional pueda llegar a formular, en desarrollo de las responsabilidades que el Plan Nacional de Desarrollo 2010-2014 le confiere respecto del Programa de Alimentación Escolar.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "coordinate",
+      "action": "Issue technical guidelines that may modify the uses of the co-financing",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13633,
+  "excerpts": [
+   {
+    "text": "Las entidades territoriales que sean beneficiarias de los recursos de que trata el presente decreto serán aquellas resultantes del cruce del universo de las entidades territoriales productoras de recursos naturales no renovables, con la información de los departamentos, distritos y municipios que financiaron los programas de alimentación escolar con recursos de regalías en la vigencia 2011.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "entidades territoriales beneficiarias",
+     "meaning": "Territorial entities producing non-renewable natural resources that financed school feeding programmes with royalties in 2011"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13634,
+  "excerpts": [
+   {
+    "text": "corresponde a las entidades territoriales beneficiarias ejercer el control interno e informar a los entes de control competentes sobre las conductas y eventos de riesgo detectados en la ejecución de los recursos,",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "entidades territoriales beneficiarias",
+      "kind": "mayoralty",
+      "level": "municipal",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercise internal control over school feeding co-financing and inform control bodies of risk events",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "entidades territoriales beneficiarias",
+      "from_kind": "mayoralty",
+      "from_level": "municipal",
+      "to_entity": "entes de control competentes",
+      "to_kind": "control_body",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ]
+   },
+   {
+    "text": "teniendo como premisa que la asignación de la alimentación escolar se realiza por estudiante atendido en jornadas específicas.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "asignación de la alimentación escolar",
+     "meaning": "School feeding is allocated per student served in specific school days"
+    }
+   },
+   {
+    "text": "Con la información reportada en el FUT, el Ministerio de Educación Nacional efectuará el monitoreo a la ejecución financiera de los recursos e informará a los entes de control sobre eventos de riesgo detectados. Eventualmente en los casos que se estime pertinente, el Ministerio solicitará información y realizará las muestras aleatorias que sean procedentes a cualquier nivel operativo o a los clientes del Programa de Alimentación Escolar para validar la información oficializada.",
+    "forces": [
+     "assigns_responsible",
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "Ministerio de Educación Nacional",
+      "kind": "ministry",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Monitor the financial execution of co-financing with FUT data, inform control bodies of risk events and run random checks",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Ministerio de Educación Nacional",
+      "from_kind": "ministry",
+      "from_level": "national",
+      "to_entity": "entidades territoriales beneficiarias",
+      "to_kind": "mayoralty",
+      "to_level": "municipal",
+      "relation": "supervises"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13635,
+  "excerpts": [
+   {
+    "text": "Para efectos del artículo anterior se consideran los siguientes eventos del riesgo:",
+    "forces": [
+     "defines",
+     "sanctions_or_controls"
+    ],
+    "definition": {
+     "term": "eventos del riesgo",
+     "meaning": "Not reporting execution, reporting inconsistent or false data, not guaranteeing internal control, crimes against public administration, breaching budget rules, reporting non-existent coverage, changing the use of resources, or defunding the school feeding service"
+    }
+   },
+   {
+    "text": "Informar una cobertura inexistente, no comprobable o con ausencia de depuración que induzca a errores en la asignación de los recursos para la financiación del programa.",
+    "forces": [
+     "defines",
+     "sanctions_or_controls"
+    ],
+    "definition": {
+     "term": "cobertura inexistente como evento de riesgo",
+     "meaning": "Reporting non-existent, unverifiable or unpurged coverage that leads to errors in allocating school feeding resources"
+    }
+   }
+  ]
+ },
+ {
+  "provision_id": 13637,
+  "excerpts": [
+   {
+    "text": "La presente resolución tiene por objeto establecer los requisitos sanitarios que deben cumplir las personas naturales y/o jurídicas que ejercen actividades de fabricación, procesamiento, preparación, envase, almacenamiento, transporte, distribución y comercialización de alimentos y materias primas de alimentos y los requisitos para la notificación, permiso o registro sanitario de los alimentos, según el riesgo en salud pública, con el fin de proteger la vida y la salud de las personas.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "requisitos sanitarios",
+     "meaning": "Requirements for those who manufacture, process, prepare, package, store, transport, distribute and sell food and food raw materials, and for sanitary notification, permit or registration by public health risk"
+    },
+    "objective": {
+     "statement": "Food handled along the chain meets sanitary requirements that protect people's life and health",
+     "type": "definitions",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "note": "Sanitary requirements for food (Resolution 2674 of 2013), food_safety path. Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13638,
+  "excerpts": [
+   {
+    "text": "Las disposiciones contenidas en la presente resolución se aplicarán en todo el territorio nacional a: a) Las personas naturales y/o jurídicas dedicadas a todas o alguna de las siguientes actividades: fabricación, procesamiento, preparación, envase, almacenamiento, transporte, distribución, importación, exportación y comercialización de alimentos;",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "ámbito de aplicación",
+     "meaning": "Natural and legal persons in any food activity, food handlers, suppliers of raw materials and inputs, and sanitary authorities exercising inspection, surveillance and control"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "d) A las autoridades sanitarias en el ejercicio de las actividades de inspección, vigilancia y control que ejerzan sobre la fabricación, procesamiento, preparación, envase, almacenamiento, transporte, distribución, importación, exportación y comercialización de alimentos para el consumo humano y materias primas para alimentos.",
+    "forces": [
+     "sanctions_or_controls"
+    ],
+    "responsibilities": [
+     {
+      "entity": "autoridades sanitarias",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercise inspection, surveillance and control over food activities under the resolution",
+      "scope": null,
+      "boundary": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "provision_id": 13640,
+  "excerpts": [
+   {
+    "text": "ALIMENTO. Todo producto natural o artificial, elaborado o no, que ingerido aporta al organismo humano los nutrientes y la energía necesaria para el desarrollo de los procesos biológicos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "alimento",
+     "meaning": "Any natural or artificial product, processed or not, that when ingested provides the nutrients and energy needed for biological processes"
+    },
+    "note": "Sanitary requirements for food (Resolution 2674 of 2013), food_safety path."
+   },
+   {
+    "text": "ALIMENTO CONTAMINADO. Alimento que presenta o contiene agentes y/o sustancias extrañas de cualquier naturaleza en cantidades superiores a las permitidas en las normas nacionales, o en su defecto en normas reconocidas internacionalmente.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "alimento contaminado",
+     "meaning": "Food containing foreign agents or substances above the amounts allowed by national or internationally recognised standards"
+    },
+    "note": "Sanitary requirements for food (Resolution 2674 of 2013), food_safety path."
+   },
+   {
+    "text": "ALIMENTO DE MAYOR RIESGO EN SALUD PÚBLICA. Los alimentos que pueden contener microorganismos patógenos y favorecer la formación de toxinas o el crecimiento de microorganismos patógenos y alimentos que pueden contener productos químicos nocivos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "alimento de mayor riesgo en salud pública",
+     "meaning": "Food that may contain pathogens and favour toxin formation or pathogen growth, or may contain harmful chemicals"
+    },
+    "note": "Sanitary requirements for food (Resolution 2674 of 2013), food_safety path."
+   },
+   {
+    "text": "AUTORIDADES SANITARIAS COMPETENTES. Son autoridades sanitarias, el Instituto Nacional de Vigilancia de Medicamentos y Alimentos (Invima) y las Entidades Territoriales de Salud que, de acuerdo con la ley, ejercen funciones de inspección, vigilancia y control, y adoptan las acciones de prevención y seguimiento para garantizar el cumplimiento de lo dispuesto en la presente resolución.",
+    "forces": [
+     "defines",
+     "sanctions_or_controls"
+    ],
+    "definition": {
+     "term": "autoridades sanitarias competentes",
+     "meaning": "The Invima and the territorial health entities that by law exercise inspection, surveillance and control and adopt prevention and follow-up actions"
+    },
+    "responsibilities": [
+     {
+      "entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercise inspection, surveillance and control to guarantee compliance with the resolution",
+      "scope": null,
+      "boundary": null
+     },
+     {
+      "entity": "Entidades Territoriales de Salud",
+      "kind": "governorship",
+      "level": "departmental",
+      "parent_entity": null,
+      "functional_profile": null,
+      "action_type": "control_or_oversee",
+      "action": "Exercise inspection, surveillance and control to guarantee compliance with the resolution",
+      "scope": null,
+      "boundary": null
+     }
+    ],
+    "note": "Entidades Territoriales de Salud coded as governorship/departmental; the term also covers district and municipal health entities."
+   },
+   {
+    "text": "BUENAS PRÁCTICAS DE MANUFACTURA. Son los principios básicos y prácticos generales de higiene en la manipulación, preparación, elaboración, envasado, almacenamiento, transporte y distribución de alimentos para consumo humano, con el objeto de garantizar que los productos en cada una de las operaciones mencionadas cumplan con las condiciones sanitarias adecuadas, de modo que se disminuyan los riesgos inherentes a la producción.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "buenas prácticas de manufactura",
+     "meaning": "Basic general hygiene principles in handling, preparing, processing, packaging, storing, transporting and distributing food so that products meet sanitary conditions and production risks are reduced"
+    },
+    "note": "Sanitary requirements for food (Resolution 2674 of 2013), food_safety path."
+   },
+   {
+    "text": "CONCEPTO SANITARIO. Es el concepto emitido por la autoridad sanitaria una vez realizada la inspección, vigilancia y control al establecimiento donde se fabriquen, procesen, preparen, envasen, almacenen, transporten, distribuyan, comercialicen, importen o exporten alimentos o sus materias primas. Este concepto puede ser favorable o desfavorable, dependiendo de la situación encontrada.",
+    "forces": [
+     "defines",
+     "sanctions_or_controls"
+    ],
+    "definition": {
+     "term": "concepto sanitario",
+     "meaning": "Favourable or unfavourable opinion issued by the sanitary authority after inspecting an establishment that handles food or raw materials"
+    }
+   },
+   {
+    "text": "INOCUIDAD DE LOS ALIMENTOS. Es la garantía de que los alimentos no causarán daño al consumidor cuando se preparen y consuman de acuerdo con el uso al que se destina.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "inocuidad de los alimentos",
+     "meaning": "The guarantee that food will not harm the consumer when prepared and eaten according to its intended use"
+    },
+    "note": "Sanitary requirements for food (Resolution 2674 of 2013), food_safety path."
+   },
+   {
+    "text": "MANIPULADOR DE ALIMENTOS. Es toda persona que interviene directamente, en forma permanente u ocasional, en actividades de fabricación, procesamiento, preparación, envase, almacenamiento, transporte y expendio de alimentos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "manipulador de alimentos",
+     "meaning": "Any person who directly, permanently or occasionally takes part in manufacturing, processing, preparing, packaging, storing, transporting or selling food"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "RESTAURANTE O ESTABLECIMIENTO GASTRONÓMICO. Es todo establecimiento fijo destinado a la preparación, servicio, expendio y consumo de alimentos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "restaurante o establecimiento gastronómico",
+     "meaning": "Any fixed establishment for preparing, serving, selling and consuming food"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "REGISTRO SANITARIO. Acto administrativo expedido por la autoridad sanitaria competente, mediante el cual se autoriza a una persona natural o jurídica para fabricar, procesar, envasar, importar y/o comercializar un alimento de alto riesgo en salud pública con destino al consumo humano.",
+    "forces": [
+     "defines",
+     "sanctions_or_controls"
+    ],
+    "definition": {
+     "term": "registro sanitario",
+     "meaning": "Administrative act of the competent sanitary authority authorising a person to manufacture, process, package, import or sell a high public-health-risk food"
+    }
+   },
+   {
+    "text": "SISTEMA DE ANÁLISIS DE PELIGROS Y PUNTOS DE CONTROL CRÍTICO (HACCP). Sistema que permite identificar, evaluar y controlar peligros significativos contra la inocuidad de los alimentos.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "sistema HACCP",
+     "meaning": "System to identify, evaluate and control significant hazards to food safety"
+    },
+    "note": "Sanitary requirements for food (Resolution 2674 of 2013), food_safety path."
+   }
+  ]
+ },
+ {
+  "provision_id": 13641,
+  "excerpts": [
+   {
+    "text": "El Invima, a través de la Sala Especializada de Alimentos y Bebidas Alcohólicas (SEABA) de la Comisión Revisora, dentro de los seis (6) meses siguientes a la publicación de la presente resolución, propondrá al Ministerio de Salud y Protección Social, la clasificación de alimentos para consumo humano, para lo cual tendrá en cuenta las definiciones de riesgo en salud pública para los alimentos, previstos en este acto.",
+    "forces": [
+     "assigns_responsible"
+    ],
+    "objective": {
+     "statement": "A classification of food for human consumption by public health risk is proposed within six months",
+     "type": "times_and_deadlines",
+     "path": "food_safety",
+     "horizon_year": null,
+     "territorial_scope": "national",
+     "populations": [],
+     "indicators": []
+    },
+    "responsibilities": [
+     {
+      "entity": "Sala Especializada de Alimentos y Bebidas Alcohólicas",
+      "kind": "agency",
+      "level": "national",
+      "parent_entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "functional_profile": null,
+      "action_type": "execute",
+      "action": "Propose to the Ministry of Health the classification of food for human consumption by public health risk",
+      "scope": null,
+      "boundary": "Within six months of publication"
+     }
+    ],
+    "entity_relations": [
+     {
+      "from_entity": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos",
+      "from_kind": "agency",
+      "from_level": "national",
+      "to_entity": "Ministerio de Salud y Protección Social",
+      "to_kind": "ministry",
+      "to_level": "national",
+      "relation": "reports_to"
+     }
+    ],
+    "note": "Sanitary requirements for food (Resolution 2674 of 2013), food_safety path."
+   }
+  ]
+ },
+ {
+  "provision_id": 13642,
+  "excerpts": [
+   {
+    "text": "Las actividades de fabricación, procesamiento, preparación, envase, almacenamiento, transporte, distribución y comercialización de alimentos, se ceñirán a los principios de las Buenas Prácticas de Manufactura contempladas en la presente resolución.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "obligación de buenas prácticas de manufactura",
+     "meaning": "All food manufacturing, processing, preparation, packaging, storage, transport, distribution and sale must follow the resolution's Good Manufacturing Practices"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13643,
+  "excerpts": [
+   {
+    "text": "Los establecimientos destinados a la fabricación, procesamiento, preparación, envase, almacenamiento, distribución, comercialización y expendio de alimentos deberán cumplir las condiciones generales que se establecen a continuación:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "condiciones generales de los establecimientos de alimentos",
+     "meaning": "Location, design and construction, potable water supply, liquid and solid waste disposal and sanitary facilities that food establishments must meet"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   },
+   {
+    "text": "3.1. El agua que se utilice debe ser de calidad potable y cumplir con las normas vigentes establecidas por el Ministerio de Salud y Protección Social.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "agua para alimentos",
+     "meaning": "Water used must be potable and meet the standards set by the Ministry of Health and Social Protection"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13644,
+  "excerpts": [
+   {
+    "text": "Las áreas de elaboración de los productos objeto de la presente resolución deben cumplir con los siguientes requisitos de diseño y construcción:",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "condiciones específicas de las áreas de elaboración",
+     "meaning": "Design and construction requirements for floors and drains, walls, ceilings, windows, doors, stairs, lighting and ventilation of food processing areas"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ },
+ {
+  "provision_id": 13645,
+  "excerpts": [
+   {
+    "text": "Todos ellos deben estar diseñados, construidos, instalados y mantenidos de manera que se evite la contaminación del alimento, facilite la limpieza y desinfección de sus superficies y permitan desempeñar adecuadamente el uso previsto.",
+    "forces": [
+     "defines"
+    ],
+    "definition": {
+     "term": "condiciones generales de equipos y utensilios",
+     "meaning": "Equipment and utensils must be designed, built, installed and maintained to avoid food contamination, ease cleaning and disinfection and perform their intended use"
+    },
+    "note": "Addressed to private food operators, who have no entity kind; no responsibility row."
+   }
+  ]
+ }
+]
