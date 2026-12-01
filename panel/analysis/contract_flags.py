@@ -54,13 +54,14 @@ def main():
     c = q(db, "SELECT s.id, s.system, s.entity_nit, s.contract_number, s.process_number, s.signed, s.value, s.service, "
               "s.contractor_document_type, s.contractor_document, s.url, m.kind modality_kind, e.municipality_id "
               "FROM Territorial_Context.SchoolServiceContracts s "
-              "JOIN Territorial_Context.ContractModalities m ON m.id = s.modality_id "
+              "LEFT JOIN Territorial_Context.ContractModalities m ON m.id = s.modality_id "
               "LEFT JOIN Territorial_Context.ContractingEntities e ON e.nit = s.entity_nit")
     c["signed"] = pd.to_datetime(c["signed"], errors="coerce")
     c["year"] = c["signed"].dt.year
     two, one = c["system"].eq("SECOPII"), c["system"].eq("SECOPI")
-    competitive = ~c["modality_kind"].isin(["direct_award", "special_regime"])
-    c["direct_award"] = c["modality_kind"].eq("direct_award").astype("Int64")
+    known = c["modality_kind"].notna()                   # a modality missing from the catalogue measures nothing
+    competitive = known & ~c["modality_kind"].isin(["direct_award", "special_regime"])
+    c["direct_award"] = c["modality_kind"].eq("direct_award").astype("Int64").where(known)
 
     # SECOP II: the process each contract came from (p6dx carries the contract id once awarded)
     ids2 = set(c.loc[two, "contract_number"])

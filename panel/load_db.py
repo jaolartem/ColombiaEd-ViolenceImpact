@@ -14,7 +14,7 @@ student_context): they write the CSV files this reads. The loader
    and the indices (panel/indices.py);
 4. checks: rows per table, and facts whose municipality is not a DANE municipality.
 
-Connection: environment variables DB_HOST, DB_USER, DB_PASS (default localhost, root, empty). Running it
+Connection: DB_HOST, DB_USER, DB_PASS from the environment, else config.json -> database, else localhost, root, empty. Running it
 again rebuilds the same database.
 """
 import argparse
@@ -69,9 +69,29 @@ def mysql_client(explicit: str = None) -> str:
     raise SystemExit("No mysql client found: pass --mysql")
 
 
+def db_settings() -> dict:
+    """DB_HOST, DB_USER and DB_PASS from the environment first, then from config.json -> database (the research
+    database runs as its own service since 2026-12-01: its address and root password are kept there), then the
+    defaults (localhost, root, empty password). The password is only read, never written or printed."""
+    import json
+    conf = {}
+    path = Path(__file__).resolve().parent.parent / "config.json"
+    if path.is_file():
+        try:
+            conf = json.loads(path.read_text(encoding="utf-8")).get("database", {}) or {}
+        except (ValueError, OSError):
+            conf = {}
+    def pick(key, default):
+        value = os.environ.get(key)
+        return value if value is not None else (conf.get(key) if conf.get(key) is not None else default)
+    return {"DB_HOST": pick("DB_HOST", "localhost") or "localhost", "DB_USER": pick("DB_USER", "root") or "root",
+            "DB_PASS": pick("DB_PASS", "")}
+
+
 def connect():
-    return mysql.connector.connect(host=os.environ.get("DB_HOST", "localhost"), user=os.environ.get("DB_USER", "root"),
-                                   password=os.environ.get("DB_PASS", ""), allow_local_infile=True, autocommit=True)
+    s = db_settings()
+    return mysql.connector.connect(host=s["DB_HOST"], user=s["DB_USER"], password=s["DB_PASS"],
+                                   allow_local_infile=True, autocommit=True)
 
 
 def load(cursor, table: str, df: pd.DataFrame, columns: list):
@@ -156,10 +176,10 @@ def main():
 
     print("schemas")
     with open(ROOT / "Tables_and_relations.sql", "rb") as sql:
-        subprocess.run([mysql_client(args.mysql), "-h", os.environ.get("DB_HOST", "localhost"),
-                        "-u", os.environ.get("DB_USER", "root")] +
-                       ([f"-p{os.environ['DB_PASS']}"] if os.environ.get("DB_PASS") else []),
-                       stdin=sql, check=True)
+        s = db_settings()
+        # the password goes through the child's environment (MYSQL_PWD), never on the command line
+        subprocess.run([mysql_client(args.mysql), "-h", s["DB_HOST"], "-u", s["DB_USER"]], stdin=sql, check=True,
+                       env={**os.environ, "MYSQL_PWD": s["DB_PASS"]})
     db = connect()
     cur = db.cursor()
     cur.execute("SET FOREIGN_KEY_CHECKS = 0")
