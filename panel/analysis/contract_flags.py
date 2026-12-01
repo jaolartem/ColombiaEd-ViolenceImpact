@@ -30,9 +30,17 @@ FLAGS = ["direct_award", "single_bidder", "short_publication", "additions", "san
 
 
 def read(ds: str, cols: list, keep=None) -> pd.DataFrame:
+    import time
     out = []
     for f in raw_parts(ds):
-        d = pd.read_parquet(f, columns=[c for c in cols if c in pq.read_schema(f).names])
+        for attempt in range(3):                    # a file streamed from the Drive can fail once and read the next time
+            try:
+                d = pd.read_parquet(f, columns=[c for c in cols if c in pq.read_schema(f).names])
+                break
+            except OSError:
+                if attempt == 2:
+                    raise
+                time.sleep(20)
         out.append(d if keep is None else d[keep(d)])
     return pd.concat(out, ignore_index=True)
 

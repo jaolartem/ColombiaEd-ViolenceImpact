@@ -281,7 +281,8 @@ def raw_parts(dataset: str) -> list:
     import json
     import os
     from pathlib import Path
-    roots = [data_root(), Path(os.environ.get("LOCAL_DATA_ROOT", r"E:\Datos\ColombiaEd-ViolenceImpact-local"))]
+    # the local copy first when it is complete: reading from it does not depend on the Drive being up
+    roots = [Path(os.environ.get("LOCAL_DATA_ROOT", r"E:\Datos\ColombiaEd-ViolenceImpact-local")), data_root()]
     for root in roots:
         folder = root / "secop_raw" / dataset
         state = folder / "state.json"

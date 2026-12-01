@@ -149,8 +149,11 @@ def write_files(name: str, dataset: str, df: pd.DataFrame, rows_per_file: int = 
     holds what is analysed; the full records stay as files and the database points to them)."""
     import hashlib
     from datetime import datetime, timezone
+    import os
+    from pathlib import Path
     from panel.secop_raw import data_root
-    root = data_root()
+    # TYPED_ROOT writes somewhere else (the local disk), to be verified before it is copied to the Drive
+    root = Path(os.environ["TYPED_ROOT"]) if os.environ.get("TYPED_ROOT") else data_root()
     folder = root / TYPED / name
     folder.mkdir(parents=True, exist_ok=True)
     for old in folder.glob("part-*.parquet"):
@@ -180,7 +183,8 @@ def typed_contracts(columns: list = None) -> pd.DataFrame:
     import os
     from pathlib import Path
     from panel.secop_raw import data_root
-    for root in (data_root(), Path(os.environ.get("LOCAL_DATA_ROOT", r"E:\Datos\ColombiaEd-ViolenceImpact-local"))):
+    # the local copy first: it does not depend on the Drive being up
+    for root in (Path(os.environ.get("LOCAL_DATA_ROOT", r"E:\Datos\ColombiaEd-ViolenceImpact-local")), data_root()):
         files = sorted((root / TYPED / "SecopContracts").glob("part-*.parquet"))
         if files:
             return pd.concat([pd.read_parquet(f, columns=columns) for f in files], ignore_index=True)
