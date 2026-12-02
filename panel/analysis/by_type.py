@@ -94,7 +94,7 @@ if len(cx) >= 10:
     heat(cx.corr(method='spearman', min_periods=8).loc[['ipm', 'nbi', 'share_internet', 'share_stratum_1_2'], list(SUBTOPICS)],
          'Census 2018 against the sub-topics (2015-2022 mean), municipalities of this type')
 short = {'organized_crime': 'organised crime', 'intimidation': 'intimidation', 'common_crime': 'common crime', 'conflict': 'conflict',
-         'sugar_cane': 'sugar cane', 'oil_palm': 'oil palm', 'coca': 'coca', 'mining_oil': 'mining, oil', 'state_performance': 'State',
+         'sugar_cane': 'sugar cane', 'oil_palm': 'oil palm', 'coca': 'coca', 'mining_oil': 'mining, oil', 'state_performance': 'State', 'corruption': 'corruption',
          'saber': 'Saber A', 'school_permanence': 'permanence'}
 sw = stw.reset_index()
 periods = {'2003-2010 (Uribe)': (2003, 2010), '2011-2018 (Santos)': (2011, 2018), '2019-2025 (Duque, Petro)': (2019, 2025)}

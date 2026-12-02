@@ -33,7 +33,8 @@ its year or before. The two calendars share one ruler and are always read apart:
 - crops       CropBelts: the sugar-cane belt and the panela-cane municipalities against their twins, year by year,
               on violence, crime and education (sugar cane barely moves, so it has no arrival to study).
 - subtopics   SubTopicIndices: organised crime, intimidation, common crime, armed conflict, sugar cane, oil palm,
-              coca, mining and oil, the State's performance, Saber (calendar A), permanence in school (decision 100).
+              coca, mining and oil, the State's performance, corruption (decision 101), Saber (calendar A), permanence in
+              school (decision 100).
 - expectations ExpectationChecks: each relation of research/expectations.csv against the sign that was expected,
               in the country and within each law 617 category.
 - armed       ArmedGroupPresence, PanelAssociations: CNMH events per municipality, year and family of presumed
@@ -645,6 +646,9 @@ SUBTOPICS = {
     "coca": ("Coca, hectares per 1,000 ha", [("coca_share", 1)]),
     "mining_oil": ("Mining royalties and crude oil per inhabitant", [("royalties_pc", 1), ("crude_pc", 1)]),
     "state_performance": ("The State's performance: fiscal and municipal performance", [("fiscal_performance", 1), ("municipal_performance", 1)]),
+    # what the control bodies found: it is detected corruption, and also control that works (decision 101)
+    "corruption": ("Corruption as the record shows it: Fiscalia proceedings against the public administration, disciplinary "
+                   "sanctions, school feeding awarded directly", [("public_admin_crimes", 1), ("sanctions", 1), ("school_feeding_direct", 1)]),
     "saber": ("Saber 11, calendar A", [("saber_global", 1)]),
     "school_permanence": ("Permanence in school: net upper-secondary enrolment, minus dropout", [("net_enrolment_upper", 1), ("dropout", -1)]),
 }

@@ -101,7 +101,7 @@ TABLES = {
         "GenderViolenceIndex": "Partner and sexual violence per 100,000 inhabitants; homicide and suicide of women per 100,000 women.",
     },
     "Structural_Violence": {
-        "DisplacementRegistry": "RUV (UARIV krnc-8azs), latest cut: people displaced by municipality of expulsion and of arrival, year and life stage. Under-registration and false registration are known: read for trend and composition, never alone (decision 56).",
+        "DisplacementRegistry": "RUV (UARIV krnc-8azs), latest cut: people displaced by municipality of expulsion and of arrival, year and life stage. Under-registration and false registration are known: read for trend and composition, never alone (decision 56). The arrival column is incomplete at the source: at the 2026-10-31 cut it adds up to about 1.0 million people against 10.8 million expelled (Bogota, ages 18-28, 2002: 275 arrivals), so it cannot show where the displaced arrive.",
         "MassDisplacementEvents": "OCHA Colombia mass displacement events (50 people or 10 families or more), by municipality and month, 2008 onwards (HDX).",
         "Census2018Municipal": "DANE census 2018 per municipality: IPM (census source) and its 15 deprivations, NBI and components, floors, public services including internet, people by energy stratum.",
         "Inequality": "Empty: no municipal Gini is published yearly. Documented gap.",

@@ -146,7 +146,7 @@ The same colour table of the sub-topics is cut several ways and drawn side by si
 
 A square that changes colour from one matrix to the next marks a relation that holds in some places or times and not in others. Those are the logics to read. Each matrix is Spearman over municipality-years; a blank square has too few data."""),
     ("code", """short = {'organized_crime': 'organised crime', 'intimidation': 'intimidation', 'common_crime': 'common crime', 'conflict': 'conflict',
-         'sugar_cane': 'sugar cane', 'oil_palm': 'oil palm', 'coca': 'coca', 'mining_oil': 'mining, oil', 'state_performance': 'State',
+         'sugar_cane': 'sugar cane', 'oil_palm': 'oil palm', 'coca': 'coca', 'mining_oil': 'mining, oil', 'state_performance': 'State', 'corruption': 'corruption',
          'saber': 'Saber A', 'school_permanence': 'permanence'}
 cols = list(SUBTOPICS)
 def cm(d, mp=60):
@@ -241,7 +241,7 @@ top"""),
 
 Selection has to be understood before any score is read, and each calendar is read apart:
 - **Participation:** the school takers of a year, both calendars, compared with the grade-11 pupils (MEN, 2019 onwards). Both calendars sit against the same cohort.
-- **Takers outside the school:** the share of graduates and validating candidates who sit on their own, per calendar.
+- **School takers per calendar:** how many sit each calendar. The microdata loaded hold only school takers; the files of graduates and validating candidates who sit on their own are not loaded, so who sits outside the school cannot be measured yet.
 - **The distribution, not only the mean:** percentiles 10, 50 and 90 on the calendar A ruler.
 - **A bound under selection:** the mean if the missing part of the cohort had sat at the observed 10th percentile (calendar A)."""),
     ("code", """sel = q('SELECT * FROM RelationsAndConclusions.SaberSelection')
@@ -252,8 +252,8 @@ nat_sel = sel.groupby(['calendar', 'year']).apply(lambda g: pd.Series({'takers':
             'p90': np.average(g['p90'], weights=g['takers'])})).reset_index()
 fig, axes = plt.subplots(1, 3, figsize=(15, 3.3))
 for c, g in nat_sel.groupby('calendar'):
-    axes[0].plot(g['year'], g['outside_share'], marker='o', ms=3, label=f'calendar {c}', ls='-' if c == 'A' else '--')
-axes[0].set_title('takers outside the school, share', fontsize=8); axes[0].legend(fontsize=7)
+    axes[0].plot(g['year'], g['takers'], marker='o', ms=3, label=f'calendar {c}', ls='-' if c == 'A' else '--')
+axes[0].set_title('school takers per year, by calendar', fontsize=8); axes[0].set_yscale('log'); axes[0].legend(fontsize=7)
 part = sel[sel['calendar'] == 'A'].dropna(subset=['per_grade11']).groupby('year')['per_grade11'].describe()[['25%', '50%', '75%']]
 part.plot(ax=axes[1], marker='o'); axes[1].set_title('school takers (A and B) per grade-11 pupil, municipal quartiles', fontsize=8)
 d = sel[sel['calendar'] == 'A'].dropna(subset=['mean_if_missing_at_p10'])
@@ -512,7 +512,226 @@ plt.show()
 nx = ec[(ec['verdict'] == 'not expected')].merge(exp, left_on='expectation_id', right_on='id')
 print('Not expected, in the country or in a category:')
 verdict_style(nx[['scope', 'id', 'cause', 'effect', 'expected', 'estimate', 'se', 'n', 'verdict']].sort_values(['id', 'scope']))"""),
-    ("md", """## 18. Spatial clustering
+    ("md", """## 18. Violence or poverty?
+
+Two things seem to hold at once:
+- across municipalities, more violence goes with a lower Saber score;
+- inside each municipality, a year of more violence does not lower Saber.
+
+If the first is only poverty, violence is not what moves Saber. Three tests look at this:
+1. **Across municipalities, net of poverty:** the Spearman correlation of each kind of violence with Saber and with permanence in school, raw and after removing the 2018 census (IPM, NBI, internet). Both sides are 2010–2022 means.
+2. **Inside each municipality, with time:** Saber against violence the same year, one and three years before, and the mean of the five and the ten years before. Saber measures eleven years of school, so a peak may show late or only as accumulated violence.
+3. **Who stops sitting:** violence may push the weakest students out of school before the exam. The students who remain then score better, and Saber can hold even if violence harms. This test asks whether, in the years of more violence or of armed presence, fewer young people sit the exam and fewer stay in school.
+
+Read them together. Suppose violence lowers participation and permanence while Saber holds. Then violence works on **who gets to the exam**, not on the score of those who sit it. If neither moves, poverty and what comes with it explain more than violence. Every estimate is an association; the tests inside municipalities use municipality and year fixed effects, standardised on the variation within municipalities, with errors clustered by municipality."""),
+    ("code", """import numpy.linalg as la
+from panel.analysis.further import fe_ols, bloc_presence
+viol = ['organized_crime', 'conflict', 'intimidation', 'common_crime']
+wv = stw.reset_index().sort_values(['municipality_id', 'year'])
+mx = wv[wv['year'].between(2010, 2022)].groupby('municipality_id')[list(SUBTOPICS)].mean() \\
+    .join(q('SELECT municipality_id, ipm, nbi, share_internet FROM Structural_violence.Census2018Municipal').set_index('municipality_id')) \\
+    .join(cats.set_index('municipality_id'))
+ctrl = ['ipm', 'nbi', 'share_internet']
+def partial(d, x, y, z):
+    d = d[[x, y] + z].dropna().rank()
+    if len(d) < 15:
+        return np.nan
+    Z = np.c_[np.ones(len(d)), d[z].values]
+    ex = d[x] - Z @ la.lstsq(Z, d[x], rcond=None)[0]; ey = d[y] - Z @ la.lstsq(Z, d[y], rcond=None)[0]
+    return np.corrcoef(ex, ey)[0, 1]
+scopes = [('country', mx)] + [(f'category {c}', mx[mx['category'] == c]) for c in corder if (mx['category'] == c).sum() >= 15]
+for target in ['saber', 'school_permanence']:
+    t = {}
+    for name, d in scopes:
+        row = {'poverty (IPM)': d[['ipm', target]].dropna().corr('spearman').iloc[0, 1]}
+        for v in viol:
+            row[f'{short[v]}: raw'] = d[[v, target]].dropna().corr('spearman').iloc[0, 1]
+            row[f'{short[v]}: net of poverty'] = partial(d, v, target, ctrl)
+        t[f'{name} ({len(d)})'] = row
+    heat(pd.DataFrame(t).T, f'{short[target]}: Spearman with poverty and with each kind of violence, raw and net of poverty (municipalities, 2010-2022 means)', size=(13, 3.6))"""),
+    ("code", """def within(d, y, x, binary=False):
+    d = d[['municipality_id', 'year', y, x]].dropna().copy()
+    for v in ([y] if binary else [x, y]):
+        dv = d[v] - d.groupby('municipality_id')[v].transform('mean'); d[v] = dv / dv.std() if dv.std() > 0 else np.nan
+    d = d.dropna()
+    if d['municipality_id'].nunique() < 10 or d[x].std() == 0:
+        return np.nan, np.nan, 0
+    fit, n, _, _ = fe_ols(d, y, [x]); return fit.params[x], fit.bse[x], n
+timings = ['same year', '1 year before', '3 years before', 'mean of the 5 years before', 'mean of the 10 years before']
+rows = []
+for v in viol:
+    g = wv.groupby('municipality_id')[v]
+    xs = {'same year': g.shift(0), '1 year before': g.shift(1), '3 years before': g.shift(3),
+          'mean of the 5 years before': g.transform(lambda s: s.shift(1).rolling(5, min_periods=4).mean()),
+          'mean of the 10 years before': g.transform(lambda s: s.shift(1).rolling(10, min_periods=8).mean())}
+    for k, x in xs.items():
+        d = wv[['municipality_id', 'year', 'saber', 'school_permanence']].assign(x=x)
+        for target in ['saber', 'school_permanence']:
+            b, se, n = within(d, target, 'x')
+            rows.append({'violence': short[v], 'timing': k, 'outcome': short[target], 'estimate': b, 'se': se, 'n': n})
+lag = pd.DataFrame(rows)
+def draw(ax, v):
+    for i, (o, g) in enumerate(lag[lag['violence'] == v].groupby('outcome')):
+        g = g.set_index('timing').reindex(timings)
+        ax.errorbar(np.arange(len(timings)) + (i - 0.5) * 0.2, g['estimate'], yerr=1.96 * g['se'], fmt='o', ms=4, capsize=2, label=o)
+    ax.axhline(0, color='k', lw=0.5); ax.set_xticks(range(len(timings))); ax.set_xticklabels(['same', '-1', '-3', 'mean -5', 'mean -10'], fontsize=7)
+    ax.set_title(v, fontsize=8); ax.legend(fontsize=6)
+panels([short[v] for v in viol], draw, sharex=False, title='Inside each municipality: Saber and permanence against violence, by timing (±1.96 standard errors)')
+lag['cell'] = lag.apply(lambda r: f"{r['estimate']:+.3f} ({r['se']:.3f})" + (' *' if abs(r['estimate']) > 1.96 * r['se'] else ''), axis=1)
+lag.pivot_table(index=['violence', 'timing'], columns='outcome', values='cell', aggfunc='first').reindex(timings, level=1)"""),
+    ("code", """sel_a = q('SELECT municipality_id, period DIV 10 year, per_population_16_17, outside_share FROM RelationsAndConclusions.SaberSelection WHERE period % 10 <> 1')
+rates = q("SELECT municipality_id, year, measure, rate FROM RelationsAndConclusions.MunicipalSeries WHERE area = 'total' AND measure IN ('dropout', 'net_enrolment_upper', 'saber_global')") \\
+    .pivot_table(index=['municipality_id', 'year'], columns='measure', values='rate').reset_index()
+_db2 = connect(); bp = bloc_presence(_db2.cursor()).reset_index()
+sp_ = wv[['municipality_id', 'year', 'organized_crime', 'conflict']].copy()
+g = sp_.groupby('municipality_id')['organized_crime']
+sp_['organized_crime_5y'] = g.transform(lambda s: s.shift(1).rolling(5, min_periods=4).mean())
+sp_ = sp_.merge(sel_a, on=['municipality_id', 'year'], how='left').merge(rates, on=['municipality_id', 'year'], how='left') \\
+    .merge(bp, on=['municipality_id', 'year'], how='left')
+for c in ['guerrilla', 'paramilitary_line']:
+    sp_[c] = sp_[c].fillna(0)
+sp_ = sp_[sp_['year'].between(2003, 2022)]
+causes = {'organised crime, same year': ('organized_crime', False), 'organised crime, mean of 5 years before': ('organized_crime_5y', False),
+          'armed conflict, same year': ('conflict', False), 'guerrilla present': ('guerrilla', True), 'paramilitary line present': ('paramilitary_line', True)}
+effects = {'takers per young person (16-17)': 'per_population_16_17',
+           'dropout': 'dropout', 'net upper-secondary enrolment': 'net_enrolment_upper', 'Saber (calendar A)': 'saber_global'}
+rows, cells = [], {}
+for cn, (x, binary) in causes.items():
+    for en, y in effects.items():
+        b, se, n = within(sp_, y, x, binary)
+        rows.append({'cause': cn, 'effect': en, 'estimate': b, 'se': se, 'n': n})
+selx = pd.DataFrame(rows)
+selx['t'] = selx['estimate'] / selx['se']
+heat(selx.pivot(index='cause', columns='effect', values='t').reindex(index=list(causes), columns=list(effects)),
+     'Who stops sitting: estimate over its standard error (beyond ±2 is a signal), inside each municipality', fmt='{:+.1f}', vmin=-6, vmax=6, size=(11, 3.6))
+selx.assign(estimate=selx['estimate'].round(3), se=selx['se'].round(3), t=selx['t'].round(1))"""),
+    ("md", """### Corruption or violence?
+
+Corruption enters the same models as violence, side by side, so that each is measured with the other held fixed. Corruption is read two ways:
+- **corruption as the record shows it** (sub-topic, decision 101): Fiscalía proceedings for crimes against the public administration, disciplinary sanctions in force, and the share of school feeding awarded directly. A high value can also mean control that works: an office that investigates finds more.
+- **the contracting logic index:** the share of warning flags raised in school-service contracts (direct award, single bidder, short publication, additions, sanctioned contractor, reciprocal oversight, campaign donor; decision 84).
+
+The tests:
+1. **Across municipalities:** one model on the ranks of the 2010–2022 means, with the 2018 census (IPM, NBI, internet) held fixed. Each coefficient is in standard deviations of rank.
+2. **Inside each municipality:** municipality and year fixed effects, the same year and the mean of the five years before. Both sides are standardised on their variation within municipalities.
+
+The bars compare which weighs more. Overlapping bars mean the data cannot tell them apart."""),
+    ("code", """import statsmodels.api as sm
+cli = q('''SELECT municipality_id, year, SUM(logic_index * flags_measured) / NULLIF(SUM(flags_measured), 0) contract_flags
+           FROM RelationsAndConclusions.ContractLogicIndex GROUP BY 1, 2''')
+cw2 = wv.merge(cli, on=['municipality_id', 'year'], how='left')
+rivals = ['organized_crime', 'conflict', 'intimidation', 'corruption', 'contract_flags']
+label = {**short, 'contract_flags': 'contract flags', 'ipm': 'poverty (IPM)'}
+mx2 = cw2[cw2['year'].between(2010, 2022)].groupby('municipality_id')[rivals + ['saber', 'school_permanence']].mean() \\
+    .join(mx[['ipm', 'nbi', 'share_internet', 'category']])
+def ranked_ols(d, y, xs, ctrl):
+    d = d[[y] + xs + ctrl].dropna()
+    if len(d) < 40:
+        return None
+    r = d.rank(); r = (r - r.mean()) / r.std()
+    fit = sm.OLS(r[y], sm.add_constant(r[xs + ctrl])).fit(cov_type='HC1')
+    return fit, len(d)
+rows = []
+for name, d in [('country', mx2)] + [(f'category {c}', mx2[mx2['category'] == c]) for c in corder if (mx2['category'] == c).sum() >= 40]:
+    for y in ['saber', 'school_permanence']:
+        out = ranked_ols(d, y, rivals, ['ipm', 'nbi', 'share_internet'])
+        if out:
+            fit, n = out
+            rows += [{'scope': name, 'n': n, 'outcome': label[y], 'cause': label[x], 'estimate': fit.params[x], 'se': fit.bse[x]} for x in rivals + ['ipm']]
+btw = pd.DataFrame(rows)
+def draw(ax, key):
+    scope, y = key
+    g = btw[(btw['scope'] == scope) & (btw['outcome'] == y)].set_index('cause')
+    order_ = [label[x] for x in rivals + ['ipm']]
+    g = g.reindex(order_)
+    ax.barh(range(len(order_)), g['estimate'], xerr=1.96 * g['se'], color=['C3', 'C3', 'C3', 'C4', 'C4', '0.5'])
+    ax.set_yticks(range(len(order_))); ax.set_yticklabels(order_, fontsize=7); ax.axvline(0, color='k', lw=0.5); ax.set_title(f'{y}: {scope} ({int(g["n"].max())} municipalities)', fontsize=8)
+panels([(s, y) for s in btw['scope'].unique() for y in ['Saber A', 'permanence']], draw, ncols=4, sharex=True, h=2.4,
+       title='Across municipalities, net of poverty: violence (red), corruption (purple), poverty (grey), standardised')
+rows = []
+g = cw2.sort_values(['municipality_id', 'year']).groupby('municipality_id')
+for x in rivals:
+    cw2[f'{x}_5y'] = g[x].transform(lambda s: s.shift(1).rolling(5, min_periods=4).mean())
+def within_multi(d, y, xs):
+    d = d[['municipality_id', 'year', y] + xs].dropna().copy()
+    for v in [y] + xs:
+        dv = d[v] - d.groupby('municipality_id')[v].transform('mean'); d[v] = dv / dv.std()
+    fit, n, k, _ = fe_ols(d, y, xs); return fit, n
+for timing, xs in [('same year', rivals), ('mean of 5 years before', [f'{x}_5y' for x in rivals])]:
+    for y in ['saber', 'school_permanence']:
+        fit, n = within_multi(cw2[cw2['year'].between(2004, 2022)], y, xs)
+        rows += [{'timing': timing, 'outcome': label[y], 'cause': label[x.replace('_5y', '')], 'estimate': fit.params.get(x, np.nan), 'se': fit.bse.get(x, np.nan), 'n': n} for x in xs]
+wth = pd.DataFrame(rows)
+wth['cell'] = wth.apply(lambda r: f"{r['estimate']:+.3f} ({r['se']:.3f})" + (' *' if abs(r['estimate']) > 1.96 * r['se'] else ''), axis=1)
+print('Inside each municipality, all together (estimate, standard error; * beyond 1.96 standard errors):')
+wth.pivot_table(index=['outcome', 'timing'], columns='cause', values='cell', aggfunc='first')[[label[x] for x in rivals]]"""),
+    ("md", """## 19. Who arrives: enrolment beyond the school-age population
+
+Violence may show where people **arrive**, not where they leave: in the municipalities, neighbourhoods and schools that receive displaced families, and since 2017 Venezuelan families too. Two sources would say so directly, and neither is usable yet:
+- **the RUV's open data** records arrivals for about one person in ten it records as expelled;
+- **the Venezuelan migrants' registry** is open only by department.
+
+What the database does have is each school's enrolment (MEN directory, 2015–2025) and the population aged 5–16 of each municipality (DANE). Enrolment that grows faster than the school-age population is a trace of arrivals: displaced, migrant, or children back in school.
+
+How to read it:
+- DANE's projections change base in 2018 (the 2018 census), so growth is measured from **2018**. The 2023 directory was rebuilt from a truncated source (decision 39).
+- **Excess growth** is the growth of enrolment minus the growth of the school-age population, 2018 to 2022.
+- Inside the municipalities with the most excess, the **schools that grew most** are set against the other schools of the same municipality, on their Saber score (calendar A, empirical Bayes)."""),
+    ("code", """pop = q('SELECT municipality_id, year, SUM(population) pop5_16 FROM RelationsAndConclusions.PopulationBySexAge WHERE age_from BETWEEN 5 AND 16 GROUP BY 1, 2')
+enr = q('''SELECT s.municipality_id, y.year, SUM(y.enrolment) enrolment, SUM(CASE WHEN y.sector = 'OFICIAL' THEN y.enrolment END) official
+           FROM Education_Outcomes.SchoolYears y JOIN Education_Outcomes.Schools s ON s.id = y.school_id GROUP BY 1, 2''')
+ep = enr.merge(pop, on=['municipality_id', 'year'])
+ep['ratio'] = ep['enrolment'] / ep['pop5_16']
+w0 = ep.pivot(index='municipality_id', columns='year', values=['enrolment', 'pop5_16'])
+ex = pd.DataFrame({'enrolment_2018': w0['enrolment'][2018], 'enrolment_growth': w0['enrolment'][2022] / w0['enrolment'][2018] - 1,
+                   'school_age_growth': w0['pop5_16'][2022] / w0['pop5_16'][2018] - 1})
+ex['excess_growth'] = ex['enrolment_growth'] - ex['school_age_growth']
+ex = ex.join(names.set_index('municipality_id')).join(cats.set_index('municipality_id'))
+print('Municipalities with 5,000 pupils or more in 2018, ranked by excess growth 2018-2022:')
+display(ex[ex['enrolment_2018'] >= 5000].sort_values('excess_growth', ascending=False).head(20)
+        [['municipality', 'department', 'category', 'enrolment_2018', 'enrolment_growth', 'school_age_growth', 'excess_growth']]
+        .style.format({'enrolment_2018': '{:,.0f}', 'enrolment_growth': '{:+.1%}', 'school_age_growth': '{:+.1%}', 'excess_growth': '{:+.1%}'}).hide(axis='index'))
+top = ex[ex['enrolment_2018'] >= 5000].sort_values('excess_growth', ascending=False).head(8).index
+nat_ratio = ep.groupby('year')[['enrolment', 'pop5_16']].sum(); nat_ratio = nat_ratio['enrolment'] / nat_ratio['pop5_16']
+def draw(ax, m):
+    g = ep[ep['municipality_id'] == m].sort_values('year'); shade(ax, labels=False)
+    ax.plot(nat_ratio.index, nat_ratio.values, color='0.6', lw=1); ax.plot(g['year'], g['ratio'], marker='o', ms=3)
+    ax.axvline(2017.5, color='0.5', ls=':'); ax.set_title(ex.loc[m, 'municipality'], fontsize=8)
+panels(top, draw, sharey=False, title='Enrolment per child aged 5-16 (grey: the country; dotted: the 2018 change of projection base)')"""),
+    ("code", """dept = ex.groupby('department').apply(lambda g: pd.Series({'enrolment_2018': g['enrolment_2018'].sum(),
+        'excess_growth': np.average(g['excess_growth'].fillna(0), weights=g['enrolment_2018'].fillna(0)) if g['enrolment_2018'].sum() > 0 else np.nan}))
+print('By department, weighted by enrolment (the border departments received most Venezuelan families):')
+dept.sort_values('excess_growth', ascending=False).head(12).style.format({'enrolment_2018': '{:,.0f}', 'excess_growth': '{:+.1%}'})"""),
+    ("code", """sy = q('''SELECT y.school_id, s.municipality_id, y.year, y.enrolment, y.sector FROM Education_Outcomes.SchoolYears y
+           JOIN Education_Outcomes.Schools s ON s.id = y.school_id WHERE y.year IN (2018, 2022)''').pivot_table(index=['school_id', 'municipality_id'], columns='year', values='enrolment').dropna().reset_index()
+sy = sy[sy[2018] >= 50]; sy['growth'] = sy[2022] / sy[2018] - 1
+sc = q('SELECT school_id, period DIV 10 year, smoothed FROM RelationsAndConclusions.SchoolScores WHERE period % 10 <> 1 AND period DIV 10 IN (2017, 2018, 2021, 2022)')
+sc['when'] = np.where(sc['year'] <= 2018, 'before', 'after')
+sc = sc.groupby(['school_id', 'when'])['smoothed'].mean().unstack()
+sy = sy.join(sc, on='school_id').dropna(subset=['before', 'after'])
+sy['saber_change'] = sy['after'] - sy['before']
+sy['growth_quartile'] = sy.groupby('municipality_id')['growth'].transform(lambda x: pd.qcut(x.rank(method='first'), 4, labels=False) if len(x) >= 8 else np.nan)
+recv = ex[(ex['enrolment_2018'] >= 5000)].sort_values('excess_growth', ascending=False).head(30).index
+rows = []
+for scope, d in [('30 municipalities with most excess growth', sy[sy['municipality_id'].isin(recv)]), ('all other municipalities', sy[~sy['municipality_id'].isin(recv)])]:
+    d = d.dropna(subset=['growth_quartile'])
+    for qn, g in d.groupby('growth_quartile'):
+        rows.append({'municipalities': scope, 'enrolment growth quartile in its municipality': int(qn) + 1, 'schools': len(g),
+                     'median enrolment growth': g['growth'].median(), 'Saber before (2017-18)': g['before'].mean(), 'Saber after (2021-22)': g['after'].mean(), 'change': g['saber_change'].mean()})
+print('Schools, by how fast they grew against the other schools of their municipality (1 = slowest quarter, 4 = fastest):')
+pd.DataFrame(rows).style.format(precision=3).format({'median enrolment growth': '{:+.1%}'}).hide(axis='index')"""),
+    ("code", """ep2 = ep[ep['year'].between(2018, 2022)].copy()
+ep2['ratio_change'] = ep2.sort_values('year').groupby('municipality_id')['ratio'].diff()
+outc = q("SELECT municipality_id, year, measure, rate FROM RelationsAndConclusions.MunicipalSeries WHERE area = 'total' AND measure IN ('saber_global', 'dropout', 'net_enrolment_upper')") \\
+    .pivot_table(index=['municipality_id', 'year'], columns='measure', values='rate').reset_index()
+ep2 = ep2.merge(outc, on=['municipality_id', 'year'], how='left')
+rows = []
+for y in ['saber_global', 'dropout', 'net_enrolment_upper']:
+    b, se, n = within(ep2, y, 'ratio')
+    rows.append({'outcome': y, 'estimate': b, 'se': se, 'n': n, 'signal': abs(b) > 1.96 * se if se == se else False})
+print('Inside each municipality, 2018-2022: each outcome against enrolment per child aged 5-16 (standardised within municipalities)')
+pd.DataFrame(rows).style.format(precision=3).hide(axis='index')"""),
+    ("md", """## 20. Spatial clustering
 
 **Moran's I** measures how far each sub-index clusters in space, year by year, one panel per sub-index. **LISA clusters** mark the local hot and cold spots of the latest year."""),
     ("code", """sa = q('SELECT * FROM RelationsAndConclusions.SpatialAutocorrelation')
@@ -534,7 +753,7 @@ for ax, t in zip(np.atleast_1d(axes), themes):
     g.plot(ax=ax, color=g['cluster'].map(colors).fillna('#ffffff'), edgecolor='0.8', linewidth=0.1)
     ax.set_title(f'{t}: LISA clusters, {int(last["year"].max())}', fontsize=8); ax.axis('off')
 plt.show()"""),
-    ("md", """## 19. Contracting networks: school services
+    ("md", """## 21. Contracting networks: school services
 
 These tables show the contractors that reach many municipalities, how concentrated each municipality's contracting is, and each contractor's links to sanctions and to the company register.
 
@@ -546,11 +765,11 @@ def draw(ax, s_):
     g = cc[cc['service'] == s_]; shade(ax, labels=False); ax.plot(g['year'], g['mean_hhi'], marker='o', ms=2.5); ax.set_title(s_, fontsize=8)
 panels(sorted(cc['service'].unique()), draw, ncols=3, w=4.2, h=2.8, title='Concentration of school-service contracting (mean HHI across municipalities)')
 q('SELECT link, COUNT(DISTINCT doc) contractors FROM RelationsAndConclusions.ContractorLinks GROUP BY 1')"""),
-    ("md", """## 20. Structural breaks
+    ("md", """## 22. Structural breaks
 
 Breaks in each national series are found by dynamic programming on the mean, with a BIC-like penalty. Each break is shown with the government in office that year. The Saber series is calendar A."""),
     ("code", """q('SELECT * FROM RelationsAndConclusions.SeriesBreaks ORDER BY measure, break_year')"""),
-    ("md", """## 21. One report per type of municipality
+    ("md", """## 23. One report per type of municipality
 
 Each law 617 category has its own report: who its municipalities are, how poor they are, how each measure moves against the country, how the sub-topics relate inside the type, Saber by calendar, the armed blocs, the crops, and which expected relations hold there. Category 6 is also split by poverty thirds.
 
@@ -561,14 +780,19 @@ Each law 617 category has its own report: who its municipalities are, how poor t
 - [Category 5](by_type/category_5.html)
 - [Category 6](by_type/category_6.html)
 - [Special category](by_type/category_Especial.html) (six cities)"""),
-    ("md", """## 22. What is still missing
+    ("md", """## 24. What is still missing
 
 - **Saber 11 2023–2025 and the dictionaries for 2000–2009:** asked of the ICFES (filing 2026-210-0262562-4).
 - **All mining titles with their holders:** asked of the ANM. Today only RUCOM and the registry annotations are in.
 - **Mobile-phone theft by municipality:** asked of the CRC (filing 2026828901) and of the Police.
 - **The land Gini:** needs the researcher's registration with CEDE.
 - **SECOP, second round:** every contract of the case municipalities, after the typology and the twins.
-- **Armed-group presence beyond violent events:** the Defensoría's early-warning reports (SAT) name the groups present per municipality; they are not loaded."""),
+- **Armed-group presence beyond violent events:** the Defensoría's early-warning reports (SAT) name the groups present per municipality; they are not loaded.
+- **Where the displaced arrive:** the RUV open data (krnc-8azs) records arrivals for about one person in ten it records as expelled, so it cannot show the receiving municipalities. The 2018 census (reason for moving) and the Victims Unit's reception reports are the candidates; neither is loaded.
+- **The Defensoría's early warnings (SAT):** the alerts on displacement risk per municipality are not on datos.gov.co; they have to be taken from the Defensoría.
+- **Venezuelan migrants by municipality:** Migración Colombia's open data stops at the department; the municipal figures and MEN's count of Venezuelan pupils per school are to be asked for.
+- **Who each school receives:** SIMAT marks each pupil who is a conflict victim or a migrant; only MEN can give it, by school and year.
+- **Saber takers outside the school:** the ICFES files of graduates and validating candidates are not loaded, so where the young people who left school sit the exam is not yet visible."""),
 ]
 
 

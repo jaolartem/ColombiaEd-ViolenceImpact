@@ -25,3 +25,6 @@ E23,census:ipm,index:saber,-,Poverty weighs on learning.,assistant
 E24,census:ipm,index:school_permanence,-,Poverty pushes children out of school.,assistant
 E25,census:ipm,index:organized_crime,+,Violence settles where the State and the market are weak.,assistant
 E26,census:ipm,index:common_crime,-0,"Common theft follows wealth and cities, not poverty.",assistant
+E27,index:corruption,index:saber,-,Money that does not reach schools lowers learning.,researcher
+E28,index:corruption,index:school_permanence,-,"Money that does not reach schools (feeding, transport) pushes children out.",researcher
+E29,index:corruption,index:organized_crime,+,Armed groups and corruption feed each other.,assistant
