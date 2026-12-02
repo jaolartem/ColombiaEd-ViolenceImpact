@@ -16,6 +16,7 @@ stop at the first sign of a block (403, a challenge page): such files are marked
 
 Downloaded files are untrusted data: they are stored, hashed and never executed; text is extracted in a separate
 step. Run (resumable):  python -m panel.evidence [max_files]
+Named processes only:   python -m panel.evidence processes <constancia> ... [--types C,ADIC] [--reason why]
 """
 import hashlib
 import os
@@ -66,11 +67,15 @@ def safe(name: str) -> str:
     return re.sub(r"[^\w.\-]+", "_", str(name))[:120]
 
 
-def capture(max_files: int):
+def capture(max_files: int, p: pd.DataFrame = None, types: tuple = None):
+    """Captures the listed files of the priority processes (or of `p`: constancia, reason, value), only the file
+    types given (SECOP I prefixes: C contract, DEPREV prior studies, ...) when `types` is set."""
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
     done = set(pd.read_csv(MANIFEST, dtype=str)["document_id"]) if MANIFEST.is_file() else set()
-    p = priority()
+    p = priority() if p is None else p
     files = listing(set(p["constancia"]))
+    if types and not files.empty:
+        files = files[files["nombrearchivo"].astype(str).str.extract(r"^([A-Z]+)_", expand=False).isin(types)]
     if files.empty:
         print("  no listing available yet")
         return
@@ -135,5 +140,13 @@ def load_manifest():
 
 
 if __name__ == "__main__":
-    capture(int(sys.argv[1]) if len(sys.argv) > 1 else 50000)
-    load_manifest()
+    if len(sys.argv) > 1 and sys.argv[1] == "processes":
+        # python -m panel.evidence processes <constancia> ... [--types C,ADIC] [--reason contract_reading]
+        args = sys.argv[2:]
+        opt = lambda flag, default: args[args.index(flag) + 1] if flag in args else default  # noqa: E731
+        named = [a for a in args if re.fullmatch(r"\d{2}-\d{1,2}-\d+", a)]
+        capture(len(named) * 100, pd.DataFrame({"constancia": named, "reason": opt("--reason", "contract_reading"),
+                                                "value": 0}), tuple(opt("--types", "C").split(",")))
+    else:
+        capture(int(sys.argv[1]) if len(sys.argv) > 1 else 50000)
+        load_manifest()

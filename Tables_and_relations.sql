@@ -2971,7 +2971,8 @@ INSERT INTO `Territorial_Context`.`ContractRoles` (`id`, `code`, `name`, `action
     (13, 'guarantor',               'Insurer or guarantor',                       NULL),
     (14, 'beneficiary_institution', 'School or institution the service reaches',  NULL),
     (15, 'delegating_authority',    'Delegated the power to contract',            'coordinate'),
-    (16, 'other',                   'Other (say which in the statement)',         NULL);
+    (16, 'other',                   'Other (say which in the statement)',         NULL),
+    (17, 'attorney',                'Signs for the contractor by power of attorney', 'execute');
 CREATE VIEW `Territorial_Context`.`ContractFindingStatus` AS   -- the researcher's verdict decides, then Claude's (decision 72)
 SELECT f.`id` AS `finding_id`, r.`coder_id` AS `reader_id`,
        COALESCE((SELECT v.`verdict` FROM `Territorial_Context`.`ContractFindingReviews` v

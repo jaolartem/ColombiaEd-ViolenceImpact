@@ -45,7 +45,7 @@ CODEBOOK = OUT / "codebook.md"
 LEDGER = OUT / "loaded.csv"
 REJECTED = OUT / "rejected.csv"
 TEXT_ROOT = Path(os.environ.get("CONTRACT_TEXT_ROOT", REPO / "cache" / "contract_texts"))
-EVIDENCE_ROOTS = [Path(p) for p in (os.environ.get("EVIDENCE_ROOT"),
+EVIDENCE_ROOTS = [Path(p) for p in (os.environ.get("EVIDENCE_ROOT"), "/datos/investigacion/evidence",
                                     "/mnt/windows-datos/Datos/ColombiaEd-ViolenceImpact-local/evidence",
                                     r"E:\Datos\ColombiaEd-ViolenceImpact-local\evidence") if p]
 UNITS = {"COP", "percent", "days", "business_days", "months", "years", "km", "rations", "students", "units", "SMLMV"}
@@ -73,17 +73,19 @@ def create():
 
 
 # ------------------------------------------------------------------ texts
-def evidence_root() -> Path:
-    for root in EVIDENCE_ROOTS:
-        if (root / "secop" / "SECOPI").is_dir():
-            return root
-    raise SystemExit(f"no evidence folder in {EVIDENCE_ROOTS}")
+def evidence_roots() -> list:
+    """Every evidence folder present: the Windows copies (read only from Ubuntu) and the ones captured from Ubuntu."""
+    roots = [r for r in EVIDENCE_ROOTS if (r / "secop" / "SECOPI").is_dir()]
+    if not roots:
+        raise SystemExit(f"no evidence folder in {EVIDENCE_ROOTS}")
+    return roots
 
 
 def manifest() -> pd.DataFrame:
-    m = pd.read_csv(evidence_root() / "secop" / "SECOPI" / "manifest.csv", dtype=str)
+    m = pd.concat([pd.read_csv(r / "secop" / "SECOPI" / "manifest.csv", dtype=str) for r in evidence_roots()
+                   if (r / "secop" / "SECOPI" / "manifest.csv").is_file()], ignore_index=True)
     m["doc_type"] = m["file_name"].str.extract(r"^([A-Z]+)_", expand=False)
-    return m.drop_duplicates("document_id", keep="last")
+    return m[m["status"] == "captured"].drop_duplicates("document_id", keep="last")
 
 
 def pdftotext_version() -> str:
@@ -93,7 +95,7 @@ def pdftotext_version() -> str:
 
 def extract(cur, constancia: str, document_id: str, doc_type: str) -> int:
     """The text of one evidence copy, written to the text root and listed in ContractTexts; returns its id."""
-    files = list((evidence_root() / "secop" / "SECOPI" / constancia).glob(f"{document_id}_*"))
+    files = [f for r in evidence_roots() for f in (r / "secop" / "SECOPI" / constancia).glob(f"{document_id}_*")]
     if not files:
         raise SystemExit(f"document {document_id} of {constancia} is not among the evidence copies")
     f = files[0]
@@ -132,7 +134,7 @@ def prepare(key: str, chosen_as: str = "bulk", types=DEFAULT_TYPES):
                          "will carry the record text once the record reader is written")
     constancia, _, only = key[len("SECOPI:"):].partition("/")
     m = manifest()
-    docs = m[(m["constancia"] == constancia) & (m["status"] == "captured")]
+    docs = m[m["constancia"] == constancia]
     docs = docs[docs["document_id"] == only] if only else docs[docs["doc_type"].isin(types)]
     if docs.empty:
         raise SystemExit(f"{key}: no captured document of types {types}")

@@ -66,7 +66,7 @@ are minor and of a kind (a list of paperwork duties is one finding).
 ### Roles
 
 `contracting_entity`, `signatory` (signs for the entity), `contractor`, `consortium_member`,
-`legal_representative`, `supervisor`, `interventor`, `certifier` (certifies execution: rectors, others),
+`legal_representative`, `attorney` (signs for the contractor by power of attorney), `supervisor`, `interventor`, `certifier` (certifies execution: rectors, others),
 `budget_office` (issues the budget certificate), `drafter`, `reviewer`, `approver`, `guarantor`,
 `beneficiary_institution` (a school or institution the service reaches), `delegating_authority`, `other`.
 
