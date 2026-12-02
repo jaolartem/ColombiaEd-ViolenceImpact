@@ -7,3 +7,13 @@ mysql-connector-python
 requests
 numpy
 lxml
+scipy
+statsmodels
+matplotlib
+geopandas
+libpysal
+esda
+ruptures
+nbformat
+nbconvert
+ipykernel
