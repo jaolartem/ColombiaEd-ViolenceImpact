@@ -109,7 +109,7 @@ Each sub-index is a position within year and peer group: 0 is the middle of the 
 fig, axes = plt.subplots(1, sub['theme'].nunique(), figsize=(15, 3.2))
 for ax, (t, g) in zip(axes, sub.groupby('theme')):
     yrs = sorted(g['year'].unique())[::4]
-    ax.boxplot([g[g['year'] == y]['value'] for y in yrs], labels=yrs, showfliers=False)
+    ax.boxplot([g[g['year'] == y]['value'] for y in yrs], tick_labels=yrs, showfliers=False)
     ax.set_title(f'{t} sub-index (z)', fontsize=8); ax.tick_params(axis='x', labelsize=7)
 fig.tight_layout(); plt.show()
 corr = q("SELECT municipality_id, year, theme, value FROM RelationsAndConclusions.SubIndices WHERE area = 'total'").pivot_table(index=['municipality_id', 'year'], columns='theme', values='value')
