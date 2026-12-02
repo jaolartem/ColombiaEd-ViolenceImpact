@@ -27,6 +27,7 @@ TABLES = {
         "PersonGroups": "Groups of influence (decision 105): the communities of the network of persons (Louvain, seed 105), with persons, municipalities, departments, contracts, value and their most connected person.",
         "PersonGroupMembers": "Connection: person - their group of influence.",
         "PersonGroupPlaces": "The lines of each group of influence in each municipality (whole when both persons belong to it, half when one does), with contracts and value.",
+        "PersonBridges": "Nodal persons (decision 106): groups each person touches, lines to other groups, participation and betweenness in the giant part of the network of persons, rank in the nation.",
         "InfluenceDescriptives": "Median concentration and persistence of contracting by municipality category (law 617) and term.",
         "DisplacementAgreement": "Per municipality and year: RUV expulsion rate and its robust z against the municipality's own years, OCHA mass events, CNMH events with forced displacement, Fiscalia art. 180 proceedings; high confidence when two sources or more agree (decision 56).",
         "DataFiles": "Every Parquet file kept on the Drive instead of the database: raw SECOP datasets and typed SECOP II contracts, with the path inside Google Drive, rows, size and, for typed files, SHA-256.",

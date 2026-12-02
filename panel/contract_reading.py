@@ -14,7 +14,8 @@ A contract key is the SECOP II id_contrato, or SECOPI:<constancia> (SECOPI:<cons
 signed several contracts). SECOP I documents come from the evidence copies (panel.evidence, decision 58); the text
 of each is extracted with pdftotext into the text root (CONTRACT_TEXT_ROOT, default cache/contract_texts), one file
 per document with its pages split by form feeds, and listed in Territorial_Context.ContractTexts with its hash. A
-scan with no text layer is listed with has_text = 0 and is not given to a reader until it has been through OCR.
+scan with no text layer, or a TIFF, is read by OCR (Tesseract, Spanish, pages at 300 dpi); the extractor column says
+which. OCR text keeps its errors, and quotes must copy them as they are.
 
 Every finding rests on a quote found literally in a text the reader was given (line breaks and runs of spaces may be
 written as one space, nothing else may differ); its page and offsets are computed here, not taken from the reader.
@@ -88,30 +89,55 @@ def manifest() -> pd.DataFrame:
     return m[m["status"] == "captured"].drop_duplicates("document_id", keep="last")
 
 
-def pdftotext_version() -> str:
-    out = subprocess.run(["pdftotext", "-v"], capture_output=True, text=True)
-    return "pdftotext " + re.search(r"[\d.]+", out.stderr or out.stdout).group(0)
+def tool_version(cmd: list, name: str) -> str:
+    out = subprocess.run(cmd, capture_output=True, text=True)
+    return f"{name} " + re.search(r"\d+(?:\.\d+)+", out.stderr + out.stdout).group(0)
+
+
+def ocr(path: Path) -> str:
+    """Tesseract in Spanish over each page (a PDF rendered at 300 dpi, or the pages of a TIFF), pages split by form feeds."""
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        if path.suffix.lower() == ".pdf":
+            subprocess.run(["pdftoppm", "-r", "300", "-gray", "-png", str(path), f"{tmp}/p"], check=True,
+                           capture_output=True)
+            pages = sorted(Path(tmp).glob("p-*.png"))
+        else:
+            pages = [path]
+        texts = []
+        for page in pages:
+            out = subprocess.run(["tesseract", str(page), "-", "-l", "spa", "--psm", "4"], capture_output=True, check=True)
+            texts.append(out.stdout.decode("utf-8", "replace").strip("\f"))
+        return "\f".join(texts)
 
 
 def extract(cur, constancia: str, document_id: str, doc_type: str) -> int:
-    """The text of one evidence copy, written to the text root and listed in ContractTexts; returns its id."""
+    """The text of one evidence copy, written to the text root and listed in ContractTexts; returns its id. A PDF
+    without a text layer, or a TIFF, is read by OCR (Tesseract, Spanish), and the extractor says so."""
     files = [f for r in evidence_roots() for f in (r / "secop" / "SECOPI" / constancia).glob(f"{document_id}_*")]
     if not files:
         raise SystemExit(f"document {document_id} of {constancia} is not among the evidence copies")
     f = files[0]
-    if f.suffix.lower() != ".pdf":
-        raise SystemExit(f"{f.name}: only PDF documents are extracted")
-    raw = subprocess.run(["pdftotext", "-enc", "UTF-8", str(f), "-"], capture_output=True, check=True).stdout
-    text = unicodedata.normalize("NFC", raw.decode("utf-8", "replace"))
+    suffix = f.suffix.lower()
+    if suffix not in (".pdf", ".tif", ".tiff"):
+        raise SystemExit(f"{f.name}: only PDF and TIFF documents are read")
+    text, extractor = "", tool_version(["pdftotext", "-v"], "pdftotext")
+    if suffix == ".pdf":
+        raw = subprocess.run(["pdftotext", "-enc", "UTF-8", str(f), "-"], capture_output=True, check=True).stdout
+        text = raw.decode("utf-8", "replace")
+    if sum(ch.isalnum() for ch in text) < 40 * max(text.count("\f"), 1):
+        text = ocr(f)
+        extractor = tool_version(["tesseract", "--version"], "tesseract") + " spa"
+    text = unicodedata.normalize("NFC", text)
     rel = Path("SECOPI") / constancia / f"{document_id}.txt"
     (TEXT_ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
     (TEXT_ROOT / rel).write_text(text, encoding="utf-8")
     digest = sha256(text.encode("utf-8")).hexdigest()
-    pages = max(text.count("\f"), 1)
+    pages = max(text.count("\f") + (0 if text.endswith("\f") else 1), 1) if "tesseract" in extractor else max(text.count("\f"), 1)
     letters = sum(ch.isalnum() for ch in text)
     cur.execute("INSERT IGNORE INTO Territorial_Context.ContractTexts (system, document_id, doc_type, extractor, text_path, "
                 "pages, chars, text_sha256, has_text, extracted_at) VALUES ('SECOPI', %s, %s, %s, %s, %s, %s, %s, %s, %s)",
-                (document_id, doc_type, pdftotext_version(), rel.as_posix(), pages, len(text), digest,
+                (document_id, doc_type, extractor, rel.as_posix(), pages, len(text), digest,
                  int(letters >= 40 * pages), datetime.now().replace(microsecond=0)))
     cur.execute("SELECT id FROM Territorial_Context.ContractTexts WHERE system = 'SECOPI' AND document_id = %s "
                 "AND text_sha256 = %s", (document_id, digest))

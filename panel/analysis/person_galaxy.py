@@ -14,7 +14,11 @@ Groups of influence and the galaxy of persons (decision 105), from the network o
 - The map (docs/reports/influence_circles/groups_map.png): each municipality in the colour of the group that holds
   most of its lines, paler when that group holds less of them.
 
-    python -m panel.analysis.person_galaxy [groups] [galaxy] [map]      (no argument: all three)
+- The description (docs/reports/influence_circles/groups.html): the core (the giant connected part) and the islands,
+  the group at the centre (betweenness in the network between groups; gold), each group's entities, services and
+  how much it is a star around one person, and the nodal persons who tie groups (RelationsAndConclusions.PersonBridges).
+
+    python -m panel.analysis.person_galaxy [groups] [describe] [galaxy] [map]      (no argument: all four)
 """
 import colorsys
 import html
@@ -98,24 +102,185 @@ def leaders(db) -> pd.DataFrame:
     return top
 
 
+CENTRE, ISLAND = "#ffd24a", "#5d6675"          # the group at the centre of the network; groups outside the giant component
+
+
 def colours(db, n_groups: int) -> dict:
-    """A colour per group, the same in the galaxy and the map: the palette goes to the NAMED groups that lead the most
-    municipalities (then the largest); the rest take muted tones spread by the golden angle."""
-    persons = pd.read_sql("SELECT id, persons FROM RelationsAndConclusions.PersonGroups", db).set_index("id")["persons"]
-    leads = leaders(db).groupby("group_id").size().reindex(persons.index, fill_value=0)
-    order = pd.DataFrame({"leads": leads, "persons": persons}).sort_values(["leads", "persons"], ascending=False).index
-    out = {}
-    for i, g in enumerate(order):
-        if i < NAMED:
-            out[int(g)] = PALETTE[i]
+    """A colour per group, the same in the galaxy and the map: gold for the group at the centre of the network (the
+    highest betweenness between groups, once `describe` has run); the palette for the NAMED groups that lead the most
+    municipalities (then the largest); slate for the islands outside the giant component; muted tones for the rest."""
+    g = pd.read_sql("SELECT id, persons, in_core, betweenness FROM RelationsAndConclusions.PersonGroups", db).set_index("id")
+    leads = leaders(db).groupby("group_id").size().reindex(g.index, fill_value=0)
+    centre = g["betweenness"].idxmax() if g["betweenness"].notna().any() else None
+    order = pd.DataFrame({"leads": leads, "persons": g["persons"]}).sort_values(["leads", "persons"], ascending=False).index
+    out, k = {}, 0
+    for i, gid in enumerate(order):
+        if gid == centre:
+            out[int(gid)] = CENTRE
+        elif g.loc[gid, "in_core"] == 0:
+            out[int(gid)] = ISLAND
+        elif k < NAMED:
+            out[int(gid)] = PALETTE[k]
+            k += 1
         else:
-            r, gg, b = colorsys.hls_to_rgb((i * 0.618034) % 1, 0.5, 0.25)
-            out[int(g)] = f"#{int(r * 255):02x}{int(gg * 255):02x}{int(b * 255):02x}"
+            r, gg, bb = colorsys.hls_to_rgb((i * 0.618034) % 1, 0.5, 0.25)
+            out[int(gid)] = f"#{int(r * 255):02x}{int(gg * 255):02x}{int(bb * 255):02x}"
     return out
 
 
+# ------------------------------------------------------------------ the core, the groups and the bridges
+def describe():
+    """Measures each group (in the core or an island, how much it is a star around one person, how many groups it
+    touches, its betweenness in the network between groups) and each person's place between groups (groups touched,
+    lines to other groups, participation, betweenness sampled over 600 sources), and writes the page of groups."""
+    import networkx as nx
+    from panel.secop_tables import typed_contracts
+    db = connect()
+    gid = pd.read_sql("SELECT person_id, group_id FROM RelationsAndConclusions.PersonGroupMembers", db) \
+        .set_index("person_id")["group_id"]
+    e = pd.read_sql("SELECT person_a_id a, person_b_id b, SUM(contracts) w FROM RelationsAndConclusions.PersonLinks "
+                    "GROUP BY person_a_id, person_b_id", db)
+    g = nx.Graph()
+    g.add_weighted_edges_from(e.itertuples(index=False, name=None))
+    giant = max(nx.connected_components(g), key=len)
+    e["ga"], e["gb"] = e["a"].map(gid), e["b"].map(gid)
+    inner = e[e["ga"] == e["gb"]]
+    deg = pd.concat([inner[["a", "ga"]].set_axis(["p", "g"], axis=1), inner[["b", "gb"]].set_axis(["p", "g"], axis=1)]) \
+        .groupby(["g", "p"]).size()
+    size = gid.value_counts()
+    groups = pd.DataFrame({"in_core": gid.index.isin(giant)}, index=gid.index).groupby(gid)["in_core"].mean().ge(0.5).astype(int)
+    groups = groups.to_frame().join((deg.groupby(level=0).max() / size).rename("hub_share"))
+    gg = nx.Graph()
+    for (x, y), w in e[e["ga"] != e["gb"]].groupby(["ga", "gb"])["w"].sum().items():
+        gg.add_edge(int(x), int(y), weight=w)
+    groups["groups_linked"] = pd.Series(dict(gg.degree()))
+    groups["betweenness"] = pd.Series(nx.betweenness_centrality(gg))
+    groups = groups.fillna({"groups_linked": 0, "betweenness": 0}).rename_axis("id").reset_index()
+    cur = db.cursor()
+    cur.executemany("UPDATE RelationsAndConclusions.PersonGroups SET in_core = %s, hub_share = %s, groups_linked = %s, "
+                    "betweenness = %s WHERE id = %s",
+                    [(int(r.in_core), float(r.hub_share) if pd.notna(r.hub_share) else None, int(r.groups_linked),
+                      float(r.betweenness), int(r.id)) for r in groups.itertuples()])
+    sub = g.subgraph(giant)
+    bc = nx.betweenness_centrality(sub, k=min(600, len(giant)), seed=SEED)
+    rows = []
+    for p in g.nodes:
+        own, nb = gid[p], [gid[q] for q in g.neighbors(p)]
+        share = pd.Series(nb).value_counts() / len(nb)
+        rows.append((p, len(set(nb) | {own}), int(sum(x != own for x in nb)), float(1 - (share ** 2).sum()), bc.get(p, 0.0)))
+    b = pd.DataFrame(rows, columns=["person_id", "groups_touched", "cross_lines", "participation", "betweenness"])
+    b = b.sort_values(["betweenness", "cross_lines"], ascending=False)
+    b["rank_in_nation"] = np.arange(1, len(b) + 1)
+    cur.execute("DELETE FROM RelationsAndConclusions.PersonBridges")
+    load(cur, "RelationsAndConclusions.PersonBridges", b,
+         ["person_id", "groups_touched", "cross_lines", "participation", "betweenness", "rank_in_nation"])
+    db.commit()
+    # what each group contracts: the entities and services of the contracts its officials sign or supervise
+    c = typed_contracts(["id", "entity_name", "contract_type", "school_service", "spending_officer_id", "supervisor_id",
+                         "contractor_id"])
+    c = c[c["school_service"].notna()].copy()
+    c["g"] = c["spending_officer_id"].map(gid).fillna(c["supervisor_id"].map(gid)).fillna(c["contractor_id"].map(gid))
+    c = c.dropna(subset=["g"]).astype({"g": int})
+    page_of_groups(db, groups, b, c, len(giant), g)
+    db.close()
+    print(f"  core: {len(giant):,} persons in {int(groups['in_core'].sum())} groups; islands: "
+          f"{int((groups['in_core'] == 0).sum()):,} groups; centre: group {int(groups.loc[groups['betweenness'].idxmax(), 'id'])}")
+
+
+def page_of_groups(db, groups, bridges, c, core_persons, g):
+    import networkx as nx
+    info = pd.read_sql("SELECT g.id, g.persons, g.municipalities, g.departments, ROUND(g.value / 1e6) value_millions, "
+                       "p.name head FROM RelationsAndConclusions.PersonGroups g "
+                       "JOIN Territorial_Context.Parties p ON p.id = g.head_person_id", db).merge(groups, on="id")
+    roles = pd.read_sql("SELECT m.group_id id, c.main_role FROM RelationsAndConclusions.PersonGroupMembers m "
+                        "JOIN RelationsAndConclusions.PersonCircles c ON c.person_id = m.person_id AND c.scope = 'national'", db)
+    roles = roles.pivot_table(index="id", columns="main_role", aggfunc="size", fill_value=0)
+    ent = c.groupby(["g", "entity_name"]).size().rename("n").reset_index().sort_values("n", ascending=False)
+    ent = ent.groupby("g").apply(lambda d: "; ".join(f"{r.entity_name.strip()} ({r.n})" for r in d.head(3).itertuples()))
+    svc = c.pivot_table(index="g", columns="school_service", values="id", aggfunc="size", fill_value=0)
+    ctype = c.groupby("g")["contract_type"].agg(lambda s: f"{s.value_counts(normalize=True).iloc[0]:.0%} "
+                                                          f"{s.value_counts().index[0]}")
+    t = info.set_index("id").join(roles).join(ent.rename("entities")).join(svc).join(ctype.rename("main contract type"))
+    t = t.fillna(0)
+    col = colours(db, len(t))
+    names = pd.read_sql("SELECT c.person_id, p.name, c.main_role, c.links FROM RelationsAndConclusions.PersonCircles c "
+                        "JOIN Territorial_Context.Parties p ON p.id = c.person_id WHERE c.scope = 'national'", db)
+    br = bridges.merge(names, on="person_id").merge(
+        pd.read_sql("SELECT person_id, group_id FROM RelationsAndConclusions.PersonGroupMembers", db), on="person_id")
+    sizes = [len(x) for x in nx.connected_components(g)]
+    islands = pd.Series(sorted(sizes)[:-1]).value_counts().sort_index()
+    roles_names = {"official": "sign", "supervisor": "supervise", "contractor": "contractors", "representative": "legal rep.",
+                   "member": "consortium", "donor": "donors", "candidate": "candidates"}
+
+    def swatch(gid):
+        return f"<span style='display:inline-block;width:10px;height:10px;border-radius:50%;background:{col[gid]}'></span>"
+
+    centre = t["betweenness"].idxmax()
+    core = t[t["in_core"] == 1].sort_values("betweenness", ascending=False)
+    rows = []
+    for gid, r in core.head(60).iterrows():
+        mix = ", ".join(f"{int(r.get(k, 0))} {v}" for k, v in roles_names.items() if r.get(k, 0))
+        services = ", ".join(f"{int(r.get(k, 0))} {k.replace('_', ' ')}" for k in
+                             ["school_feeding", "school_transport", "school_buildings", "other_education"] if r.get(k, 0))
+        rows.append(f"<tr><td>{swatch(gid)} {gid}</td><td>{html.escape(str(r['head']).strip())}</td><td>{int(r.persons)}</td>"
+                    f"<td>{int(r.municipalities)} / {int(r.departments)}</td><td>{int(r.groups_linked)}</td>"
+                    f"<td>{r.betweenness:.3f}</td><td>{r.hub_share:.0%}</td><td>{html.escape(str(r.entities))}</td>"
+                    f"<td>{html.escape(services)}</td><td>{html.escape(str(r['main contract type']))}</td><td>{mix}</td></tr>")
+    brows = "".join(
+        f"<tr><td>{int(r.rank_in_nation)}</td><td>{html.escape(str(r['name']).strip())}</td><td>{r.main_role}</td>"
+        f"<td>{swatch(int(r.group_id))} {int(r.group_id)}</td><td>{int(r.groups_touched)}</td><td>{int(r.cross_lines)}</td>"
+        f"<td>{int(r.links)}</td><td>{r.participation:.2f}</td><td>{r.betweenness:.4f}</td></tr>"
+        for _, r in br.sort_values("rank_in_nation").head(60).iterrows())
+    isl = t[t["in_core"] == 0]
+    c0 = t.loc[centre]
+    css = ("body{font-family:system-ui,sans-serif;margin:0 auto;padding:16px;max-width:1400px;background:#0b0c12;color:#e6e6ee}"
+           "table{border-collapse:collapse;font-size:12px;display:block;overflow-x:auto;margin:8px 0 28px}"
+           "td,th{border-bottom:1px solid #2a2d3a;padding:4px 7px;text-align:left;vertical-align:top}th{background:#161924}"
+           "p,li{line-height:1.45;max-width:980px}a{color:#9fb6ff}")
+    body = f"""<h1>The galaxy described: its core, its groups and the persons who tie them</h1>
+<p><a href="galaxy.html">The galaxy</a> · <a href="index.html">All networks</a> · <a href="groups_map.png">Map of the groups</a></p>
+<h2>The core and the islands</h2>
+<p>The network of persons tied through school-service contracts and 2019 donations has one giant connected part:
+<b>{core_persons:,} of {g.number_of_nodes():,} persons</b> ({core_persons / g.number_of_nodes():.0%}), split into
+{int(t['in_core'].sum())} groups that persons acting in several places tie together. This is the bright galaxy.
+The rest are <b>{len(sizes) - 1:,} islands</b> with {g.number_of_nodes() - core_persons:,} persons, the small
+galaxies at the back (slate): {int(islands.get(2, 0)):,} pairs, {int(islands.get(3, 0)):,} trios and
+{int(islands[islands.index > 3].sum()):,} larger ones, the largest of {int(islands.index.max())} persons. An island is an
+official, a supervisor and the persons they contract that never touch anyone else: a closed circle.</p>
+<h2>The centre</h2>
+<p>The group that stands most in the way between groups (betweenness in the network between groups) is
+{swatch(centre)} <b>group {centre}, around {html.escape(str(c0['head']).strip())}</b>, gold in the galaxy and the map:
+{int(c0.persons):,} persons in {int(c0.municipalities)} municipalities of {int(c0.departments)} departments, tied to
+{int(c0.groups_linked)} other groups. Its contracts: {html.escape(str(c0.entities))}.</p>
+<p>Most groups are stars: one official who signs or supervises and the persons they contract, most of them under
+personal-services contracts (the "main contract type" column). The hub share says how much of the group hangs on its
+most tied person (100%: everyone is tied to them). A group with a low hub share and many municipalities is a web, not a
+star: the persons who move through it carry it.</p>
+<h2>The groups of the core, by how much they stand between the others</h2>
+<table><tr><th>group</th><th>most connected person</th><th>persons</th><th>municipalities / departments</th>
+<th>groups linked</th><th>betweenness</th><th>hub share</th><th>where it contracts (contracts)</th><th>services</th>
+<th>main contract type</th><th>roles</th></tr>{''.join(rows)}</table>
+<h2>The nodal persons: who ties the groups</h2>
+<p>Ranked by betweenness in the giant part of the network (how many of the shortest paths between persons pass through
+them), with the groups they touch and the lines that go out of their own group. Participation 0 means every line stays in
+their group; near 1, their lines are spread over many groups.</p>
+<table><tr><th>rank</th><th>person</th><th>main role</th><th>own group</th><th>groups touched</th><th>lines to other groups</th>
+<th>persons tied</th><th>participation</th><th>betweenness</th></tr>{brows}</table>
+<h2>The islands</h2>
+<p>{len(isl):,} groups, {int(isl['persons'].sum()):,} persons. The largest:</p>
+<table><tr><th>group</th><th>most connected person</th><th>persons</th><th>municipalities</th><th>where it contracts</th></tr>
+{''.join(f"<tr><td>{gid}</td><td>{html.escape(str(r['head']).strip())}</td><td>{int(r.persons)}</td><td>{int(r.municipalities)}</td><td>{html.escape(str(r.entities))}</td></tr>" for gid, r in isl.sort_values('persons', ascending=False).head(15).iterrows())}
+</table>
+<p>Groups are communities of the network of persons: a pattern in public records, not an organisation and not an
+accusation (decision 61). School services come from the SECOP II classifier (school buildings: about half of what it
+marks is not for schools).</p>"""
+    (DOCS / "groups.html").write_text(f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' "
+                                      f"content='width=device-width,initial-scale=1'><title>The galaxy described</title>"
+                                      f"<style>{css}</style></head><body>{body}</body></html>", encoding="utf-8")
+
+
 # ------------------------------------------------------------------ the galaxy
-def layout(members: pd.DataFrame, e: pd.DataFrame) -> pd.DataFrame:
+def layout(members: pd.DataFrame, e: pd.DataFrame, in_core=None) -> pd.DataFrame:
     """Positions: each group laid out inside a disc whose area grows with its persons; the discs placed by the
     network between groups and pushed apart until none overlaps; pairs and trios in a halo around them."""
     import networkx as nx
@@ -125,7 +290,7 @@ def layout(members: pd.DataFrame, e: pd.DataFrame) -> pd.DataFrame:
     radius = 1.6 * np.sqrt(size)
     e = e.groupby(["a", "b"], as_index=False)["contracts"].sum()
     e["ga"], e["gb"] = e["a"].map(gid), e["b"].map(gid)
-    core = size[size >= 4].index
+    core = size.index[size.index.isin(in_core)] if in_core is not None else size[size >= 4].index
     between = e[(e["ga"] != e["gb"]) & e["ga"].isin(core) & e["gb"].isin(core)]
     gg = nx.Graph()
     gg.add_nodes_from(core)
@@ -147,11 +312,14 @@ def layout(members: pd.DataFrame, e: pd.DataFrame) -> pd.DataFrame:
         xy -= xy.mean(0) * 0.01
     xy -= xy.mean(0)
     centre = pd.DataFrame(xy, index=core, columns=["x", "y"])
-    # the small groups in a halo: a golden-angle spiral beyond the core
-    small = size[size < 4].sort_values(ascending=False).index
-    reach = np.sqrt(((xy - xy.mean(0)) ** 2).sum(1)).max() + r.max() * 0.2 + 5
-    k = np.arange(len(small))
-    ang, rad = k * 2.39996, reach + 0.25 * reach * np.sqrt((k + 1) / len(small))
+    # the islands (groups outside the giant component) in a halo beyond the core: a golden-angle spiral whose radius
+    # grows with the area the islands already placed take, the largest first, so that none falls on the core
+    small = size.index[~size.index.isin(core)]
+    small = size.loc[small].sort_values(ascending=False).index
+    reach = np.sqrt(((xy - xy.mean(0)) ** 2).sum(1)).max() + r.max() + 10
+    area = np.cumsum((radius.loc[small].to_numpy() + 1.5) ** 2 * np.pi)
+    rad = np.sqrt(reach ** 2 + area * 1.6 / np.pi)
+    ang = np.arange(len(small)) * 2.39996
     centre = pd.concat([centre, pd.DataFrame({"x": rad * np.cos(ang), "y": rad * np.sin(ang)}, index=small)])
     out = []
     for g, ids in members.groupby("group_id")["person_id"]:
@@ -193,9 +361,16 @@ def galaxy():
     e = lines(db)
     col = colours(db, len(summary))
     led = leaders(db).groupby("group_id").size()
+    bridge = pd.read_sql("SELECT person_id, rank_in_nation FROM RelationsAndConclusions.PersonBridges", db)
+    core = pd.read_sql("SELECT id, in_core FROM RelationsAndConclusions.PersonGroups", db).set_index("id")["in_core"]
     db.close()
-    pos = layout(members[["person_id", "group_id"]], e)
-    m = members.merge(pos, on="person_id").sort_values("links", ascending=False).reset_index(drop=True)
+    cache = REPO / "cache" / "galaxy_positions.csv"           # the same sky every time, as long as the groups do not change
+    pos = pd.read_csv(cache) if cache.is_file() else None
+    if pos is None or set(pos["person_id"]) != set(members["person_id"]):
+        pos = layout(members[["person_id", "group_id"]], e, set(core[core == 1].index))
+        pos.to_csv(cache, index=False)
+    m = members.merge(pos, on="person_id").merge(bridge, on="person_id", how="left")
+    m = m.sort_values("links", ascending=False).reset_index(drop=True)
     idx = pd.Series(m.index, index=m["person_id"])
     ee = e.groupby(["a", "b"], as_index=False)["contracts"].sum()
     ee = ee[ee["a"].isin(idx.index) & ee["b"].isin(idx.index)]
@@ -206,9 +381,10 @@ def galaxy():
         "mu": m["municipalities"].astype(int).tolist(), "n": m["name"].astype(str).str.strip().tolist(),
         "ea": ee["a"].map(idx).astype(int).tolist(), "eb": ee["b"].map(idx).astype(int).tolist(),
         "ec": ee["contracts"].astype(int).tolist(),
+        "b": m["rank_in_nation"].where(m["rank_in_nation"] <= 300, 0).fillna(0).astype(int).tolist(),
         "groups": [{"id": int(r.id), "persons": int(r.persons), "municipalities": int(r.municipalities),
                     "departments": int(r.departments), "head": str(r.head).strip(), "colour": col[int(r.id)],
-                    "leads": int(led.get(r.id, 0))}
+                    "leads": int(led.get(r.id, 0)), "core": int(core.get(r.id, 1) or 0)}
                    for r in summary.itertuples(index=False)],
         "roles": ["signs for the entity", "supervisor", "contractor (person)", "legal representative",
                   "consortium member", "campaign donor", "candidate"],
@@ -243,7 +419,11 @@ and its name, the more persons it is tied to. Colour: its group, a set of person
 Zoom in (wheel or pinch) and more names appear; drag to move; click a star to see whom it is tied to.
 A link is a pattern in public records, not an accusation.</p>
 <input id="q" placeholder="Search a name and press Enter"><div id="info"></div>
-<h2>Groups that lead the most municipalities</h2><div id="groups"></div><p><a href="index.html">All networks</a> · <a href="groups_map.png">Map of the groups</a></p></div>
+<p>Gold: the group at the centre of the network. Slate: the islands, circles that touch no one else. A white ring: one of
+the 300 persons who most tie groups together. <a href="groups.html">The galaxy described</a>.</p>
+<a href="groups_map.png"><img src="groups_map.png" alt="map of Colombia by group" style="width:100%;border-radius:4px;margin:4px 0"></a>
+<h2>Persons who tie the most groups</h2><div id="bridges"></div>
+<h2>Groups that lead the most municipalities</h2><div id="groups"></div><p><a href="index.html">All networks</a></p></div>
 <script>
 const D = __DATA__;
 const N = D.x.length, cv = document.getElementById('sky'), ctx = cv.getContext('2d');
@@ -281,7 +461,9 @@ function paint() {
     const dim = nearSet && !nearSet.has(i);
     ctx.globalAlpha = dim ? 0.12 : 0.95; ctx.fillStyle = D.groups[D.g[i]].colour;
     if (r > 3.5 && !dim) { ctx.shadowColor = D.groups[D.g[i]].colour; ctx.shadowBlur = r * 1.6; } else ctx.shadowBlur = 0;
-    ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill(); }
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill();
+    if (D.b[i] && !dim && r > 1.2) { ctx.shadowBlur = 0; ctx.strokeStyle = '#ffffff'; ctx.lineWidth = Math.max(1, r * 0.25);
+      ctx.beginPath(); ctx.arc(x, y, r + Math.max(2, r * 0.45), 0, 6.2832); ctx.stroke(); } }
   ctx.shadowBlur = 0; ctx.globalAlpha = 1;
   // names: in order of persons tied; a name is drawn only where no other name is
   const cell = 64, grid = new Map(), placed = [];
@@ -353,6 +535,12 @@ D.groups.map((g, k) => [g, k]).sort((a, b) => b[0].leads - a[0].leads || b[0].pe
     g.municipalities + ' municipalities (leads ' + g.leads + '), ' + g.departments + ' departments';
   d.append(s, t); d.onclick = () => { let x = 0, y = 0, n = 0; for (let i = 0; i < N; i++) if (D.g[i] === k) { x += D.x[i]; y += D.y[i]; n++; }
     fly(x / n, y / n, scale0 * 6); }; gl.append(d); });
+const bl = document.getElementById('bridges');
+D.b.map((b, i) => [b, i]).filter(([b]) => b > 0).sort((a, c) => a[0] - c[0]).slice(0, 30).forEach(([b, i]) => {
+  const d = document.createElement('div'); d.className = 'grp';
+  const s = document.createElement('span'); s.className = 'dot'; s.style.background = D.groups[D.g[i]].colour;
+  const t = document.createElement('span'); t.textContent = b + '. ' + short(D.n[i]) + ' — tied to ' + D.s[i] + ' persons';
+  d.append(s, t); d.onclick = () => { fly(D.x[i], D.y[i], scale0 * 25); choose(i); }; bl.append(d); });
 addEventListener('resize', resize); resize(); scale0 = scale;
 </script></body></html>"""
 
@@ -399,6 +587,8 @@ def groups_map():
     shown = shown.sort_values("leads", ascending=False).head(28)
     handles = [Patch(color=col[r.id], label=f"{r.id}. {' '.join(str(r.head).split()[:4]).title()} "
                                                 f"({int(r.leads)} municipalities)") for r in shown.itertuples()]
+    handles.insert(0, Patch(color=CENTRE, label="gold: the group at the centre of the network"))
+    handles.append(Patch(color=ISLAND, label="an island: a group that touches no other"))
     handles.append(Patch(color="#9a9a9a", label="a group that leads only this municipality"))
     handles.append(Patch(color="#f2f2f2", label="no lines in the school-service contracts"))
     ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(1.0, 1.0), fontsize=8, frameon=False,
@@ -421,9 +611,11 @@ def groups_map():
 
 
 if __name__ == "__main__":
-    todo = sys.argv[1:] or ["groups", "galaxy", "map"]
+    todo = sys.argv[1:] or ["groups", "describe", "galaxy", "map"]
     if "groups" in todo:
         groups()
+    if "describe" in todo:
+        describe()
     if "galaxy" in todo:
         galaxy()
     if "map" in todo:

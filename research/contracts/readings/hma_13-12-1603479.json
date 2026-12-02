@@ -1,0 +1,62 @@
+{
+ "contract_key": "SECOPI:13-12-1603479",
+ "importance": 3,
+ "importance_reason": "Read to see who represents the Comunidad de las Hijas de Maria Auxiliadora, whose SECOP II legal-representative field reads 'Monica.Jaramillo' in every contract (OCR text).",
+ "findings": [
+  {
+   "kind": "party",
+   "statement": "The congregation is represented by its provincial, Sister Gladys Lezama Báez, as certified by the Archdiocese of Bogotá on 11 December 2012.",
+   "parties": [
+    {
+     "role": "legal_representative",
+     "name": "Gladys Lezama Báez",
+     "document": "41.394.772"
+    },
+    {
+     "role": "other",
+     "name": "Arquidiócesis de Bogotá",
+     "document": null
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": "2012-12-11",
+   "citations": [
+    {
+     "document_id": "6941634",
+     "page": null,
+     "quote": "representada por Hna. Gladys Lezama Báez, mayor de edad, identificada con la cédula de ciudadanía número 41.394.772 de Bogotá",
+     "clause": null
+    },
+    {
+     "document_id": "6941634",
+     "page": null,
+     "quote": "certificado de existencia y representación expedido por ta Arquidiócesis de Bogotá, de fecha 11 de diciembre de 2012",
+     "clause": null
+    }
+   ]
+  },
+  {
+   "kind": "party",
+   "statement": "The provincial gives power of attorney to Sister Gloria María Arbeláez Hoyos to sign the contract.",
+   "parties": [
+    {
+     "role": "attorney",
+     "name": "GLORIA MARIA ARBELAEZ HOYOS",
+     "document": "41.314.724"
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "6941634",
+     "page": null,
+     "quote": "quien otorga poder amplio y suficiente para la suscripción del presente contrato a la Hermana GLORIA MARIA ARBELAEZ HOYOS, identificada con Cédula de Ciudadanía No. 41.314.724 de Bogotá",
+     "clause": null
+    }
+   ]
+  }
+ ]
+}

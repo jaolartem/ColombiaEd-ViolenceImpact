@@ -1,0 +1,51 @@
+{
+ "contract_key": "SECOPI:16-12-4785280",
+ "importance": 3,
+ "importance_reason": "Read to see who represents the Comunidad de las Hijas de Maria Auxiliadora, whose SECOP II legal-representative field reads 'Monica.Jaramillo' in every contract (OCR text).",
+ "findings": [
+  {
+   "kind": "party",
+   "statement": "Sister Tonny Lucía Aldana Vargas acts as legal representative of the congregation.",
+   "parties": [
+    {
+     "role": "legal_representative",
+     "name": "TONNY LUCIA ALDANA VARGAS",
+     "document": "41.427.260"
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "18535158",
+     "page": null,
+     "quote": "SOR TONNY LUCIA ALDANA VARGAS Idenlificada (a) con la cedula de Ciudadania No. 41.427.260, quien obra en calidad de Representante Legal",
+     "clause": null
+    }
+   ]
+  },
+  {
+   "kind": "party",
+   "statement": "She gives power of attorney to Sister María Nelcy Buitrón Muñoz (the OCR reads 'BUNTRON MURNOZ') to sign.",
+   "parties": [
+    {
+     "role": "attorney",
+     "name": "MARIA NELCY BUNTRON MURNOZ",
+     "document": "34.543.978"
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "18535158",
+     "page": null,
+     "quote": "quien otorga poder amplio, especial y suficiente a SOR MARIA NELCY BUNTRON MURNOZ, con cedula No. 34.543.978 para que suscriba el presente conirato",
+     "clause": null
+    }
+   ]
+  }
+ ]
+}

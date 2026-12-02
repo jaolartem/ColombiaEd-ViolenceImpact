@@ -1,0 +1,51 @@
+{
+ "contract_key": "SECOPI:15-12-3638161",
+ "importance": 3,
+ "importance_reason": "Read to see who represents the Comunidad de las Hijas de Maria Auxiliadora, whose SECOP II legal-representative field reads 'Monica.Jaramillo' in every contract (OCR text).",
+ "findings": [
+  {
+   "kind": "party",
+   "statement": "The congregation is represented by Sister Tonny Lucía Aldana Vargas.",
+   "parties": [
+    {
+     "role": "legal_representative",
+     "name": "TONNY LUCIA ALDANA VARGAS",
+     "document": "41.427.260"
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "14010260",
+     "page": null,
+     "quote": "representada por Hna. TONNY LUCIA ALDANA VARGAS, mayor de edad, identificada con la céduta de ciudadanía número 41.427.260 de Bogotá",
+     "clause": null
+    }
+   ]
+  },
+  {
+   "kind": "party",
+   "statement": "She gives power of attorney to Sister Gloria María Arbeláez Hoyos to sign (the OCR reads her ID as 42,314,724; 41.314.724 in the other contracts).",
+   "parties": [
+    {
+     "role": "attorney",
+     "name": "GLORIA MARIA ARBELAEZ HOYOS",
+     "document": null
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "14010260",
+     "page": null,
+     "quote": "otorga poder amplio y suficiente para la suscripción del presente contrato a Sor GLORIA MARIA ARBELAEZ HOYOS",
+     "clause": null
+    }
+   ]
+  }
+ ]
+}

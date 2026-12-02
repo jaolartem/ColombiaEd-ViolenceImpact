@@ -3043,6 +3043,10 @@ CREATE TABLE `RelationsAndConclusions`.`PersonGroups` (       -- one group, numb
     `contracts`      DOUBLE   NULL,                           -- contracts on its lines (a line shared with another group counts half)
     `value`          DOUBLE   NULL,
     `head_person_id` INT      NOT NULL,                       -- its most connected person, by whom it is known
+    `in_core`        TINYINT  NULL,                           -- 1: in the network's giant component; 0: an island
+    `hub_share`      DOUBLE   NULL,                           -- share of its persons tied to its most tied member (1: a star)
+    `groups_linked`  INT      NULL,                           -- other groups it has lines with
+    `betweenness`    DOUBLE   NULL,                           -- in the network between groups: how much it stands in the way
     FOREIGN KEY (`head_person_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
 );
 CREATE TABLE `RelationsAndConclusions`.`PersonGroupMembers` ( -- connection: person - their group
@@ -3051,6 +3055,15 @@ CREATE TABLE `RelationsAndConclusions`.`PersonGroupMembers` ( -- connection: per
     KEY (`group_id`),
     FOREIGN KEY (`person_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
     FOREIGN KEY (`group_id`)  REFERENCES `RelationsAndConclusions`.`PersonGroups` (`id`)
+);
+CREATE TABLE `RelationsAndConclusions`.`PersonBridges` (     -- nodal persons: who ties groups together
+    `person_id`      INT    NOT NULL PRIMARY KEY,
+    `groups_touched` INT    NOT NULL,                         -- their own group and those of the persons tied to them
+    `cross_lines`    INT    NOT NULL,                         -- lines to persons of other groups
+    `participation`  DOUBLE NOT NULL,                         -- 1 - sum of squared shares of their lines by group (0: all in one)
+    `betweenness`    DOUBLE NOT NULL,                         -- in the giant component, sampled (600 sources, seed 105); 0 for islands
+    `rank_in_nation` INT    NOT NULL,                         -- by betweenness
+    FOREIGN KEY (`person_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
 );
 CREATE TABLE `RelationsAndConclusions`.`PersonGroupPlaces` (  -- the lines of a group in a municipality
     `group_id`        INT    NOT NULL,

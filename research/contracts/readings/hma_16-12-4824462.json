@@ -1,0 +1,73 @@
+{
+ "contract_key": "SECOPI:16-12-4824462",
+ "importance": 3,
+ "importance_reason": "Read to see who represents the Comunidad de las Hijas de Maria Auxiliadora, whose SECOP II legal-representative field reads 'Monica.Jaramillo' in every contract (OCR text).",
+ "findings": [
+  {
+   "kind": "party",
+   "statement": "Sister Tonny Lucía Aldana Vargas acts as legal representative of the congregation.",
+   "parties": [
+    {
+     "role": "legal_representative",
+     "name": "TONNY LUCIA ALDANA VARGAS",
+     "document": "41.427.260"
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "18646760",
+     "page": null,
+     "quote": "SOR TONNY LUCIA ALDANA VARGAS dentificada (a) con la cedula de' Ciudadanía No. 41.427.260, quien obra en ¡calidad de Representante Legal",
+     "clause": null
+    }
+   ]
+  },
+  {
+   "kind": "party",
+   "statement": "She gives power of attorney to Sister Floralba Beltrán Ricaurte to sign.",
+   "parties": [
+    {
+     "role": "attorney",
+     "name": "FLORALBA BELTRAN RICAURTE",
+     "document": "39.612.997"
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "18646760",
+     "page": null,
+     "quote": "quien otorga poder amplio, especial y suficieite a SOR FLORALBA BELTRAN RICAURTE, con cedula No. 39.612.997 para que suscriba el presente contrata",
+     "clause": null
+    }
+   ]
+  },
+  {
+   "kind": "legal_basis",
+   "statement": "The congregation's legal personality is No. 306 of 26 June 1926, granted by the Archdiocese of Bogotá.",
+   "parties": [
+    {
+     "role": "other",
+     "name": "Arquidiócesis de Bogotá",
+     "document": null
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": "1926-06-26",
+   "citations": [
+    {
+     "document_id": "18646760",
+     "page": null,
+     "quote": "Personería Jurídica No. 306 del 26 Junio de 1926, emanada dela Arquidiócesis de Bogotá",
+     "clause": null
+    }
+   ]
+  }
+ ]
+}

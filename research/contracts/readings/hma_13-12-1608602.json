@@ -1,0 +1,29 @@
+{
+ "contract_key": "SECOPI:13-12-1608602",
+ "importance": 3,
+ "importance_reason": "Read to see who represents the Comunidad de las Hijas de Maria Auxiliadora, whose SECOP II legal-representative field reads 'Monica.Jaramillo' in every contract (OCR text).",
+ "findings": [
+  {
+   "kind": "party",
+   "statement": "Sister Blanca Castro Rojas signs as legal representative of the congregation (province of Nuestra Señora de Chiquinquirá).",
+   "parties": [
+    {
+     "role": "legal_representative",
+     "name": "BLANCA CASTRO ROJAS",
+     "document": "41.515.399"
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "6959869",
+     "page": null,
+     "quote": "SOR BLANCA CASTRO ROJAS, identificada (a) con la cedula de Ciudadanía No. 41.515.399, quien obra en calidad de Representante Legal",
+     "clause": null
+    }
+   ]
+  }
+ ]
+}

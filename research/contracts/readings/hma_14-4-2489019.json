@@ -1,0 +1,51 @@
+{
+ "contract_key": "SECOPI:14-4-2489019",
+ "importance": 3,
+ "importance_reason": "Read to see who represents the Comunidad de las Hijas de Maria Auxiliadora, whose SECOP II legal-representative field reads 'Monica.Jaramillo' in every contract (OCR text).",
+ "findings": [
+  {
+   "kind": "party",
+   "statement": "The congregation is represented by Sister Tonny Lucía Aldana Vargas.",
+   "parties": [
+    {
+     "role": "legal_representative",
+     "name": "Tonny Lucia Aldana Vargas",
+     "document": "41.427.260"
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "9889814",
+     "page": null,
+     "quote": "representada por Hermana Tonny Lucia Aldana Vargas, mayor de edad, identificada con la c.c. 41.427.260 de Bogotá",
+     "clause": null
+    }
+   ]
+  },
+  {
+   "kind": "party",
+   "statement": "She authorises Sister Gloria María Arbeláez Hoyos (the OCR reads 'ELORIA') to sign.",
+   "parties": [
+    {
+     "role": "attorney",
+     "name": "ELORIA MARIA ARBELAEZ HOYOS",
+     "document": "41.314.724"
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "9889814",
+     "page": null,
+     "quote": "la suscripción del siguiente contrato a la Hermana ELORIA MARIA ARBELAEZ HOYOS. identificada con cédula de ciucadanía. 41.314.724 de Bogotá",
+     "clause": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "contract_key": "SECOPI:16-12-4612689",
+ "importance": 3,
+ "importance_reason": "Read to see who represents the Comunidad de las Hijas de Maria Auxiliadora, whose SECOP II legal-representative field reads 'Monica.Jaramillo' in every contract (OCR text).",
+ "findings": [
+  {
+   "kind": "party",
+   "statement": "The congregation is represented by Sister Tonny Lucía Aldana Vargas, as Provincial.",
+   "parties": [
+    {
+     "role": "legal_representative",
+     "name": "TONNY LUCIA ALDANA VARGAS",
+     "document": "41.427.260"
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "18095409",
+     "page": null,
+     "quote": "representada por la reverenda Hermana TONNY LUCIA ALDANA VARGAS, en su carácter de Supervisora Provincial, mayor de edad, identificado con la cédula de ciudadanía número 41.427.260 de Bogotá",
+     "clause": null
+    }
+   ]
+  },
+  {
+   "kind": "party",
+   "statement": "She gives power of attorney to Sister Dulcina Medina Almanzar to sign.",
+   "parties": [
+    {
+     "role": "attorney",
+     "name": "DULCINA MEDINA ALMANZAR",
+     "document": "28.205.531"
+    }
+   ],
+   "amount": null,
+   "unit": null,
+   "date": null,
+   "citations": [
+    {
+     "document_id": "18095409",
+     "page": null,
+     "quote": "quien otorga poder a la Hermana DULCINA MEDINA ALMANZAR, identificada con cédula de ciudadanía No. 28.205.531",
+     "clause": null
+    }
+   ]
+  }
+ ]
+}
