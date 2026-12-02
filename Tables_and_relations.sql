@@ -476,7 +476,14 @@ CREATE TABLE `Education_Outcomes`.`Students` (           -- one exam taker in on
     `exam_period_id`  INT         NOT NULL,
     `school_id`       BIGINT      NULL,
     `area`            VARCHAR(40) NULL,                  -- of the site where the exam taker studied
-    `site_code`       BIGINT      NULL,                  -- DANE code of that site (2010 on); sites are not entities
+    `site_code`       BIGINT      NULL,                  -- DANE code of that site (2010 on);
+
+CREATE TABLE `Education_Outcomes`.`StudentOrigin` (          -- nationality and documents of each taker (decision 104)
+    `student_id`           VARCHAR(40) NOT NULL PRIMARY KEY,     -- ESTU_CONSECUTIVO, as in Students
+    `nationality`          VARCHAR(40) NULL,                     -- ESTU_NACIONALIDAD
+    `document_type`        VARCHAR(40) NULL,                     -- ESTU_TIPODOCUMENTO: TI, CC, CE, PEP, PPT, PC ...
+    `country_of_residence` VARCHAR(40) NULL                      -- ESTU_PAIS_RESIDE
+); sites are not entities
     `taker_type`      VARCHAR(40) NULL,                  -- ESTU_ESTUDIANTE: a school's student or not (2009 on)
     `residence_municipality_id` INT NULL,                -- where the taker lives (2005 on)
     `inse`            FLOAT       NULL,                  -- ICFES socio-economic index (2014-2 on)
@@ -2284,6 +2291,23 @@ CREATE TABLE `Structural_Violence`.`DisplacementRegistry` (  -- RUV (UARIV krnc-
     `events`          INT         NOT NULL,
     `cut`             DATE        NOT NULL,
     PRIMARY KEY (`municipality_id`, `year`, `life_stage`)
+);
+
+CREATE TABLE `Structural_Violence`.`CensusMigration2018` (   -- CNPV 2018 microdata: who arrived and where they live (decision 104)
+    `municipality_id`       INT         NOT NULL,
+    `area`                  ENUM('urban', 'rural') NOT NULL,         -- cabecera; resto (centros poblados and rural dispersed)
+    `locality`              VARCHAR(4)  NOT NULL,                    -- UA1_LOCALIDAD: localidad or comuna where coded; '' otherwise
+    `urban_sector`          VARCHAR(6)  NOT NULL,                    -- U_SECT_URB; '' for rural
+    `age_group`             TINYINT     NOT NULL,                    -- P_EDADR: 1 = 0-4, 2 = 5-9, 3 = 10-14, 4 = 15-19, ... 21 = 100+
+    `persons`               INT         NOT NULL,
+    `moved_5y_municipality` INT         NOT NULL,                    -- lived in another Colombian municipality five years before
+    `moved_5y_abroad`       INT         NOT NULL,                    -- lived in another country five years before
+    `moved_1y_municipality` INT         NOT NULL,
+    `moved_1y_abroad`       INT         NOT NULL,
+    `born_abroad`           INT         NOT NULL,
+    `attending_school`      INT         NOT NULL,
+    PRIMARY KEY (`municipality_id`, `area`, `locality`, `urban_sector`, `age_group`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
 );
 CREATE TABLE `Structural_Violence`.`MassDisplacementEvents` ( -- OCHA Colombia mass displacements (50+ people or 10+ families), HDX
     `id`              INT      NOT NULL PRIMARY KEY,

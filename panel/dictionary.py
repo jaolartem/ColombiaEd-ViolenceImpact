@@ -105,6 +105,8 @@ TABLES = {
         "GenderViolenceIndex": "Partner and sexual violence per 100,000 inhabitants; homicide and suicide of women per 100,000 women.",
     },
     "Structural_Violence": {
+        "CensusMigration2018": "DANE CNPV 2018 microdata counted per municipality, area, locality, urban sector and five-year age group: persons, arrivals in five years and in twelve months from another municipality and from abroad, born abroad, attending school (decision 104).",
+        "StudentOrigin": "Nationality, document type and country of residence of each Saber 11 taker, from the ICFES period files (2005 onwards; decision 104).",
         "DisplacementRegistry": "RUV (UARIV krnc-8azs), latest cut: people displaced by municipality of expulsion and of arrival, year and life stage. Under-registration and false registration are known: read for trend and composition, never alone (decision 56). The arrival column is incomplete at the source: at the 2026-10-31 cut it adds up to about 1.0 million people against 10.8 million expelled (Bogota, ages 18-28, 2002: 275 arrivals), so it cannot show where the displaced arrive.",
         "MassDisplacementEvents": "OCHA Colombia mass displacement events (50 people or 10 families or more), by municipality and month, 2008 onwards (HDX).",
         "Census2018Municipal": "DANE census 2018 per municipality: IPM (census source) and its 15 deprivations, NBI and components, floors, public services including internet, people by energy stratum.",

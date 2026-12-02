@@ -753,6 +753,96 @@ print(f"Spearman, young arrivals per 100,000 (2018-2022) against excess enrolmen
 print('Young people (12-28) recorded as arriving, 2018-2022, the 20 municipalities with most:')
 rec.sort_values('arrived', ascending=False).head(20)[['municipality', 'department', 'category', 'arrived', 'expelled', 'arrived_per_100k', 'excess_growth']] \\
     .style.format({'arrived': '{:,.0f}', 'expelled': '{:,.0f}', 'arrived_per_100k': '{:,.0f}', 'excess_growth': '{:+.1%}'}).hide(axis='index')"""),
+    ("md", """### Who arrived, by the 2018 census
+
+The 2018 census asked every person where they lived five years before. Counted person by person from the microdata (decision 104; 44.2 million people), it shows who arrived between 2013 and 2018, and in which municipality, locality and urban sector they live:
+- **from another municipality:** this mixes displaced families, workers and students, because the census does not ask why a person moved;
+- **from abroad:** in those years, mostly Venezuelan.
+
+The census does not record whether a person is a victim or is in the RUV; only SIMAT records that, school by school.
+
+Here the measure is the share of **children and young people aged 5 to 19** who lived elsewhere five years before. The checks:
+- does it follow the enrolment that grew beyond the school-age population, 2018–2022?
+- does it follow the RUV's recorded arrivals?
+- how does it relate to Saber and to permanence, net of poverty?"""),
+    ("code", """cm = q('SELECT * FROM Structural_Violence.CensusMigration2018')
+young5 = cm[cm['age_group'].between(2, 4)]
+mun5 = young5.groupby('municipality_id')[['persons', 'moved_5y_municipality', 'moved_5y_abroad', 'attending_school']].sum()
+mun5['from_municipality'] = mun5['moved_5y_municipality'] / mun5['persons']
+mun5['from_abroad'] = mun5['moved_5y_abroad'] / mun5['persons']
+mun5 = mun5.join(ex[['municipality', 'department', 'category', 'excess_growth']]).join(rec[['arrived_per_100k']])
+nat5 = mun5[['persons', 'moved_5y_municipality', 'moved_5y_abroad']].sum()
+print(f"Aged 5-19 in 2018: {nat5['persons']:,.0f}; lived in another municipality in 2013: {nat5['moved_5y_municipality'] / nat5['persons']:.1%}; abroad: {nat5['moved_5y_abroad'] / nat5['persons']:.1%}")
+for a, b in [('from_abroad', 'excess_growth'), ('from_municipality', 'excess_growth'), ('from_municipality', 'arrived_per_100k')]:
+    d = mun5[[a, b]].dropna()
+    print(f"Spearman {a} against {b}: {d[a].corr(d[b], method='spearman'):+.2f} ({len(d)} municipalities)")
+big = mun5[mun5['persons'] >= 3000]
+fmt = {'persons': '{:,.0f}', 'from_municipality': '{:.1%}', 'from_abroad': '{:.1%}', 'excess_growth': '{:+.1%}'}
+cols = ['municipality', 'department', 'category', 'persons', 'from_municipality', 'from_abroad', 'excess_growth']
+print('Municipalities with 3,000 or more people aged 5-19, most arrivals from abroad (2013-2018):')
+display(big.sort_values('from_abroad', ascending=False).head(15)[cols].style.format(fmt).hide(axis='index'))
+print('... and most arrivals from another municipality:')
+big.sort_values('from_municipality', ascending=False).head(15)[cols].style.format(fmt).hide(axis='index')"""),
+    ("code", """m5 = mun5[['from_municipality', 'from_abroad']].join(mx[['saber', 'school_permanence', 'organized_crime', 'conflict', 'ipm', 'nbi', 'share_internet', 'category']])
+t = {}
+for name, d in [('country', m5)] + [(f'category {c}', m5[m5['category'] == c]) for c in corder if (m5['category'] == c).sum() >= 15]:
+    row = {}
+    for v in ['from_municipality', 'from_abroad']:
+        for y in ['saber', 'school_permanence']:
+            row[f'{v} / {short[y]}: raw'] = d[[v, y]].dropna().corr('spearman').iloc[0, 1]
+            row[f'{v} / {short[y]}: net of poverty'] = partial(d, v, y, ctrl)
+    row['from_municipality / organised crime'] = d[['from_municipality', 'organized_crime']].dropna().corr('spearman').iloc[0, 1]
+    t[f'{name} ({len(d)})'] = row
+heat(pd.DataFrame(t).T, 'Arrivals 2013-2018 (aged 5-19) against Saber and permanence (2010-2022 means): Spearman, raw and net of poverty', size=(14, 3.8))"""),
+    ("md", """**Inside the cities: the receiving neighbourhoods.** In the cities, arrivals do not spread evenly; they concentrate in some urban sectors. For each city with 20,000 or more people aged 5–19, the first table shows how concentrated they are: the share of the arriving children who live in the tenth of its urban sectors that receives most. The second lists, for the six special cities and the cities with most arrivals from abroad, the sectors that receive most (DANE sector codes; the locality where DANE codes one). Linking each sector to its schools needs the schools' coordinates, which the database does not have yet."""),
+    ("code", """urb = cm[(cm['area'] == 'urban') & cm['age_group'].between(2, 4)].groupby(['municipality_id', 'locality', 'urban_sector'])[['persons', 'moved_5y_municipality', 'moved_5y_abroad']].sum().reset_index()
+urb['arrived'] = urb['moved_5y_municipality'] + urb['moved_5y_abroad']
+urb = urb[urb['persons'] >= 50]
+urb['share_arrived'] = urb['arrived'] / urb['persons']
+rows = []
+for m, g in urb.groupby('municipality_id'):
+    if g['persons'].sum() < 20000 or len(g) < 10:
+        continue
+    g = g.sort_values('share_arrived', ascending=False); k = max(1, len(g) // 10)
+    rows.append({'municipality_id': m, 'sectors': len(g), 'children 5-19': g['persons'].sum(), 'share arrived': g['arrived'].sum() / g['persons'].sum(),
+                 'arrivals living in the top tenth of sectors': g.head(k)['arrived'].sum() / max(g['arrived'].sum(), 1),
+                 'share arrived, top tenth': g.head(k)['arrived'].sum() / g.head(k)['persons'].sum()})
+conc = pd.DataFrame(rows).set_index('municipality_id').join(ex[['municipality', 'department']])
+display(conc.sort_values('arrivals living in the top tenth of sectors', ascending=False)
+        [['municipality', 'department', 'sectors', 'children 5-19', 'share arrived', 'share arrived, top tenth', 'arrivals living in the top tenth of sectors']]
+        .style.format({'children 5-19': '{:,.0f}', 'share arrived': '{:.1%}', 'share arrived, top tenth': '{:.1%}', 'arrivals living in the top tenth of sectors': '{:.1%}'}).hide(axis='index'))
+cities = list(ex[ex['category'] == 'Especial'].index) + list(big.sort_values('from_abroad', ascending=False).head(4).index)
+top_sec = []
+for m in cities:
+    g = urb[urb['municipality_id'] == m].sort_values('share_arrived', ascending=False).head(5)
+    for _, r in g.iterrows():
+        top_sec.append({'municipality': ex.loc[m, 'municipality'], 'locality': r['locality'], 'urban sector': r['urban_sector'], 'children 5-19': r['persons'],
+                        'from another municipality': r['moved_5y_municipality'] / r['persons'], 'from abroad': r['moved_5y_abroad'] / r['persons']})
+pd.DataFrame(top_sec).style.format({'children 5-19': '{:,.0f}', 'from another municipality': '{:.1%}', 'from abroad': '{:.1%}'}).hide(axis='index')"""),
+    ("md", """### Venezuelan takers of Saber, school by school
+
+The Saber files record each taker's nationality and document type (decision 104). A Venezuelan taker is one with Venezuelan nationality, or with the documents Colombia gave Venezuelan migrants (PEP, PPT). This is the reception that reached grade 11, school by school, calendar A."""),
+    ("code", """so = q('''SELECT s.exam_period_id period, s.school_id, s.municipality_id, o.nationality, o.document_type, COALESCE(c.global_score, c.global_mean) score
+           FROM Education_Outcomes.Students s JOIN Education_Outcomes.StudentOrigin o ON o.student_id = s.id
+           JOIN Education_Outcomes.StudentScores c ON c.student_id = s.id
+           WHERE s.exam_period_id >= 20142 AND s.exam_period_id % 10 <> 1''')
+so['venezuelan'] = so['nationality'].fillna('').str.contains('VENEZ') | so['document_type'].fillna('').isin(['PEP', 'PPT', 'PE', 'PT'])
+so['year'] = so['period'] // 10
+g = so.groupby('year')['venezuelan'].agg(['sum', 'mean'])
+fig, ax = plt.subplots(figsize=(9, 3)); shade(ax); ax.bar(g.index, g['sum'], color='C1')
+for x, (n, sh) in g.iterrows():
+    ax.text(x, n, f'{sh:.1%}', ha='center', va='bottom', fontsize=7)
+ax.set_title('Venezuelan Saber 11 takers, calendar A (bars: number; labels: share of all takers)', fontsize=9); plt.show()
+so['z'] = so.groupby('period')['score'].transform(lambda x: (x - x.mean()) / x.std())
+w = so[so['year'] >= 2019].dropna(subset=['school_id'])
+both = w.groupby('school_id')['venezuelan'].transform(lambda x: x.any() and not x.all())
+gap = w[both].groupby(['school_id', 'venezuelan'])['z'].mean().unstack().dropna()
+print(f"Schools with Venezuelan and Colombian takers, 2019-2022: {len(gap):,}; mean z, Colombian {gap[False].mean():+.3f}, Venezuelan {gap[True].mean():+.3f}; "
+      f"Venezuelan minus Colombian in the same school {(gap[True] - gap[False]).mean():+.3f}")
+mv = w.groupby('municipality_id').agg(takers=('venezuelan', 'size'), venezuelan=('venezuelan', 'sum'))
+mv['share'] = mv['venezuelan'] / mv['takers']
+mv.join(ex[['municipality', 'department']]).query('takers >= 500').sort_values('share', ascending=False).head(15) \\
+    .style.format({'takers': '{:,.0f}', 'venezuelan': '{:,.0f}', 'share': '{:.1%}'}).hide(axis='index')"""),
     ("md", """## 20. Spatial clustering
 
 **Moran's I** measures how far each sub-index clusters in space, year by year, one panel per sub-index. **LISA clusters** mark the local hot and cold spots of the latest year."""),
