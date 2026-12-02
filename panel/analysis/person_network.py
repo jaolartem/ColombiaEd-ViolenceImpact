@@ -550,6 +550,11 @@ def index(pages, who):
            "replaced by the persons behind it in each contract. The larger the name, the more persons it is tied to. "
            "Each network opens as a page to zoom, search a name and click a person to see who they are tied to. "
            "A link is a pattern in public records, not an accusation (decision 61).</p>"]
+    if (DOCS / "galaxy.html").is_file():
+        out.append("<h2>The galaxy and the map of groups</h2><p><a href='galaxy.html'>The galaxy of influence</a>: every "
+                   "person a star, coloured by its group; names appear as one zooms in (decision 105). "
+                   "<a href='groups_by_municipality.csv'>Groups by municipality</a> (CSV).</p>"
+                   "<img src='groups_map.png' alt='map of the groups of influence'>")
     for scope, label in [("national", "Colombia"), ("region", "Regions"), ("department", "Departments"),
                          ("subregion", "Subregions"), ("municipality", "Municipalities")]:
         ps = [p for p in pages if p[0] == scope]

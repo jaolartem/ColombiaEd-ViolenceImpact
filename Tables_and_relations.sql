@@ -3030,3 +3030,35 @@ CREATE TABLE `RelationsAndConclusions`.`PersonCircles` (      -- each person's c
     KEY (`person_id`),
     FOREIGN KEY (`person_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
 );
+
+-- 105: groups of influence, the communities of the network of persons (python -m panel.analysis.person_galaxy) -----
+-- A group is a set of persons tied more among themselves than with the rest (Louvain over PersonLinks, weighted by
+-- contracts, seed 105): a pattern in public records, not an organisation and not an accusation (decision 61).
+CREATE TABLE `RelationsAndConclusions`.`PersonGroups` (       -- one group, numbered by size (1 the largest)
+    `id`             INT      NOT NULL PRIMARY KEY,
+    `persons`        INT      NOT NULL,
+    `municipalities` INT      NOT NULL,                       -- where it has lines
+    `departments`    INT      NOT NULL,
+    `contracts`      DOUBLE   NULL,                           -- contracts on its lines (a line shared with another group counts half)
+    `value`          DOUBLE   NULL,
+    `head_person_id` INT      NOT NULL,                       -- its most connected person, by whom it is known
+    FOREIGN KEY (`head_person_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `RelationsAndConclusions`.`PersonGroupMembers` ( -- connection: person - their group
+    `person_id` INT NOT NULL PRIMARY KEY,
+    `group_id`  INT NOT NULL,
+    KEY (`group_id`),
+    FOREIGN KEY (`person_id`) REFERENCES `Territorial_Context`.`Parties` (`id`),
+    FOREIGN KEY (`group_id`)  REFERENCES `RelationsAndConclusions`.`PersonGroups` (`id`)
+);
+CREATE TABLE `RelationsAndConclusions`.`PersonGroupPlaces` (  -- the lines of a group in a municipality
+    `group_id`        INT    NOT NULL,
+    `municipality_id` INT    NOT NULL,
+    `lines`           DOUBLE NOT NULL,                        -- whole when both persons belong to the group, half when one does
+    `contracts`       DOUBLE NOT NULL,
+    `value`           DOUBLE NOT NULL,
+    PRIMARY KEY (`group_id`, `municipality_id`),
+    KEY (`municipality_id`),
+    FOREIGN KEY (`group_id`)        REFERENCES `RelationsAndConclusions`.`PersonGroups` (`id`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`)
+);
