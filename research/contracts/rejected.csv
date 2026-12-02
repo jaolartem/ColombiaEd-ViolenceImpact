@@ -1,0 +1,3 @@
+file,contract_key,finding,kind,reason
+cesar_pae_13-1-104922.json,SECOPI:13-1-104922,19,amount_test,kind 'amount_test' outside the catalogue
+cesar_pae_13-1-104922.json,SECOPI:13-1-104922,20,value,amount 33327873360 not written in its quotes

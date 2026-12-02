@@ -2800,3 +2800,159 @@ CREATE TABLE `RelationsAndConclusions`.`DataFiles` (
     `written_at` DATETIME     NULL,
     KEY (`dataset`, `kind`)
 );
+
+-- 102: reading contracts into findings with their literal citations (python -m panel.contract_reading) --------------
+-- After Lozano Ayala (2008), pp. 139-141: the matrix of contracts (overseeing unit, contractor, period, amount,
+-- number, object, products), taken apart into rows. A contract is read once per reader; each reading gives findings
+-- (who does what, for how much, when, under whose control), and every finding rests on at least one quote copied
+-- literally from a document text. The reader is the local model (bulk) or Claude (critical and nodal contracts,
+-- decision 96); readings are validated as decision 72 sets. Codebook: research/contracts/codebook.md.
+CREATE TABLE `Territorial_Context`.`ReadContracts` (          -- a contract chosen to be read
+    `id`                 INT          NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `contract_key`       VARCHAR(80)  NOT NULL UNIQUE,         -- SECOP II id_contrato; SECOPI:<constancia>, or SECOPI:<constancia>/<document id> when a process signed several contracts
+    `system`             ENUM('SECOPI','SECOPII') NOT NULL,
+    `constancia`         VARCHAR(40)  NULL,                    -- SECOP I process
+    `school_contract_id` INT          NULL,                    -- when it is a school-service contract
+    `chosen_as`          ENUM('bulk','critical','nodal','validation','example') NOT NULL,   -- decision 96
+    `chosen_on`          DATE         NOT NULL,
+    KEY (`constancia`),
+    FOREIGN KEY (`school_contract_id`) REFERENCES `Territorial_Context`.`SchoolServiceContracts` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`ContractTexts` (          -- the text of one document as extracted; citations point into it
+    `id`           INT          NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `system`       ENUM('SECOPI','SECOPII') NOT NULL,
+    `document_id`  VARCHAR(60)  NOT NULL,                      -- ContractDocuments.document_id; record:<contract key> for the SECOP record itself
+    `doc_type`     VARCHAR(12)  NULL,                          -- SECOP I file prefix: C contract, DEPREV prior studies, PPC/OPPC terms, ADIC addition, DA other
+    `extractor`    VARCHAR(60)  NOT NULL,                      -- 'pdftotext 26.01.0', 'secop_record'
+    `text_path`    VARCHAR(400) NOT NULL,                      -- relative to the text root (cache/contract_texts): pages split by form feeds
+    `pages`        SMALLINT     NOT NULL,
+    `chars`        INT          NOT NULL,
+    `text_sha256`  CHAR(64)     NOT NULL,                      -- a citation's offsets hold for this text only
+    `has_text`     TINYINT      NOT NULL,                      -- 0: a scan with no text layer, unreadable until OCR
+    `extracted_at` DATETIME     NOT NULL,
+    UNIQUE (`system`, `document_id`, `text_sha256`)
+);
+CREATE TABLE `Territorial_Context`.`ContractReadings` (       -- one reader's reading of one contract
+    `id`                INT          NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `contract_id`       INT          NOT NULL,
+    `coder_id`          SMALLINT     NOT NULL,                 -- State_Action.Coders: the researcher, Claude, the local model
+    `model`             VARCHAR(80)  NOT NULL,                 -- the model as run, with its quantisation ('human' for the researcher)
+    `codebook`          CHAR(12)     NOT NULL,                 -- git blob hash of the codebook the reader was given
+    `importance`        TINYINT      NULL,                     -- 0-3, the reader's rank of how much the contract matters (decision 71)
+    `importance_reason` VARCHAR(500) NULL,
+    `input_file`        VARCHAR(160) NOT NULL,                 -- the reader's JSON
+    `loaded_at`         DATETIME     NOT NULL,
+    `findings`          SMALLINT     NOT NULL,
+    `rejected`          SMALLINT     NOT NULL,                 -- findings refused at load (research/contracts/rejected.csv)
+    UNIQUE (`contract_id`, `coder_id`, `input_file`),
+    FOREIGN KEY (`contract_id`) REFERENCES `Territorial_Context`.`ReadContracts` (`id`),
+    FOREIGN KEY (`coder_id`)    REFERENCES `State_Action`.`Coders` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`ContractReadingTexts` (   -- connection: reading - document text the reader was given
+    `reading_id` INT NOT NULL,
+    `text_id`    INT NOT NULL,
+    PRIMARY KEY (`reading_id`, `text_id`),
+    FOREIGN KEY (`reading_id`) REFERENCES `Territorial_Context`.`ContractReadings` (`id`),
+    FOREIGN KEY (`text_id`)    REFERENCES `Territorial_Context`.`ContractTexts` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`ContractFindingKinds` (   -- what a finding is about (codebook)
+    `id`         SMALLINT     NOT NULL PRIMARY KEY,
+    `code`       VARCHAR(30)  NOT NULL UNIQUE,
+    `name`       VARCHAR(120) NOT NULL,
+    `definition` TEXT         NOT NULL
+);
+CREATE TABLE `Territorial_Context`.`ContractRoles` (          -- the part a party plays in a contract
+    `id`          SMALLINT     NOT NULL PRIMARY KEY,
+    `code`        VARCHAR(30)  NOT NULL UNIQUE,
+    `name`        VARCHAR(120) NOT NULL,
+    `action_type` ENUM('execute','coordinate','finance','control_or_oversee','resolve_complaints') NULL   -- as in State_Action.Responsibilities
+);
+CREATE TABLE `Territorial_Context`.`ContractFindings` (       -- one thing a reading found in the contract
+    `id`         INT           NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `reading_id` INT           NOT NULL,
+    `kind_id`    SMALLINT      NOT NULL,
+    `statement`  TEXT          NOT NULL,                       -- the finding in one English sentence
+    `amount`     DECIMAL(20,2) NULL,                           -- the figure the finding is about, as the quote writes it
+    `unit`       ENUM('COP','percent','days','business_days','months','years','km','rations','students','units','SMLMV') NULL,
+    `on_date`    DATE          NULL,                           -- the date the finding is about
+    KEY (`reading_id`),
+    FOREIGN KEY (`reading_id`) REFERENCES `Territorial_Context`.`ContractReadings` (`id`),
+    FOREIGN KEY (`kind_id`)    REFERENCES `Territorial_Context`.`ContractFindingKinds` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`ContractFindingParties` ( -- who the finding names, in which role (named in their public role: decision 61)
+    `finding_id` INT          NOT NULL,
+    `role_id`    SMALLINT     NOT NULL,
+    `name`       VARCHAR(255) NOT NULL,                        -- as the quote writes it
+    `document`   VARCHAR(20)  NULL,                            -- digits, a NIT without its check digit; only when the quote gives it
+    `party_id`   INT          NULL,                            -- Territorial_Context.Parties, matched by document, never by name
+    PRIMARY KEY (`finding_id`, `role_id`, `name`),
+    KEY (`party_id`),
+    FOREIGN KEY (`finding_id`) REFERENCES `Territorial_Context`.`ContractFindings` (`id`),
+    FOREIGN KEY (`role_id`)    REFERENCES `Territorial_Context`.`ContractRoles` (`id`),
+    FOREIGN KEY (`party_id`)   REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`ContractCitations` (      -- the literal quote a finding rests on, and where it is
+    `id`         INT          NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    `finding_id` INT          NOT NULL,
+    `text_id`    INT          NOT NULL,
+    `page`       SMALLINT     NOT NULL,                        -- counted by the loader from the form feeds, not taken from the reader
+    `start_char` INT          NOT NULL,                        -- in the text, form feeds included
+    `end_char`   INT          NOT NULL,
+    `quote`      TEXT         NOT NULL,                        -- the text between start_char and end_char, as extracted
+    `clause`     VARCHAR(120) NULL,                            -- the clause or section as the document names it ('CLÁUSULA TERCERA')
+    UNIQUE (`finding_id`, `text_id`, `start_char`, `end_char`),
+    FOREIGN KEY (`finding_id`) REFERENCES `Territorial_Context`.`ContractFindings` (`id`),
+    FOREIGN KEY (`text_id`)    REFERENCES `Territorial_Context`.`ContractTexts` (`id`)
+);
+CREATE TABLE `Territorial_Context`.`ContractFindingReviews` ( -- a second reader's verdict on a finding (decision 72)
+    `finding_id`  INT       NOT NULL,
+    `coder_id`    SMALLINT  NOT NULL,
+    `verdict`     ENUM('confirmed','corrected','rejected','unsure') NOT NULL,
+    `note`        TEXT      NULL,
+    `reviewed_on` DATE      NOT NULL,
+    PRIMARY KEY (`finding_id`, `coder_id`),
+    FOREIGN KEY (`finding_id`) REFERENCES `Territorial_Context`.`ContractFindings` (`id`),
+    FOREIGN KEY (`coder_id`)   REFERENCES `State_Action`.`Coders` (`id`)
+);
+INSERT INTO `Territorial_Context`.`ContractFindingKinds` (`id`, `code`, `name`, `definition`) VALUES
+    (1,  'party',          'Party',               'Someone takes part in the contract in a role: the contracting entity, who signs for it, the contractor, the members of a consortium and their shares, legal representatives, supervisor, interventor, who certifies, who drafted, reviewed or approved.'),
+    (2,  'object',         'Object',              'What is contracted, as the object clause states it.'),
+    (3,  'scope',          'Scope and products',  'What concretely must be delivered and where: works, routes, rations, schools, places, quantities and unit prices (the products of the matrix of contracts, with population and place).'),
+    (4,  'value',          'Value',               'The total value of the contract.'),
+    (5,  'funding',        'Funding',             'Where the money comes from: budget availability certificate, budget line, investment project (BPIN), agreement, transfer (SGP), royalties, own revenue.'),
+    (6,  'term',           'Term and dates',      'Duration, signing, start and end, and what the term depends on.'),
+    (7,  'payment',        'Payment',             'How and when money moves to the contractor and who must certify it first: advance, monthly payments, partial acts, retentions.'),
+    (8,  'obligation',     'Obligation',          'Something a party must do or must not do.'),
+    (9,  'control',        'Control',             'Supervision and interventoria: who watches the contract, who certifies its execution, with what powers (decision 51).'),
+    (10, 'sanction',       'Sanction',            'Fines, penal clause, caducity, unilateral termination, modification or interpretation: the coercion the contract sets (decision 86).'),
+    (11, 'guarantee',      'Guarantee',           'Guarantees and insurance the contractor must provide, with their share of the value and their term.'),
+    (12, 'award',          'Award',               'How the contract was awarded: modality, process number, award act and its date.'),
+    (13, 'legal_basis',    'Legal basis',         'The norms the contract invokes to exist or to be ruled.'),
+    (14, 'subcontracting', 'Cession and subcontracting', 'Whether and how the contract may be ceded or subcontracted.'),
+    (15, 'anomaly',        'Anomaly',             'An irregularity visible in the document itself: clauses that contradict each other, text left from another entity''s template, a missing element the contract announces, an essential part illegible. An annotation, never an imputation (decision 61).'),
+    (16, 'modification',   'Modification',        'An addition, extension, suspension, assignment or other change of the contract: what changes, by how much, when, and the reason the document gives.');
+INSERT INTO `Territorial_Context`.`ContractRoles` (`id`, `code`, `name`, `action_type`) VALUES
+    (1,  'contracting_entity',      'Contracting entity',                         'finance'),
+    (2,  'signatory',               'Signs for the entity (spending officer)',    'finance'),
+    (3,  'contractor',              'Contractor',                                 'execute'),
+    (4,  'consortium_member',       'Member of a consortium or temporary union',  'execute'),
+    (5,  'legal_representative',    'Legal representative of the contractor',     'execute'),
+    (6,  'supervisor',              'Supervisor',                                 'control_or_oversee'),
+    (7,  'interventor',             'Interventor',                                'control_or_oversee'),
+    (8,  'certifier',               'Certifies execution (rectors, others)',      'control_or_oversee'),
+    (9,  'budget_office',           'Issues the budget certificate',              'finance'),
+    (10, 'drafter',                 'Drafted the contract',                       NULL),
+    (11, 'reviewer',                'Reviewed the contract',                      NULL),
+    (12, 'approver',                'Approved the contract',                      'coordinate'),
+    (13, 'guarantor',               'Insurer or guarantor',                       NULL),
+    (14, 'beneficiary_institution', 'School or institution the service reaches',  NULL),
+    (15, 'delegating_authority',    'Delegated the power to contract',            'coordinate'),
+    (16, 'other',                   'Other (say which in the statement)',         NULL);
+CREATE VIEW `Territorial_Context`.`ContractFindingStatus` AS   -- the researcher's verdict decides, then Claude's (decision 72)
+SELECT f.`id` AS `finding_id`, r.`coder_id` AS `reader_id`,
+       COALESCE((SELECT v.`verdict` FROM `Territorial_Context`.`ContractFindingReviews` v
+                  JOIN `State_Action`.`Coders` c ON c.`id` = v.`coder_id`
+                  WHERE v.`finding_id` = f.`id` AND v.`coder_id` <> r.`coder_id`
+                  ORDER BY c.`kind` = 'human' DESC, v.`reviewed_on` DESC LIMIT 1), 'unreviewed') AS `status`
+FROM `Territorial_Context`.`ContractFindings` f
+JOIN `Territorial_Context`.`ContractReadings` r ON r.`id` = f.`reading_id`;
