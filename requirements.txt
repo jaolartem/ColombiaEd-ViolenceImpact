@@ -17,3 +17,5 @@ ruptures
 nbformat
 nbconvert
 ipykernel
+pyarrow
+networkx

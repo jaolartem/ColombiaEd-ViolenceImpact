@@ -1,0 +1,57 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Circles of influence: Vaupés - Vaupés</title>
+<script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--muted:#666;--line:#e3e3e3}
+@media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e8e8e8;--muted:#9a9a9a;--line:#33363c}}
+body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--fg);display:flex;height:100vh}
+#net{flex:1;min-width:0}#side{width:340px;border-left:1px solid var(--line);padding:12px 14px;overflow:auto;font-size:13px}
+h1{font-size:15px;margin:0 0 6px}p{color:var(--muted);margin:4px 0 10px;line-height:1.35}
+input{width:100%;box-sizing:border-box;padding:6px;margin:6px 0;background:var(--bg);color:var(--fg);border:1px solid var(--line)}
+li{margin:3px 0}.k{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+a{color:inherit}@media (max-width:700px){body{flex-direction:column}#side{width:auto;height:40vh;border-left:0;border-top:1px solid var(--line)}}
+</style></head><body><div id="net"></div><div id="side">
+<h1>Circles of influence: Vaupés - Vaupés</h1><p>Each point is a person; the larger the point and the name, the more persons they are tied to.
+Zoom in to see every name. Click a person to see who they are tied to. A link is a pattern in public records, not an accusation.</p>
+<input id="q" list="names" placeholder="Search a name"><datalist id="names"></datalist>
+<div id="legend"></div><div id="info"></div><p><a href="index.html">All networks</a></p></div>
+<script>
+const DATA = {"nodes": [{"id": 700730, "label": "Joaquin Emilio Zapata", "full": "JOAQUIN EMILIO ZAPATA", "role": "donor", "links": 6, "tip": "campaign donor; tied to 6 persons; 6 contracts; 2 million pesos; in 131 municipalities"}, {"id": 725074, "label": "Wilmer Rene Pulido Manrique", "full": "WILMER RENE PULIDO MANRIQUE", "role": "candidate", "links": 1, "tip": "candidate; tied to 1 persons; 1 contracts; 0 million pesos; in 1 municipalities"}, {"id": 1680103, "label": "Dulfeny Tamayo Correa", "full": "DULFENY TAMAYO CORREA", "role": "candidate", "links": 1, "tip": "candidate; tied to 1 persons; 1 contracts; 0 million pesos; in 1 municipalities"}, {"id": 1994289, "label": "Jose Javier Jimenez Vera", "full": "JOSE JAVIER JIMENEZ VERA", "role": "donor", "links": 2, "tip": "campaign donor; tied to 2 persons; 2 contracts; 0 million pesos; in 1 municipalities"}, {"id": 2073232, "label": "Juan Carlos Gomez Yucuna", "full": "JUAN CARLOS GOMEZ YUCUNA", "role": "candidate", "links": 2, "tip": "candidate; tied to 2 persons; 2 contracts; 19 million pesos; in 1 municipalities"}, {"id": 2096287, "label": "Harold Andres Corrales", "full": "HAROLD ANDRES CORRALES", "role": "candidate", "links": 1, "tip": "candidate; tied to 1 persons; 1 contracts; 1 million pesos; in 1 municipalities"}, {"id": 2098387, "label": "Oscar Orlando Gomez Yucuna", "full": "OSCAR ORLANDO GOMEZ YUCUNA", "role": "donor", "links": 1, "tip": "campaign donor; tied to 1 persons; 1 contracts; 7 million pesos; in 1 municipalities"}, {"id": 2119344, "label": "Katty Andrea Cervantes Munoz", "full": "KATTY ANDREA CERVANTES MUNOZ", "role": "donor", "links": 1, "tip": "campaign donor; tied to 1 persons; 1 contracts; 12 million pesos; in 1 municipalities"}, {"id": 2198337, "label": "Virgilio Macuna Barazana", "full": "VIRGILIO MACUNA BARAZANA", "role": "candidate", "links": 1, "tip": "candidate; tied to 1 persons; 1 contracts; 0 million pesos; in 1 municipalities"}, {"id": 2231700, "label": "Carlos Diomedes Uribe Pedreros", "full": "CARLOS DIOMEDES URIBE PEDREROS", "role": "candidate", "links": 2, "tip": "candidate; tied to 2 persons; 2 contracts; 0 million pesos; in 1 municipalities"}, {"id": 2231849, "label": "Jhon Leiver Ramirez Neira", "full": "JHON LEIVER RAMIREZ NEIRA", "role": "candidate", "links": 1, "tip": "candidate; tied to 1 persons; 1 contracts; 0 million pesos; in 1 municipalities"}, {"id": 2340118, "label": "Nini Johana Sanchez Moreno", "full": "NINI JOHANA SANCHEZ MORENO", "role": "candidate", "links": 1, "tip": "candidate; tied to 1 persons; 1 contracts; 0 million pesos; in 1 municipalities"}, {"id": 2340129, "label": "Maria Celmira Falla Melo", "full": "MARIA CELMIRA FALLA MELO", "role": "donor", "links": 1, "tip": "campaign donor; tied to 1 persons; 1 contracts; 0 million pesos; in 1 municipalities"}, {"id": 2441148, "label": "Teresa De Jesus Acosta", "full": "TERESA DE JESUS ACOSTA TANIMUCA", "role": "candidate", "links": 1, "tip": "candidate; tied to 1 persons; 1 contracts; 0 million pesos; in 1 municipalities"}, {"id": 2455347, "label": "Lesley Carmenza Lopez Diaz", "full": "LESLEY CARMENZA LOPEZ DIAZ", "role": "candidate", "links": 1, "tip": "candidate; tied to 1 persons; 1 contracts; 0 million pesos; in 1 municipalities"}, {"id": 2551437, "label": "Sandra Angelica Gaitan Nungo", "full": "SANDRA ANGELICA GAITAN NUNGO", "role": "donor", "links": 1, "tip": "campaign donor; tied to 1 persons; 1 contracts; 0 million pesos; in 74 municipalities"}], "edges": [{"a": 700730, "b": 725074, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 0 million"}, {"a": 700730, "b": 1680103, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 0 million"}, {"a": 700730, "b": 2096287, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 1 million"}, {"a": 700730, "b": 2198337, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 0 million"}, {"a": 700730, "b": 2340118, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 0 million"}, {"a": 700730, "b": 2455347, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 0 million"}, {"a": 1994289, "b": 2231700, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 0 million"}, {"a": 1994289, "b": 2231849, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 0 million"}, {"a": 2098387, "b": 2073232, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 7 million"}, {"a": 2119344, "b": 2073232, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 12 million"}, {"a": 2340129, "b": 2231700, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 0 million"}, {"a": 2551437, "b": 2441148, "main": "donated_to", "contracts": 1, "tip": "donated to: 1 contracts, 0 million"}]};
+const ROLES = {"official": ["#3b6fb6", "signs for the entity"], "supervisor": ["#7a5195", "supervisor"], "contractor": ["#d1495b", "contractor (person)"], "representative": ["#ef8a17", "legal representative"], "member": ["#edae49", "consortium member"], "donor": ["#2a9d8f", "campaign donor"], "candidate": ["#264653", "candidate"]}, EDGES = {"signed_with": "#d1495b", "supervised": "#7a5195", "officials": "#3b6fb6", "partners": "#edae49", "donated_to": "#2a9d8f"};
+const nodes = new vis.DataSet(DATA.nodes.map(n => ({id: n.id, label: n.label, value: n.links, title: n.tip,
+  color: {background: ROLES[n.role][0], border: ROLES[n.role][0]}, font: {color: getComputedStyle(document.body).color}})));
+const edges = new vis.DataSet(DATA.edges.map((e, i) => ({id: i, from: e.a, to: e.b, value: e.contracts, title: e.tip,
+  color: {color: EDGES[e.main], opacity: 0.45}})));
+const net = new vis.Network(document.getElementById('net'), {nodes, edges}, {
+  nodes: {shape: 'dot', scaling: {min: 4, max: 60, label: {enabled: true, min: 10, max: 70, drawThreshold: 4, maxVisible: 70}}},
+  edges: {scaling: {min: 0.5, max: 7}, smooth: false},
+  physics: {solver: 'forceAtlas2Based', forceAtlas2Based: {gravitationalConstant: -60, springLength: 90},
+            stabilization: {iterations: 400}},
+  interaction: {hover: true, tooltipDelay: 120}});
+net.once('stabilizationIterationsDone', () => { net.setOptions({physics: false}); net.fit(); });
+const byId = Object.fromEntries(DATA.nodes.map(n => [n.id, n]));
+const legend = document.getElementById('legend');
+for (const [k, v] of Object.entries(ROLES)) if (DATA.nodes.some(n => n.role === k)) {
+  const d = document.createElement('div'); const s = document.createElement('span'); s.className = 'k';
+  s.style.background = v[0]; d.append(s, v[1]); legend.append(d); }
+const dl = document.getElementById('names');
+DATA.nodes.forEach(n => { const o = document.createElement('option'); o.value = n.full; dl.append(o); });
+function show(id) {
+  const n = byId[id]; const info = document.getElementById('info'); info.replaceChildren();
+  if (!n) { nodes.update(DATA.nodes.map(x => ({id: x.id, opacity: 1}))); return; }
+  const near = new Set(net.getConnectedNodes(id)); near.add(id);
+  nodes.update(DATA.nodes.map(x => ({id: x.id, opacity: near.has(x.id) ? 1 : 0.12})));
+  const h = document.createElement('h1'); h.textContent = n.full; info.append(h);
+  const p = document.createElement('p'); p.textContent = n.tip; info.append(p);
+  const ul = document.createElement('ul');
+  DATA.edges.filter(e => e.a === id || e.b === id).sort((x, y) => y.contracts - x.contracts).forEach(e => {
+    const o = byId[e.a === id ? e.b : e.a]; const li = document.createElement('li');
+    li.textContent = o.full + ': ' + e.tip; li.style.cursor = 'pointer'; li.onclick = () => { net.focus(o.id, {scale: 1.2}); show(o.id); };
+    ul.append(li); });
+  info.append(ul);
+}
+net.on('click', p => show(p.nodes[0]));
+document.getElementById('q').addEventListener('change', ev => {
+  const n = DATA.nodes.find(x => x.full === ev.target.value);
+  if (n) { net.selectNodes([n.id]); net.focus(n.id, {scale: 1.4, animation: true}); show(n.id); } });
+</script></body></html>

@@ -2956,3 +2956,53 @@ SELECT f.`id` AS `finding_id`, r.`coder_id` AS `reader_id`,
                   ORDER BY c.`kind` = 'human' DESC, v.`reviewed_on` DESC LIMIT 1), 'unreviewed') AS `status`
 FROM `Territorial_Context`.`ContractFindings` f
 JOIN `Territorial_Context`.`ContractReadings` r ON r.`id` = f.`reading_id`;
+
+-- 103: circles of influence by person (python -m panel.analysis.person_network) -------------------------------------
+-- Persons tied through school-service contracts (SECOP II) and 2019 campaign donations; a company or consortium is
+-- replaced by the persons behind it. A link is a pattern in public records, not an accusation (decision 61).
+CREATE TABLE `RelationsAndConclusions`.`PersonLinks` (        -- two persons tied in a municipality, and how
+    `municipality_id` INT      NOT NULL,                      -- of the contracting entity, or of the campaign
+    `person_a_id`     INT      NOT NULL,                      -- who signs, supervises or donates (partners: the lower id)
+    `person_b_id`     INT      NOT NULL,
+    `relation`        ENUM('signed_with','supervised','officials','partners','donated_to') NOT NULL,
+    `contracts`       INT      NOT NULL,                      -- contracts (or donations) that make the link
+    `value`           DOUBLE   NOT NULL,                      -- pesos: the whole value of each contract on each link it makes
+    `first_year`      SMALLINT NOT NULL,
+    `last_year`       SMALLINT NOT NULL,
+    PRIMARY KEY (`municipality_id`, `person_a_id`, `person_b_id`, `relation`),
+    KEY (`person_a_id`),
+    KEY (`person_b_id`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`),
+    FOREIGN KEY (`person_a_id`)     REFERENCES `Territorial_Context`.`Parties` (`id`),
+    FOREIGN KEY (`person_b_id`)     REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
+CREATE TABLE `RelationsAndConclusions`.`Regions` (            -- DNP's regions and SGR subregions (TerriData 010010002, 010010003)
+    `id`            INT          NOT NULL PRIMARY KEY,         -- regions 1-7; subregions 100 on
+    `kind`          ENUM('region','subregion') NOT NULL,
+    `name`          VARCHAR(160) NOT NULL,                     -- a subregion with its department: 'Antioquia - Urabá'
+    `department_id` INT          NULL,                         -- subregions only
+    UNIQUE (`kind`, `name`),
+    FOREIGN KEY (`department_id`) REFERENCES `RelationsAndConclusions`.`Departments` (`id`)
+);
+CREATE TABLE `RelationsAndConclusions`.`MunicipalityRegions` ( -- connection: municipality - its region and subregion (latest TerriData year)
+    `municipality_id` INT NOT NULL,
+    `region_id`       INT NOT NULL,
+    PRIMARY KEY (`municipality_id`, `region_id`),
+    KEY (`region_id`),
+    FOREIGN KEY (`municipality_id`) REFERENCES `RelationsAndConclusions`.`Municipalities` (`id`),
+    FOREIGN KEY (`region_id`)       REFERENCES `RelationsAndConclusions`.`Regions` (`id`)
+);
+CREATE TABLE `RelationsAndConclusions`.`PersonCircles` (      -- each person's circle in the nation, a region, a department, a subregion, a municipality
+    `scope`         ENUM('national','region','department','subregion','municipality') NOT NULL,
+    `scope_id`      INT         NOT NULL,                     -- 0, Regions.id, or the department's or municipality's DANE code
+    `person_id`     INT         NOT NULL,
+    `main_role`     ENUM('official','supervisor','contractor','representative','member','donor','candidate') NOT NULL,
+    `links`         INT         NOT NULL,                     -- distinct persons tied to them in the scope
+    `contracts`     INT         NOT NULL,
+    `value`         DOUBLE      NOT NULL,                     -- strength: pesos of all their links in the scope
+    `pagerank`      DOUBLE      NULL,                         -- weighted by the log of the value of each link
+    `rank_in_scope` INT         NOT NULL,                     -- by value
+    PRIMARY KEY (`scope`, `scope_id`, `person_id`),
+    KEY (`person_id`),
+    FOREIGN KEY (`person_id`) REFERENCES `Territorial_Context`.`Parties` (`id`)
+);
