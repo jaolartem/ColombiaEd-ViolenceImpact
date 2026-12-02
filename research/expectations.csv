@@ -1,0 +1,27 @@
+id,cause,effect,expected,reason,proposed_by
+E01,index:organized_crime,index:saber,-,"Violence reaches education: closed roads, fear, displaced families, teachers who leave.",researcher
+E02,index:organized_crime,index:school_permanence,-,Violence pushes children out of school.,researcher
+E03,index:conflict,index:saber,-,The armed conflict reaches education as organised crime does.,assistant
+E04,index:intimidation,index:saber,-,Threats and extortion weigh on families and teachers.,assistant
+E05,index:common_crime,index:saber,0,Common theft is mostly urban and has no clear path to the exam.,assistant
+E06,armed:guerrilla,index:organized_crime,+,"Where the guerrilla acts, there is more homicide and displacement.",assistant
+E07,armed:paramilitary_line,index:organized_crime,+,"Where paramilitary groups and their successors act, there is more homicide and displacement.",assistant
+E08,armed:guerrilla,index:saber,-,Armed presence reaches education.,researcher
+E09,armed:paramilitary_line,index:saber,-,Armed presence reaches education.,researcher
+E10,armed:guerrilla,index:school_permanence,-,"Armed presence pushes children out of school (recruitment, displacement).",assistant
+E11,armed:paramilitary_line,index:school_permanence,-,Armed presence pushes children out of school.,assistant
+E12,index:coca,index:organized_crime,+,Coca comes with the armed groups that tax and guard it.,assistant
+E13,index:coca,index:saber,-,Coca draws young people out of school and brings violence.,assistant
+E14,index:coca,index:school_permanence,-,Coca pays young people to leave school.,assistant
+E15,index:sugar_cane,index:saber,+0,A legal agro-industry should not harm education; a harm would be unexpected.,researcher
+E16,index:sugar_cane,index:school_permanence,+0,A legal agro-industry should not push children out of school.,researcher
+E17,index:oil_palm,index:saber,+0,A legal agro-industry should not harm education; a harm would be unexpected.,researcher
+E18,index:oil_palm,index:school_permanence,+0,A legal agro-industry should not push children out of school.,researcher
+E19,index:sugar_cane,index:organized_crime,-0,"A legal crop should not go with more violence; if it does, it is worth looking at.",assistant
+E20,index:oil_palm,index:organized_crime,-0,A legal crop should not go with more violence; the record of palm and paramilitary dispossession says it may.,assistant
+E21,index:mining_oil,index:saber,+0,Royalties should fund schools; a harm would be unexpected.,assistant
+E22,index:state_performance,index:saber,+,A State that works better runs better schools.,assistant
+E23,census:ipm,index:saber,-,Poverty weighs on learning.,assistant
+E24,census:ipm,index:school_permanence,-,Poverty pushes children out of school.,assistant
+E25,census:ipm,index:organized_crime,+,Violence settles where the State and the market are weak.,assistant
+E26,census:ipm,index:common_crime,-0,"Common theft follows wealth and cities, not poverty.",assistant

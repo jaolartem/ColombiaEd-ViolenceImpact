@@ -107,9 +107,11 @@ MEASURES = [
      "SELECT municipality_id, year, 'total' area, SUM(volume) v FROM Territorial_Context.HydrocarbonProduction WHERE product = 'crude' GROUP BY 1, 2"),
     ("primary_share", "production", "Primary activities, share of value added (DANE)", "index", 1, False, TD.format("120210008")),
     # ---- education
-    ("saber_global", "education", "Saber 11 global score, z within the exam period", "score", -1, False,
-     "SELECT municipality_id, exam_period_id DIV 10 year, 'total' area, SUM(global_z * students) / SUM(students) v, SUM(students) base "
-     "FROM Education_Outcomes.MunicipalScoresMicro WHERE global_z IS NOT NULL GROUP BY 1, 2"),
+    # calendar A only (decision 97): most schools sit in one calendar, and nine in ten takers sit in calendar A
+    ("saber_global", "education", "Saber 11 global score, calendar A, z within the exam period", "score", -1, False,
+     "SELECT m.municipality_id, m.exam_period_id DIV 10 year, 'total' area, SUM(m.global_z * m.students) / SUM(m.students) v, "
+     "SUM(m.students) base FROM Education_Outcomes.MunicipalScoresMicro m JOIN Education_Outcomes.ExamPeriods e ON e.id = m.exam_period_id "
+     "WHERE e.calendar = 'A' AND m.global_z IS NOT NULL GROUP BY 1, 2"),
     ("saber_participation", "education", "Saber 11 school takers per grade-11 pupil (MEN)", "share", -1, False,
      "SELECT s.municipality_id, s.year, 'total' area, s.takers v, e.enrolled base FROM "
      "(SELECT municipality_id, exam_period_id DIV 10 year, COUNT(*) takers FROM Education_Outcomes.Students "

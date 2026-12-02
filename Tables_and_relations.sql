@@ -1543,6 +1543,23 @@ CREATE TABLE `RelationsAndConclusions`.`SmallSchools` (        -- schools below 
     PRIMARY KEY (`school_id`, `period`),
     KEY (`municipality_id`, `period`)
 );
+CREATE TABLE `RelationsAndConclusions`.`SaberCalendars` (      -- calendar A and B takers per year (decision 97)
+    `year`           SMALLINT    NOT NULL,
+    `calendar`       CHAR(1)     NOT NULL,                        -- A, B
+    `sector`         VARCHAR(12) NOT NULL,                        -- all, OFICIAL, NO_OFICIAL
+    `takers`         INT         NOT NULL,                        -- school takers
+    `schools`        INT         NOT NULL,
+    `schools_both`   INT         NOT NULL,                        -- schools with takers in both calendars that year
+    `municipalities` INT         NOT NULL,
+    `private_share`  DOUBLE      NULL,                            -- takers in private schools, of those with a known sector
+    `raw_mean`       DOUBLE      NULL,                            -- global score on its own scale
+    `mean_z`         DOUBLE      NULL,                            -- z against the calendar A reference period
+    `p10`            DOUBLE      NULL,
+    `p50`            DOUBLE      NULL,
+    `p90`            DOUBLE      NULL,
+    `gap_adjusted`   DOUBLE      NULL,                            -- B minus A after school sector and household (B, all)
+    PRIMARY KEY (`year`, `calendar`, `sector`)
+);
 CREATE TABLE `RelationsAndConclusions`.`CohortExposure` (      -- violence lived from age 6 to 16, by residence
     `municipality_id` INT         NOT NULL,
     `birth_year`      SMALLINT    NOT NULL,
@@ -1570,6 +1587,57 @@ CREATE TABLE `RelationsAndConclusions`.`EventStudy` (          -- treated minus 
     `se`       DOUBLE      NULL,
     `n`        INT         NOT NULL,
     PRIMARY KEY (`event`, `outcome`, `rel_year`)
+);
+CREATE TABLE `RelationsAndConclusions`.`CropBelts` (           -- cane municipalities against their twins, by year
+    `crop`    VARCHAR(20) NOT NULL,                               -- sugar_cane, panela_cane
+    `outcome` VARCHAR(40) NOT NULL,
+    `year`    SMALLINT    NOT NULL,
+    `treated` DOUBLE      NULL,                                   -- mean rate of the belt
+    `twins`   DOUBLE      NULL,                                   -- mean rate of their twins
+    `diff`    DOUBLE      NULL,
+    `se`      DOUBLE      NULL,
+    `n`       INT         NOT NULL,
+    PRIMARY KEY (`crop`, `outcome`, `year`)
+);
+CREATE TABLE `RelationsAndConclusions`.`ArmedGroupPresence` (  -- CNMH events by family of presumed perpetrator
+    `municipality_id` INT         NOT NULL,
+    `year`            SMALLINT    NOT NULL,
+    `family`          VARCHAR(30) NOT NULL,                       -- farc, farc_dissidents, eln, guerrilla_other, paramilitary,
+                                                                  -- post_demobilisation, state_agent, unidentified, other
+    `events`          INT         NOT NULL,
+    `victims`         DOUBLE      NULL,
+    PRIMARY KEY (`municipality_id`, `year`, `family`)
+);
+CREATE TABLE `RelationsAndConclusions`.`PanelAssociations` (   -- within-municipality associations, two-way fixed effects
+    `analysis`       VARCHAR(30) NOT NULL,                        -- armed_presence, crops
+    `outcome`        VARCHAR(40) NOT NULL,
+    `regressor`      VARCHAR(40) NOT NULL,
+    `coef`           DOUBLE      NULL,
+    `se`             DOUBLE      NULL,                            -- clustered by municipality
+    `n`              INT         NOT NULL,
+    `municipalities` INT         NOT NULL,
+    `outcome_mean`   DOUBLE      NULL,
+    PRIMARY KEY (`analysis`, `outcome`, `regressor`)
+);
+CREATE TABLE `RelationsAndConclusions`.`SubTopicIndices` (     -- mean z of a sub-topic's measures (decision 100)
+    `municipality_id` INT         NOT NULL,
+    `year`            SMALLINT    NOT NULL,
+    `subtopic`        VARCHAR(30) NOT NULL,                       -- organized_crime, intimidation, common_crime, conflict, sugar_cane,
+                                                                  -- oil_palm, coca, mining_oil, state_performance, saber, school_permanence
+    `value`           DOUBLE      NOT NULL,                       -- higher: more of what the name says
+    `measures`        TINYINT     NOT NULL,
+    PRIMARY KEY (`municipality_id`, `year`, `subtopic`)
+);
+CREATE TABLE `RelationsAndConclusions`.`ExpectationChecks` (   -- research/expectations.csv against the data (decision 100)
+    `expectation_id` VARCHAR(10) NOT NULL,
+    `scope`          VARCHAR(20) NOT NULL,                        -- all, or category 1 ... category Especial
+    `method`         VARCHAR(20) NOT NULL,                        -- panel (two-way fixed effects), cross_section (Spearman)
+    `estimate`       DOUBLE      NULL,
+    `se`             DOUBLE      NULL,
+    `rho`            DOUBLE      NULL,                            -- Spearman correlation
+    `n`              INT         NOT NULL,
+    `verdict`        VARCHAR(20) NOT NULL,                        -- as expected, not expected, no signal, no data
+    PRIMARY KEY (`expectation_id`, `scope`)
 );
 CREATE TABLE `RelationsAndConclusions`.`SpatialAutocorrelation` (
     `theme`          VARCHAR(20) NOT NULL,

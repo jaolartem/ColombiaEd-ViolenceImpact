@@ -7,6 +7,20 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
+| `OversightLinks` | 67,237 | The contract each SECOP II interventoria watches, by the contract number its object cites or the most alike object of the same entity's works (decision 51). Hand check of 14: text links 10 of 10, reference links 3 of 4. |
+| `ReciprocalOversight` | 180 | Pairs of parties that oversee each other's contracts, directly or through a consortium or temporary union one belongs to. |
+| `InfluenceGroups` | 2,140 | Influence group analysis (decision 57) per municipality and mayoral term, SECOP II territorial entities: contracts, value, HHI, top-5 share, persistence from the term before, reach of the top five, group share, 2019 campaign donors who contracted, top spending officer's share. 2016-2019 is partial (SECOP II coverage). |
+| `InfluenceLinks` | 19,557 | The parties behind each influence measure (top contractor, persistent contractor, donor who contracted, spending officer), with the contracts and value of the link. Structure, not findings about persons (decision 61). |
+| `InfluenceDescriptives` | 15 | Median concentration and persistence of contracting by municipality category (law 617) and term. |
+| `DisplacementAgreement` | 42,102 | Per municipality and year: RUV expulsion rate and its robust z against the municipality's own years, OCHA mass events, CNMH events with forced displacement, Fiscalia art. 180 proceedings; high confidence when two sources or more agree (decision 56). |
+| `DataFiles` | 681 | Every Parquet file kept on the Drive instead of the database: raw SECOP datasets and typed SECOP II contracts, with the path inside Google Drive, rows, size and, for typed files, SHA-256. |
+| `ContractFlags` | 1,147,405 | One row per school-service contract with 0/1 flags (direct award, single bidder, short publication, additions, sanctioned contractor, reciprocal oversight, campaign donor); NULL where the flag cannot be measured (decision 84). |
+| `ContractLogicIndex` | 55,586 | Per municipality, year and service: contracts, value, each flag's share, the share of measured flags raised (logic_index) and whether an entity was published under another NIT. |
+| `ProceedingOutcomes` | 41,737 | Fiscalia defendants (piva-db2c) for crimes against the public administration and against democratic participation, by municipality, year of the facts, stage and state. |
+| `ImpunityRates` | 5,352 | Conviction (reached Ejecucion de Penas) and archive (inactive in Indagacion) rates of crimes against the public administration, by municipality and government. |
+| `ControlSources` | 253 | Every control-body dataset found on datos.gov.co (Contraloria General and territorial comptrollers, Procuraduria, Fiscalia, Auditoria): what exists. |
+| `TrendAlerts` | 58 | Two years or more of Saber 11 takers or pupils below the municipality's own trend net of the national year effect, by more than 2 robust SD, with the candidates that moved in the window (decision 52). |
+| `CommodityEducation` | 9 | Within-municipality change in coca, mining royalties and oil per 1,000 inhabitants against Saber z, dropout and net enrolment, municipality and year x peer-group effects, SE clustered by municipality. |
 | `PopulationByArea` | 107,762 | DANE projections by area: urban (cabecera) and rural (centros poblados y rural disperso) population per municipality and year, 1995-2042. |
 | `PoliceCrimes` | 13 | Crimes of the Police records loaded by panel.police_more (theft by kind, extortion, kidnapping, threats, illegal mines intervened). |
 | `Weapons` | 16 | Weapon or means as the Police records it (arma de fuego, arma blanca, sin empleo de armas, ...). |
@@ -15,21 +29,27 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 | `MunicipalNeighbours` | 6,560 | Pairs of municipalities that share a border (IGAC limits); the spatial weights. |
 | `PeerGroups` | 29,180 | Peer group of each municipality and year: law 617 category (fixed, decision 48) x population band (decision 47). |
 | `SeriesMeasures` | 30 | The measures of the series: theme, unit, and direction (+1 higher is worse, -1 higher is better). |
-| `MunicipalSeries` | 692,253 | Every measure per municipality, year and area: value, rate (per 100,000, per inhabitant, per 1,000 ha or share), smoothed rate, z within year, area and peer group, annual change. |
-| `SubIndices` | 102,966 | Sub-index of each theme per municipality, year and area: mean of its measures signed z, when at least half are present. |
+| `MunicipalSeries` | 693,668 | Every measure per municipality, year and area: value, rate (per 100,000, per inhabitant, per 1,000 ha or share), smoothed rate, z within year, area and peer group, annual change. |
+| `SubIndices` | 103,078 | Sub-index of each theme per municipality, year and area: mean of its measures signed z, when at least half are present. |
 | `SaberSelection` | 24,329 | Who sits Saber 11 per municipality and period: takers, share outside the school, takers per grade-11 pupil and per population aged 16-17, percentiles 10/50/90, and the mean if the missing sat at the 10th percentile. |
 | `SchoolScores` | 150,989 | Mean global z per school and period (none below 10 takers), and every school's empirical Bayes score with its reliability (decision 49). |
 | `SmallSchools` | 15,138 | Schools below 10 takers in a period, classified as official rural, official urban, adult or weekend programmes, or other private (decision 49). |
-| `CohortExposure` | 50,379 | Violence (homicide, armed-conflict victims) lived by each birth cohort in its municipality of residence from age 6 to 16, and the cohort Saber outcome. |
+| `SaberCalendars` | 93 | Saber 11 calendar A and calendar B school takers per year and school sector: takers, schools, schools in both calendars, municipalities, private share, raw mean, z against calendar A, percentiles, and the calendar B gap after sector and household (decision 97). |
+| `CohortExposure` | 50,270 | Violence (homicide, armed-conflict victims) lived by each birth cohort in its municipality of residence from age 6 to 16, and the cohort Saber outcome (calendar A). |
 | `EventTwins` | 4,884 | Treated municipalities of each arrival (palm, coca surge, royalties, massacre) and their 3 nearest twins of the same peer group. |
-| `EventStudy` | 132 | Treated minus twins, relative to the year before, from 5 years before to 5 after, per event and outcome. |
+| `EventStudy` | 308 | Treated minus twins, relative to the year before, from 5 years before to 5 after, per event and outcome (education, violence and crime). |
+| `CropBelts` | 368 | The sugar-cane belt and the panela-cane municipalities against their 3 nearest twins of the same peer group, year by year, on violence, crime and education. |
+| `ArmedGroupPresence` | 59,265 | CNMH events and victims per municipality, year and family of presumed perpetrator (FARC, FARC dissidents, ELN, other guerrilla, paramilitary, post-demobilisation group, agent of the State, unidentified) (decision 98). |
+| `PanelAssociations` | 59 | Within-municipality associations (municipality and year fixed effects, errors clustered by municipality) of violence and education with armed-group presence and with the crop shares. |
+| `SubTopicIndices` | 229,784 | Sub-topic indices per municipality and year: organised crime, intimidation, common crime, armed conflict, sugar cane, oil palm, coca, mining and oil, the State's performance, Saber (calendar A), permanence in school; higher means more of what the name says (decision 100). |
+| `ExpectationChecks` | 208 | Each relation of research/expectations.csv checked against the sign that was expected, in the country and within each law 617 category (decision 100). |
 | `SpatialAutocorrelation` | 98 | Moran's I of each sub-index per year. |
-| `LocalClusters` | 102,684 | LISA cluster of each municipality, year and sub-index. |
-| `ContractorReach` | 94,373 | School-service contractors: municipalities, contracts, value, first and last year (named, decision 42). |
-| `ContractConcentration` | 31,447 | Concentration of school-service contracting per municipality, year and service: contractors, HHI, top share. |
-| `ContractorLinks` | 24,233 | Each contractor links to sanctions and to the company register. |
+| `LocalClusters` | 102,789 | LISA cluster of each municipality, year and sub-index. |
+| `ContractorReach` | 136,950 | School-service contractors: municipalities, contracts, value, first and last year (named, decision 42). |
+| `ContractConcentration` | 39,068 | Concentration of school-service contracting per municipality, year and service: contractors, HHI, top share. |
+| `ContractorLinks` | 34,638 | Each contractor links to sanctions and to the company register. |
 | `SeriesBreaks` | 34 | Structural breaks in national series, with the government in office. |
-| `SaberGaps` | 569 | Mean Saber global z per period by area, school sector and peer group. |
+| `SaberGaps` | 569 | Mean Saber global z per period by area, school sector and peer group; a period ending in 1 is calendar B, measured against calendar A (decision 97). |
 | `VarianceShares` | 57 | Share of the variance of the global z between municipalities, between schools and within schools, raw and after household context. |
 | `TheftByMunicipality` | 20,499 | View over CriminalProceedings: simple theft (article 239, under-reported) and qualified theft (article 240) per municipality and year, attempts left out; never added up (decision 45). |
 | `Departments` | 33 | DANE departments. |
@@ -51,7 +71,7 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 | `Crimes` | 1,243 | Each crime under its Fiscalia code, with the article that defines it (aggravations share the article). |
 | `CriminalProceedings` | 2,054,474 | Fiscalia SPOA proceedings by municipality and year of the facts, crime, urban or rural place and grade (consummated, aggravated, attempted), 2004-2026; comparable from 2010 (the accusatory system reached every district by 2008). Reported crimes, not convictions; one death can open more than one proceeding. |
 | `SmoothedValues` | 642,826 | Empirical Bayes value of each rate, mean and share that rests on a base, pulled toward the department; written by `panel.quality`. |
-| `DataQualityFlags` | 127,501 | What the validation of each source found, per municipality, column and period: error, missing, inconsistent, break, small base or extreme. Detail in docs/data_quality.md. |
+| `DataQualityFlags` | 129,149 | What the validation of each source found, per municipality, column and period: error, missing, inconsistent, break, small base or extreme. Detail in docs/data_quality.md. |
 
 ## Physical_violence
 
@@ -83,6 +103,8 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
+| `DisplacementRegistry` | 214,207 | RUV (UARIV krnc-8azs), latest cut: people displaced by municipality of expulsion and of arrival, year and life stage. Under-registration and false registration are known: read for trend and composition, never alone (decision 56). |
+| `MassDisplacementEvents` | 1,654 | OCHA Colombia mass displacement events (50 people or 10 families or more), by municipality and month, 2008 onwards (HDX). |
 | `Census2018Municipal` | 1,122 | DANE census 2018 per municipality: IPM (census source) and its 15 deprivations, NBI and components, floors, public services including internet, people by energy stratum. |
 | `Inequality` | 0 | Empty: no municipal Gini is published yearly. Documented gap. |
 | `SchoolsByMunicipality` | 18,209 | View over Education_Outcomes.SchoolYears: establishments, sites and enrolment by municipality, year and sector, 2015-2025 (2023 rebuilt, decision 39). |
@@ -124,6 +146,20 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
+| `ContractingUnits` | 12,194 | A contracting unit is a NIT plus one of its dependencies (unit_key; '' is the central unit), built from every published entity name by rules and recorded decisions (research/name_decisions.csv). |
+| `ContractingUnitNames` | 17,096 | Every published SECOP entity name with the NIT it was filed under, its distinct contracts and years, and the unit it belongs to (rule, typo, decision, name and place). 447 SECOP I mayoralty names were filed under another municipality's NIT and count at their true NIT (decision 75). |
+| `Parties` | 3,132,218 | One identity per document: a natural or legal person, or a group (consortium, temporary union) known by its SECOP code. Filler documents left out. |
+| `PartyNames` | 4,495,649 | Every name a document was published under in SECOP II, with how often and when. |
+| `PartyRoles` | 11,067,666 | Contracts per party, role (contractor, spending officer, supervisor, payment officer), entity and year; name_matches = 0 marks a role published under a name unlike the party's (a mistyped document), left out of analyses. |
+| `LegalRepresentations` | 33,024 | Who signs for each contracting company or group, and in how many contracts. |
+| `GroupMembers` | 724,534 | Members of each consortium or temporary union with their share and leader (ceth-n4bn). |
+| `SecopProcesses` | 9,099,694 | SECOP II processes (p6dx-8zbt): base price, invited, interested and bidding suppliers, award and awardee. |
+| `SecopBidders` | 2,021,321 | Who bid in each SECOP II process (hgi6-6wh3). |
+| `SecopContractEvents` | 9,555,221 | Additions (cb9c-h8sn) and suspensions (u99c-7mfm) of SECOP II contracts. |
+| `SecopFines` | 2,309 | Fines and sanctions on contractors, SECOP I (4n4q-k399) and SECOP II (it5q-hg94). |
+| `PublicOffices` | 42,678 | Politically exposed persons (Funcion Publica, 3qxn-uc22); a mayor is placed where they sign as spending officer, else where the entity name says. |
+| `CampaignDonations` | 188,171 | Campaign income of the 2019 territorial elections (CNE Cuentas Claras, jgra-rz2t), amounts in pesos (the source writes two implied decimals). 2015 and 2023 are not published: a gap, not a zero. |
+| `ContractDocuments` | 0 | Copies of SECOP I contract documents kept as evidence, with SHA-256 and capture time (B1b). SECOP II documents answer 403 from the platform's firewall: not retrievable automatically. |
 | `RestitutionClaims` | 1,043 | URT: land restitution requests, plots and people per municipality of the plot (stock at the cut-off). |
 | `MiningRoyalties` | 79,151 | ANM: royalties paid and volume per municipality, project, mineral and quarter, 2004 onwards. |
 | `MiningTitleHolders` | 12,911 | ANM RUCOM: titles with an authorised operator and their holder (partial until the ANM answers). |
@@ -154,26 +190,41 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 |---|---:|---|
 | `SanctionTypes` | 54 | Kinds of disciplinary sanction as SIRI writes them. |
 | `Sanctions` | 41,951 | Procuraduria SIRI: disciplinary sanctions in force, with role, position, entity, places, dates and authority; the person is named only in a public role (decision 42). |
-| `StateEntities` | 0 | Every State entity that can hold a responsibility, with its kind and level. |
+| `StateEntities` | 249 | Every State entity that can hold a responsibility, with its kind and level. |
 | `EntityJurisdictions` | 0 | Connection: entity and the municipalities it acts on, with validity. |
 | `EntityFunctionAssignments` | 0 | Connection: entity and its functions (education, security, justice, victims ...), with validity. |
 | `EntitySuccessions` | 0 | Connection: an entity and the one that replaced it. |
-| `Norms` | 0 | Each norm read: type, number, date, title, government. |
-| `NormProvisions` | 0 | Articles, paragraphs and numerals, with their text. |
-| `NormExcerpts` | 0 | The literal piece of a provision a coding rests on. |
-| `Objectives` | 0 | Desired future states named by a norm, with their type. |
-| `Problems` | 0 | Socially relevant problems: the uncomfortable fact and the explanation given to it. |
-| `Responsibilities` | 0 | What an entity must do, how far it reaches and where another's begins. |
-| `Resources` | 0 | What a norm assigns: money, staff, time, authority, information, infrastructure. |
-| `ExcerptObjectives` | 0 | Connection: excerpt and the objective coded in it, by coder. |
-| `ObjectiveResources` | 0 | Connection: objective and a resource assigned to it, by coder. |
+| `Norms` | 137 | Each norm read: type, number, date, title, government. |
+| `NormProvisions` | 15,420 | Articles, paragraphs and numerals, with their text. |
+| `NormExcerpts` | 1,689 | The literal piece of a provision a coding rests on. |
+| `Objectives` | 341 | Desired future states named by a norm, with their type. |
+| `Problems` | 66 | Socially relevant problems: the uncomfortable fact and the explanation given to it. |
+| `Responsibilities` | 1,038 | What an entity must do, how far it reaches and where another's begins. |
+| `Resources` | 378 | What a norm assigns: money, staff, time, authority, information, infrastructure. |
+| `ExcerptObjectives` | 341 | Connection: excerpt and the objective coded in it, by coder. |
+| `ObjectiveResources` | 73 | Connection: objective and a resource assigned to it, by coder. |
+| `PolicyPaths` | 20 | The paths the contracts move along (school feeding, transport, buildings, financing, contracting, control, planning ...), as they came out of the reading (decision 85). |
+| `NormPaths` | 281 | Connection: norm and the paths it rules. |
+| `NormAmendments` | 328 | Connection: a provision and the provision that amends, repeals, adds to or regulates it, from the Senate's validity notes. |
+| `ExcerptForces` | 2,153 | The force of each excerpt, by coder: assigns money, a responsible or another resource, removes or reassigns, sets a route, committee with responsibilities, discussion space, defines, programmatic, sanctions or controls (decisions 85, 86). |
+| `Definitions` | 407 | What a norm or a speaker fixes something to be: who is a beneficiary, what the service is, what counts as the problem. |
+| `EntityRelations` | 218 | What a provision sets between two entities or units: coordinates, reports to, finances, supervises, delegates to (decision 87). |
+| `ObjectivePopulations` | 183 | Connection: objective and the population it is addressed to, with the defining criterion and gender when the norm distinguishes (decision 88). |
+| `ObjectiveIndicators` | 34 | A plan's goal for an objective: indicator, baseline and target. |
+| `ObjectiveIndicatorValues` | 0 | The observed value of a goal's indicator, year by year, with its source (decision 91). |
+| `DiscourseVenues` | 19 | Where a discussion happens: plenary, committee, control body, planning office, outlet, with its nature and branch (decision 89). |
+| `DiscourseDocuments` | 34 | What was discussed: debates, evaluations, control reports, technical reports, with venue, date, source, SHA-256 and text (empty when the source is closed). |
+| `DiscourseNormLinks` | 40 | Connection: discussion document and the norm it debated, evaluated or criticised. |
+| `InvestmentProjects` | 531,392 | Investment projects (BPIN): the bridge from plan to contract. |
+| `InvestmentProjectYears` | 679,818 | An investment project year by year: unit, amount, beneficiaries, scope, objectives, results, progress and limits (decision 91). |
+| `StateDocuments` | 0 | State documents that are not norms (management reports, diagnoses, booklets, manuals, guides), with the place they were produced (decision 92). |
 
 ## Research_Design
 
 | Table | Rows | What it is |
 |---|---:|---|
-| `Decisions` | 49 | The decision log: what was decided, when, by whom (researcher, assistant, both) and why (research/decisions.csv). |
-| `DecisionObjects` | 102 | Connection: decision and the tables, modules or documents it governs. |
+| `Decisions` | 96 | The decision log: what was decided, when, who adopted it and who proposed it (researcher, assistant, both; proposed_by empty when not established) and why (research/decisions.csv). |
+| `DecisionObjects` | 242 | Connection: decision and the tables, modules or documents it governs. |
 | `TypologyRuns` | 0 | Each grouping of municipalities: method, base year. |
 | `TypologyMemberships` | 0 | Connection: municipality and its group in a run. |
 | `CaseSelections` | 0 | Connection: group and a municipality chosen as a case, with its role (typical, deviant, twin). |
