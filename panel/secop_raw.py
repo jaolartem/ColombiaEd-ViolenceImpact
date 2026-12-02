@@ -39,7 +39,6 @@ import requests
 
 from panel.socrata import DOMAIN, app_token
 
-DEFAULT_ROOT = r"I:\My Drive\ColombiaEd-ViolenceImpact"
 PAGE = 50000
 BLOCK = 4                        # pages per Parquet part (about 200,000 rows; wide rows weigh a lot in memory)
 BANK_WORDS = ("banco", "cuenta")
@@ -88,18 +87,10 @@ DATASETS = {
 }
 
 
-def data_root(config_file: str = "config.json") -> Path:
-    """DATA_ROOT from the environment first (a local disk while the Drive is busy; the folders move to the
-    Drive afterwards as they are, state files included), then config.json -> data_root."""
-    import os
-    if os.environ.get("DATA_ROOT"):
-        return Path(os.environ["DATA_ROOT"])
-    path = Path(config_file)
-    if path.is_file():
-        root = json.loads(path.read_text(encoding="utf-8")).get("data_root")
-        if root:
-            return Path(root)
-    return Path(DEFAULT_ROOT)
+def data_root() -> Path:
+    """Where raw downloads go: DATA_ROOT, then config.json -> data_root (see panel.paths)."""
+    from panel import paths
+    return paths.data_root()
 
 
 def _get(url: str, params: dict, headers: dict, retries: int = 6):

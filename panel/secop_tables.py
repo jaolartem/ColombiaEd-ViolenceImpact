@@ -182,9 +182,9 @@ def typed_contracts(columns: list = None) -> pd.DataFrame:
     """SECOP II contracts, typed, from their Parquet files on the Drive (or the local copy)."""
     import os
     from pathlib import Path
-    from panel.secop_raw import data_root
+    from panel.paths import data_root, local_root
     # the local copy first: it does not depend on the Drive being up
-    for root in (Path(os.environ.get("LOCAL_DATA_ROOT", r"E:\Datos\ColombiaEd-ViolenceImpact-local")), data_root()):
+    for root in (local_root(), data_root()):
         files = sorted((root / TYPED / "SecopContracts").glob("part-*.parquet"))
         if files:
             return pd.concat([pd.read_parquet(f, columns=columns) for f in files], ignore_index=True)

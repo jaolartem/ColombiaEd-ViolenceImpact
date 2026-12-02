@@ -37,7 +37,7 @@ The project takes symmetric sociology as its frame. It assumes no structure that
 
 **Time.** Every dated fact is placed in a government: Uribe I and II, Santos I and II, the latter split into negotiation and implementation of the peace agreement, Duque, and Petro. This gives the long-term comparison from 2002 to 2026.
 
-The model is in `Tables_and_relations.sql` (ten schemas). What each table holds, its coverage and the known problems of the data are in [`docs/data_dictionary.md`](docs/data_dictionary.md); what the validation of each source found, municipality by municipality, is in [`docs/data_quality.md`](docs/data_quality.md). The review of the model and its pending fixes are in [`docs/model_review.md`](docs/model_review.md); every decision taken, with who took it and why, is in [`research/decisions.csv`](research/decisions.csv). The hardware and software the results were produced with, and the checks made when the operating system changed, are in [`docs/computing_environment.md`](docs/computing_environment.md). The current work plan, approved by the researcher, is in [`docs/work_plan.md`](docs/work_plan.md).
+The model is in `Tables_and_relations.sql` (ten schemas). What each table holds, its coverage and the known problems of the data are in [`docs/data_dictionary.md`](docs/data_dictionary.md); what the validation of each source found, municipality by municipality, is in [`docs/data_quality.md`](docs/data_quality.md). The review of the model and its pending fixes are in [`docs/model_review.md`](docs/model_review.md); every decision taken, with who took it and why, is in [`research/decisions.csv`](research/decisions.csv). The hardware and software the results were produced with, and the checks made when the operating system changed, are in [`docs/computing_environment.md`](docs/computing_environment.md).
 
 ## :inbox_tray: Getting the Data
 
@@ -88,6 +88,8 @@ python -m panel.gini             # check of a municipal income Gini from Saber 1
 python -m panel.quality          # validates each source by its own rules; writes docs/data_quality.md
 python -m panel.dictionary       # rewrites docs/data_dictionary.md from the database
 ```
+
+The folders the modules read and write are set in `config.json` (`data_root`, `source_data`, `evidence_root`) or by environment variables; empty means a default inside the repository. [`panel/paths.py`](panel/paths.py) lists them.
 
 Saber 11 microdata come from the ICFES period files (`SB11_<year><semester>`). 2023-2025 are only published on [DataIcfes](https://www.icfes.gov.co/investigaciones/data-icfes/).
 

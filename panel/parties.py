@@ -27,7 +27,7 @@ import pandas as pd
 
 from panel.load_db import connect, load
 from panel.names import check_digit
-from panel.secop_raw import data_root
+from panel.paths import data_root, local_root
 
 MAX_VALUE = 1e13
 ROLES = {                       # role: (document type column, document column, name column)
@@ -279,10 +279,8 @@ def raw_parts(dataset: str) -> list:
     """The parquet parts of a complete raw dataset, wherever it is: the configured DATA_ROOT (the Drive) or
     the local copy downloads go to while the Drive is busy."""
     import json
-    import os
-    from pathlib import Path
     # the local copy first when it is complete: reading from it does not depend on the Drive being up
-    roots = [Path(os.environ.get("LOCAL_DATA_ROOT", r"E:\Datos\ColombiaEd-ViolenceImpact-local")), data_root()]
+    roots = [local_root(), data_root()]
     for root in roots:
         folder = root / "secop_raw" / dataset
         state = folder / "state.json"

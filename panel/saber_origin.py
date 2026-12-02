@@ -2,7 +2,7 @@
 Where each Saber 11 taker comes from: nationality, document type and country of residence, read from the same ICFES
 period files as panel.dataicfes, which did not keep them (decision 104).
 
-    python -m panel.saber_origin [--data "/datos/investigacion/Data/3. Resultados Saber11"]
+    python -m panel.saber_origin [--data "Data/3. Resultados Saber11"]
 
 ESTU_NACIONALIDAD and ESTU_TIPODOCUMENTO show the Venezuelan takers: by nationality, and by the documents
 Colombia gave them (PEP, PPT, foreigner's ID, passport). The files carry no victim status; only SIMAT does.
@@ -18,8 +18,9 @@ import pandas as pd
 
 from panel.dataicfes import files, to_tsv
 from panel.load_db import connect, load
+from panel.paths import source_data
 
-DATA = Path("/datos/investigacion/Data/3. Resultados Saber11")
+DATA = source_data() / "3. Resultados Saber11"
 FIELDS = {"ESTU_CONSECUTIVO": "student_id", "ESTU_NACIONALIDAD": "nationality", "ESTU_TIPODOCUMENTO": "document_type",
           "ESTU_PAIS_RESIDE": "country_of_residence"}
 

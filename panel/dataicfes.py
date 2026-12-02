@@ -1,7 +1,7 @@
 """
 Saber 11 microdata, one row per exam taker, 2000-2022, from the ICFES period files.
 
-    python -m panel.dataicfes [--data "E:/Datos/proyecto/Data/3. Resultados Saber11"]
+    python -m panel.dataicfes [--data "Data/3. Resultados Saber11"]
     python -m panel.dataicfes --refresh 20061,20062     # read some periods' scores and answers again
     python -m panel.dataicfes --derive                  # only the cleaning and the municipal scores
 
@@ -40,8 +40,9 @@ import pandas as pd
 from panel import dane, governments
 from panel.indepaz import key
 from panel.load_db import code_int, connect
+from panel.paths import source_data
 
-DEFAULT_DATA = Path("E:/Datos/proyecto/Data/3. Resultados Saber11")
+DEFAULT_DATA = source_data() / "3. Resultados Saber11"
 ALIASES = {
     "id": ["ESTU_CONSECUTIVO"],
     "periodo": ["PERIODO"],

@@ -19,20 +19,19 @@ step. Run (resumable):  python -m panel.evidence [max_files]
 Named processes only:   python -m panel.evidence processes <constancia> ... [--types C,ADIC] [--reason why]
 """
 import hashlib
-import os
 import re
 import sys
 import time
 from datetime import datetime, timezone
-from pathlib import Path
 
 import pandas as pd
 import requests
 
 from panel.load_db import connect, load
 from panel.parties import raw_parts
+from panel.paths import evidence_root
 
-ROOT = Path(os.environ.get("EVIDENCE_ROOT", r"E:\Datos\ColombiaEd-ViolenceImpact-local\evidence"))
+ROOT = evidence_root()
 LISTINGS = ["74ni-nmpe", "8kpz-m6cc", "ps88-5e3v"]
 MANIFEST = ROOT / "secop" / "SECOPI" / "manifest.csv"
 HEADERS = {"User-Agent": "ColombiaEd-ViolenceImpact research archive (public procurement records)"}

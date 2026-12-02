@@ -1,4 +1,7 @@
 {
+  "data_root": "",
+  "source_data": "",
+  "evidence_root": "",
   "database": {
     "DB_HOST": "localhost",
     "DB_USER": "your_user",

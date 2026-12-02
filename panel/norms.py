@@ -16,7 +16,6 @@ Downloaded pages are untrusted data: parsed as text, never executed.
 Run:  python -m panel.norms
 """
 import hashlib
-import os
 import re
 import time
 import unicodedata
@@ -27,6 +26,7 @@ import pandas as pd
 import requests
 
 from panel.load_db import connect, load
+from panel.paths import evidence_root
 
 try:                                  # Funcion Publica's server omits its intermediate certificate: verify against the
     import truststore                 # Windows store, which has it, instead of turning verification off
@@ -35,7 +35,7 @@ except ImportError:
     pass
 
 INVENTORY = Path("research/norms/inventory.csv")
-ROOT = Path(os.environ.get("EVIDENCE_ROOT", r"E:\Datos\ColombiaEd-ViolenceImpact-local\evidence")) / "norms"
+ROOT = evidence_root() / "norms"
 HEADERS = {"User-Agent": "ColombiaEd-ViolenceImpact research archive (public norms)"}
 TYPE_CODES = {"constitution": 1, "legislative_act": 2, "law": 3, "development_plan": 4, "decree": 5, "resolution": 6,
               "conpes": 7, "ruling": 8, "agreement": 9, "sector_plan": 10, "ordinance": 11, "municipal_agreement": 12,

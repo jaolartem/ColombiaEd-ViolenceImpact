@@ -18,7 +18,6 @@ Connection: DB_HOST, DB_USER, DB_PASS from the environment, else config.json -> 
 again rebuilds the same database.
 """
 import argparse
-import glob
 import os
 import shutil
 import subprocess
@@ -61,8 +60,7 @@ DEPRIVATIONS = {   # census.py column (Spanish, normalised) -> model column
 # ---------------------------------------------------------------------------------------- plumbing
 
 def mysql_client(explicit: str = None) -> str:
-    candidates = [explicit, shutil.which("mysql"), shutil.which("mariadb")]
-    candidates += sorted(glob.glob("F:/laragon/bin/mysql/*/bin/mysql.exe")) + sorted(glob.glob("C:/laragon/bin/mysql/*/bin/mysql.exe"))
+    candidates = [explicit, os.environ.get("MYSQL_BIN"), shutil.which("mysql"), shutil.which("mariadb")]
     for c in candidates:
         if c and Path(c).exists():
             return c

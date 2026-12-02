@@ -39,6 +39,7 @@ import pandas as pd
 from panel.load_db import connect
 from panel.norm_coding import plain, sample_size  # noqa: F401  (sample_size: validation sets, decision 72)
 from panel.parties import check_digit
+from panel.paths import evidence_root
 
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "research" / "contracts"
@@ -46,9 +47,7 @@ CODEBOOK = OUT / "codebook.md"
 LEDGER = OUT / "loaded.csv"
 REJECTED = OUT / "rejected.csv"
 TEXT_ROOT = Path(os.environ.get("CONTRACT_TEXT_ROOT", REPO / "cache" / "contract_texts"))
-EVIDENCE_ROOTS = [Path(p) for p in (os.environ.get("EVIDENCE_ROOT"), "/datos/investigacion/evidence",
-                                    "/mnt/windows-datos/Datos/ColombiaEd-ViolenceImpact-local/evidence",
-                                    r"E:\Datos\ColombiaEd-ViolenceImpact-local\evidence") if p]
+EVIDENCE_ROOTS = [evidence_root()]
 UNITS = {"COP", "percent", "days", "business_days", "months", "years", "km", "rations", "students", "units", "SMLMV"}
 MIN_QUOTE, MAX_QUOTE = 15, 600
 DEFAULT_TYPES = ("C", "ADIC")                       # the contract and its additions; prior studies and terms on request

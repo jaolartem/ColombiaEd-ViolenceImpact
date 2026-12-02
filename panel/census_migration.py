@@ -2,7 +2,7 @@
 Who arrived, and where they live: the 2018 census microdata (DANE CNPV 2018, catalog 643), person by person,
 counted per municipality, area, locality, urban sector and age group (decision 104).
 
-    python -m panel.census_migration [--data /datos/investigacion/Data/Censo2018_microdatos]
+    python -m panel.census_migration [--data Data/Censo2018_microdatos]
 
 Each department's zip holds a CSV zip with the persons (CNPV2018_5PER_A2_<dd>.CSV) and the geographic frame
 (CNPV2018_MGN_A2_<dd>.CSV). They join on COD_ENCUESTAS and U_VIVIENDA, which places each dwelling in its urban
@@ -28,8 +28,9 @@ from pathlib import Path
 import pandas as pd
 
 from panel.load_db import connect, load
+from panel.paths import source_data
 
-DATA = Path("/datos/investigacion/Data/Censo2018_microdatos")
+DATA = source_data() / "Censo2018_microdatos"
 PERSON_COLS = ["U_DPTO", "U_MPIO", "UA_CLASE", "COD_ENCUESTAS", "U_VIVIENDA", "P_EDADR",
                "PA_LUG_NAC", "PA_VIVIA_5ANOS", "PA_VIVIA_1ANO", "PA_ASISTENCIA"]
 FRAME_COLS = ["COD_ENCUESTAS", "U_VIVIENDA", "UA1_LOCALIDAD", "U_SECT_URB"]
