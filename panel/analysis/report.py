@@ -731,6 +731,28 @@ for y in ['saber_global', 'dropout', 'net_enrolment_upper']:
     rows.append({'outcome': y, 'estimate': b, 'se': se, 'n': n, 'signal': abs(b) > 1.96 * se if se == se else False})
 print('Inside each municipality, 2018-2022: each outcome against enrolment per child aged 5-16 (standardised within municipalities)')
 pd.DataFrame(rows).style.format(precision=3).hide(axis='index')"""),
+    ("md", """### The arrivals the RUV does record
+
+The RUV's open data records about one arrival for every ten to thirty people it records as expelled. Even incomplete, it could rank the municipalities that receive, if what is missing were missing evenly everywhere. Two checks come first:
+- **the trend of the record:** arrivals and expulsions per year, nationally;
+- **against the enrolment:** do the municipalities with more recorded arrivals of young people, 2018–2022, also have more enrolment beyond their school-age population?
+
+If the record does not follow the enrolment, its arrivals more likely mark **where people declare** (the Victims Unit's offices, the cities with attention points) than where they live. The ranking is then a ranking of declaration, not of reception."""),
+    ("code", """dr = q("SELECT municipality_id, year, life_stage, expelled, arrived FROM Structural_violence.DisplacementRegistry WHERE municipality_id > 0 AND year BETWEEN 2000 AND 2025")
+yr = dr.groupby('year')[['expelled', 'arrived']].sum(); yr['arrived per expelled'] = yr['arrived'] / yr['expelled']
+fig, ax = plt.subplots(figsize=(10, 3)); shade(ax)
+ax.plot(yr.index, yr['expelled'], marker='o', ms=3, label='expelled'); ax.plot(yr.index, yr['arrived'], marker='s', ms=3, label='arrived')
+ax.set_yscale('log'); ax.set_title('RUV open data: people expelled and people arrived per year, national (log scale)', fontsize=9); ax.legend(fontsize=7); plt.show()
+young = dr[dr['life_stage'].isin(['entre 12 y 17', 'entre 18 y 28'])]
+pp = q('SELECT municipality_id, AVG(population) population FROM RelationsAndConclusions.PeerGroups WHERE year BETWEEN 2018 AND 2022 GROUP BY 1').set_index('municipality_id')
+rec = young[young['year'].between(2018, 2022)].groupby('municipality_id')[['arrived', 'expelled']].sum().join(pp)
+rec['arrived_per_100k'] = rec['arrived'] / rec['population'] * 1e5
+rec = rec.join(ex[['municipality', 'department', 'category', 'excess_growth']])
+ok = rec.dropna(subset=['arrived_per_100k', 'excess_growth'])
+print(f"Spearman, young arrivals per 100,000 (2018-2022) against excess enrolment growth: {ok['arrived_per_100k'].corr(ok['excess_growth'], method='spearman'):+.2f} ({len(ok)} municipalities)")
+print('Young people (12-28) recorded as arriving, 2018-2022, the 20 municipalities with most:')
+rec.sort_values('arrived', ascending=False).head(20)[['municipality', 'department', 'category', 'arrived', 'expelled', 'arrived_per_100k', 'excess_growth']] \\
+    .style.format({'arrived': '{:,.0f}', 'expelled': '{:,.0f}', 'arrived_per_100k': '{:,.0f}', 'excess_growth': '{:+.1%}'}).hide(axis='index')"""),
     ("md", """## 20. Spatial clustering
 
 **Moran's I** measures how far each sub-index clusters in space, year by year, one panel per sub-index. **LISA clusters** mark the local hot and cold spots of the latest year."""),
