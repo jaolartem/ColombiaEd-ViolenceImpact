@@ -483,6 +483,22 @@ CREATE TABLE `Education_Outcomes`.`StudentOrigin` (          -- nationality and 
     `nationality`          VARCHAR(40) NULL,                     -- ESTU_NACIONALIDAD
     `document_type`        VARCHAR(40) NULL,                     -- ESTU_TIPODOCUMENTO: TI, CC, CE, PEP, PPT, PC ...
     `country_of_residence` VARCHAR(40) NULL                      -- ESTU_PAIS_RESIDE
+);
+
+CREATE TABLE `Education_Outcomes`.`SchoolSiteSurroundings` (  -- each school site and who arrived around it (decision 107)
+    `site_code`               BIGINT      NOT NULL PRIMARY KEY,   -- DANE code of the site (MEN x5ay-984n, 2019)
+    `school_id`               BIGINT      NULL,                   -- DANE code of its establishment
+    `municipality_id`         INT         NULL,
+    `zone`                    ENUM('urban', 'rural') NULL,
+    `sector`                  ENUM('official', 'private') NULL,
+    `lon`                     DOUBLE      NULL,                   -- rounded to two decimals at the source (about 1.1 km)
+    `lat`                     DOUBLE      NULL,
+    `enrolment_2019`          INT         NULL,
+    `nearest_urban_sector`    VARCHAR(6)  NULL,                   -- census urban sector whose centroid is nearest
+    `ring_sectors`            INT         NULL,                   -- urban sectors of the municipality within 1.5 km
+    `ring_persons_5_19`       DOUBLE      NULL,                   -- census 2018, people aged 5-19 in those sectors
+    `ring_moved_municipality` DOUBLE      NULL,                   -- of them, in another municipality five years before
+    `ring_moved_abroad`       DOUBLE      NULL                    -- of them, abroad five years before
 ); sites are not entities
     `taker_type`      VARCHAR(40) NULL,                  -- ESTU_ESTUDIANTE: a school's student or not (2009 on)
     `residence_municipality_id` INT NULL,                -- where the taker lives (2005 on)

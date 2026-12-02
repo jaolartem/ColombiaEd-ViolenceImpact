@@ -843,6 +843,56 @@ mv = w.groupby('municipality_id').agg(takers=('venezuelan', 'size'), venezuelan=
 mv['share'] = mv['venezuelan'] / mv['takers']
 mv.join(ex[['municipality', 'department']]).query('takers >= 500').sort_values('share', ascending=False).head(15) \\
     .style.format({'takers': '{:,.0f}', 'venezuelan': '{:,.0f}', 'share': '{:.1%}'}).hide(axis='index')"""),
+    ("md", """### Schools in receiving neighbourhoods
+
+Each school site has a location in the Ministry of Education's directory (2019; decision 107). The open coordinates are rounded to about 1.1 km, too coarse to place a school inside its own urban sector, whose median area is 0.15 km². So what is measured is the school's **surroundings**: the census urban sectors of its municipality within 1.5 km of the site, and the share of the children aged 5–19 living there who arrived between 2013 and 2018, from another municipality or from abroad. A school with several urban sites takes the mean of its sites, weighted by their enrolment.
+
+Inside each municipality with six or more urban schools, the schools are split into thirds by how many arrivals surround them. Three questions:
+- **check:** do the schools surrounded by arrivals from abroad have more Venezuelan takers?
+- **level:** do the schools surrounded by more arrivals score lower, compared with the other schools of their municipality?
+- **change:** did they fall behind between 2017–18 and 2021–22, when the Venezuelan arrival peaked?"""),
+    ("code", """ss = q('SELECT * FROM Education_Outcomes.SchoolSiteSurroundings')
+uu = ss[(ss['zone'] == 'urban') & ss['ring_persons_5_19'].gt(0)].copy()
+uu['wt'] = uu['enrolment_2019'].fillna(0).clip(lower=1)
+agg = uu.groupby('school_id').apply(lambda g: pd.Series({
+    'municipality_id': g['municipality_id'].iloc[0], 'sector': g['sector'].iloc[0],
+    'ring_municipality': np.average(g['ring_moved_municipality'] / g['ring_persons_5_19'], weights=g['wt']),
+    'ring_abroad': np.average(g['ring_moved_abroad'] / g['ring_persons_5_19'], weights=g['wt'])}))
+scs = q('SELECT school_id, period DIV 10 year, smoothed, takers FROM RelationsAndConclusions.SchoolScores WHERE period % 10 <> 1')
+lvl = scs[scs['year'].between(2019, 2022)].groupby('school_id')['smoothed'].mean().rename('saber_2019_22')
+bef = scs[scs['year'].between(2017, 2018)].groupby('school_id')['smoothed'].mean().rename('saber_2017_18')
+aft = scs[scs['year'].between(2021, 2022)].groupby('school_id')['smoothed'].mean().rename('saber_2021_22')
+ven = w.dropna(subset=['school_id']).groupby('school_id')['venezuelan'].mean().rename('venezuelan_share')
+sk = agg.join([lvl, bef, aft, ven]).dropna(subset=['saber_2019_22'])
+sk['change'] = sk['saber_2021_22'] - sk['saber_2017_18']
+sk['n_mun'] = sk.groupby('municipality_id')['ring_abroad'].transform('size')
+sk = sk[sk['n_mun'] >= 6]
+print(f"Urban schools with surroundings and a Saber score: {len(sk):,} in {sk['municipality_id'].nunique()} municipalities")
+def demean(c):
+    return sk[c] - sk.groupby('municipality_id')[c].transform('mean')
+print(f"Check, inside each municipality: Spearman of arrivals from abroad around the school with its share of Venezuelan takers: "
+      f"{demean('ring_abroad').corr(demean('venezuelan_share'), method='spearman'):+.2f}")
+rows = []
+for col, lab in [('ring_municipality', 'from another municipality'), ('ring_abroad', 'from abroad')]:
+    sk['third'] = sk.groupby('municipality_id')[col].transform(lambda x: pd.qcut(x.rank(method='first'), 3, labels=False)).map({0: 'fewest', 1: 'middle', 2: 'most'})
+    for sec_, g0 in [('all', sk), ('official', sk[sk['sector'] == 'official']), ('private', sk[sk['sector'] == 'private'])]:
+        for th, g in g0.groupby('third'):
+            rows.append({'arrivals around': lab, 'schools': sec_, 'third in its municipality': th, 'n': len(g),
+                         'arrivals share': g[col].mean(), 'Saber 2019-22': g['saber_2019_22'].mean(), 'change 2017-18 to 2021-22': g['change'].mean(), 'Venezuelan takers': g['venezuelan_share'].mean()})
+tt = pd.DataFrame(rows)
+display(tt.style.format({'arrivals share': '{:.1%}', 'Saber 2019-22': '{:+.3f}', 'change 2017-18 to 2021-22': '{:+.3f}', 'Venezuelan takers': '{:.2%}'}).hide(axis='index'))
+import statsmodels.api as sm
+d = sk.dropna(subset=['ring_municipality', 'ring_abroad']).copy()
+d['official'] = (d['sector'] == 'official').astype(float)
+rows = []
+for y in ['saber_2019_22', 'change']:
+    dd = d.dropna(subset=[y]).copy()
+    X = pd.DataFrame({c: dd[c] - dd.groupby('municipality_id')[c].transform('mean') for c in ['ring_municipality', 'ring_abroad', 'official']})
+    yy = dd[y] - dd.groupby('municipality_id')[y].transform('mean')
+    fit = sm.OLS(yy, X).fit(cov_type='cluster', cov_kwds={'groups': dd['municipality_id']})
+    rows += [{'outcome': y, 'regressor': k, 'coef': fit.params[k] * (0.1 if k != 'official' else 1), 'se': fit.bse[k] * (0.1 if k != 'official' else 1), 'n': int(fit.nobs)} for k in X.columns]
+print('Inside each municipality (municipality fixed effects, errors clustered by municipality); arrivals per 10 more points of share:')
+pd.DataFrame(rows)[['outcome', 'regressor', 'coef', 'se', 'n']].style.format(precision=3).hide(axis='index')"""),
     ("md", """## 20. Spatial clustering
 
 **Moran's I** measures how far each sub-index clusters in space, year by year, one panel per sub-index. **LISA clusters** mark the local hot and cold spots of the latest year."""),
