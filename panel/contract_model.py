@@ -640,8 +640,12 @@ def quotes_from(findings: list, ids: dict, heads: dict = None) -> list:
     are not lines of these pages is dropped, one running across pages is cut at its first page."""
     out = []
     for f in findings:
+        if not isinstance(f, dict):                  # a small model may write a finding as bare text: not a finding
+            continue
         cites = []
         for c in f.get("citations") or []:
+            if not isinstance(c, dict):
+                continue
             a, b = c.get("from"), c.get("to")
             if a not in ids:
                 continue
@@ -1086,6 +1090,9 @@ def needs_more(reader, ids: dict, got: dict) -> str:
     ans = salvage(got["content"])
     if ans.get("truncated"):
         return "not whole"
+    if any(not isinstance(f, dict) for f in ans.get("findings") or []) or \
+            any(not isinstance(x, dict) for x in ans.get("pages") or []):
+        return "malformed"
     if ans.get("difficult"):
         return "difficult"
     pages = ans.get("pages") or []
