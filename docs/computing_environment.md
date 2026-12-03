@@ -26,6 +26,25 @@ is excluded at boot, so no process can use it. The database was checked table by
 | Graphics stack | Mesa 26.0.8 (RADV, Vulkan 1.4) |
 | Local language models | llama.cpp with its Vulkan backend, from Ubuntu's archive; models chosen by the researcher (decisions 70-72) |
 
+**Local models**, each checked against the SHA-256 Hugging Face publishes. Speed is from
+`llama-bench` (llama.cpp 8681) on 2026-12-02, in tokens per second (512 read, 128 written):
+
+| Model | File | Where it runs | Reads | Writes |
+|---|---|---|---|---|
+| Qwen3.6-35B-A3B, Q4_K_M | `ggml-org/Qwen3.6-35B-A3B-GGUF`, 20.5 GB | the experts of 34 of its 40 layers in system memory, the rest on the card, 8 threads | 184 | 24.2 |
+| Qwen3.5-9B, Q4_K_M | `unsloth/Qwen3.5-9B-GGUF`, 5.7 GB | all on the card | 351 | 41.0 |
+| Qwen3.5-4B, Q8_0 | `ggml-org/Qwen3.5-4B-GGUF`, 4.5 GB | all on the card | 705 | 46.7 |
+
+For the 35B, 32 layers in system memory overflow the card (reads 43) and 16 threads compete for the 8 cores
+(writes 8.5). The contracts are read with the 35B (`panel/contract_model.py`).
+
+Measured on the validation contracts (2026-12-02): the 35B reading page by page, thinking in the union and the deep
+reads, took 146 s a page; the light flow (no thinking, re-reads chosen by the code's marks, compact answers) took 60 s
+a page and found 44 of the 65 findings of Claude's reading where the full flow found 47, so the queue is read with the
+light flow. Reading in large blocks found 11 of 40 where the page flow found 30, and was dropped. The 9B transcribes
+the poorly scanned pages with its image encoder on the card (17 s an image, against 125 s on the processor), which
+leaves 21 of its 33 layers on the card: about 157 s a page in all.
+
 `lower_case_table_names = 1` matters: the code writes schema and table names with capitals
 (`Education_Outcomes`, `Research_Design`), and without the option MariaDB on Linux does not find them.
 

@@ -84,6 +84,31 @@ Also return `importance`, 0 to 3: 0 routine, 1 ordinary, 2 worth a second look, 
 `importance_reason`, one sentence. Rank by what the documents show (an anomaly, unusual terms, a control
 that is missing or held by the contractor's own side, very large or very short terms), not by the value alone.
 
+## How the local model reads (decision 102)
+
+The local model gets this codebook and reads a contract in steps (`panel/contract_model.py`, `read_by_page`; the
+added instructions are `FLOW_NOTE`, `REPAIR_NOTE`, `UNION_NOTE` and `DEEP_NOTE` there):
+
+1. Pages are set aside by kind without the model (`panel/contract_pages.py`): blank pages, copies of identity
+   documents, the RUT, chamber of commerce and background certificates, and lists of beneficiaries.
+2. A page that nearly repeats a page read before (a template) takes that page's findings when every quote of theirs
+   is in it word for word; otherwise it is read.
+3. The rest is read in windows of two or three pages: findings, plus a row per page (kind, summary, importance,
+   flag, whether it needs reading with others).
+4. Findings the checker rejects go back once with the reason.
+5. The union of the contract reads the page rows and the findings, not the text: the essential logic, the same fact
+   on several pages, contradictions between pages, the contract's importance, and up to five deep reads of pages
+   together, each with its reason and question, read in full.
+6. Scanned pages whose OCR is poor are first transcribed by the model looking at the page image; the transcription
+   becomes a new text of the document, and quotes are checked against it.
+
+Reading is built in layers, cheap to dear: code, then the smaller models, then the larger ones. Each layer's output is
+checked against the cheaper one's (`panel/contract_audit.py`). The code marks what a page holds (supervision, sanctions,
+delegation, guarantees, cession, modifications, advances, liquidation, funding), another entity's template text, figures
+one or two digits apart and a name spelt two ways. The audit lists where a reading lacks what the code marked, the
+essentials missing, the value against SECOP, and the contracts that stand out among those of their service. A human
+(or Claude, coder 2) reviews that list, not the contracts: an outlier is either a contract to read closely or an error.
+
 ## Output
 
 ```json

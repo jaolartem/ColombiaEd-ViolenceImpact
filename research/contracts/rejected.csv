@@ -1,3 +1,6 @@
 file,contract_key,finding,kind,reason
 cesar_pae_13-1-104922.json,SECOPI:13-1-104922,19,amount_test,kind 'amount_test' outside the catalogue
 cesar_pae_13-1-104922.json,SECOPI:13-1-104922,20,value,amount 33327873360 not written in its quotes
+SECOPI_15-4-4467397.qwen3.6-35b-a3b.json,SECOPI:15-4-4467397,17,legal_basis,"not literal in document 17452216: 'Para el presente Contrato, aplicarán las cláusulas del BID, '"
+SECOPI_15-4-4467397.qwen3.6-35b-a3b.json,SECOPI:15-4-4467397,21,sanction,not literal in document 17452216: 'Si el Contratante ha demorado los pagos más de quince (15) d'
+SECOPI_15-4-4467397.qwen3.6-35b-a3b.json,SECOPI:15-4-4467397,22,sanction,not literal in document 17452216: 'Toda controversia entre las Partes relativa a cuestiones que'

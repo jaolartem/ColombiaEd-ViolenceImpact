@@ -143,6 +143,26 @@ def extract(cur, constancia: str, document_id: str, doc_type: str) -> int:
     return cur.fetchone()[0]
 
 
+def register_text(cur, constancia: str, document_id: str, doc_type: str, text: str, extractor: str) -> int:
+    """Another text of a document already extracted (pages a vision model transcribed in place of a poor OCR),
+    written beside the first and listed in ContractTexts; returns its id. The earlier text stays, and with it the
+    offsets of every citation made into it."""
+    text = unicodedata.normalize("NFC", text)
+    digest = sha256(text.encode("utf-8")).hexdigest()
+    rel = Path("SECOPI") / constancia / f"{document_id}.{digest[:12]}.txt"
+    (TEXT_ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
+    (TEXT_ROOT / rel).write_text(text, encoding="utf-8")
+    pages = max(text.count("\f") + (0 if text.endswith("\f") else 1), 1)
+    letters = sum(ch.isalnum() for ch in text)
+    cur.execute("INSERT IGNORE INTO Territorial_Context.ContractTexts (system, document_id, doc_type, extractor, text_path, "
+                "pages, chars, text_sha256, has_text, extracted_at) VALUES ('SECOPI', %s, %s, %s, %s, %s, %s, %s, %s, %s)",
+                (document_id, doc_type, extractor[:60], rel.as_posix(), pages, len(text), digest,
+                 int(letters >= 40 * pages), datetime.now().replace(microsecond=0)))
+    cur.execute("SELECT id FROM Territorial_Context.ContractTexts WHERE system = 'SECOPI' AND document_id = %s "
+                "AND text_sha256 = %s", (document_id, digest))
+    return cur.fetchone()[0]
+
+
 def text_of(cur, text_id: int) -> str:
     cur.execute("SELECT text_path FROM Territorial_Context.ContractTexts WHERE id = %s", (text_id,))
     return (TEXT_ROOT / cur.fetchone()[0]).read_text(encoding="utf-8")
@@ -245,8 +265,20 @@ def locate(text: str, quote: str, page: int = None):
     return next((h for h in hits if h[2] == page), hits[0])
 
 
+OCR_DIGITS = str.maketrans("OolI", "0011")
+
+
+def ocr_figures(text: str) -> str:
+    """The text with the letters OCR mistakes for digits (O, o, l, I) read as digits inside a run that holds a
+    digit: '$1.25O.OOO' reads 1.250.000. Words without digits are left alone."""
+    return re.sub(r"[\dOolI][\dOolI.,]*[\dOolI]", lambda m: m.group(0).translate(OCR_DIGITS)
+                  if re.search(r"\d", m.group(0)) else m.group(0), text)
+
+
 def numbers(quotes) -> list:
-    """The figures written in the quotes, as digit strings without their thousands and decimal separators."""
+    """The figures written in the quotes, as digit strings without their thousands and decimal separators; a figure
+    the OCR wrote with a letter for a digit counts too (ocr_figures)."""
+    quotes = list(quotes) + [ocr_figures(q) for q in quotes]
     return [re.sub(r"[.,\s]", "", n) for q in quotes for n in re.findall(r"\d(?:[\d.,]|\s(?=\d{3}\b))*", q)]
 
 
