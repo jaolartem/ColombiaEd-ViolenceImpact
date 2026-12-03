@@ -118,16 +118,16 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 | `UpperSecondaryEnrolment` | 26,696 | MEN: grade 11 and adult cycle 26 enrolment and approval per municipality, year and sector, 2019-2024 (copied years not loaded). |
 | `ExamPeriods` | 45 | Saber 11 periods, calendar, scale (the exam changed in 2014-2) and government in office. |
 | `MunicipalScores` | 25,717 | Saber 11 per municipality of the school, period and sex, 2010-2022 (ICFES API). A check only: MunicipalScoresMicro, from the microdata, is the canonical table. |
-| `Schools` | 26,553 | Establishments (decision 38): DANE code, latest name and municipality. Those of the MEN directory 2015-2025 and those seen only in the Saber 11 microdata; sector as Saber 11 reports it. |
+| `Schools` | 26,669 | Establishments (decision 38): DANE code, latest name and municipality. Those of the MEN directory 2015-2025 and those seen only in the Saber 11 microdata; sector as Saber 11 reports it. |
 | `SchoolYears` | 205,502 | MEN directory, one row per establishment and year, 2015-2025: certified entity that runs it, sector, calendar, character, enrolment and number of sites. 2023 rebuilt from a truncated source (decision 39). |
 | `SchoolCalendars` | 3 | MEN calendar codes: A, B, other. |
 | `SchoolCharacters` | 4 | MEN character of upper secondary: academic, technical, both, does not apply. |
 | `SchoolAttributeKinds` | 17 | What establishments declared in the MEN snapshot of 2016: zone, type, levels, grades, shifts, specialties, models, languages, ethnic groups, disabilities, boarding, stratum, provider, building owner, indigenous reserve, contracted enrolment. |
 | `SchoolAttributeValues` | 536 | Each value of each kind, written as the source writes it. |
 | `SchoolAttributes` | 585,167 | One declared value of one establishment in one year (fourth normal form: lists split into rows). |
-| `MunicipalScoresMicro` | 28,232 | Saber 11 per municipality and period from the microdata, 2000-2022: students, mean and z-score of mathematics and of the global score: ICFES's own since 2014-2, the simple mean of the five tests before. |
-| `Students` | 11,817,681 | Each exam taker, 2000-1 to 2022-2 (ICFES period files), with the area (urban or rural) and DANE code of the site of their school as the file records them (2005-2, 2009-2 and 2010 on; 5,840 establishments have exam takers from sites in both areas). |
-| `StudentScores` | 11,817,681 | Each exam taker's scores; before 2014-2 sciences and social are means of the old areas. global_mean, the simple mean of the five tests, exists for every period. |
+| `MunicipalScoresMicro` | 42,360 | Saber 11 per municipality and period from the microdata, 1996-2025: students, mean and z-score of mathematics and of the global score: ICFES's own since 2014-2, the simple mean of the five tests before. |
+| `Students` | 15,833,739 | Each school student who sat the exam, 1996-1 to 2025-2 (DataIcfes period files of 2026-12-03, one file per period, research/saber11_sources.csv; INDIVIDUAL takers left out, decision 108), with the area (urban or rural) and DANE code of the site of their school as the file records them (2005-2, 2009-2 and 2010 on; 5,840 establishments have exam takers from sites in both areas). |
+| `StudentScores` | 15,833,739 | Each exam taker's scores; before 2014-2 sciences and social are means of the old areas. global_mean, the simple mean of the five tests, exists for every period. |
 | `EnrolmentAndDropout` | 15,704 | MEN: net enrolment, dropout, approval, repetition per municipality, 2011-2024. |
 | `SaberProByMunicipality` | 12,804 | Saber Pro 2018-2022 by the municipality of the school the student finished: the other side of the door. |
 | `HigherEdEnrolment` | 9,481 | MEN higher-education enrolment by municipality where the programme is offered, 2015-2021. |
@@ -138,8 +138,8 @@ Generated from the loaded database by `python -m panel.dictionary`. The model an
 
 | Table | Rows | What it is |
 |---|---:|---|
-| `StudentHousehold` | 11,817,681 | What each exam taker reports about home; each period asked different questions, so blanks mean not asked. |
-| `StudentPractices` | 4,440,331 | Books at home, daily reading, internet use (asked since the 2010s). |
+| `StudentHousehold` | 15,833,739 | What each exam taker reports about home; each period asked different questions, so blanks mean not asked. |
+| `StudentPractices` | 6,250,850 | Books at home, daily reading, internet use (asked since the 2010s). |
 | `MunicipalStudentContext` | 12,633 | What a municipality's exam takers report, 2010-2022 (ICFES API): internet, computer, car, washing machine, stratum 1-2, mother's education. |
 
 ## Territorial_Context

@@ -13,6 +13,8 @@ decisions 70-72 and 96, while Claude reads the critical contracts and reviews a 
     python -m panel.contract_model score <key> [...] [--model <name>]
                                                                  a model's readings against Claude's, without loading
     python -m panel.contract_model status                        contracts read, findings loaded, rejected share, speed
+    python -m panel.contract_model fast-trial <key> [...]        the fast pass (4B, checked, up to the 35B) on contracts Claude read
+    python -m panel.contract_model fast                          the whole queue with the fast pass, in blocks
     python -m panel.contract_model auto                          test the flow on the contracts Claude read, choose, read them all
     python -m panel.contract_model transcribe <key> [...] --model <name>   poor OCR pages transcribed by vision
 
@@ -68,6 +70,9 @@ MODELS_DIR = Path("/datos/modelos")
 MODELS = {   # name -> file and llama-server arguments for the RX 5600 XT (6 GB VRAM) and 32 GB of RAM
     "qwen3.5-4b": {"file": "ggml-org__Qwen3.5-4B-GGUF/Qwen3.5-4B-Q8_0.gguf", "ctx": 32768,
                    "args": ["-ngl", "99"]},
+    # models only from established companies with a name and a reputation to lose (user, 2026-12-03): the makers
+    # (Qwen, ggml-org) or a traceable one such as Unsloth (Unsloth AI, San Francisco, Y Combinator S24); never a
+    # build of unknown origin, never converted here. Where the maker publishes the file, the maker's is used (27B).
     "qwen3.5-9b": {"file": "unsloth__Qwen3.5-9B-GGUF/Qwen3.5-9B-Q4_K_M.gguf", "ctx": 32768,
                    "args": ["-fitt", "384"]},          # llama.cpp fits the layers to the free VRAM, the rest on the CPU
     # the page images: the 9B reads documents nearly as well as the 35B (OCRBench 89.2 against 90.0, CC-OCR 79.3
@@ -77,6 +82,15 @@ MODELS = {   # name -> file and llama-server arguments for the RX 5600 XT (6 GB 
                           # model leaves room for it (-fitt) and runs partly on the CPU instead
                           "mmproj": "unsloth__Qwen3.5-9B-GGUF/mmproj-F16.gguf", "mmproj_gpu": True,
                           "args": ["-fitt", "1536", "-t", "8"]},
+    "qwen3.5-4b-vision": {"file": "ggml-org__Qwen3.5-4B-GGUF/Qwen3.5-4B-Q8_0.gguf", "ctx": 16384,
+                          "mmproj": "ggml-org__Qwen3.5-4B-GGUF/mmproj-Qwen3.5-4B-BF16.gguf",
+                          "args": ["-ngl", "99", "-t", "8"]},
+    # the fast pass (user, 2026-12-03): the official 4B, whole on the card (reads 705 tokens/s, writes 47, against the
+    # 35B's 184 and 24), reads every window first; the code checks its answers, and only the windows that need it go
+    # up to the 35B (`escalate`), which also joins the contract and makes the targeted re-reads. One model on the card
+    # at a time: the 4B over the whole queue, then the 35B over what was marked (fast_queue).
+    "qwen3.5-4b-fast": {"file": "ggml-org__Qwen3.5-4B-GGUF/Qwen3.5-4B-Q8_0.gguf", "ctx": 32768,
+                        "by_page": True, "light": True, "escalate": "qwen3.6-35b-a3b-light", "args": ["-ngl", "99"]},
     "qwen3.6-35b-a3b": {"file": "ggml-org__Qwen3.6-35B-A3B-GGUF/Qwen3.6-35B-A3B-Q4_K_M.gguf", "ctx": 32768,
                         # llama-bench on 2026-12-02: the experts of 34 of the 40 layers in RAM and 8 threads write 24 tokens/s
                         # and read 184; 32 in RAM overflows the card (reads 43), 16 threads fight for the cores (writes 8.5)
@@ -103,8 +117,8 @@ MODELS = {   # name -> file and llama-server arguments for the RX 5600 XT (6 GB 
                                    "mmproj": "ggml-org__Qwen3.6-35B-A3B-GGUF/mmproj-Qwen3.6-35B-A3B-BF16.gguf",
                                    "args": ["-ngl", "99", "-ncmoe", "35", "-t", "8"]},
     # the dense 27B does not fit the card: llama.cpp fits what it can and leaves the rest on the CPU
-    "qwen3.6-27b-flow": {"file": "unsloth__Qwen3.6-27B-GGUF/Qwen3.6-27B-Q4_K_M.gguf", "ctx": 49152,
-                         "think": True, "by_page": True, "mmproj": "unsloth__Qwen3.6-27B-GGUF/mmproj-F16.gguf",
+    "qwen3.6-27b-flow": {"file": "ggml-org__Qwen3.6-27B-GGUF/Qwen3.6-27B-Q4_K_M.gguf", "ctx": 49152,
+                         "think": True, "by_page": True, "mmproj": "ggml-org__Qwen3.6-27B-GGUF/mmproj-Qwen3.6-27B-BF16.gguf",
                          "args": ["-fitt", "384", "-t", "8"]},
 }
 SERVER_EXTRA = os.environ.get("CONTRACT_SERVER_EXTRA", "").split()   # measured options (slots, speculation) for every model
@@ -119,6 +133,7 @@ GO = WORK / "go"  # present: auto goes on to the whole queue
 SLOW_ON = 1                   # the 27B, about seven times slower, is tried on the shortest only
 DEFAULT_MODEL = os.environ.get("CONTRACT_MODEL", "qwen3.5-9b")
 VISION_MODEL = os.environ.get("CONTRACT_VISION_MODEL", "qwen3.5-9b-vision")
+VISION_TOP = "qwen3.6-27b-flow"   # the last local rung for a page the others could not read; above it, Claude
 HAND_READ = ["SECOPI:24-12-14228505", "SECOPI:13-1-104922", "SECOPI:13-1-89011", "SECOPI:12-4-906707"]
 
 
@@ -191,7 +206,7 @@ def stop():
                 time.sleep(1)
         except ProcessLookupError:
             pass
-        PIDFILE.unlink()
+        PIDFILE.unlink(missing_ok=True)                # another stop may have removed it meanwhile
         log(f"llama-server stopped (pid {pid})")
 
 
@@ -371,7 +386,40 @@ def header(key: str, record: dict, part: int, total: int) -> str:
     return "\n".join(h)
 
 
-def ask(system: str, user: str, sch: dict = None, think: bool = False, images=(), temperature=None) -> dict:
+def looping(text: str) -> bool:
+    """A model writing the same thing over: two or fewer distinct lines among the last twenty, or the text ending in
+    400 characters that repeat one unit of 2 to 100."""
+    lines = [x.strip() for x in text.splitlines() if x.strip()]
+    if len(lines) >= 20 and len(set(lines[-20:])) <= 2:
+        return True
+    tail = text.rstrip()[-400:]
+    return len(tail) == 400 and any(tail == (tail[-p:] * (400 // p + 1))[-400:] for p in range(2, 101))
+
+
+def streamed(body: dict, guard) -> tuple:
+    """The answer read as it is written; when guard says the model is looping the connection is closed, which stops
+    the server's slot, and the finish reason is 'loop'."""
+    req = urllib.request.Request(URL + "/v1/chat/completions", data=json.dumps(dict(body, stream=True)).encode(),
+                                 headers={"Content-Type": "application/json"})
+    text, finish, timings, n = "", None, {}, 0
+    with urllib.request.urlopen(req, timeout=3600) as r:
+        for raw in r:
+            line = raw.decode("utf-8", "replace").strip()
+            if not line.startswith("data:") or line[5:].strip() == "[DONE]":
+                continue
+            ev = json.loads(line[5:])
+            timings = ev.get("timings") or timings
+            ch = (ev.get("choices") or [{}])[0]
+            text += (ch.get("delta") or {}).get("content") or ""
+            finish = ch.get("finish_reason") or finish
+            n += 1
+            if n % 20 == 0 and guard(text):
+                return text, "loop", timings
+    return text, finish, timings
+
+
+def ask(system: str, user: str, sch: dict = None, think: bool = False, images=(), temperature=None,
+        max_tokens=None, guard=None) -> dict:
     # Qwen's settings: thinking 0.6 / 0.95, answering straight 0.7 / 0.8; kept lower here, as the answer is coding
     content = user if not images else [{"type": "text", "text": user}] + [
         {"type": "image_url", "image_url": {"url": "data:image/png;base64," + base64.b64encode(Path(i).read_bytes()).decode()}}
@@ -380,15 +428,19 @@ def ask(system: str, user: str, sch: dict = None, think: bool = False, images=()
             "chat_template_kwargs": {"enable_thinking": think},
             "temperature": temperature if temperature is not None else (0.6 if think else 0.2),
             "top_p": 0.95 if think else 0.8, "top_k": 20,
-            "max_tokens": MAX_OUT + (THINK_BUDGET if think else 0), "cache_prompt": True}
+            "max_tokens": max_tokens or MAX_OUT + (THINK_BUDGET if think else 0), "cache_prompt": True}
     if sch:
         body["response_format"] = {"type": "json_schema", "json_schema": {"name": "reading", "schema": sch}}
     t0 = time.time()
-    r = http("/v1/chat/completions", body)
-    t = r.get("timings", {})
-    msg = r["choices"][0]["message"]
+    if guard:
+        text, finish, t = streamed(body, guard)
+        msg = {"content": text}
+    else:
+        r = http("/v1/chat/completions", body)
+        t = r.get("timings", {})
+        msg, finish = r["choices"][0]["message"], r["choices"][0].get("finish_reason")
     return {"content": msg["content"], "reasoning": msg.get("reasoning_content") or "",
-            "finish_reason": r["choices"][0].get("finish_reason"),
+            "finish_reason": finish,
             "seconds": round(time.time() - t0, 1), "prompt_tokens": t.get("prompt_n"), "out_tokens": t.get("predicted_n"),
             "prompt_tps": round(t.get("prompt_per_second") or 0, 1), "out_tps": round(t.get("predicted_per_second") or 0, 2)}
 
@@ -664,15 +716,25 @@ def reuse(model: str, table: pd.DataFrame, row, doc: str, page: int, text: str):
 USED = []                     # the answers the reading under way used, so its time is counted once
 
 
+def raw_file(folder: Path, x: str) -> Path:
+    """An answer a reading used: a bare name in the reading's own folder, a longer one from the readings' root."""
+    return folder / x if "/" not in x else WORK / x
+
+
+def raw_path(folder: Path, name: str, system: str, user: str, sch: dict) -> Path:
+    return folder / f"{name}-{hashlib.sha1((system + user + json.dumps(sch, sort_keys=True)).encode()).hexdigest()[:8]}.raw.json"
+
+
 def call(folder: Path, name: str, system: str, user: str, sch: dict, think: bool, pages=(), images=(),
-         temperature=None) -> dict:
+         temperature=None, max_tokens=None, guard=None) -> dict:
     """One request, kept as <name>-<fingerprint of the request>.raw.json: a run resumes where it stopped, and a
     request that changed (other instructions, other findings to join) is asked again."""
-    raw = folder / f"{name}-{hashlib.sha1((system + user + json.dumps(sch, sort_keys=True)).encode()).hexdigest()[:8]}.raw.json"
-    USED.append(raw.name)
+    raw = raw_path(folder, name, system, user, sch)
+    USED.append(str(raw.relative_to(WORK)))              # model/name: the reading may use another model's answers
     if raw.is_file():
         return json.loads(raw.read_text(encoding="utf-8"))
-    got = ask(system, user, sch, think=think, images=images, temperature=temperature)
+    got = ask(system, user, sch, think=think, images=images, temperature=temperature, max_tokens=max_tokens,
+              guard=guard)
     got.update(pages=list(pages), at=f"{datetime.now():%F %T}")
     raw.write_text(json.dumps(got, ensure_ascii=False, indent=1), encoding="utf-8")
     return got
@@ -725,55 +787,206 @@ def checked(reader, findings: list) -> tuple:
 
 
 VISION_BELOW = 0.5           # OCR quality (contract_pages.ocr_quality) under which a scanned page is transcribed by vision
+VISION_OUT = 4096            # tokens a transcription may write: the longest page seen took 2,314; past it, the model loops
 
 
-def transcribe(key: str, model: str) -> int:
-    """The scanned pages of a contract whose OCR is poor, transcribed by the model looking at the page image; each
-    document so mended becomes a new text in ContractTexts and its packet points to it. A document an existing
-    reading already cites keeps its text, so those citations still hold. Returns the pages transcribed."""
-    spec = MODELS[model]
-    if not spec.get("mmproj") or not cp.TABLE.is_file():
-        return 0
+CLAUDE_PAGES = WORK / "claude" / "vision"     # the top of the ladder: <document>-<page>.txt written by Claude (coder 2)
+FOR_CLAUDE = WORK / "vision_for_claude.csv"   # the pages no local model could read, waiting for Claude
+
+
+def faithful(got: dict) -> bool:
+    """A transcription that may stand in for the OCR: finished (not cut at the limit nor stopped looping) and not
+    mostly [ilegible]."""
+    lines = [x.strip() for x in got["content"].splitlines() if x.strip()]
+    return (bool(lines) and got.get("finish_reason") == "stop"
+            and sum(x == "[ilegible]" for x in lines) <= len(lines) / 2)
+
+
+TURNS = WORK / "vision_turns.json"   # pages scanned sideways: {"<document>-<page>": degrees to turn clockwise}
+
+
+def turn(png: Path) -> int:
+    """Degrees to turn a page scanned sideways, by tesseract's orientation check: 90 or 270 only, with confidence
+    0.5 or more. Its 180 is left alone: on these scans it was wrong on pages read upright, and on blank sheets it
+    sees the back's mirrored text (2026-12-03)."""
+    seen = json.loads(TURNS.read_text()) if TURNS.is_file() else {}
+    if png.stem not in seen:
+        out = subprocess.run(["tesseract", str(png), "-", "--psm", "0"], capture_output=True, text=True,
+                             env=dict(os.environ, OMP_THREAD_LIMIT="1")).stdout
+        rot = re.search(r"Rotate: (\d+)", out)
+        conf = re.search(r"Orientation confidence: ([\d.]+)", out)
+        seen[png.stem] = int(rot.group(1)) if rot and conf and int(rot.group(1)) in (90, 270) and float(conf.group(1)) >= 0.5 else 0
+        TURNS.write_text(json.dumps(seen, indent=0))
+    return seen[png.stem]
+
+
+def page_names(document_id, n: int) -> tuple:
+    """The names a page's images and answers go by: plain and sharpened, marked with the turn when it was scanned
+    sideways (then only turned readings count)."""
+    rot = (json.loads(TURNS.read_text()) if TURNS.is_file() else {}).get(f"{document_id}-{n}", 0)
+    return (f"{document_id}-{n}-r{rot}", f"{document_id}-{n}-sharp{rot}") if rot else (f"{document_id}-{n}", f"{document_id}-{n}-sharp")
+
+
+def best(document_id, n: int):
+    """The page as the highest rung that read it gives it: Claude's text, else the first faithful transcription of
+    any model, plain image before sharpened; None while no one has."""
+    mine = CLAUDE_PAGES / f"{document_id}-{n}.txt"
+    if mine.is_file():
+        return mine.read_text(encoding="utf-8").strip()
+    for folder in sorted(WORK.glob("*/vision")):
+        for pattern in (f"{name}-????????.raw.json" for name in page_names(document_id, n)):
+            for raw in folder.glob(pattern):
+                got = json.loads(raw.read_text(encoding="utf-8"))
+                if faithful(got):
+                    return got["content"].strip()
+    return None
+
+
+BLANK_INK = 0.1   # percent of pixels darker than 200: the 22 pages the 9B called wholly illegible had under 0.001 (blank
+                  # sheets with the back showing through), the faintest page it read 1.9 (2026-12-03)
+
+
+def blank(png: Path) -> bool:
+    """A sheet with no ink of its own: what shows is the back of the paper or the page before, seen through."""
+    from PIL import Image
+    import numpy as np
+    return (np.asarray(Image.open(png).convert("L")) < 200).mean() * 100 < BLANK_INK
+
+
+def partial(document_id, n: int):
+    """While no rung has read the whole page: the longest stretch a model read before it began to repeat itself,
+    with [ilegible] where it was cut; None when no attempt read 200 letters."""
+    keep = None
+    for raw in WORK.glob(f"*/vision/{document_id}-{n}-*.raw.json"):
+        got = json.loads(raw.read_text(encoding="utf-8"))
+        if got.get("finish_reason") not in ("loop", "length"):
+            continue
+        lines = got["content"].splitlines()
+        tail = {x.strip() for x in lines[-20:] if x.strip()}
+        while lines and (not lines[-1].strip() or lines[-1].strip() in tail):
+            lines.pop()
+        text = "\n".join(lines).strip()
+        if sum(c.isalpha() for c in text) >= 200 and (keep is None or len(text) > len(keep)):
+            keep = text + "\n[ilegible]"
+    return keep
+
+
+def sharpened(pdf: Path, n: int, out: Path, rot: int = 0) -> Path:
+    """The page again with its greys stretched from the darkest ink to the paper, for faded scans. At 150 dpi, as
+    the scans are: at 200 the 9B's image encoder overran the card (Vulkan device lost, 2026-12-03)."""
+    png = out.with_suffix(".png")
+    if not png.is_file():
+        subprocess.run(["pdftoppm", "-f", str(n), "-l", str(n), "-r", "150", "-gray", "-png", "-singlefile",
+                        str(pdf), str(out)], check=True, capture_output=True)
+        from PIL import Image, ImageFilter
+        import numpy as np
+        a = np.asarray(Image.open(png).convert("L")).astype(float)
+        lo, hi = np.percentile(a, [0.2, 60])
+        if hi - lo >= 3:
+            a = np.clip((a - lo) / (hi - lo), 0, 1) ** 1.3 * 255
+        Image.fromarray(a.astype("uint8")).filter(ImageFilter.UnsharpMask(2, 80, 2)).rotate(-rot, expand=True).save(png)
+    return png
+
+
+def transcribe(key: str, model, rungs=("plain", "sharp")) -> dict:
+    """The scanned pages of a contract whose OCR is poor, read up a ladder: each rung (the image as it is, then
+    sharpened) asks this model only for the pages no rung below has read; a rung that loops is cut within seconds
+    and the page goes up. Each document so mended becomes a new text in ContractTexts and its packet points to it; a
+    document an existing reading already cites keeps its text. With no model, the texts are only rebuilt (after
+    Claude has read pages). Returns the pages read and those still waiting for a rung above."""
+    count = {"read": 0, "up": 0, "blank": 0}
+    if not cp.TABLE.is_file() or (model and not MODELS[model].get("mmproj")):
+        return count
     t = pd.read_csv(cp.TABLE)
     bad = t[(t["contract_key"] == key) & t["scanned"] & (t["ocr_quality"] < VISION_BELOW) & ~t["kind"].isin(cp.SKIP)]
     if bad.empty:
-        return 0
+        return count
     db = connect()
     cur = db.cursor()
     cur.execute("SELECT DISTINCT text_id FROM Territorial_Context.ContractCitations")
     cited = {r[0] for r in cur.fetchall()}
     packet = json.loads(cr.packet_path(key).read_text(encoding="utf-8"))
     constancia = key.split(":", 1)[1]
-    folder = WORK / model / "vision"
+    folder = WORK / (model or VISION_MODEL) / "vision"
     folder.mkdir(parents=True, exist_ok=True)
-    done = 0
     for tid, g in bad.groupby("text_id"):
-        if tid in cited:
+        entry = next((x for x in packet["texts"] if tid in (x["text_id"], x.get("ocr_text_id"))), None)
+        if tid in cited or (entry and entry["text_id"] in cited):
             continue
-        entry = next((x for x in packet["texts"] if x["text_id"] == tid), None)
         files = [f for r in cr.evidence_roots() for f in (r / "secop" / "SECOPI" / constancia).glob(f"{entry['document_id']}_*")] if entry else []
         if not files or files[0].suffix.lower() != ".pdf":
             continue
+        doc = entry["document_id"]
         pages = cr.text_of(cur, int(tid)).split("\f")
         for n in sorted(g["page"].astype(int)):
-            png = folder / f"{entry['document_id']}-{n}"
-            if not png.with_suffix(".png").is_file():
+            if n - 1 >= len(pages):
+                continue
+            plain = WORK / VISION_MODEL / "vision" / f"{doc}-{n}.png"
+            if not plain.is_file():
                 subprocess.run(["pdftoppm", "-f", str(n), "-l", str(n), "-r", "150", "-gray", "-png", "-singlefile",
-                                str(files[0]), str(png)], check=True, capture_output=True)
-            got = call(folder, f"{entry['document_id']}-{n}", TRANSCRIBE, f"Page {n}.", None, False,
-                       images=[png.with_suffix(".png")], temperature=0)
-            if n - 1 < len(pages) and got["content"].strip():
-                pages[n - 1] = got["content"].strip()
-                done += 1
-        new = cr.register_text(cur, constancia, str(entry["document_id"]), entry["doc_type"], "\f".join(pages),
-                               f"vision {model} over tesseract")
+                                str(files[0]), str(plain.with_suffix(""))], check=True, capture_output=True)
+            if blank(plain):
+                pages[n - 1] = ""
+                count["blank"] += 1
+                continue
+            rot = turn(plain)
+            plain_name, sharp_name = page_names(doc, n)
+            for rung in (rungs if model else ()):
+                if best(doc, n) is not None:
+                    break
+                here = WORK / VISION_MODEL / "vision"
+                if rung == "plain":
+                    png, name = plain, plain_name
+                    if rot:
+                        png = here / f"{plain_name}.png"
+                        if not png.is_file():
+                            from PIL import Image
+                            Image.open(plain).rotate(-rot, expand=True).save(png)
+                else:
+                    png, name = sharpened(files[0], n, here / sharp_name, rot), sharp_name
+                call(folder, name, TRANSCRIBE, f"Page {n}.", None, False, images=[png], temperature=0,
+                     max_tokens=VISION_OUT, guard=looping)
+            text = best(doc, n)
+            if text is not None:
+                pages[n - 1] = text
+                count["read"] += 1
+            else:
+                pages[n - 1] = partial(doc, n) or pages[n - 1]
+                count["up"] += 1
+        new = cr.register_text(cur, constancia, str(doc), entry["doc_type"], "\f".join(pages),
+                               "vision over tesseract")
         entry.update(ocr_text_id=tid, text_id=new)
     db.commit()
     db.close()
     cr.packet_path(key).write_text(json.dumps(packet, ensure_ascii=False, indent=1), encoding="utf-8")
-    if done:
-        log(f"{key}: {done} scanned pages with poor OCR transcribed by vision")
-    return done
+    if model and (count["read"] or count["up"] or count["blank"]):
+        log(f"{key}: {count['read']} scanned pages with poor OCR read by vision"
+            + (f"; {count['blank']} blank (the back showing through), left out" if count["blank"] else "")
+            + (f"; {count['up']} not possible with {model}, they go up" if count["up"] else ""))
+    return count
+
+
+def waiting_for_claude(keys: list) -> list:
+    """The pages no local model could read, listed for Claude with their image; returns the contracts that have any."""
+    t = pd.read_csv(cp.TABLE)
+    rows = []
+    for key in keys:
+        packet = json.loads(cr.packet_path(key).read_text(encoding="utf-8"))
+        docs = {x.get("ocr_text_id", x["text_id"]): x["document_id"] for x in packet["texts"]}
+        bad = t[(t["contract_key"] == key) & t["scanned"] & (t["ocr_quality"] < VISION_BELOW) & ~t["kind"].isin(cp.SKIP)]
+        for _, r in bad.iterrows():
+            doc = docs.get(r["text_id"])
+            png = WORK / VISION_MODEL / "vision" / f"{doc}-{int(r['page'])}.png"
+            sharp = WORK / VISION_MODEL / "vision" / f"{page_names(doc, int(r['page']))[1]}.png" if doc else None
+            if doc and best(doc, int(r["page"])) is None and not (png.is_file() and blank(png)):
+                rows.append({"contract_key": key, "document_id": doc, "page": int(r["page"]),
+                             "ocr_quality": r["ocr_quality"],
+                             "image": str(sharp)})
+    pd.DataFrame(rows, columns=["contract_key", "document_id", "page", "ocr_quality", "image"]).to_csv(FOR_CLAUDE, index=False)
+    if rows:
+        log(f"vision: {len(rows)} pages of {len({r['contract_key'] for r in rows})} contracts no local model could read; "
+            f"they wait for Claude in {FOR_CLAUDE.name}, and their contracts go to the end of the queue")
+    return sorted({r["contract_key"] for r in rows})
 
 
 UNION_BUDGET = 22000          # tokens of page table and findings one union may take; past it, by document first
@@ -864,16 +1077,49 @@ def targeted(key: str, pages: list, rows: dict, findings: list) -> list:
     return out
 
 
-def read_by_page(key: str, model: str) -> Path:
+def needs_more(reader, ids: dict, got: dict) -> str:
+    """Why a window the small model read goes up to the larger one, or '' when its answer stands: cut short or not
+    whole JSON, marked difficult, a page flagged or of the highest importance, a finding the checker rejects (a quote
+    not literal, a figure or a name not in its quote), or a table of figures (where a misread digit costs most)."""
+    if got.get("finish_reason") in ("length", "loop"):
+        return "cut"
+    ans = salvage(got["content"])
+    if ans.get("truncated"):
+        return "not whole"
+    if ans.get("difficult"):
+        return "difficult"
+    pages = ans.get("pages") or []
+    if any(x.get("flag") for x in pages):
+        return "flagged"
+    if any(x.get("importance") == 3 for x in pages):
+        return "importance 3"
+    if checked(reader, quotes_from(json.loads(json.dumps(ans.get("findings") or [])), ids, ck.clauses(ids)))[1]:
+        return "rejected"
+    money = [c for c in ck.candidates(ids) if c["kind"] == "money" and (c["value"] or 0) >= 1e6]
+    if any(x.get("page_type") == "table" for x in pages) and len(money) >= 3:
+        return "table of figures"
+    return ""
+
+
+def read_by_page(key: str, model: str, upto: str = None) -> Path:
     """The flow (decision 102, page reading): pages set aside by kind; template copies reuse the template's findings;
     the rest read in windows of two or three pages, each page summarised and rated; rejected findings sent back once
     with the checker's reason; then the union of the contract (logic, same facts, contradictions, importance) and up
-    to five deep reads of pages together. Writes the reading in the usual format plus `logic`, `pages` and `deep`."""
+    to five deep reads of pages together. Writes the reading in the usual format plus `logic`, `pages` and `deep`.
+    A model that `escalate`s (the fast pass) reads only the windows while it is on the server (`upto="windows"`);
+    with the larger model on the server, each window's answer is checked by code (needs_more) and the windows that
+    need it read again by the larger model, which also repairs, joins and re-reads (its answers under `up/`)."""
     spec = MODELS[model]
     light = bool(spec.get("light"))
     tight = COMPACT_NOTE if light else ""
     folder = WORK / model
     folder.mkdir(parents=True, exist_ok=True)
+    esc = spec.get("escalate")
+    up = folder / "up" if esc else folder              # where the larger model's answers go
+    up.mkdir(exist_ok=True)
+    small_on = not esc or serving() == str(MODELS_DIR / spec["file"])
+    prior = WORK / esc if esc and USE_PRIOR else None   # the larger model's own flow, whose answers serve as they are
+    raised = {}
     s = slug(key)
     USED.clear()
     db = connect()
@@ -915,6 +1161,8 @@ def read_by_page(key: str, model: str) -> Path:
                               "citations": [{"document_id": d, "page": n, "quote": line[:cr.MAX_QUOTE], "clause": heads.get(sid)}]})
     wins = cp.windows([(d, t, n, x) for d, t, n, x, _ in to_read], tokens)
     tid_of = {f"{d}:{n}": tid for d, _, n, _, tid in to_read}
+    system = codebook + FLOW_NOTE + tight
+
     def job(w):
         refs = [f"{d}:{n}" for d, _, n, _ in w]
         name = f"{s}.part-w{hashlib.sha1(' '.join(refs).encode()).hexdigest()[:8]}"
@@ -922,34 +1170,89 @@ def read_by_page(key: str, model: str) -> Path:
         figs = ck.candidates(ids)
         user = (header(key, record, 1, 1) + "\n" + text + "\n\n# Figures found (line: text = value)\n"
                 + "\n".join(f"{c['line']}: {c['text']} = {c['value']}" for c in figs))
-        return refs, name, user, ids, call(folder, name, codebook + FLOW_NOTE + tight, user,
-                                           by_lines(window_schema(kinds, roles, refs), ids),
-                                           bool(spec.get("think_windows")), pages=refs)
+        sch = by_lines(window_schema(kinds, roles, refs), ids)
+        # a window the larger model already read in its own flow (same request) serves as is; then the small
+        # model's answer when it has one or is on the server; otherwise the larger one reads the window
+        if prior and raw_path(prior, name, system, user, sch).is_file():
+            return refs, name, user, ids, call(prior, name, system, user, sch, False, pages=refs)
+        here = folder if small_on or raw_path(folder, name, system, user, sch).is_file() else up
+        # the small model can fall into writing one digit forever: cut in seconds, and the window goes up
+        small = esc and here == folder
+        return refs, name, user, ids, call(here, name, system, user, sch, bool(spec.get("think_windows")), pages=refs,
+                                           max_tokens=FAST_OUT if small else None, guard=looping if small else None)
 
+    def lifted(answers):
+        """With the larger model on the server, the small model's answers the code finds wanting, read again."""
+        if small_on:
+            return answers
+        out = []
+        for refs, name, user, ids, got in answers:
+            sch = by_lines(window_schema(kinds, roles, refs), ids)
+            mine = raw_path(folder, name, system, user, sch).is_file() and not (
+                prior and raw_path(prior, name, system, user, sch).is_file())
+            why = needs_more(reader, ids, got) if mine else ""
+            if why:
+                raised[why] = raised.get(why, 0) + 1
+                got = call(up, name, system, user, sch, False, pages=refs)
+            out.append((refs, name, user, ids, got))
+        return out
+
+    def taken(answers):
+        """The window answers checked (rejected findings sent back once), the page table filled and each page's
+        findings kept in the page store for its copies."""
+        for refs, name, user, ids, got in answers:
+            heads = ck.clauses(ids)
+            ans = salvage(got["content"])
+            ok, bad = checked(reader, quotes_from(ans.get("findings") or [], ids, heads))
+            if bad and not (esc and small_on):              # the repair loop: once, with the checker's reasons
+                fix = call(up, name.replace("part-w", "part-r"), codebook + REPAIR_NOTE + tight,
+                           user + "\n\n# Rejected findings\n" + json.dumps([{"finding": f, "reason": r} for f, r in bad],
+                                                                           ensure_ascii=False),
+                           by_lines(schema(kinds, roles, sorted({r.split(':')[0] for r in refs})), ids), False)
+                ok += checked(reader, quotes_from(salvage(fix["content"]).get("findings") or [], ids, heads))[0]
+            findings.extend(ok)
+            for p in ans.get("pages") or []:
+                rows[p["ref"]] = {**p, "how": "read"}
+            for ref in refs:                                # what a template page found, for its copies
+                mine_ = [f for f in ok if all(f"{c['document_id']}:{c['page']}" == ref for c in f["citations"])]
+                r = rows.get(ref, {})
+                (page_store(model) / f"{tid_of[ref]}_{ref.split(':')[1]}.json").write_text(json.dumps(
+                    {"page_type": r.get("page_type"), "summary": r.get("summary"), "importance": r.get("importance"),
+                     "flag": r.get("flag"), "findings": mine_}, ensure_ascii=False), encoding="utf-8")
+
+    # copies whose template is in this same contract wait until the template is read: a window made only of such
+    # copies is read after the others and skipped when every page reuses its template (the windows stay as cut, so
+    # an answer already kept still serves)
+    def copy_here(d, n):
+        i = (tid_of[f"{d}:{n}"], n)
+        if not len(mine) or i not in mine.index:
+            return False
+        row = mine.loc[i]
+        return not row["representative"] and table.loc[row.group].contract_key == key
+    first = [w for w in wins if not all(copy_here(d, n) for d, _, n, _ in w)]
+    later = [w for w in wins if all(copy_here(d, n) for d, _, n, _ in w)]
     with ThreadPoolExecutor(max_workers=SLOTS) as pool:     # as many windows at once as the server has slots
-        answers = list(pool.map(job, wins))
-    for refs, name, user, ids, got in answers:
-        heads = ck.clauses(ids)
-        ans = salvage(got["content"])
-        ok, bad = checked(reader, quotes_from(ans.get("findings") or [], ids, heads))
-        if bad:                                         # the repair loop: once, with the checker's reasons
-            fix = call(folder, name.replace("part-w", "part-r"), codebook + REPAIR_NOTE + tight,
-                       user + "\n\n# Rejected findings\n" + json.dumps([{"finding": f, "reason": r} for f, r in bad],
-                                                                       ensure_ascii=False),
-                       by_lines(schema(kinds, roles, sorted({r.split(':')[0] for r in refs})), ids), False)
-            ok += checked(reader, quotes_from(salvage(fix["content"]).get("findings") or [], ids, heads))[0]
-        findings += ok
-        for p in ans.get("pages") or []:
-            rows[p["ref"]] = {**p, "how": "read"}
-        for ref in refs:                                # what a template page found, for its copies
-            mine_ = [f for f in ok if all(f"{c['document_id']}:{c['page']}" == ref for c in f["citations"])]
-            r = rows.get(ref, {})
-            (page_store(model) / f"{tid_of[ref]}_{ref.split(':')[1]}.json").write_text(json.dumps(
-                {"page_type": r.get("page_type"), "summary": r.get("summary"), "importance": r.get("importance"),
-                 "flag": r.get("flag"), "findings": mine_}, ensure_ascii=False), encoding="utf-8")
+        taken(lifted(list(pool.map(job, first))))
+    again = []
+    for w in later:
+        got = {f"{d}:{n}": reuse(model, table, mine.loc[(tid_of[f"{d}:{n}"], n)], d, n, x) for d, _, n, x in w}
+        if all(g is not None for g in got.values()):
+            for ref, g in got.items():
+                rows[ref] = {**{x: g.get(x) for x in ("page_type", "summary", "importance", "flag")}, "ref": ref,
+                             "deep_read": False, "how": "template"}
+                findings += g["findings"]
+        else:
+            again.append(w)
+    with ThreadPoolExecutor(max_workers=SLOTS) as pool:
+        taken(lifted(list(pool.map(job, again))))
+    wins = first + again
+    if upto == "windows":                               # the fast pass: the small model's part ends here
+        db.close()
+        log(f"{key}: fast pass, {len(wins)} windows by {model}")
+        return None
     # the union: the page table and the findings, never the text
     refs_all = [r for r in rows if rows[r]["how"] != "set aside"]
-    u = union(folder, s, key, record, codebook, rows, refs_all, findings, think=not light, note=tight)
+    u = union(up, s, key, record, codebook, rows, refs_all, findings, think=not light, note=tight)
     # deep reads
     text_of_ref = {f"{d}:{n}": (d, t, n, x) for d, t, n, _, x in [(p[0], p[1], p[2], p[3], p[5]) for p in pages]}
     deep = []
@@ -967,7 +1270,7 @@ def read_by_page(key: str, model: str) -> Path:
         sch = by_lines(schema(kinds, roles, sorted({p[0] for p in ps})), ids)
         sch["properties"]["answer"] = {"type": "string"}
         sch["required"].append("answer")
-        got = call(folder, f"{s}.part-d{i}", codebook + DEEP_NOTE + FLOW_LINES + tight, user, sch, not light)
+        got = call(up, f"{s}.part-d{i}", codebook + DEEP_NOTE + FLOW_LINES + tight, user, sch, not light)
         a = salvage(got["content"])
         ok = checked(reader, quotes_from(a.get("findings") or [], ids, ck.clauses(ids)))[0]
         new = 0
@@ -1034,7 +1337,9 @@ def read_by_page(key: str, model: str) -> Path:
     db.close()
     pd.DataFrame(list(rows.values())).to_csv(folder / f"{s}.pages.csv", index=False)
     out = folder / f"{s}.{model}.json"
-    out.write_text(json.dumps({"contract_key": key, "model": f"{model} ({spec['file'].split('/')[-1]})",
+    out.write_text(json.dumps({"contract_key": key, "model": f"{model} ({spec['file'].split('/')[-1]})"
+                               + (f" checked, up to {esc} ({MODELS[esc]['file'].split('/')[-1]})" if esc else ""),
+                               "escalated": raised,
                                "importance": u.get("importance"), "importance_reason": u.get("importance_reason"),
                                "logic": u.get("logic"), "parts": len(wins), "parties_dropped": dropped,
                                "pages": {"read": sum(r["how"] == "read" for r in rows.values()),
@@ -1042,11 +1347,12 @@ def read_by_page(key: str, model: str) -> Path:
                                          "set_aside": sum(r["how"] == "set aside" for r in rows.values())},
                                "deep": deep, "raw_files": sorted(set(USED)), "findings": final},
                               ensure_ascii=False, indent=1), encoding="utf-8")
-    raws = [json.loads((folder / x).read_text(encoding="utf-8")) for x in sorted(set(USED)) if (folder / x).is_file()]
+    raws = [json.loads(raw_file(folder, x).read_text(encoding="utf-8")) for x in sorted(set(USED)) if raw_file(folder, x).is_file()]
     log(f"{key}: {len(wins)} windows, pages read {sum(r['how'] == 'read' for r in rows.values())}, "
         f"from templates {sum(r['how'] == 'template' for r in rows.values())}, set aside "
         f"{sum(r['how'] == 'set aside' for r in rows.values())}; {len(final)} findings, {len(deep)} deep reads; "
-        f"{sum(x.get('out_tokens') or 0 for x in raws)} tokens out, {sum(x['seconds'] for x in raws):.0f} s")
+        + (f"{sum(raised.values())} windows up to {esc} ({', '.join(f'{k} {v}' for k, v in raised.items())}); " if esc else "")
+        + f"{sum(x.get('out_tokens') or 0 for x in raws)} tokens out, {sum(x['seconds'] for x in raws):.0f} s")
     return out
 
 
@@ -1130,7 +1436,7 @@ def score(path: Path) -> dict:
     fact = sum(hit.values())
     missed = [{"kind": first.at[i, "kind"], "page": first.at[i, "page"], "statement": first.at[i, "statement"],
                "quote": first.at[i, "quote"]} for i, h in hit.items() if not h]
-    files = [path.parent / x for x in r["raw_files"]] if r.get("raw_files") else path.parent.glob(f"{slug(r['contract_key'])}.part*.raw.json")
+    files = [raw_file(path.parent, x) for x in r["raw_files"]] if r.get("raw_files") else path.parent.glob(f"{slug(r['contract_key'])}.part*.raw.json")
     raws = [json.loads(x.read_text(encoding="utf-8")) for x in files if x.is_file()]
     return {"contract_key": r["contract_key"], "seconds": sum(x["seconds"] for x in raws),
             "tokens_out": sum(x.get("out_tokens") or 0 for x in raws),
@@ -1162,7 +1468,7 @@ def read_and_load(key: str, model: str, pages_hint=None):
     path = read(key, model)
     n, bad = load(path, model)
     r = json.loads(path.read_text(encoding="utf-8"))
-    files = [WORK / model / x for x in r["raw_files"]] if r.get("raw_files") else (WORK / model).glob(f"{slug(key)}.part*.raw.json")
+    files = [raw_file(WORK / model, x) for x in r["raw_files"]] if r.get("raw_files") else (WORK / model).glob(f"{slug(key)}.part*.raw.json")
     raws = [json.loads(p.read_text(encoding="utf-8")) for p in files if p.is_file()]
     share = bad / max(n + bad, 1)
     flag = "EMPTY" if n + bad == 0 else ("HIGH_REJECTION" if share >= REJECT_FLAG else "")
@@ -1176,14 +1482,18 @@ def read_and_load(key: str, model: str, pages_hint=None):
               "findings": n + bad, "loaded": n, "rejected": bad, "flag": flag, "note": ""})
 
 
-def run(model: str, limit: int = None):
-    """The whole queue in order of school-service value: prepared two ahead (OCR on the CPU) while the model reads."""
+def run(model: str, limit: int = None, keys: list = None, on: str = None):
+    """The whole queue in order of school-service value: prepared two ahead (OCR on the CPU) while the model reads.
+    `keys` limits it to those contracts; `on` is the model on the server when it is not `model` (the fast pass's
+    second half, with the larger model)."""
     os.environ.setdefault("OMP_THREAD_LIMIT", "3")    # tesseract's threads, beside the server's
     q = pd.read_csv(QUEUE) if QUEUE.is_file() else queue()
     done = set(loaded()["file"])
-    todo = [k for k in q["contract_key"] if f"{slug(k)}.{model}.json" not in done][:limit]
+    todo = [k for k in (keys or q["contract_key"]) if f"{slug(k)}.{model}.json" not in done][:limit]
+    waiting = set(pd.read_csv(FOR_CLAUDE)["contract_key"]) if FOR_CLAUDE.is_file() else set()
+    todo = [k for k in todo if k not in waiting] + [k for k in todo if k in waiting]
     log(f"run: {len(todo)} of {len(q)} contracts to read with {model}")
-    serve(model)
+    serve(on or model)
     with ThreadPoolExecutor(max_workers=3) as pool:
         futures = {k: pool.submit(ready, k) for k in todo}
         for k in todo:
@@ -1194,15 +1504,18 @@ def run(model: str, limit: int = None):
                           "note": why})
                 continue
             try:
+                if k in waiting:
+                    transcribe(k, None)              # the pages Claude has read since, put in their documents
                 read_and_load(k, model)
             except Exception as err:                   # one contract must not stop the queue
                 log(f"{k}: FAILED - {type(err).__name__}: {err}")
                 progress({"at": f"{datetime.now():%F %T}", "contract_key": k, "model": model, "flag": "FAILED",
                           "note": f"{type(err).__name__}: {err}"[:300]})
                 if not serving():
-                    serve(model)
-    log("run: queue finished")
-    stop()
+                    serve(on or model)
+    if keys is None:
+        log("run: queue finished")
+        stop()
 
 
 def validation_keys() -> list:
@@ -1336,11 +1649,24 @@ def whole_queue(winner: str):
         seer = winner
         serve(seer)
     todo = [k for k in q.index if cr.packet_path(k).is_file()]
+    up = []
     for k in todo:
-        try:
-            transcribe(k, seer)
-        except Exception as err:
-            log(f"{k}: vision FAILED - {type(err).__name__}: {err}")
+        for again in (False, True):                       # a server that fell is raised once more, not skipped
+            try:
+                if transcribe(k, seer)["up"]:
+                    up.append(k)
+                break
+            except Exception as err:
+                log(f"{k}: vision FAILED - {type(err).__name__}: {err}")
+                if again or serving():
+                    break
+                serve(seer)
+    for higher in ([winner] if seer != winner else []) + [VISION_TOP]:   # the rungs above, while pages remain
+        if not up:
+            break
+        serve(higher)
+        up = [k for k in up if transcribe(k, higher, rungs=("sharp",))["up"]]
+    waiting_for_claude(todo)
     serve(winner)
     cp.table()
     cp.cited_norms()                                     # what the contracts cite on the way up, kept for later
@@ -1350,10 +1676,53 @@ def whole_queue(winner: str):
     cp.cited_projects()
 
 
-def trial(model: str, keys: list):
-    """A configuration tried on a few validation contracts: read, scored against Claude's reading, the scores added to
-    trials.csv and what it did not find to trials_missed.csv; the server stopped at the end."""
+FAST_OUT = 6000               # tokens a fast-pass window may write: the 35B's longest took about 3,000
+USE_PRIOR = True             # the fast pass takes windows the larger model already read; off when it is being tried
+FAST_BLOCK = 600              # pages of contracts the fast pass's small model reads before the larger one takes over
+
+
+def fast_windows(model: str, keys: list):
+    """The fast pass's first half: the small model on the server reads the windows of these contracts."""
     serve(model)
+    for k in keys:
+        why = ready(k)
+        if why:
+            log(f"{k}: cannot be prepared - {why}")
+            continue
+        try:
+            read_by_page(k, model, upto="windows")
+        except Exception as err:                         # one contract must not stop the pass
+            log(f"{k}: fast pass FAILED - {type(err).__name__}: {err}")
+            if not serving():
+                serve(model)
+
+
+def fast_queue(model: str = "qwen3.5-4b-fast"):
+    """The whole queue with the fast pass, in blocks of about FAST_BLOCK pages so readings keep arriving: the small
+    model reads a block's windows, then the larger one checks, re-reads what needs it, joins and loads each contract."""
+    esc = MODELS[model]["escalate"]
+    q = pd.read_csv(QUEUE)
+    done = set(loaded()["file"])
+    todo = q[~q["contract_key"].map(lambda k: f"{slug(k)}.{model}.json" in done
+                                    or f"{slug(k)}.{esc}.json" in done)]   # a contract read by the larger model's flow stays
+    log(f"fast: {len(todo)} contracts, {int(todo['pages'].sum())} pages; windows by {model}, checked and joined by {esc}")
+    block, size = [], 0
+    for k, n in zip(todo["contract_key"], todo["pages"]):
+        block.append(k)
+        size += n
+        if size >= FAST_BLOCK or k == todo["contract_key"].iloc[-1]:
+            fast_windows(model, block)
+            run(model, keys=block, on=esc)
+            block, size = [], 0
+    log("fast: queue finished")
+    stop()
+
+
+def trial(model: str, keys: list, on: str = None):
+    """A configuration tried on a few validation contracts: read, scored against Claude's reading, the scores added to
+    trials.csv and what it did not find to trials_missed.csv; the server stopped at the end. `on`: the model on the
+    server when it is not `model` (the fast pass, after fast_windows)."""
+    serve(on or model)
     for k in keys:
         try:
             path = read(k, model)
@@ -1446,6 +1815,12 @@ if __name__ == "__main__":
         produce(keys)
     elif cmd == "trial":
         trial(model, keys)
+    elif cmd == "fast-trial":                          # the fast pass on validation contracts, scored
+        USE_PRIOR = False                              # tried on its own, not on the larger model's earlier answers
+        fast_windows(opt("--model", "qwen3.5-4b-fast"), keys)
+        trial(opt("--model", "qwen3.5-4b-fast"), keys, on=MODELS[opt("--model", "qwen3.5-4b-fast")]["escalate"])
+    elif cmd == "fast":                                # the whole queue with the fast pass
+        fast_queue(opt("--model", "qwen3.5-4b-fast"))
     elif cmd == "run":
         run(model, int(opt("--limit")) if opt("--limit") else None)
     elif cmd == "score":

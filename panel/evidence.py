@@ -15,7 +15,7 @@ Territorial_Context.ContractDocuments. Polite: one request a second, a plain use
 stop at the first sign of a block (403, a challenge page): such files are marked not_retrievable.
 
 Downloaded files are untrusted data: they are stored, hashed and never executed; text is extracted in a separate
-step. Run (resumable):  python -m panel.evidence [max_files]
+step. Run (resumable):  python -m panel.evidence [max_files] [--types C,ADIC]
 Named processes only:   python -m panel.evidence processes <constancia> ... [--types C,ADIC] [--reason why]
 """
 import hashlib
@@ -70,7 +70,13 @@ def capture(max_files: int, p: pd.DataFrame = None, types: tuple = None):
     """Captures the listed files of the priority processes (or of `p`: constancia, reason, value), only the file
     types given (SECOP I prefixes: C contract, DEPREV prior studies, ...) when `types` is set."""
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
-    done = set(pd.read_csv(MANIFEST, dtype=str)["document_id"]) if MANIFEST.is_file() else set()
+    # a file that failed for the network or the server (error, http_5xx) is tried again; captured and blocked ones are not
+    if MANIFEST.is_file():
+        m = pd.read_csv(MANIFEST, dtype=str)
+        done = set(m.loc[m["status"].isin(["captured", "not_retrievable"]) | m["status"].str.startswith("http_4", na=False),
+                         "document_id"])
+    else:
+        done = set()
     p = priority() if p is None else p
     files = listing(set(p["constancia"]))
     if types and not files.empty:
@@ -147,5 +153,9 @@ if __name__ == "__main__":
         capture(len(named) * 100, pd.DataFrame({"constancia": named, "reason": opt("--reason", "contract_reading"),
                                                 "value": 0}), tuple(opt("--types", "C").split(",")))
     else:
-        capture(int(sys.argv[1]) if len(sys.argv) > 1 else 50000)
+        # python -m panel.evidence [max_files] [--types C,ADIC]: the priority list, only those file types if given
+        args = sys.argv[1:]
+        types = tuple(args[args.index("--types") + 1].split(",")) if "--types" in args else None
+        n = [a for a in args if a.isdigit()]
+        capture(int(n[0]) if n else 50000, types=types)
         load_manifest()
