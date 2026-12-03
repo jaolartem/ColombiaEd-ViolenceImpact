@@ -1,0 +1,189 @@
+item,column,first,last,answer,value,source
+car,FAMI_AUTOMOVIL,20061,20092,0,0,DN 2006-2009 fami_automovil: 0 ninguno 1 uno 2 dos o mas
+car,FAMI_AUTOMOVIL,20061,20092,1,1,DN 2006-2009 fami_automovil
+car,FAMI_AUTOMOVIL,20061,20092,2,1,DN 2006-2009 fami_automovil (uno o mas = tiene)
+car,FAMI_TIENEAUTOMOVIL,20101,20252,no,0,D4 D5 DN 2010-2025
+car,FAMI_TIENEAUTOMOVIL,20101,20252,si,1,D4 D5 DN 2010-2025
+computer,FAMI_COMPUTADOR,20061,20092,0,0,DN 2006-2009 fami_computador: 0 no 1 si con internet 2 si sin internet 3 uno 4 dos o mas
+computer,FAMI_COMPUTADOR,20061,20092,1,1,DN 2006-2009 fami_computador
+computer,FAMI_COMPUTADOR,20061,20092,2,1,DN 2006-2009 fami_computador
+computer,FAMI_COMPUTADOR,20061,20092,3,1,DN 2006-2009 fami_computador
+computer,FAMI_COMPUTADOR,20061,20092,4,1,DN 2006-2009 fami_computador
+computer,FAMI_TIENECOMPUTADOR,20101,20252,no,0,D4 D5 DN 2010-2025
+computer,FAMI_TIENECOMPUTADOR,20101,20252,si,1,D4 D5 DN 2010-2025
+internet,FAMI_INTERNET,20061,20092,0,0,DN 2006-2009 fami_internet
+internet,FAMI_INTERNET,20061,20092,1,1,DN 2006-2009 fami_internet
+internet,FAMI_TIENEINTERNET,20101,20252,no,0,D4 D5 DN 2010-2025
+internet,FAMI_TIENEINTERNET,20101,20252,si,1,D4 D5 DN 2010-2025
+washer,FAMI_LAVADORA,20061,20092,0,0,DN 2006-2009 fami_lavadora
+washer,FAMI_LAVADORA,20061,20092,1,1,DN 2006-2009 fami_lavadora
+washer,FAMI_TIENELAVADORA,20101,20252,no,0,D4 D5 DN 2010-2025
+washer,FAMI_TIENELAVADORA,20101,20252,si,1,D4 D5 DN 2010-2025
+paytv,FAMI_SERVICIO_TELEVISION,20061,20092,0,0,DN 2006-2009 servicio cerrado de television
+paytv,FAMI_SERVICIO_TELEVISION,20061,20092,1,1,DN 2006-2009 servicio cerrado de television
+paytv,FAMI_TIENE_SERVICIOTV,20101,20141,no,0,D4 2010-2014-1 servicio de television cerrada
+paytv,FAMI_TIENE_SERVICIOTV,20101,20141,si,1,D4 2010-2014-1
+paytv,FAMI_TIENESERVICIOTV,20142,20252,no,0,D5 DN 2014-2-2025 servicio de TV cerrada
+paytv,FAMI_TIENESERVICIOTV,20142,20252,si,1,D5 DN 2014-2-2025
+microwave,FAMI_MICROONDAS,20061,20092,0,0,DN 2006-2009 horno microondas
+microwave,FAMI_MICROONDAS,20061,20092,1,1,DN 2006-2009 horno microondas
+microwave,FAMI_TIENEMICROONDAS,20101,20141,no,0,D4 2010-2014-1
+microwave,FAMI_TIENEMICROONDAS,20101,20141,si,1,D4 2010-2014-1
+oven,FAMI_HORNO,20061,20092,0,0,DN 2006-2009 horno electrico o a gas
+oven,FAMI_HORNO,20061,20092,1,1,DN 2006-2009 horno electrico o a gas
+oven,FAMI_TIENEHORNO,20101,20141,no,0,D4 2010-2014-1
+oven,FAMI_TIENEHORNO,20101,20141,si,1,D4 2010-2014-1
+oven_or_microwave,FAMI_TIENEHORNOMICROOGAS,20171,20252,no,0,D5 DN 2017-2025 horno microondas o a gas (pregunta distinta: item propio)
+oven_or_microwave,FAMI_TIENEHORNOMICROOGAS,20171,20252,si,1,D5 DN 2017-2025
+fridge,FAMI_NEVERA,20061,20092,0,0,DN 2006-2009 nevera o enfriador
+fridge,FAMI_NEVERA,20061,20092,1,1,DN 2006-2009 nevera o enfriador
+fridge,FAMI_TIENE_NEVERA,20101,20141,no,0,D4 2010-2014-1
+fridge,FAMI_TIENE_NEVERA,20101,20141,si,1,D4 2010-2014-1
+dvd,FAMI_DVD,20061,20092,0,0,DN 2006-2009 reproductor DVD
+dvd,FAMI_DVD,20061,20092,1,1,DN 2006-2009 reproductor DVD
+dvd,FAMI_DVD,20061,20092,2,1,valor 2 no documentado: se toma como tiene (cantidad 2 o mas)
+dvd,FAMI_TIENEDVD,20101,20141,no,0,D4 2010-2014-1
+dvd,FAMI_TIENEDVD,20101,20141,si,1,D4 2010-2014-1
+mobile,FAMI_CELULAR,20061,20092,0,0,DN 2006-2009 telefono movil: 0 ninguno 1 uno 2 dos o mas
+mobile,FAMI_CELULAR,20061,20092,1,1,DN 2006-2009 telefono movil
+mobile,FAMI_CELULAR,20061,20092,2,1,DN 2006-2009 telefono movil
+mobile,FAMI_TIENE_CELULAR,20101,20141,no,0,D4 2010-2014-1
+mobile,FAMI_TIENE_CELULAR,20101,20141,si,1,D4 2010-2014-1
+landline,FAMI_TELEFONO_FIJO,20061,20092,0,0,DN 2006-2009 telefono fijo
+landline,FAMI_TELEFONO_FIJO,20061,20092,1,1,DN 2006-2009 telefono fijo
+landline,FAMI_TELEFONO,20101,20141,no,0,D4 2010-2014-1 telefono fijo
+landline,FAMI_TELEFONO,20101,20141,si,1,D4 2010-2014-1
+motorcycle,FAMI_MOTOCICLETA,20081,20082,0,0,DN 2006-2009 motocicletas: 0 ninguna 1 una 2 dos o mas
+motorcycle,FAMI_MOTOCICLETA,20081,20082,1,1,DN 2006-2009 motocicletas
+motorcycle,FAMI_MOTOCICLETA,20081,20082,2,1,DN 2006-2009 motocicletas
+motorcycle,FAMI_TIENEMOTOCICLETA,20171,20252,no,0,D5 DN 2017-2025
+motorcycle,FAMI_TIENEMOTOCICLETA,20171,20252,si,1,D5 DN 2017-2025
+console,FAMI_TIENECONSOLAVIDEOJUEGOS,20171,20252,no,0,D5 DN 2017-2025
+console,FAMI_TIENECONSOLAVIDEOJUEGOS,20171,20252,si,1,D5 DN 2017-2025
+tv,FAMI_TELEVISOR,20061,20092,0,0,DN 2006-2009 televisor: 0 ninguno 1 uno 2 dos o mas
+tv,FAMI_TELEVISOR,20061,20092,1,1,DN 2006-2009 televisor
+tv,FAMI_TELEVISOR,20061,20092,2,1,DN 2006-2009 televisor
+water,FAMI_ACUEDUCTO,20081,20091,0,0,DN 2006-2009 servicio de acueducto
+water,FAMI_ACUEDUCTO,20081,20091,1,1,DN 2006-2009 servicio de acueducto
+sewer,FAMI_ALCANTARILLADO,20081,20091,0,0,DN 2006-2009 servicio de alcantarillado
+sewer,FAMI_ALCANTARILLADO,20081,20091,1,1,DN 2006-2009 servicio de alcantarillado
+garbage,FAMI_ASEO,20081,20091,0,0,DN 2006-2009 recoleccion de basuras
+garbage,FAMI_ASEO,20081,20091,1,1,DN 2006-2009 recoleccion de basuras
+electricity,FAMI_ELECTRICIDAD,20081,20091,0,0,DN 2006-2009 energia electrica
+electricity,FAMI_ELECTRICIDAD,20081,20091,1,1,DN 2006-2009 energia electrica
+stove,FAMI_ESTUFA,20081,20091,0,0,DN 2006-2009 estufa
+stove,FAMI_ESTUFA,20081,20091,1,1,DN 2006-2009 estufa
+floor,FAMI_PISOS_HOGAR,20061,20092,1,0,DN 2006-2009 pisos: 1 tierra arena
+floor,FAMI_PISOS_HOGAR,20061,20092,3,1,DN 2006-2009 pisos: 3 madera burda tabla tablon
+floor,FAMI_PISOS_HOGAR,20061,20092,2,2,DN 2006-2009 pisos: 2 cemento gravilla ladrillo
+floor,FAMI_PISOS_HOGAR,20061,20092,4,3,DN 2006-2009 pisos: 4 madera pulida baldosa tableta marmol alfombra
+floor,FAMI_PISOSHOGAR,20101,20141,"tierra, arena",0,D4 2010-2014-1
+floor,FAMI_PISOSHOGAR,20101,20141,"madera burda, tabla, tablón",1,D4 2010-2014-1
+floor,FAMI_PISOSHOGAR,20101,20141,"cemento, gravilla, ladrillo",2,D4 2010-2014-1
+floor,FAMI_PISOSHOGAR,20101,20141,"madera pulida, baldosa, tableta, mármol, alfombra",3,D4 2010-2014-1
+stratum,FAMI_ESTRATO_VIVIENDA,20001,20092,1,0,DN 2000-2009 estrato 1
+stratum,FAMI_ESTRATO_VIVIENDA,20001,20092,2,1,DN 2000-2009 estrato 2
+stratum,FAMI_ESTRATO_VIVIENDA,20001,20092,3,2,DN 2000-2009 estrato 3
+stratum,FAMI_ESTRATO_VIVIENDA,20001,20092,4,3,DN 2000-2009 estratos 4 a 6 se juntan (pocos casos)
+stratum,FAMI_ESTRATO_VIVIENDA,20001,20092,5,3,DN 2000-2009
+stratum,FAMI_ESTRATO_VIVIENDA,20001,20092,6,3,DN 2000-2009
+stratum,FAMI_ESTRATOVIVIENDA,20101,20252,estrato 1,0,D4 D5 DN 2010-2025
+stratum,FAMI_ESTRATOVIVIENDA,20101,20252,estrato 2,1,D4 D5 DN 2010-2025
+stratum,FAMI_ESTRATOVIVIENDA,20101,20252,estrato 3,2,D4 D5 DN 2010-2025
+stratum,FAMI_ESTRATOVIVIENDA,20101,20252,estrato 4,3,D4 D5 DN 2010-2025
+stratum,FAMI_ESTRATOVIVIENDA,20101,20252,estrato 5,3,D4 D5 DN 2010-2025
+stratum,FAMI_ESTRATOVIVIENDA,20101,20252,estrato 6,3,D4 D5 DN 2010-2025
+edu_mother,FAMI_EDUCACIONMADRE,19961,20092,1,0,DN 1996-2009 nivel mas alto: 1 primaria
+edu_mother,FAMI_EDUCACIONMADRE,19961,20092,2,1,DN 1996-2009: 2 secundaria
+edu_mother,FAMI_EDUCACIONMADRE,19961,20092,3,2,DN 1996-2009: 3 tecnico o tecnologo
+edu_mother,FAMI_EDUCACIONMADRE,19961,20092,4,3,DN 1996-2009: 4 universitario
+edu_mother,FAMI_EDUCACIONMADRE,20101,20252,ninguno,0,D4 D5 DN 2010-2025 llevado a los 4 niveles de 1996-2009: ninguno con primaria
+edu_mother,FAMI_EDUCACIONMADRE,20101,20252,primaria incompleta,0,D4 D5 DN 2010-2025
+edu_mother,FAMI_EDUCACIONMADRE,20101,20252,primaria completa,0,D4 D5 DN 2010-2025
+edu_mother,FAMI_EDUCACIONMADRE,20101,20252,secundaria (bachillerato) incompleta,1,D4 D5 DN 2010-2025
+edu_mother,FAMI_EDUCACIONMADRE,20101,20252,secundaria (bachillerato) completa,1,D4 D5 DN 2010-2025
+edu_mother,FAMI_EDUCACIONMADRE,20101,20252,técnica o tecnológica incompleta,2,D4 D5 DN 2010-2025
+edu_mother,FAMI_EDUCACIONMADRE,20101,20252,técnica o tecnológica completa,2,D4 D5 DN 2010-2025
+edu_mother,FAMI_EDUCACIONMADRE,20101,20252,educación profesional incompleta,3,D4 D5 DN 2010-2025
+edu_mother,FAMI_EDUCACIONMADRE,20101,20252,educación profesional completa,3,D4 D5 DN 2010-2025
+edu_mother,FAMI_EDUCACIONMADRE,20101,20252,postgrado,3,D4 D5 DN 2010-2025
+edu_father,FAMI_EDUCACIONPADRE,19961,20092,1,0,DN 1996-2009 nivel mas alto: 1 primaria
+edu_father,FAMI_EDUCACIONPADRE,19961,20092,2,1,DN 1996-2009: 2 secundaria
+edu_father,FAMI_EDUCACIONPADRE,19961,20092,3,2,DN 1996-2009: 3 tecnico o tecnologo
+edu_father,FAMI_EDUCACIONPADRE,19961,20092,4,3,DN 1996-2009: 4 universitario
+edu_father,FAMI_EDUCACIONPADRE,20101,20252,ninguno,0,D4 D5 DN 2010-2025 llevado a los 4 niveles de 1996-2009
+edu_father,FAMI_EDUCACIONPADRE,20101,20252,primaria incompleta,0,D4 D5 DN 2010-2025
+edu_father,FAMI_EDUCACIONPADRE,20101,20252,primaria completa,0,D4 D5 DN 2010-2025
+edu_father,FAMI_EDUCACIONPADRE,20101,20252,secundaria (bachillerato) incompleta,1,D4 D5 DN 2010-2025
+edu_father,FAMI_EDUCACIONPADRE,20101,20252,secundaria (bachillerato) completa,1,D4 D5 DN 2010-2025
+edu_father,FAMI_EDUCACIONPADRE,20101,20252,técnica o tecnológica incompleta,2,D4 D5 DN 2010-2025
+edu_father,FAMI_EDUCACIONPADRE,20101,20252,técnica o tecnológica completa,2,D4 D5 DN 2010-2025
+edu_father,FAMI_EDUCACIONPADRE,20101,20252,educación profesional incompleta,3,D4 D5 DN 2010-2025
+edu_father,FAMI_EDUCACIONPADRE,20101,20252,educación profesional completa,3,D4 D5 DN 2010-2025
+edu_father,FAMI_EDUCACIONPADRE,20101,20252,postgrado,3,D4 D5 DN 2010-2025
+income,FAMI_ING_FMILIAR_MENSUAL,19961,20072,0,0,"DN 1996-2005: 0 menos de 1 SMLV (se excluyen 1997-2, 1998-1, 1998-2, 1999-1 y 2003-2: ver income_short)"
+income,FAMI_ING_FMILIAR_MENSUAL,19961,20072,1,1,DN 1996-2005: 1 de 1 a 2 SMLV
+income,FAMI_ING_FMILIAR_MENSUAL,19961,20072,2,2,DN 1996-2005: 2 de 2 a 3 SMLV
+income,FAMI_ING_FMILIAR_MENSUAL,19961,20072,3,3,DN 1996-2005: 3 de 3 a 5 SMLV
+income,FAMI_ING_FMILIAR_MENSUAL,19961,20072,4,4,DN 1996-2005: 4 de 5 a 7 SMLV
+income,FAMI_ING_FMILIAR_MENSUAL,19961,20072,5,5,DN 1996-2005: 5 a 9 = 7 SMLV o mas (se juntan)
+income,FAMI_ING_FMILIAR_MENSUAL,19961,20072,6,5,DN 1996-2005
+income,FAMI_ING_FMILIAR_MENSUAL,19961,20072,7,5,DN 1996-2005
+income,FAMI_ING_FMILIAR_MENSUAL,19961,20072,8,5,DN 1996-2005
+income,FAMI_ING_FMILIAR_MENSUAL,19961,20072,9,5,DN 1996-2005
+income,FAMI_ING_FMILIAR_MENSUAL,20081,20092,1,0,D3 DN 2008-2009: 1 menos de 1 SMLV
+income,FAMI_ING_FMILIAR_MENSUAL,20081,20092,2,1,D3 DN 2008-2009: 2 de 1 a 2
+income,FAMI_ING_FMILIAR_MENSUAL,20081,20092,3,2,D3 DN 2008-2009: 3 de 2 a 3
+income,FAMI_ING_FMILIAR_MENSUAL,20081,20092,4,3,D3 DN 2008-2009: 4 de 3 a 5
+income,FAMI_ING_FMILIAR_MENSUAL,20081,20092,5,4,D3 DN 2008-2009: 5 de 5 a 7
+income,FAMI_ING_FMILIAR_MENSUAL,20081,20092,6,5,D3 DN 2008-2009: 6 de 7 a 10
+income,FAMI_ING_FMILIAR_MENSUAL,20081,20092,7,5,D3 DN 2008-2009: 7 mas de 10
+income,FAMI_INGRESOFMILIARMENSUAL,20101,20141,menos de 1 smlv,0,D4 2010-2014-1
+income,FAMI_INGRESOFMILIARMENSUAL,20101,20141,entre 1 y menos de 2 smlv,1,D4 2010-2014-1
+income,FAMI_INGRESOFMILIARMENSUAL,20101,20141,entre 2 y menos de 3 smlv,2,D4 2010-2014-1
+income,FAMI_INGRESOFMILIARMENSUAL,20101,20141,entre 3 y menos de 5 smlv,3,D4 2010-2014-1
+income,FAMI_INGRESOFMILIARMENSUAL,20101,20141,entre 5 y menos de 7 smlv,4,D4 2010-2014-1
+income,FAMI_INGRESOFMILIARMENSUAL,20101,20141,entre 7 y menos de 10 smlv,5,D4 2010-2014-1
+income,FAMI_INGRESOFMILIARMENSUAL,20101,20141,10 o más smlv,5,D4 2010-2014-1
+literacy_mother,FAMI_SN_LEE_ESCRIBE_MADRE,19961,20082,0,0,DN 1996-2008 alfabetismo madre
+literacy_mother,FAMI_SN_LEE_ESCRIBE_MADRE,19961,20082,1,1,DN 1996-2008 alfabetismo madre
+literacy_father,FAMI_SN_LEE_ESCRIBE_PADRE,19961,20082,0,0,DN 1996-2008 alfabetismo padre
+literacy_father,FAMI_SN_LEE_ESCRIBE_PADRE,19961,20082,1,1,DN 1996-2008 alfabetismo padre
+own_home,ECON_SN_VIVIENDA_PROPIA,19961,20052,0,0,DN 1996-2005 vivienda propia
+own_home,ECON_SN_VIVIENDA_PROPIA,19961,20052,1,1,DN 1996-2005 vivienda propia
+sisben,FAMI_NIVEL_SISBEN,20061,20092,1,0,"DN 2006-2009 dice solo 'Texto'; 1 nivel 1, deducido"
+sisben,FAMI_NIVEL_SISBEN,20061,20092,2,1,deducido: nivel 2
+sisben,FAMI_NIVEL_SISBEN,20061,20092,3,2,deducido: nivel 3
+sisben,FAMI_NIVEL_SISBEN,20061,20092,5,3,"deducido: 5 = no clasificada (34% en 2006-2009, 29% en 2010-2014; el 4 queda como 'otro nivel', sin valor)"
+sisben,FAMI_NIVELSISBEN,20101,20141,nivel 1,0,D4 2010-2014-1
+sisben,FAMI_NIVELSISBEN,20101,20141,nivel 2,1,D4 2010-2014-1
+sisben,FAMI_NIVELSISBEN,20101,20141,nivel 3,2,D4 2010-2014-1
+sisben,FAMI_NIVELSISBEN,20101,20141,no está clasificada por el sisben,3,D4 2010-2014-1 (no clasificada: suele ser el hogar con mas recursos)
+books,FAMI_NUMLIBROS,20151,20252,0 a 10 libros,0,D5 DN 2015-2025
+books,FAMI_NUMLIBROS,20151,20252,11 a 25 libros,1,D5 DN 2015-2025
+books,FAMI_NUMLIBROS,20151,20252,26 a 100 libros,2,D5 DN 2015-2025
+books,FAMI_NUMLIBROS,20151,20252,más de 100 libros,3,D5 DN 2015-2025
+food_protein,FAMI_COMECARNEPESCADOHUEVO,20171,20252,nunca o rara vez comemos eso,0,D5 DN 2017-2025 carne pescado huevo
+food_protein,FAMI_COMECARNEPESCADOHUEVO,20171,20252,1 o 2 veces por semana,1,D5 DN 2017-2025
+food_protein,FAMI_COMECARNEPESCADOHUEVO,20171,20252,3 a 5 veces por semana,2,D5 DN 2017-2025
+food_protein,FAMI_COMECARNEPESCADOHUEVO,20171,20252,todos o casi todos los días,3,D5 DN 2017-2025
+food_cereal,FAMI_COMECEREALFRUTOSLEGUMBRE,20171,20252,nunca o rara vez comemos eso,0,D5 DN 2017-2025 cereales frutas legumbres
+food_cereal,FAMI_COMECEREALFRUTOSLEGUMBRE,20171,20252,1 o 2 veces por semana,1,D5 DN 2017-2025
+food_cereal,FAMI_COMECEREALFRUTOSLEGUMBRE,20171,20252,3 a 5 veces por semana,2,D5 DN 2017-2025
+food_cereal,FAMI_COMECEREALFRUTOSLEGUMBRE,20171,20252,todos o casi todos los días,3,D5 DN 2017-2025
+food_dairy,FAMI_COMELECHEDERIVADOS,20171,20252,nunca o rara vez comemos eso,0,D5 DN 2017-2025 leche y derivados
+food_dairy,FAMI_COMELECHEDERIVADOS,20171,20252,1 o 2 veces por semana,1,D5 DN 2017-2025
+food_dairy,FAMI_COMELECHEDERIVADOS,20171,20252,3 a 5 veces por semana,2,D5 DN 2017-2025
+food_dairy,FAMI_COMELECHEDERIVADOS,20171,20252,todos o casi todos los días,3,D5 DN 2017-2025
+income_short,FAMI_ING_FMILIAR_MENSUAL,19972,19991,0,0,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
+income_short,FAMI_ING_FMILIAR_MENSUAL,19972,19991,1,1,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
+income_short,FAMI_ING_FMILIAR_MENSUAL,19972,19991,2,2,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
+income_short,FAMI_ING_FMILIAR_MENSUAL,19972,19991,3,3,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
+income_short,FAMI_ING_FMILIAR_MENSUAL,19972,19991,4,4,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
+income_short,FAMI_ING_FMILIAR_MENSUAL,19972,19991,5,5,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
+income_short,FAMI_ING_FMILIAR_MENSUAL,20032,20032,0,0,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
+income_short,FAMI_ING_FMILIAR_MENSUAL,20032,20032,1,1,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
+income_short,FAMI_ING_FMILIAR_MENSUAL,20032,20032,2,2,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
+income_short,FAMI_ING_FMILIAR_MENSUAL,20032,20032,3,3,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
+income_short,FAMI_ING_FMILIAR_MENSUAL,20032,20032,4,4,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
+income_short,FAMI_ING_FMILIAR_MENSUAL,20032,20032,5,5,"en estos periodos solo aparecen los codigos 0 a 4 (5 o mas casi nunca): otra escala sin documentar, item aparte con sus propios parametros"
