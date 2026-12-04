@@ -1,0 +1,54 @@
+== 1995-2005
+               n  persons_lost  change  net_migration  expelled_rate  victims_rate  rural_change  children  young  adults  young_minus_children  rural_share
+class                                                                                                                                                       
+economy       95       69955.0  -0.086         -0.160          0.007         0.001        -0.137     0.824  0.739   0.927                -0.070        0.818
+grew         521           0.0   0.155         -0.015          0.048         0.004         0.071     1.010  0.989   1.020                -0.016        0.569
+hidden loss   81           0.0   0.046         -0.142          0.596         0.022        -0.022     0.864  0.884   0.903                 0.019        0.712
+mixed        175      184456.0  -0.085         -0.177          0.042         0.004        -0.144     0.803  0.751   0.891                -0.065        0.749
+violence     176      181638.0  -0.077         -0.211          0.271         0.014        -0.132     0.782  0.750   0.863                -0.038        0.762
+  violence: {'Antioquia': 40, 'Cundinamarca': 27, 'Tolima': 26, 'Santander': 17, 'Norte de Santander': 10, 'Caquetá': 7, 'Meta': 7, 'Caldas': 6, 'Boyacá': 4, 'La Guajira': 4}
+  economy: {'Boyacá': 51, 'Cundinamarca': 23, 'Santander': 7, 'Nariño': 5, 'Quindío': 3, 'Valle del Cauca': 2, 'Atlántico': 1, 'Norte de Santander': 1, 'Risaralda': 1, 'Tolima': 1}
+  hidden loss: {'Antioquia': 19, 'Bolívar': 7, 'Meta': 6, 'Cesar': 5, 'Magdalena': 5, 'Caquetá': 3, 'Cauca': 3, 'Chocó': 3, 'Nariño': 3, 'Norte de Santander': 3}
+  net migration -10% or worse: 543 of 1048 territories
+         size            sum          
+total    fell grew      fell      grew
+cause                                 
+economy    91   14  128428.0   11833.0
+mixed     158   24  345477.0   60291.0
+violence  175   81  474513.0  235772.0
+  persons gone and beyond the calm baseline:
+          persons_gone  beyond_baseline
+cause                                  
+economy       140000.0          65000.0
+mixed         406000.0         251000.0
+violence      710000.0         439000.0
+  baseline median: -0.084
+  sensitivity high 5% low 2%: {'grew': 506, 'violence': 246, 'mixed': 116, 'hidden loss': 96, 'economy': 84}
+  sensitivity high 15% low 5%: {'grew': 528, 'mixed': 197, 'violence': 142, 'economy': 107, 'hidden loss': 74}
+== 2005-2018
+               n  persons_lost  change  net_migration  expelled_rate  victims_rate  rural_change  children  young  adults  young_minus_children  rural_share
+class                                                                                                                                                       
+economy      126       99291.0  -0.102         -0.131          0.016         0.000        -0.159     0.870  0.754   0.941                -0.116        0.760
+grew         628           0.0   0.180         -0.014          0.044         0.001         0.152     1.037  0.980   1.022                -0.043        0.558
+hidden loss   84           0.0   0.080         -0.134          0.447         0.005         0.045     0.963  0.836   0.915                -0.121        0.683
+mixed        113      149698.0  -0.101         -0.139          0.051         0.001        -0.170     0.850  0.773   0.931                -0.063        0.699
+violence      98      146989.0  -0.085         -0.178          0.217         0.003        -0.157     0.836  0.756   0.887                -0.079        0.702
+  violence: {'Tolima': 23, 'Antioquia': 21, 'Nariño': 14, 'Santander': 7, 'Valle del Cauca': 6, 'Caquetá': 5, 'Cauca': 4, 'Caldas': 3, 'Meta': 3, 'Bolívar': 2}
+  economy: {'Boyacá': 67, 'Santander': 22, 'Caldas': 8, 'Antioquia': 6, 'Cundinamarca': 6, 'Nariño': 4, 'Norte de Santander': 2, 'Quindío': 2, 'Risaralda': 2, 'Archipiélago de San Andrés, Providencia y Santa Catalina': 2}
+  hidden loss: {'Antioquia': 14, 'Huila': 9, 'Bolívar': 7, 'Caquetá': 7, 'Meta': 5, 'Norte de Santander': 5, 'Cauca': 4, 'Chocó': 4, 'Boyacá': 3, 'Córdoba': 3}
+  net migration -10% or worse: 381 of 1049 territories
+         size            sum          
+total    fell grew      fell      grew
+cause                                 
+economy    91    4  108089.0   13403.0
+mixed      92   19  216985.0   20746.0
+violence   91   84  254328.0  250370.0
+  persons gone and beyond the calm baseline:
+          persons_gone  beyond_baseline
+cause                                  
+economy       121000.0          73000.0
+mixed         238000.0         184000.0
+violence      505000.0         388000.0
+  baseline median: -0.030
+  sensitivity high 5% low 2%: {'grew': 614, 'violence': 156, 'hidden loss': 98, 'mixed': 91, 'economy': 90}
+  sensitivity high 15% low 5%: {'grew': 641, 'economy': 178, 'mixed': 91, 'hidden loss': 71, 'violence': 68}
